@@ -49,6 +49,14 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 - **Feedback band** (`.qbar.fb`): fixed to the bottom, up to 62% of the screen, scrolls inside.
 - **Question sheet** (`.qside`): on phones, Part 6/7 questions sit in a sheet over the passage that folds to 170px. On screens 900px and wider the passage and questions sit side by side.
 
+
+### Long text
+- **Headword** (`.wfit .word`): never breaks inside a word. It shrinks from 44px to fit its line (down to 20px), using a container query and the word's width measured from Source Serif 4's character widths (`wordEm` in app.js). A phrase breaks only at spaces, sized so it takes at most two lines. Checked against all 1,000 words at 320 to 440px widths with the font's metrics: nothing overflows and no phrase runs to three lines; the smallest card size is about 24px at 320px and 31px at 375px.
+- **Korean** breaks only between words (`word-break: keep-all`), with `overflow-wrap: break-word` so a run longer than the line still breaks instead of leaving the screen. Headings and buttons use `text-wrap: balance`, paragraphs `pretty`, so one word is not left alone on a line where the browser supports it.
+- **Meanings with several senses** (`a; b; c`) show one sense per line; notes in brackets are smaller and grey.
+- **Bottom bar**: buttons don't wrap their text. With four buttons (back, wrong, right, forward) the forward arrow is hidden under 360px, since tapping the same choice moves on.
+- **Word set grid**: 3 columns under 400px, 4 above, 5 on wide screens, so labels like 951~1000 stay on one line.
+
 ## Motion
 
 - Screens fade in (180ms). The feedback band slides up (240ms). Word cards flip with a short tilt (260ms).
