@@ -44,7 +44,7 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 - **List row** (`.li`): 60px minimum height, bold title, small grey line, chevron on the right.
 - **Button** (`.btn`): 54px pill. Primary is black, `.sec` is grey, `.ok` green, `.bad` red, `.ng` soft red.
 - **Option** (`.o`): 58px row with a lettered circle. Selected = ink border; right = green; wrong = red.
-- **Word card** (`.wcard`): tap to flip to meaning and example, swipe left or right to move. Buttons do the same.
+- **Word card** (`.wcard`): the front shows only the word. Tap to flip to part of speech, meaning and example. After flipping, swipe right for 맞았어요 or left for 틀렸어요; the card border and the hint under it show which side is which. Swiping before flipping only flips. Buttons do the same, and 되돌리기 takes back the last mark.
 - **Feedback band** (`.qbar.fb`): fixed to the bottom, up to 62% of the screen, scrolls inside.
 - **Question sheet** (`.qside`): on phones, Part 6/7 questions sit in a sheet over the passage that folds to 170px. On screens 900px and wider the passage and questions sit side by side.
 
