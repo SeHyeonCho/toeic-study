@@ -1,0 +1,802 @@
+[
+ {
+  "id": "cf:01",
+  "a": "complimentary",
+  "am": "무료의",
+  "b": "complementary",
+  "bm": "보완하는",
+  "qs": [
+   {
+    "s": "Guests receive a ------- breakfast every morning.",
+    "ans": "a",
+    "k": "투숙객은 매일 아침 무료 조식을 받아요."
+   },
+   {
+    "s": "The two programs are ------- and work well together.",
+    "ans": "b",
+    "k": "두 프로그램은 서로 보완적이라 함께 잘 맞아요."
+   }
+  ],
+  "tip": "철자 i 하나 차이예요: compliment(칭찬)·무료 = complimentary, complete(완성)·보완 = complementary로 외워요."
+ },
+ {
+  "id": "cf:02",
+  "a": "personnel",
+  "am": "직원들, 인사(부)",
+  "b": "personal",
+  "bm": "개인적인",
+  "qs": [
+   {
+    "s": "Employees may not use company phones for ------- calls.",
+    "ans": "b",
+    "k": "직원은 회사 전화를 개인 통화에 쓸 수 없어요."
+   },
+   {
+    "s": "All ------- must wear safety helmets in the warehouse.",
+    "ans": "a",
+    "k": "모든 직원은 창고에서 안전모를 써야 해요."
+   }
+  ],
+  "tip": "personnel은 명사(직원들, 인사부)로 뒤쪽 nel에 강세가 있고, personal은 형용사(개인의)예요. 명사 자리면 personnel, 명사 앞 수식이면 personal이에요."
+ },
+ {
+  "id": "cf:03",
+  "a": "affect",
+  "am": "~에 영향을 미치다(동사)",
+  "b": "effect",
+  "bm": "효과, 영향(명사)",
+  "qs": [
+   {
+    "s": "The road closure will ------- delivery times this week.",
+    "ans": "a",
+    "k": "도로 폐쇄가 이번 주 배송 시간에 영향을 줄 거예요."
+   },
+   {
+    "s": "The new parking policy will take ------- on March 1.",
+    "ans": "b",
+    "k": "새 주차 정책은 3월 1일부터 시행돼요."
+   }
+  ],
+  "tip": "affect는 동사, effect는 명사예요. 조동사나 to 뒤 동사 자리면 affect, take effect·have an effect on처럼 명사 자리면 effect예요."
+ },
+ {
+  "id": "cf:04",
+  "a": "adapt",
+  "am": "적응하다; 조정하다",
+  "b": "adopt",
+  "bm": "채택하다; 입양하다",
+  "qs": [
+   {
+    "s": "The committee voted to ------- the proposal without any changes.",
+    "ans": "b",
+    "k": "위원회는 그 제안을 수정 없이 채택하기로 의결했어요."
+   },
+   {
+    "s": "New employees usually need a few weeks to ------- to the work environment.",
+    "ans": "a",
+    "k": "신입 직원은 보통 업무 환경에 적응하는 데 몇 주가 필요해요."
+   }
+  ],
+  "tip": "adapt(a: 적응·조정)는 adapt to ~ 형태가 많고, adopt(o: 채택)는 adopt a policy/plan처럼 바로 목적어를 받아요."
+ },
+ {
+  "id": "cf:05",
+  "a": "economic",
+  "am": "경제의",
+  "b": "economical",
+  "bm": "경제적인, 절약되는",
+  "qs": [
+   {
+    "s": "The country's ------- growth slowed last year.",
+    "ans": "a",
+    "k": "그 나라의 경제 성장은 작년에 둔화됐어요."
+   },
+   {
+    "s": "Buying supplies in bulk is more ------- for small businesses.",
+    "ans": "b",
+    "k": "소모품을 대량으로 사는 것이 소규모 업체에 더 경제적이에요."
+   }
+  ],
+  "tip": "economic은 '경제와 관련된'(economic growth), economical은 '돈이 덜 드는'(an economical car)이에요. 비용 절약이면 economical이에요."
+ },
+ {
+  "id": "cf:06",
+  "a": "considerable",
+  "am": "상당한",
+  "b": "considerate",
+  "bm": "사려 깊은, 배려하는",
+  "qs": [
+   {
+    "s": "Please be ------- of others and keep your phone on silent.",
+    "ans": "b",
+    "k": "다른 사람을 배려해 휴대폰을 무음으로 해 주세요."
+   },
+   {
+    "s": "The renovation will require a ------- amount of time.",
+    "ans": "a",
+    "k": "보수 공사에는 상당한 시간이 걸릴 거예요."
+   }
+  ],
+  "tip": "considerable은 양·정도가 '상당한', considerate는 사람이 '배려하는'이에요. amount·number·increase 앞이면 considerable, be considerate of 사람이면 considerate예요."
+ },
+ {
+  "id": "cf:07",
+  "a": "successive",
+  "am": "연속적인",
+  "b": "successful",
+  "bm": "성공적인",
+  "qs": [
+   {
+    "s": "The company has reported record profits for three ------- years.",
+    "ans": "a",
+    "k": "그 회사는 3년 연속으로 사상 최대 이익을 발표했어요."
+   },
+   {
+    "s": "The product launch was very -------, and sales doubled.",
+    "ans": "b",
+    "k": "제품 출시는 매우 성공적이었고 판매가 두 배로 늘었어요."
+   }
+  ],
+  "tip": "succeed의 두 뜻(뒤를 잇다/성공하다)에서 나온 말이에요. 숫자+years처럼 '연속'이면 successive, 결과가 좋으면 successful이에요."
+ },
+ {
+  "id": "cf:08",
+  "a": "respective",
+  "am": "각각의",
+  "b": "respectful",
+  "bm": "정중한, 존중하는",
+  "qs": [
+   {
+    "s": "Staff should remain ------- toward customers at all times.",
+    "ans": "b",
+    "k": "직원은 항상 고객에게 정중한 태도를 유지해야 해요."
+   },
+   {
+    "s": "After the meeting, the managers returned to their ------- offices.",
+    "ans": "a",
+    "k": "회의 후 관리자들은 각자의 사무실로 돌아갔어요."
+   }
+  ],
+  "tip": "respective는 their respective ~처럼 '각자의', respectful은 '공손한, 예의 바른'이에요. respectively(각각)·respectfully(정중하게)도 같은 짝이에요."
+ },
+ {
+  "id": "cf:09",
+  "a": "dependable",
+  "am": "믿을 수 있는",
+  "b": "dependent",
+  "bm": "의존하는",
+  "qs": [
+   {
+    "s": "The region is ------- on tourism for most of its income.",
+    "ans": "a",
+    "k": "그 지역은 수입 대부분을 관광에 의존해요."
+   },
+   {
+    "s": "Customers praise the brand for its ------- products.",
+    "ans": "b",
+    "k": "고객들은 그 브랜드의 믿을 만한 제품을 칭찬해요."
+   }
+  ],
+  "tip": "be dependent on(~에 의존하다)처럼 뒤에 on이 오면 dependent예요. 사람·물건이 '믿을 만하다'고 칭찬할 땐 dependable이에요."
+ },
+ {
+  "id": "cf:10",
+  "a": "sensible",
+  "am": "분별 있는, 합리적인",
+  "b": "sensitive",
+  "bm": "민감한; 기밀의",
+  "qs": [
+   {
+    "s": "Hiring an outside firm seemed like the most ------- option.",
+    "ans": "b",
+    "k": "외부 업체를 고용하는 것이 가장 합리적인 선택으로 보였어요."
+   },
+   {
+    "s": "This ------- information must be stored on a secure server.",
+    "ans": "a",
+    "k": "이 민감한 정보는 보안 서버에 저장해야 해요."
+   }
+  ],
+  "tip": "sensible은 판단이 '합리적인'(a sensible decision), sensitive는 '민감한'(sensitive data, sensitive skin)이에요."
+ },
+ {
+  "id": "cf:11",
+  "a": "precede",
+  "am": "~보다 앞서다",
+  "b": "proceed",
+  "bm": "진행하다; (~로) 가다",
+  "qs": [
+   {
+    "s": "Passengers on Flight 207 should ------- to Gate 12.",
+    "ans": "a",
+    "k": "207편 승객은 12번 게이트로 가셔야 해요."
+   },
+   {
+    "s": "A short reception will ------- the awards ceremony.",
+    "ans": "b",
+    "k": "시상식에 앞서 짧은 리셉션이 있을 거예요."
+   }
+  ],
+  "tip": "precede(pre=앞)는 타동사라 바로 목적어를 받고, proceed는 자동사라 proceed to/with ~ 형태로 써요."
+ },
+ {
+  "id": "cf:12",
+  "a": "ensure",
+  "am": "반드시 ~하게 하다",
+  "b": "insure",
+  "bm": "보험에 들다",
+  "qs": [
+   {
+    "s": "It costs about $500 a year to ------- each delivery van against damage.",
+    "ans": "b",
+    "k": "배송 밴 한 대를 파손에 대비해 보험에 드는 데 1년에 약 500달러가 들어요."
+   },
+   {
+    "s": "Please check the form carefully to ------- that all information is correct.",
+    "ans": "a",
+    "k": "모든 정보가 맞는지 양식을 꼼꼼히 확인해 주세요."
+   }
+  ],
+  "tip": "ensure that ~(확실히 하다)은 결과를 보장하는 말이고, insure는 insurance(보험)와 같은 뿌리예요. against damage/loss가 보이면 insure예요."
+ },
+ {
+  "id": "cf:13",
+  "a": "imaginative",
+  "am": "상상력이 풍부한, 창의적인",
+  "b": "imaginary",
+  "bm": "가상의",
+  "qs": [
+   {
+    "s": "The design team came up with an ------- solution to the storage problem.",
+    "ans": "a",
+    "k": "디자인팀은 보관 문제에 대한 창의적인 해결책을 내놓았어요."
+   },
+   {
+    "s": "The children's book is set in an ------- kingdom under the sea.",
+    "ans": "b",
+    "k": "그 어린이 책은 바닷속 가상의 왕국이 배경이에요."
+   }
+  ],
+  "tip": "imaginative는 사람·아이디어가 '창의적인', imaginary는 '실제로 없는, 상상 속의'예요."
+ },
+ {
+  "id": "cf:14",
+  "a": "industrial",
+  "am": "산업의, 공업의",
+  "b": "industrious",
+  "bm": "근면한",
+  "qs": [
+   {
+    "s": "Mr. Ito is an ------- worker who never misses a deadline.",
+    "ans": "b",
+    "k": "이토 씨는 마감을 한 번도 놓치지 않는 성실한 직원이에요."
+   },
+   {
+    "s": "The new factory is located in an ------- park outside the city.",
+    "ans": "a",
+    "k": "새 공장은 도시 외곽의 산업 단지에 있어요."
+   }
+  ],
+  "tip": "industrial은 '산업의'(industrial area), industrious는 사람이 '부지런한'이에요. 사람을 꾸미면 industrious예요."
+ },
+ {
+  "id": "cf:15",
+  "a": "informative",
+  "am": "유익한, 정보를 주는",
+  "b": "informed",
+  "bm": "잘 아는, 정보를 받은",
+  "qs": [
+   {
+    "s": "The workshop was very ------- and well organized.",
+    "ans": "a",
+    "k": "그 워크숍은 매우 유익했고 잘 짜여 있었어요."
+   },
+   {
+    "s": "We will keep you ------- of any changes to the schedule.",
+    "ans": "b",
+    "k": "일정이 바뀌면 계속 알려 드릴게요."
+   }
+  ],
+  "tip": "informative는 강연·책이 '정보를 주는', informed는 사람이 '정보를 받은'이에요. keep ~ informed, an informed decision으로 외워요."
+ },
+ {
+  "id": "cf:16",
+  "a": "principal",
+  "am": "주요한; 교장, 원금",
+  "b": "principle",
+  "bm": "원칙",
+  "qs": [
+   {
+    "s": "The company follows the ------- of putting customers first.",
+    "ans": "b",
+    "k": "그 회사는 고객을 최우선으로 한다는 원칙을 따라요."
+   },
+   {
+    "s": "The ------- reason for the delay was bad weather.",
+    "ans": "a",
+    "k": "지연의 주된 이유는 악천후였어요."
+   }
+  ],
+  "tip": "principal은 형용사 '주요한'(명사로 교장·원금), principle은 명사 '원칙'이에요. the principle of ~처럼 of가 따라오면 보통 principle이에요."
+ },
+ {
+  "id": "cf:17",
+  "a": "cite",
+  "am": "인용하다; (예로) 들다",
+  "b": "site",
+  "bm": "장소, 현장",
+  "qs": [
+   {
+    "s": "The construction ------- is closed to visitors.",
+    "ans": "a",
+    "k": "공사 현장은 방문객 출입이 금지돼요."
+   },
+   {
+    "s": "Please ------- your sources at the end of the report.",
+    "ans": "b",
+    "k": "보고서 끝에 출처를 밝혀 주세요."
+   }
+  ],
+  "tip": "발음이 같아서 LC에서 특히 헷갈려요. site는 명사 '장소'(construction site), cite는 동사 '인용하다'예요."
+ },
+ {
+  "id": "cf:18",
+  "a": "accept",
+  "am": "받아들이다",
+  "b": "except",
+  "bm": "~을 제외하고",
+  "qs": [
+   {
+    "s": "We are pleased to ------- your offer.",
+    "ans": "b",
+    "k": "귀하의 제안을 기꺼이 받아들이겠습니다."
+   },
+   {
+    "s": "The museum is open every day ------- Monday.",
+    "ans": "a",
+    "k": "박물관은 월요일을 제외하고 매일 문을 열어요."
+   }
+  ],
+  "tip": "accept는 동사(받아들이다), except는 전치사(~만 빼고)예요. to 뒤 동사 자리면 accept, 명사 앞에서 '제외'면 except예요."
+ },
+ {
+  "id": "cf:19",
+  "a": "beside",
+  "am": "~ 옆에",
+  "b": "besides",
+  "bm": "~ 외에도; 게다가",
+  "qs": [
+   {
+    "s": "The printer is located ------- the reception desk.",
+    "ans": "a",
+    "k": "프린터는 안내 데스크 옆에 있어요."
+   },
+   {
+    "s": "------- offering free delivery, the store gives a 10 percent discount to members.",
+    "ans": "b",
+    "k": "그 매장은 무료 배송 외에도 회원에게 10퍼센트 할인을 해 줘요."
+   }
+  ],
+  "tip": "s가 없는 beside는 위치 '~ 옆에', s가 붙은 besides는 '~ 외에도(추가)'예요. -ing 앞에서 '게다가'면 besides예요."
+ },
+ {
+  "id": "cf:20",
+  "a": "alternate",
+  "am": "번갈아 하는, 하나 걸러",
+  "b": "alternative",
+  "bm": "대안; 대안의",
+  "qs": [
+   {
+    "s": "The company had no ------- but to postpone the event.",
+    "ans": "b",
+    "k": "회사는 행사를 연기할 수밖에 없었어요."
+   },
+   {
+    "s": "The safety committee meets on ------- Thursdays.",
+    "ans": "a",
+    "k": "안전위원회는 격주 목요일마다 회의를 해요."
+   }
+  ],
+  "tip": "alternate는 '번갈아, 하나 걸러'(on alternate days 격일로), alternative는 '대안'이에요. have no alternative but to ~(~할 수밖에 없다)로 외워요."
+ },
+ {
+  "id": "cf:21",
+  "a": "regrettable",
+  "am": "(일이) 유감스러운",
+  "b": "regretful",
+  "bm": "(사람이) 후회하는",
+  "qs": [
+   {
+    "s": "It is ------- that the outdoor concert had to be canceled.",
+    "ans": "a",
+    "k": "야외 콘서트가 취소되어 유감이에요."
+   },
+   {
+    "s": "The manager was ------- about not informing the staff earlier.",
+    "ans": "b",
+    "k": "그 관리자는 직원들에게 더 일찍 알리지 않은 것을 후회했어요."
+   }
+  ],
+  "tip": "일·상황이 유감스러우면 regrettable(It is regrettable that ~), 사람이 후회하는 감정이면 regretful이에요."
+ },
+ {
+  "id": "cf:22",
+  "a": "favorable",
+  "am": "호의적인; 유리한",
+  "b": "favorite",
+  "bm": "가장 좋아하는",
+  "qs": [
+   {
+    "s": "Grilled salmon is my ------- dish on the menu.",
+    "ans": "b",
+    "k": "구운 연어는 메뉴에서 제가 가장 좋아하는 요리예요."
+   },
+   {
+    "s": "The new film received ------- reviews from critics.",
+    "ans": "a",
+    "k": "새 영화는 평론가들에게 호의적인 평을 받았어요."
+   }
+  ],
+  "tip": "favorable은 평가·조건이 '좋은, 유리한'(favorable reviews/terms), favorite은 '가장 좋아하는'이에요. my/your 뒤 개인 취향이면 favorite이에요."
+ },
+ {
+  "id": "cf:23",
+  "a": "rise",
+  "am": "오르다(자동사)",
+  "b": "raise",
+  "bm": "올리다; (돈을) 모으다(타동사)",
+  "qs": [
+   {
+    "s": "Fuel prices are expected to ------- again next month.",
+    "ans": "a",
+    "k": "연료 가격이 다음 달에 다시 오를 것으로 예상돼요."
+   },
+   {
+    "s": "The charity hopes to ------- $20,000 for the new library.",
+    "ans": "b",
+    "k": "그 자선 단체는 새 도서관을 위해 2만 달러를 모으기를 바라요."
+   }
+  ],
+  "tip": "rise는 목적어 없이 '오르다', raise는 목적어를 받아 '올리다, 모금하다'예요. 빈칸 뒤에 목적어가 있으면 raise예요."
+ },
+ {
+  "id": "cf:24",
+  "a": "lie",
+  "am": "눕다; 놓여 있다(자동사)",
+  "b": "lay",
+  "bm": "놓다, 두다(타동사)",
+  "qs": [
+   {
+    "s": "The doctor told the patient to ------- down and rest for an hour.",
+    "ans": "b",
+    "k": "의사는 환자에게 한 시간 동안 누워서 쉬라고 했어요."
+   },
+   {
+    "s": "Please ------- the documents on my desk when you are finished.",
+    "ans": "a",
+    "k": "다 보시면 서류를 제 책상 위에 놓아 주세요."
+   }
+  ],
+  "tip": "lie는 목적어 없이 '눕다, 놓여 있다', lay는 목적어를 받아 '~을 놓다'예요. lie의 과거형이 lay라서 더 헷갈리니 목적어 유무로 판단해요."
+ },
+ {
+  "id": "cf:25",
+  "a": "imply",
+  "am": "암시하다, 넌지시 나타내다",
+  "b": "infer",
+  "bm": "추론하다",
+  "qs": [
+   {
+    "s": "The report seems to ------- that sales will fall next quarter.",
+    "ans": "a",
+    "k": "그 보고서는 다음 분기에 매출이 떨어질 것임을 암시하는 것 같아요."
+   },
+   {
+    "s": "From the survey results, we can ------- that customers prefer the larger size.",
+    "ans": "b",
+    "k": "설문 결과로부터 고객들이 큰 사이즈를 선호한다고 추론할 수 있어요."
+   }
+  ],
+  "tip": "imply는 말하는 쪽·자료가 '암시하다', infer는 듣는 쪽이 '추론하다'예요. infer A from B(B에서 A를 추론하다) 형태가 단서예요."
+ },
+ {
+  "id": "cf:26",
+  "a": "borrow",
+  "am": "빌리다",
+  "b": "lend",
+  "bm": "빌려주다",
+  "qs": [
+   {
+    "s": "May I ------- your stapler for a minute?",
+    "ans": "b",
+    "k": "스테이플러 잠깐 빌려도 될까요?"
+   },
+   {
+    "s": "Could you ------- me your laptop charger for the afternoon?",
+    "ans": "a",
+    "k": "오후 동안 노트북 충전기 좀 빌려주실래요?"
+   }
+  ],
+  "tip": "borrow는 내가 '빌려 오는' 것, lend는 남에게 '빌려주는' 것이에요. lend 사람 물건처럼 목적어 두 개가 오면 lend예요."
+ },
+ {
+  "id": "cf:27",
+  "a": "later",
+  "am": "나중에, 후에",
+  "b": "latter",
+  "bm": "(둘 중) 후자의",
+  "qs": [
+   {
+    "s": "Of the two proposals, the ------- is more affordable.",
+    "ans": "a",
+    "k": "두 제안 중 후자가 더 저렴해요."
+   },
+   {
+    "s": "A representative will contact you ------- this week.",
+    "ans": "b",
+    "k": "담당자가 이번 주 중에 연락드릴 거예요."
+   }
+  ],
+  "tip": "later는 시간상 '나중에', latter는 둘 중 '후자'(the former 전자 ↔ the latter 후자)예요. the 뒤에서 둘 중 하나를 가리키면 latter예요."
+ },
+ {
+  "id": "cf:28",
+  "a": "stationary",
+  "am": "정지된, 움직이지 않는",
+  "b": "stationery",
+  "bm": "문구류",
+  "qs": [
+   {
+    "s": "Keep the truck ------- while the cargo is being unloaded.",
+    "ans": "b",
+    "k": "짐을 내리는 동안 트럭을 멈춰 두세요."
+   },
+   {
+    "s": "The store sells office ------- such as envelopes and pens.",
+    "ans": "a",
+    "k": "그 가게는 봉투나 펜 같은 사무용 문구를 팔아요."
+   }
+  ],
+  "tip": "a 하나 차이예요. stationary(a)는 형용사 '정지한', stationery(e)는 명사 '문구류'예요. envelope처럼 e로 시작하는 문구로 외워요."
+ },
+ {
+  "id": "cf:29",
+  "a": "loose",
+  "am": "헐거운, 느슨한",
+  "b": "lose",
+  "bm": "잃어버리다",
+  "qs": [
+   {
+    "s": "Employees who ------- their badges should report it immediately.",
+    "ans": "a",
+    "k": "출입증을 잃어버린 직원은 즉시 신고해야 해요."
+   },
+   {
+    "s": "Please tighten any ------- screws on the shelves.",
+    "ans": "b",
+    "k": "선반의 헐거운 나사를 모두 조여 주세요."
+   }
+  ],
+  "tip": "o가 두 개인 loose[루스]는 형용사 '헐거운', 하나인 lose[루즈]는 동사 '잃다'예요."
+ },
+ {
+  "id": "cf:30",
+  "a": "comprehensive",
+  "am": "포괄적인, 종합적인",
+  "b": "comprehensible",
+  "bm": "이해할 수 있는",
+  "qs": [
+   {
+    "s": "Instructions should be written in plain language so they are ------- to all users.",
+    "ans": "b",
+    "k": "설명서는 모든 사용자가 이해할 수 있도록 쉬운 말로 써야 해요."
+   },
+   {
+    "s": "We offer ------- health insurance that covers dental and vision care.",
+    "ans": "a",
+    "k": "저희는 치과와 안과 진료까지 보장하는 종합 건강 보험을 제공해요."
+   }
+  ],
+  "tip": "comprehensive는 '빠짐없이 다 포함하는', comprehensible은 '이해할 수 있는'(=understandable)이에요. ~ to 사람(누구에게 이해되는)이면 comprehensible이에요."
+ },
+ {
+  "id": "cf:31",
+  "a": "reliant",
+  "am": "의존하는",
+  "b": "reliable",
+  "bm": "믿을 만한",
+  "qs": [
+   {
+    "s": "The company is heavily ------- on overseas suppliers.",
+    "ans": "a",
+    "k": "그 회사는 해외 공급업체에 크게 의존해요."
+   },
+   {
+    "s": "We need a ------- courier service that always delivers on time.",
+    "ans": "b",
+    "k": "항상 제때 배송하는 믿을 만한 택배 업체가 필요해요."
+   }
+  ],
+  "tip": "be reliant on(~에 의존하다)처럼 on이 따라오면 reliant, 명사 앞에서 '믿을 만한'이면 reliable이에요. dependent/dependable과 같은 구조예요."
+ },
+ {
+  "id": "cf:32",
+  "a": "confidential",
+  "am": "기밀의",
+  "b": "confident",
+  "bm": "자신 있는, 확신하는",
+  "qs": [
+   {
+    "s": "Ms. Tan is ------- that the project will finish on schedule.",
+    "ans": "b",
+    "k": "탄 씨는 프로젝트가 일정대로 끝날 거라고 확신해요."
+   },
+   {
+    "s": "Please keep this salary information strictly -------.",
+    "ans": "a",
+    "k": "이 급여 정보는 철저히 기밀로 해 주세요."
+   }
+  ],
+  "tip": "confidential은 정보가 '기밀인', confident는 사람이 '자신 있는'이에요. 사람 + be ~ that절이면 confident예요."
+ },
+ {
+  "id": "cf:33",
+  "a": "oversee",
+  "am": "감독하다",
+  "b": "overlook",
+  "bm": "간과하다; 내려다보다",
+  "qs": [
+   {
+    "s": "Mr. Grant will ------- the construction of the new branch.",
+    "ans": "a",
+    "k": "그랜트 씨가 새 지점 공사를 감독할 거예요."
+   },
+   {
+    "s": "Proofread carefully so that you do not ------- any spelling errors.",
+    "ans": "b",
+    "k": "철자 오류를 놓치지 않도록 꼼꼼히 교정하세요."
+   }
+  ],
+  "tip": "oversee는 '감독하다'(supervise), overlook은 '못 보고 넘어가다' 또는 '(건물이) 내려다보다'예요. 실수·오류와 함께면 overlook이에요."
+ },
+ {
+  "id": "cf:34",
+  "a": "council",
+  "am": "의회, 위원회",
+  "b": "counsel",
+  "bm": "조언하다; 조언",
+  "qs": [
+   {
+    "s": "Career advisors are available to ------- students on job applications.",
+    "ans": "b",
+    "k": "진로 상담사들이 학생들에게 입사 지원에 대해 조언해 줘요."
+   },
+   {
+    "s": "The city ------- approved the new parking regulations.",
+    "ans": "a",
+    "k": "시의회는 새 주차 규정을 승인했어요."
+   }
+  ],
+  "tip": "발음이 같아요. council은 명사 '의회'(city council), counsel은 '조언(하다)'예요. to 뒤 동사 자리면 counsel이에요."
+ },
+ {
+  "id": "cf:35",
+  "a": "experiment",
+  "am": "실험",
+  "b": "experience",
+  "bm": "경험",
+  "qs": [
+   {
+    "s": "Applicants must have at least two years of ------- in sales.",
+    "ans": "a",
+    "k": "지원자는 영업 경력이 최소 2년 있어야 해요."
+   },
+   {
+    "s": "The lab will conduct an ------- to test the new material.",
+    "ans": "b",
+    "k": "연구소는 새 소재를 시험하기 위해 실험을 할 거예요."
+   }
+  ],
+  "tip": "experiment는 '실험'(conduct an experiment), experience는 '경험, 경력'(years of experience)이에요."
+ },
+ {
+  "id": "cf:36",
+  "a": "advice",
+  "am": "조언(명사)",
+  "b": "advise",
+  "bm": "조언하다; 알리다(동사)",
+  "qs": [
+   {
+    "s": "Our consultants offer free ------- on tax planning.",
+    "ans": "b",
+    "k": "저희 컨설턴트가 세금 계획에 대해 무료로 조언해 드려요."
+   },
+   {
+    "s": "Please ------- us of any changes to your travel plans.",
+    "ans": "a",
+    "k": "여행 계획이 바뀌면 저희에게 알려 주세요."
+   }
+  ],
+  "tip": "advice[어드바이스]는 셀 수 없는 명사, advise[어드바이즈]는 동사예요. advise A of B(A에게 B를 알리다)도 자주 나와요."
+ },
+ {
+  "id": "cf:37",
+  "a": "quite",
+  "am": "꽤, 상당히",
+  "b": "quiet",
+  "bm": "조용한",
+  "qs": [
+   {
+    "s": "Please keep the area ------- during the presentation.",
+    "ans": "a",
+    "k": "발표 중에는 주변을 조용히 해 주세요."
+   },
+   {
+    "s": "The new printer is ------- expensive, but it is very fast.",
+    "ans": "b",
+    "k": "새 프린터는 꽤 비싸지만 아주 빨라요."
+   }
+  ],
+  "tip": "quite[콰이트]는 부사 '꽤', quiet[콰이엇]는 형용사 '조용한'이에요. 형용사 앞에서 정도를 나타내면 quite예요."
+ },
+ {
+  "id": "cf:38",
+  "a": "access",
+  "am": "접근하다; 접근, 이용",
+  "b": "assess",
+  "bm": "평가하다",
+  "qs": [
+   {
+    "s": "An inspector will ------- the damage to the roof tomorrow.",
+    "ans": "b",
+    "k": "검사관이 내일 지붕 손상을 평가할 거예요."
+   },
+   {
+    "s": "Only authorized staff can ------- the server room.",
+    "ans": "a",
+    "k": "허가받은 직원만 서버실에 들어갈 수 있어요."
+   }
+  ],
+  "tip": "access는 '접근·이용하다', assess는 '평가·산정하다'(assess the damage/needs)예요. 소리가 비슷하니 목적어의 뜻으로 골라요."
+ },
+ {
+  "id": "cf:39",
+  "a": "competent",
+  "am": "유능한, 능숙한",
+  "b": "competitive",
+  "bm": "경쟁력 있는; 경쟁의",
+  "qs": [
+   {
+    "s": "We offer ------- salaries to attract top talent.",
+    "ans": "a",
+    "k": "우수한 인재를 끌어들이기 위해 경쟁력 있는 급여를 제공해요."
+   },
+   {
+    "s": "Ms. Rhee is ------- in using accounting software and needs no further training.",
+    "ans": "b",
+    "k": "리 씨는 회계 소프트웨어를 능숙하게 다뤄서 추가 교육이 필요 없어요."
+   }
+  ],
+  "tip": "competent는 사람이 '능력 있는'(be competent in ~), competitive는 가격·급여가 '경쟁력 있는'(competitive prices)이에요."
+ },
+ {
+  "id": "cf:40",
+  "a": "hard",
+  "am": "열심히; 어려운",
+  "b": "hardly",
+  "bm": "거의 ~않다",
+  "qs": [
+   {
+    "s": "There was ------- any time left for questions after the speech.",
+    "ans": "b",
+    "k": "연설 후에는 질문할 시간이 거의 남지 않았어요."
+   },
+   {
+    "s": "The team worked ------- to finish the project before the deadline.",
+    "ans": "a",
+    "k": "팀은 마감 전에 프로젝트를 끝내려고 열심히 일했어요."
+   }
+  ],
+  "tip": "hard는 부사로도 '열심히'예요. hardly는 '거의 ~않다'라는 부정의 뜻이라 any와 잘 어울려요. work hardly는 틀린 표현이에요."
+ }
+]
