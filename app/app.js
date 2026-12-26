@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.1.3';
+const VERSION = '1.1.4';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -172,6 +172,9 @@ function addEv(e) {
   DB.ev.push(e); evIds.add(e.i); DB.pend.add(e.i);
   persist(); derive(); scheduleSync();
 }
+// A changed answer is a new event that names the one it replaces (fix), so records stay append-only
+// and merge the same way across devices; the replaced event is skipped when counting.
+function liveEv() { const fixed = new Set(); for (const e of DB.ev) if (e.fix) fixed.add(e.fix); return fixed.size ? DB.ev.filter(e => !fixed.has(e.i)) : DB.ev.slice(); }
 function setSt(patch) { Object.assign(DB.st, patch, { t: Date.now() }); persist(); scheduleSync(); }
 
 /* ---------------- data ---------------- */
@@ -271,7 +274,7 @@ function hash(s) { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s
 let S = null;
 function derive() {
   const s = { item: {}, srs: {}, rounds: {}, todayM: {}, todayQ: new Set(), cat: {}, allRounds: [] };
-  const evs = DB.ev.slice().sort((a, b) => a.t - b.t);
+  const evs = liveEv().sort((a, b) => a.t - b.t);
   const td = today();
   for (const e of evs) {
     if (e.k === 'a') {
@@ -570,7 +573,7 @@ const SCREENS = {
     const wl = weakList();
     const rs = S.allRounds.slice().reverse().slice(0, 10);
     const left = DB.st.exam ? diffDays(today(), DB.st.exam) : null;
-    const ans = DB.ev.filter(e => e.k === 'a');
+    const ans = liveEv().filter(e => e.k === 'a');
     const daysN = new Set(ans.map(e => dayOf(e.t))).size;
     const acc = ans.length ? Math.round(ans.filter(e => e.ok).length / ans.length * 100) : 0;
     const td = today(), last7 = Array.from({ length: 7 }, (_, k) => addDays(td, k - 6));
@@ -708,44 +711,51 @@ function startCards(o) {
   const saved = o.set ? (DB.local.setState || {})[o.set] : null;
   const ids = saved && saved.ids && saved.ids.length === o.ids.length ? saved.ids : o.ids;
   if (!ids.length) return toast('볼 단어가 없어요.');
-  startSession({ m: o.m, label: o.label, set: o.set || null, cards: true, units: ids.map(id => ({ t: 'c', q: id })), ans: saved ? Object.assign({}, saved.ans) : {}, pending: saved ? saved.pending || null : null, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
+  startSession({ m: o.m, label: o.label, set: o.set || null, cards: true, units: ids.map(id => ({ t: 'c', q: id })), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, pending: saved ? saved.pending || null : null, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
 }
 function startCardSet(k) { startCards({ ids: setWords(k).map(v => v.id), label: `단어 ${setName(k)} · 카드`, m: 'v:s' + k, set: k }); }
 const setKey = s => !s || !s.set || s.review || s.result || String(s.m || '').includes(':re') ? null : s.cards ? String(s.set) : s.setSub ? s.setSub + s.set : null;
 function saveSetState() {
   const k = setKey(sess); if (!k) return;
   DB.local.setState = DB.local.setState || {};
-  DB.local.setState[k] = { ids: sess.units.map(u => u.q), i: sess.i, ans: sess.ans, pending: sess.pending || null };
+  DB.local.setState[k] = { ids: sess.units.map(u => u.q), i: sess.i, ans: sess.ans, evOf: sess.evOf || {}, pending: sess.pending || null };
   persist();
 }
 function commitPending() {
   const p = sess && sess.pending; if (!p) return;
-  addEv({ k: 'a', q: p.q, m: sess.m, ok: p.ok ? 1 : 0, s: p.s });
+  const e = { k: 'a', q: p.q, m: sess.m, ok: p.ok ? 1 : 0, s: p.s }; addEv(e);
+  (sess.evOf = sess.evOf || {})[p.q] = e.i;
   sess.pending = null;
 }
-// A card's mark is written to the records only when the next card is marked or the set is left,
-// so the last mark can still be taken back.
-function cardMark(ok) {
+// Self-graded words (cards, and 뜻 떠올리기 / 듣고 떠올리기): a tap records the answer and moves on.
+// Going back and choosing again records the new answer in place of the old one.
+// a second tap right after a choice (a double tap) is ignored for this long
+let MARK_LOCK = 350;
+const selfGraded = un => un && (un.t === 'c' || (un.t === 'v' && un.sub !== 'r'));
+function selfMark(ok) {
+  if (Date.now() < (sess.lock || 0)) return;
   const un = sess.units[sess.i];
-  if (un.t !== 'c' || sess.ans[un.q] != null) return;
+  if (!selfGraded(un)) return;
   commitPending();
+  sess.evOf = sess.evOf || {};
+  const prev = sess.ans[un.q];
+  if (prev == null || !!prev.ok !== ok) {
+    const e = { k: 'a', q: un.q, m: sess.m, ok: ok ? 1 : 0, s: Math.round((Date.now() - (sess.ut || Date.now())) / 1000) };
+    if (prev != null && sess.evOf[un.q]) e.fix = sess.evOf[un.q];
+    addEv(e); sess.evOf[un.q] = e.i;
+  }
   sess.ans[un.q] = { ok, self: 1 };
-  sess.pending = { q: un.q, ok, s: Math.round((Date.now() - (sess.ut || Date.now())) / 1000), i: sess.i };
-  DB.run = sess; saveRun(); saveSetState();
+  sess.lock = Date.now() + MARK_LOCK;
+  DB.run = sess; saveRun();
   if (sess.i >= sess.units.length - 1) return finish();
   moveTo(sess.i + 1);
-}
-function cardUndo() {
-  const p = sess.pending; if (!p) return;
-  delete sess.ans[p.q]; sess.pending = null;
-  moveTo(p.i); sess.flip = sess.i; saveSetState(); render();
 }
 function startVocabSet(k, sub) {
   sub = sub || DB.local.vsub || 'm';
   const pool = setWords(k);
   const saved = (DB.local.setState || {})[sub + k];
   const ids = saved && saved.ids && saved.ids.length === pool.length ? saved.ids : shuffle(pool).map(x => x.id);
-  startSession({ m: 'v:s' + k, label: `단어 ${setName(k)} · ${SUBN[sub]}`, set: k, setSub: sub, units: ids.map(id => vocabUnit(byId[id], sub)), ans: saved ? Object.assign({}, saved.ans) : {}, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
+  startSession({ m: 'v:s' + k, label: `단어 ${setName(k)} · ${SUBN[sub]}`, set: k, setSub: sub, units: ids.map(id => vocabUnit(byId[id], sub)), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
 }
 function startReview() {
   const ids = shuffle(dueVocab()).slice(0, 40);
@@ -863,18 +873,17 @@ function quizBar(un, it, reveal) {
   const next = (cls, label) => last ? `<button class="btn ${cls}" data-q="finish">${sess.review ? '닫기' : answeredAll ? '결과 보기' : '끝내기'}</button>` : `<button class="btn ${cls}" data-q="next">${label}</button>`;
   const prev = `<button class="btn sec narrow" data-q="prev" ${sess.i === 0 ? 'disabled' : ''} aria-label="이전">${IC.l}</button>`;
   const bar = (inner, cls = '') => `<div class="qbar ${cls}"><div class="in">${inner}</div></div>`;
-  if (un.t === 'c' && !sess.review) {
-    const undo = sess.pending && sess.pending.i === sess.i - 1 ? `<button class="btn sec narrow" data-q="undo">되돌리기</button>` : '';
-    if (reveal) return bar(prev + next('', '다음 단어'));
-    if (sess.flip !== sess.i) return bar(undo + '<button class="btn" data-q="flip">뜻 보기</button>');
-    return `<div class="qbar"><p class="self">떠올린 뜻이 맞았나요?</p><div class="in"><button class="btn ng" data-q="cng">틀렸어요</button><button class="btn ok" data-q="cok">맞았어요</button></div></div>`;
+  if (selfGraded(un) && !sess.review) {
+    const c = un.t === 'c', a = sess.ans[un.q], shown = a != null || (c ? sess.flip === sess.i : sess.peek === sess.i);
+    if (!shown) return bar(prev + (c ? '<button class="btn" data-q="flip">뜻 보기</button>' : '<button class="btn" data-q="peek">정답 보기</button>'));
+    const pick = (ok, cls, label) => `<button class="btn ${cls}${a && !!a.ok === ok ? ' on' : ''}" data-q="${c ? 'c' : 'v'}${ok ? 'ok' : 'ng'}" ${a ? `aria-pressed="${!!a.ok === ok}"` : ''}>${label}</button>`;
+    const fwd = a && !last ? `<button class="btn sec narrow" data-q="next" aria-label="다음">${IC.r}</button>` : '';
+    return `<div class="qbar"><p class="self">${a ? `전에 ${a.ok ? '맞았어요' : '틀렸어요'}를 골랐어요. 바꾸려면 다시 누르세요.` : '떠올린 뜻이 맞았나요?'}</p><div class="in">${prev}${pick(false, 'ng', '틀렸어요')}${pick(true, 'ok', '맞았어요')}${fwd}</div></div>`;
   }
   if (sess.review) return bar(prev + next('', '다음'), 'lined');
   if (!reveal) {
     if (un.t === 'v') {
-      if (un.sub === 'r') return bar('<button class="btn sec" data-q="vgiveup">모르겠어요</button><button class="btn" data-q="vcheck">확인</button>');
-      if (sess.peek === sess.i) return `<div class="qbar"><p class="self">떠올린 뜻이 맞았나요?</p><div class="in"><button class="btn ng" data-q="vng">틀렸어요</button><button class="btn ok" data-q="vok">맞았어요</button></div></div>`;
-      return bar('<button class="btn" data-q="peek">정답 보기</button>');
+      if (un.sub === 'r') return bar(prev + '<button class="btn sec" data-q="vgiveup">모르겠어요</button><button class="btn" data-q="vcheck">확인</button>');
     }
     if (it && it.kind === 'dict') return bar(`<button class="btn sec narrow" data-q="next" ${last ? 'disabled' : ''}>건너뛰기</button><button class="btn" data-q="dictCheck">확인</button>`);
     const qids = unitQids(un);
@@ -919,11 +928,11 @@ function vocabBack(it) {
 function vocabDetail(it) { return `<div class="wline"><div class="word en">${esc(it.w)}</div>${sayBtn(it.w)}</div><div class="wordhead"><span class="tag">${esc(posName(it.p))}</span></div>${vocabBack(it)}`; }
 function rCard(un, reveal) {
   const it = byId[un.q], f = reveal || sess.flip === sess.i, a = sess.ans[un.q];
-  const tag = reveal && a ? `<span class="tag ${a.ok ? 'acc' : ''}" style="${a.ok ? '' : 'background:var(--bad-soft);color:var(--bad)'}">${a.ok ? '맞았어요' : '틀렸어요'}</span>` : '';
+  const tag = reveal && a ? `<span class="tag ${a.ok ? 'acc' : ''}" style="${a.ok ? '' : 'background:var(--bad-soft);color:var(--bad)'}">${a.ok ? '맞았어요' : '틀렸어요'} 고름</span>` : '';
   return `<div class="wcard ${f ? 'open' : ''}" id="wcard" ${f ? '' : 'data-q="flip"'} role="button" tabindex="0" aria-expanded="${f}" aria-label="${f ? esc(it.w) : '눌러서 뜻 보기'}">
     <div class="wordhead"><span class="tag">${f ? esc(posName(it.p)) : '카드'}</span>${tag}</div>
     <div class="wline"><div class="word en">${esc(it.w)}</div>${sayBtn(it.w)}</div>
-    ${f ? `<div class="flipin">${vocabBack(it)}</div>${reveal || sess.review ? '' : '<p class="swipehint"><span>왼쪽으로 밀면 틀렸어요</span><span>오른쪽으로 밀면 맞았어요</span></p>'}` : '<p class="tap">뜻을 떠올린 뒤 눌러서 확인<br><span>뒤집은 뒤 옆으로 밀어서 체크할 수 있어요</span></p>'}
+    ${f ? `<div class="flipin">${vocabBack(it)}</div>${sess.review ? '' : '<p class="swipehint"><span>왼쪽으로 밀면 틀렸어요</span><span>오른쪽으로 밀면 맞았어요</span></p>'}` : '<p class="tap">뜻을 떠올린 뒤 눌러서 확인<br><span>뒤집은 뒤 옆으로 밀어서 체크할 수 있어요</span></p>'}
   </div>`;
 }
 const NOAUTO = 'autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"';
@@ -950,13 +959,6 @@ function vocabCorrect(it, typed) {
   const forms = String(it.w).split(/[\/,]/).map(vnorm).filter(Boolean);
   return forms.some(f => f === t || f.replace(/^be /, '') === t || f.replace(/ sb| sth| someone| something/g, '') === t);
 }
-function vocabSelf(ok) {
-  const un = sess.units[sess.i];
-  if (sess.ans[un.q] != null) return;
-  sess.ans[un.q] = { ok, self: 1 };
-  addEv({ k: 'a', q: un.q, m: sess.m, ok: ok ? 1 : 0, s: Math.round((Date.now() - sess.ut) / 1000) });
-  DB.run = sess; saveRun(); render();
-}
 function vocabCheck(giveup) {
   const un = sess.units[sess.i], it = byId[un.q];
   if (sess.ans[un.q] != null) return;
@@ -965,7 +967,9 @@ function vocabCheck(giveup) {
   const ok = !giveup && vocabCorrect(it, v);
   sess.ans[un.q] = { v, ok };
   addEv({ k: 'a', q: un.q, m: sess.m, ok: ok ? 1 : 0, s: Math.round((Date.now() - sess.ut) / 1000) });
-  DB.run = sess; saveRun(); render();
+  DB.run = sess; saveRun();
+  if (ok && !sess.review) { toast('맞았어요'); sess.lock = Date.now() + MARK_LOCK; return sess.i >= sess.units.length - 1 ? finish() : moveTo(sess.i + 1); }
+  render();
 }
 function exCF(it) { const p = it.pair; return `<p>${esc(it.q.k)}</p><p><span class="lbl">구별법</span>${esc(p.tip)}</p>`; }
 function rCF(un, reveal) {
@@ -1141,7 +1145,7 @@ function finish() {
   const isOk = q => { const a = sess.ans[q]; if (a && typeof a === 'object') return a.ok; const un = sess.units.find(u => unitQids(u).includes(q)); return a === correctOf(q, un); };
   const w = answered.filter(q => !isOk(q));
   const ok = answered.length - w.length;
-  if (answered.length) addEv({ k: 'r', m: sess.m, l: sess.label, ok, tot: answered.length, sk: qids.length - answered.length, w });
+  if (answered.length) { const e = { k: 'r', m: sess.m, l: sess.label, ok, tot: answered.length, sk: qids.length - answered.length, w }; if (sess.resEv) e.fix = sess.resEv; addEv(e); sess.resEv = e.i; }
   sess.result = { ok, tot: answered.length, sk: qids.length - answered.length, w };
   DB.run = null; saveRun(); render(); if (code()) sync();
 }
@@ -1154,7 +1158,7 @@ function renderResult() {
   <div class="res"><div class="big">${r.ok}<small> / ${r.tot}</small></div><div class="cap">${esc(sess.label)}</div><div class="sub">${pct}% 맞혔어요${r.sk ? `. 건너뛴 ${r.sk}문항은 기록에 안 넣었어요` : ''}${r.w.length && sess.units.some(u => u.t === 'v') ? '. 틀린 단어는 내일 다시 나와요' : ''}</div></div>
   ${r.tot ? `<div class="split2" aria-hidden="true"><i style="flex:${r.ok || 0.001}"></i><em style="flex:${r.w.length || 0.001}"></em></div><div class="legend"><span>맞음 ${r.ok}</span><span>틀림 ${r.w.length}</span></div>` : ''}
   ${r.w.length ? `<div class="sec-t">틀린 문제 ${r.w.length}개</div>${wrongs}` : r.tot ? '<p class="muted" style="text-align:center;margin-top:20px">전부 맞았어요.</p>' : ''}
-  <div class="stack">${r.w.length && !sess.cards ? '<button class="btn sec" data-q="reviewAll">해설 다시 보기</button>' : ''}${words ? '<button class="btn sec" data-q="wordsHome">단어 목록으로</button>' : ''}</div></div>
+  <div class="stack">${r.w.length && !sess.cards ? '<button class="btn sec" data-q="reviewAll">해설 다시 보기</button>' : ''}${sess.units.every(selfGraded) && !sess.review ? '<button class="btn sec" data-q="backLast">마지막 단어 다시 고르기</button>' : ''}${words ? '<button class="btn sec" data-q="wordsHome">단어 목록으로</button>' : ''}</div></div>
   <div class="qbar lined"><div class="in">${r.w.length ? `<button class="btn" data-q="retryWrong">틀린 ${r.w.length}개만 다시</button>` : `<button class="btn" data-q="${words ? 'wordsHome' : 'home'}">${words ? '단어 목록으로' : '오늘로 돌아가기'}</button>`}</div></div>`;
 }
 function shortQ(q) {
@@ -1355,7 +1359,7 @@ document.addEventListener('keydown', e => {
   if (k === 'enter' && document.querySelector('[data-q="confirm"]:not([disabled])')) return quizAct('confirm');
   if (document.querySelector('[data-q="vok"]') && (k === '1' || k === '2')) return quizAct(k === '1' ? 'vok' : 'vng');
   if (document.querySelector('[data-q="cok"]') && (k === '1' || k === '2' || k === 'arrowright' || k === 'arrowleft')) return quizAct(k === '1' || k === 'arrowright' ? 'cok' : 'cng');
-  if (k === 'z' && document.querySelector('[data-q="undo"]')) return quizAct('undo');
+  if (k === 'z' && document.querySelector('.qbar [data-q="prev"]:not([disabled])')) return quizAct('prev');
   const idx = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
   if (idx >= 0) {
     const un = sess.units[sess.i]; const q = unitQids(un).find(q => sess.ans[q] == null);
@@ -1370,17 +1374,15 @@ function quizAct(a) {
   if (a === 'finish') return finish();
   if (a === 'quit') { TTS.stop(); if (sess.cards) commitPending(); saveSetState(); const st = sess.cards || (sess.m || '').startsWith('v:') || sess.m === 'rev'; if (!sess.review) { DB.run = sess.result ? null : sess; saveRun(); } sess = null; return st && view.tab === 'words' ? go('words') : render(); }
   if (a === 'dictCheck') return dictCheck();
-  if (a === 'cok') return cardMark(true);
-  if (a === 'cng') return cardMark(false);
-  if (a === 'undo') return cardUndo();
-  if (a === 'flip') { sess.flip = sess.flip === sess.i ? null : sess.i; return render(); }
+  if (a === 'cok' || a === 'vok') return selfMark(true);
+  if (a === 'cng' || a === 'vng') return selfMark(false);
+  if (a === 'backLast') { sess.result = null; sess.i = sess.units.length - 1; sess.flip = sess.i; sess.peek = sess.i; sess.lock = Date.now() + MARK_LOCK; DB.run = sess; saveRun(); window.scrollTo(0, 0); return render(); }
+  if (a === 'flip') { if (Date.now() < (sess.lock || 0)) return; sess.flip = sess.flip === sess.i ? null : sess.i; return render(); }
   if (a === 'sheet') { sess.sheetOpen = !sess.sheetOpen; return render(); }
   if (a === 'sound') { DB.local.sound = DB.local.sound === false; persist(); if (DB.local.sound === false) TTS.stop(); toast(DB.local.sound ? '자동으로 소리를 내요' : '자동 소리를 껐어요. 스피커를 누르면 들려요.'); return render(); }
   if (a === 'confirm') { const q = unitQids(sess.units[sess.i])[0]; const v = (sess.sel || {})[q]; if (v != null) answer(q, v); return; }
   if (a === 'wordsHome') { const w = view.tab === 'words'; sess = null; return go(w ? 'words' : 'today'); }
-  if (a === 'peek') { const m = $('#vmemo'); sess.memo = sess.memo || {}; if (m) sess.memo[sess.units[sess.i].q] = m.value.trim(); sess.peek = sess.i; return render(); }
-  if (a === 'vok') return vocabSelf(true);
-  if (a === 'vng') return vocabSelf(false);
+  if (a === 'peek') { if (Date.now() < (sess.lock || 0)) return; const m = $('#vmemo'); sess.memo = sess.memo || {}; if (m) sess.memo[sess.units[sess.i].q] = m.value.trim(); sess.peek = sess.i; return render(); }
   if (a === 'vcheck') return vocabCheck(false);
   if (a === 'vgiveup') return vocabCheck(true);
   if (a === 'toggleHide') { DB.local.hideOpts = !DB.local.hideOpts; persist(); return render(); }
@@ -1452,7 +1454,7 @@ document.addEventListener('touchmove', e => {
   const c = $('#wcard'); if (!c) return;
   if (!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) c.style.transform = `translateX(${dx}px) rotate(${dx / 40}deg)`;
   const un = sess && sess.units[sess.i];
-  c.dataset.dir = un && un.t === 'c' && sess.flip === sess.i && sess.ans[un.q] == null && Math.abs(dx) > 30 ? (dx > 0 ? 'r' : 'l') : '';
+  c.dataset.dir = un && un.t === 'c' && (sess.flip === sess.i || sess.ans[un.q] != null) && Math.abs(dx) > 30 ? (dx > 0 ? 'r' : 'l') : '';
 }, { passive: true });
 document.addEventListener('touchend', e => {
   if (swipeX == null) return; const dx = e.changedTouches[0].clientX - swipeX; swipeX = null;
@@ -1460,7 +1462,7 @@ document.addEventListener('touchend', e => {
   if (Math.abs(dx) > 70 && sess) {
     swipeEat = true; setTimeout(() => { swipeEat = false; }, 400);
     const un = sess.units[sess.i];
-    if (un.t === 'c' && sess.ans[un.q] == null) { if (sess.flip !== sess.i) { sess.flip = sess.i; return render(); } return cardMark(dx > 0); }
+    if (un.t === 'c' && !sess.review) { if (sess.flip !== sess.i && sess.ans[un.q] == null) { sess.flip = sess.i; return render(); } return selfMark(dx > 0); }
     if (dx < 0) { if (sess.i < sess.units.length - 1) moveTo(sess.i + 1); else finish(); } else if (sess.i > 0) moveTo(sess.i - 1);
   }
   else if (Math.abs(dx) > 10) { swipeEat = true; setTimeout(() => { swipeEat = false; }, 400); }
