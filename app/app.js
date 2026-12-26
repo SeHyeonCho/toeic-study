@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.1.0';
+const VERSION = '1.1.1';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -327,6 +327,7 @@ function render() {
   const app = $('#app');
   if (!dataReady) { app.innerHTML = '<div class="main"><div class="muted" style="padding:40px 0;text-align:center">불러오는 중…</div></div>'; setTabs(false); return; }
   if (sess) { renderQuiz(); return; }
+  if (updateReady) { updateReady = false; location.reload(); return; }
   setTabs(true);
   const fn = SCREENS[view.screen || view.tab];
   app.innerHTML = `<div class="main">${fn()}</div>`;
@@ -1276,7 +1277,14 @@ function act(a, b) {
 /* ---------------- boot ---------------- */
 window.addEventListener('online', () => scheduleSync());
 document.addEventListener('visibilitychange', () => { if (!code()) return; if (document.visibilityState === 'visible') { derive(); if (!sess) render(); sync(); } else if (DB.pend.size) sync(); });
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });
+// When a new version's service worker takes over, reload once so the new files are used.
+// During a quiz the reload waits until the quiz screen is closed.
+let updateReady = false;
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  const hadCtl = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js').then(r => r.update()).catch(() => { });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!hadCtl || updateReady) return; updateReady = true; if (!sess) location.reload(); });
+}
 function applyTheme() { const t = DB.local.theme || 'system'; if (t === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t; }
 applyTheme();
 /* word cards: tap to flip, swipe to move on */
