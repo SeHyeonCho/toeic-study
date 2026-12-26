@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.1.2';
+const VERSION = '1.1.3';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -36,8 +36,124 @@ const IC = {
 /* ---------------- storage ---------------- */
 const LS = {
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { toast('저장 공간이 부족해요. 기록 탭에서 백업을 받아 주세요.'); } }
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { toast('저장 공간이 부족해요. 기록 탭에서 백업을 받아 주세요.'); } acctTouch(k); }
 };
+/* ---------------- account storage (Claude app preview only) ----------------
+   Inside the Claude app, a page's localStorage can be wiped when the page is closed,
+   so there the same records are also kept in the page's private account store.
+   Outside the Claude app (the installed web app) window.claude is missing and this does nothing. */
+const ACCT = { on: false, ready: false, loading: !!(window.claude && typeof window.claude.use === 'function'), col: null, written: {}, busy: {}, again: {}, dirty: new Set(), timer: 0, warned: false,
+  ts: (() => { try { return JSON.parse(localStorage.getItem('tk-ts') || '{}') || {}; } catch (e) { return {}; } })() };
+const ACCT_DOC = { 'tk-st': 'st', 'tk-pend': 'pend', 'tk-run': 'run', 'tk-local': 'local', 'tk-code': 'code' };
+const EV_CHUNK = 1000;
+const inClaude = () => !!(window.claude && typeof window.claude.use === 'function');
+function acctTouch(k) {
+  // while the stored copy is still loading, nothing here is a real change yet
+  if (!ACCT.loading && (k === 'tk-ev' || ACCT_DOC[k])) { ACCT.ts[k] = Date.now(); try { localStorage.setItem('tk-ts', JSON.stringify(ACCT.ts)); } catch (e) { } }
+  if (!ACCT.on) return;
+  ACCT.dirty.add(k);
+  if (ACCT.ready) { clearTimeout(ACCT.timer); ACCT.timer = setTimeout(acctFlush, 300); }
+}
+function evChunks() {
+  const evs = DB.ev.slice().sort((a, b) => a.t - b.t || (a.i < b.i ? -1 : a.i > b.i ? 1 : 0));
+  const out = []; for (let i = 0; i < evs.length; i += EV_CHUNK) out.push(evs.slice(i, i + EV_CHUNK));
+  return out;
+}
+function acctBody(k) {
+  if (k === 'tk-code') return localStorage.getItem('tk-code') || '';
+  return localStorage.getItem(k) || 'null';
+}
+function acctFlush() {
+  clearTimeout(ACCT.timer);
+  if (!ACCT.on || !ACCT.ready) return;
+  const keys = [...ACCT.dirty]; ACCT.dirty.clear();
+  for (const k of keys) {
+    if (k === 'tk-ev') evChunks().forEach((c, n) => acctWrite('ev' + n, JSON.stringify(c), ACCT.ts[k] || Date.now()));
+    else if (ACCT_DOC[k]) acctWrite(ACCT_DOC[k], acctBody(k), ACCT.ts[k] || Date.now());
+  }
+}
+function acctWrite(doc, v, t) {
+  if (ACCT.written[doc] === v) return;
+  if (ACCT.busy[doc]) { ACCT.again[doc] = [v, t]; return; }
+  ACCT.busy[doc] = true;
+  const done = () => { ACCT.busy[doc] = false; const a = ACCT.again[doc]; if (a) { delete ACCT.again[doc]; acctWrite(doc, a[0], a[1]); } };
+  const once = retry => ACCT.col.doc(doc).set({ v, t }).then(() => { ACCT.written[doc] = v; done(); }, err => {
+    const c = err && err.code;
+    if (!retry && (c === 'unavailable' || c === 'resource_exhausted' || !c)) return setTimeout(() => once(true), 800 + Math.random() * 800);
+    done();
+    if (c === 'revoked' || c === 'not_granted' || c === 'capability_disabled' || c === 'capability_removed') { ACCT.on = false; return; }
+    if (!ACCT.warned) { ACCT.warned = true; toast(c === 'quota_exceeded' ? '계정 저장 공간이 가득 찼어요. 기록 탭에서 백업을 받아 주세요.' : '기록을 계정에 저장하지 못했어요. 이 화면을 닫기 전에 기록 탭에서 백업을 받아 주세요.'); }
+  });
+  once(false);
+}
+/* Read everything once (from the store, not a cached copy), merge with what this page already has,
+   then write back whatever the store is missing. Resolves when the screen can be drawn. */
+function acctInit() {
+  return new Promise(resolve => {
+    if (!inClaude()) return resolve();
+    let finished = false;
+    const fin = () => { if (finished) return; finished = true; clearTimeout(to); ACCT.loading = false; resolve(); };
+    const to = setTimeout(() => { ACCT.on = false; ACCT.note = '계정 저장 공간에 연결하지 못했어요. 지금은 이 화면에만 저장돼요.'; fin(); }, 10000);
+    (async () => {
+      const db = await window.claude.use('db'); const user = db && await window.claude.use('user');
+      const id = user && await user.id();
+      if (!db || !id) { ACCT.note = '이 화면에서는 기록이 이 화면에만 저장돼요.'; return fin(); }
+      ACCT.col = db.collection('data/users/' + id); ACCT.on = true;
+      let un = null, last = null, got = false;
+      const apply = snap => {
+        if (got || finished) return; got = true; if (un) un();
+        acctMerge(snap); ACCT.ready = true; ACCT.note = '기록은 Claude 계정에 저장돼서 화면을 닫았다 열어도 남아요.';
+        acctFlush(); fin();
+      };
+      un = ACCT.col.onSnapshot(s => { last = s; if (!s.metadata.fromCache) apply(s); }, () => { if (last) apply(last); else { ACCT.on = false; ACCT.note = '계정 저장 공간에 연결하지 못했어요. 지금은 이 화면에만 저장돼요.'; fin(); } });
+      if (got && un) un();
+    })().catch(() => { ACCT.on = false; fin(); });
+  });
+}
+function acctMerge(snap) {
+  const docs = {}; snap.docs.forEach(d => { const x = d.data(); if (x && typeof x.v === 'string') docs[d.id] = x; });
+  // events: union by id
+  let added = 0;
+  Object.keys(docs).filter(k => /^ev\d+$/.test(k)).forEach(k => {
+    ACCT.written[k] = docs[k].v;
+    let arr = []; try { arr = JSON.parse(docs[k].v) || []; } catch (e) { }
+    arr.forEach(e => { if (e && e.i && !evIds.has(e.i)) { DB.ev.push(e); evIds.add(e.i); added++; } });
+  });
+  // pending ids for the sync server: union
+  if (docs.pend) { ACCT.written.pend = docs.pend.v; try { (JSON.parse(docs.pend.v) || []).forEach(i => DB.pend.add(i)); } catch (e) { } }
+  // settings carry their own time
+  if (docs.st) { ACCT.written.st = docs.st.v; try { const r = JSON.parse(docs.st.v); if (r && (r.t || 0) > (DB.st.t || 0)) Object.assign(DB.st, r); } catch (e) { } }
+  // the rest: newer copy wins
+  const newer = (k, doc) => docs[doc] && (+docs[doc].t || 0) > (ACCT.ts[k] || 0);
+  if (docs.run) ACCT.written.run = docs.run.v;
+  if (newer('tk-run', 'run')) { try { DB.run = JSON.parse(docs.run.v); } catch (e) { } }
+  if (docs.local) ACCT.written.local = docs.local.v;
+  if (newer('tk-local', 'local')) { try { const r = JSON.parse(docs.local.v); if (r) Object.assign(DB.local, r); } catch (e) { } }
+  if (docs.code) ACCT.written.code = docs.code.v;
+  if (newer('tk-code', 'code')) { if (docs.code.v) localStorage.setItem('tk-code', docs.code.v); else localStorage.removeItem('tk-code'); }
+  // keep the local copy in step, without bumping its times past the store's
+  const keepTs = Object.assign({}, ACCT.ts);
+  ['tk-run', 'tk-local', 'tk-code'].forEach(k => { const d = ACCT_DOC[k]; if (newer(k, d)) keepTs[k] = +docs[d].t; });
+  const on = ACCT.on; ACCT.on = false;
+  persist(); LS.set('tk-run', DB.run);
+  ACCT.on = on; ACCT.ts = keepTs; try { localStorage.setItem('tk-ts', JSON.stringify(ACCT.ts)); } catch (e) { }
+  // write back anything the store doesn't have yet (also moves records left on this page before)
+  ['tk-ev', 'tk-st', 'tk-pend', 'tk-run', 'tk-local', 'tk-code'].forEach(k => ACCT.dirty.add(k));
+  ACCT.added = added;
+}
+// A run saved by an older version can hold unit kinds this version no longer has; drop it instead of failing on resume.
+function dropBrokenRun() {
+  const okUnit = u => u && ['c', 'v', 'cf', 'u'].includes(u.t) && byId[u.q];
+  const r = DB.run;
+  if (r && (!Array.isArray(r.units) || !r.units.length || !r.units.every(okUnit) || typeof r.i !== 'number')) { DB.run = null; saveRun(); }
+  else if (r && (r.i < 0 || r.i >= r.units.length)) { r.i = 0; saveRun(); }
+  const ss = DB.local.setState || {}; let ch = false;
+  Object.keys(ss).forEach(k => { const x = ss[k]; if (!x || !Array.isArray(x.ids) || !x.ids.every(id => byId[id])) { delete ss[k]; ch = true; } });
+  if (ch) persist();
+}
+function setCode(c) { if (c) localStorage.setItem('tk-code', c); else localStorage.removeItem('tk-code'); acctTouch('tk-code'); }
+window.addEventListener('pagehide', () => { if (sess && !sess.mock && !sess.result && !sess.review) { DB.run = sess; saveRun(); } acctFlush(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') acctFlush(); });
 const DB = {
   ev: LS.get('tk-ev', []),
   st: Object.assign({ t: 0, exam: '', rate: 0.9, showOpts: false }, LS.get('tk-st', {})),
@@ -549,6 +665,7 @@ function roundsCard(k) {
 function syncCard() {
   const c = code();
   return `<div class="sec-t">폰·맥 기록 잇기</div><div class="card">
+  ${ACCT.note ? `<p class="muted" style="margin-bottom:12px">${esc(ACCT.note)}</p>` : ''}
   ${c ? `<p class="muted" style="margin-bottom:12px">이 기기는 동기화 코드로 연결돼 있어요. 다른 기기에서 같은 코드를 넣으면 기록이 합쳐져요.${DB.local.lastSync ? ` 마지막으로 합친 때: ${new Date(DB.local.lastSync).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: 'numeric', minute: '2-digit' })}` : ''}</p>
     ${DB.local.syncErr ? `<div class="err">${esc(DB.local.syncErr)}</div>` : ''}
     <div class="row"><button class="spk" data-a="syncNow">${IC.replay}지금 합치기</button><button class="spk" data-a="codeShow">코드 보기</button><button class="spk" data-a="codeOff">이 기기 연결 끊기</button></div>
@@ -1283,7 +1400,7 @@ function act(a, b) {
   switch (a) {
     case 'exam': return go('stats');
     case 'examClear': setSt({ exam: '' }); return render();
-    case 'resume': if (DB.run) { sess = DB.run; sess.ut = Date.now(); sess._played = null; render(); } return;
+    case 'resume': if (DB.run) { sess = DB.run; sess.ut = Date.now(); sess._played = null; if (sess.cards) sess.flip = null; render(); } return;
     case 'weak': return startWeak();
     case 'review': return startReview();
     case 'cf': return startCF();
@@ -1303,10 +1420,10 @@ function act(a, b) {
     case 'import': return importText($('#impTx').value);
     case 'syncNow': return sync(true);
     case 'codeShow': $('#codeBox').classList.toggle('hide'); return;
-    case 'codeOff': if (confirm('이 기기의 연결을 끊을까요? 이 기기 기록은 그대로 남아요.')) { localStorage.removeItem('tk-code'); render(); } return;
-    case 'codeNew': { const c = newCode(); localStorage.setItem('tk-code', c); DB.ev.forEach(e => DB.pend.add(e.i)); persist(); render(); const cb = $('#codeBox'); if (cb) cb.classList.remove('hide'); sync(true); return; }
+    case 'codeOff': if (confirm('이 기기의 연결을 끊을까요? 이 기기 기록은 그대로 남아요.')) { setCode(''); render(); } return;
+    case 'codeNew': { const c = newCode(); setCode(c); DB.ev.forEach(e => DB.pend.add(e.i)); persist(); render(); const cb = $('#codeBox'); if (cb) cb.classList.remove('hide'); sync(true); return; }
     case 'codeEnterShow': $('#codeEnter').classList.toggle('hide'); return;
-    case 'codeSave': { const c = $('#codeIn').value.toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/(.{4})(?!$)/g, '$1-'); if (c.replace(/-/g, '').length !== 24) return toast('코드 24자를 모두 넣어 주세요.'); localStorage.setItem('tk-code', c); DB.ev.forEach(e => DB.pend.add(e.i)); persist(); render(); return sync(true); }
+    case 'codeSave': { const c = $('#codeIn').value.toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/(.{4})(?!$)/g, '$1-'); if (c.replace(/-/g, '').length !== 24) return toast('코드 24자를 모두 넣어 주세요.'); setCode(c); DB.ev.forEach(e => DB.pend.add(e.i)); persist(); render(); return sync(true); }
   }
 }
 
@@ -1351,5 +1468,6 @@ if (window.visualViewport) {
   visualViewport.addEventListener('resize', lift); visualViewport.addEventListener('scroll', lift);
 }
 TTS.init();
-derive(); render();
-loadData().then(() => { derive(); render(); if (code()) sync(); }).catch(err => { $('#app').innerHTML = `<div class="main"><div class="card">문제를 불러오지 못했어요. 인터넷에 연결한 뒤 다시 열어 주세요.<br><small class="muted">${esc(err.message)}</small></div></div>`; });
+if (ACCT.loading) $('#app').innerHTML = '<div class="main"><div class="card" role="status">기록을 불러오는 중이에요…</div></div>';
+else { derive(); render(); }
+Promise.all([loadData(), acctInit()]).then(() => { dropBrokenRun(); derive(); render(); if (code()) sync(); }).catch(err => { $('#app').innerHTML = `<div class="main"><div class="card">문제를 불러오지 못했어요. 인터넷에 연결한 뒤 다시 열어 주세요.<br><small class="muted">${esc(err.message)}</small></div></div>`; });
