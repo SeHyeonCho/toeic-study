@@ -1,0 +1,900 @@
+[
+ {
+  "id": "l4:01",
+  "title": "Voicemail about a furniture order",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Hello, this is Martin Kessler from Northgate Furniture, calling for Ms. Adeyemi."
+   },
+   {
+    "s": "N",
+    "t": "I'm calling about the office chairs your company ordered last week."
+   },
+   {
+    "s": "N",
+    "t": "Unfortunately, the model you chose is temporarily out of stock in black."
+   },
+   {
+    "s": "N",
+    "t": "Our factory expects to have more by the end of the month."
+   },
+   {
+    "s": "N",
+    "t": "However, we do have the same chair in dark gray, and we could deliver those this Friday as planned."
+   },
+   {
+    "s": "N",
+    "t": "If you'd rather wait for the black ones, that's no problem at all."
+   },
+   {
+    "s": "N",
+    "t": "Either way, please call me back by Wednesday so I can update your order."
+   },
+   {
+    "s": "N",
+    "t": "Thank you, and have a good day."
+   }
+  ],
+  "k": "안녕하세요, 노스게이트 가구의 마틴 케슬러입니다. 아데예미 씨께 전화드려요.\n귀사에서 지난주에 주문하신 사무용 의자 때문에 연락드렸어요.\n안타깝게도 고르신 모델의 검은색이 일시적으로 품절이에요.\n공장에서는 이달 말까지 재고가 더 들어올 것으로 예상하고 있어요.\n하지만 같은 의자가 짙은 회색으로는 있어서, 그건 예정대로 이번 금요일에 배송해 드릴 수 있어요.\n검은색을 기다리시겠다면 그것도 전혀 문제없어요.\n어느 쪽이든 주문을 수정할 수 있도록 수요일까지 다시 전화 주세요.\n감사합니다, 좋은 하루 보내세요.",
+  "qs": [
+   {
+    "q": "Who most likely is the speaker?",
+    "qk": "화자는 누구일 것 같나요?",
+    "o": [
+     "A furniture company employee",
+     "A delivery driver",
+     "An office manager",
+     "A factory inspector"
+    ],
+    "a": 0,
+    "why": "\"this is Martin Kessler from Northgate Furniture\"라고 하고 주문 건을 안내해요. 가구 회사 직원이에요."
+   },
+   {
+    "q": "What problem does the speaker mention?",
+    "qk": "화자는 어떤 문제를 말하나요?",
+    "o": [
+     "A price has increased.",
+     "A delivery was sent to the wrong address.",
+     "An item is not available in the requested color.",
+     "Some chairs arrived damaged."
+    ],
+    "a": 2,
+    "why": "\"the model you chose is temporarily out of stock in black\"라고 했어요. 원하는 색상이 없는 거예요."
+   },
+   {
+    "q": "What does the speaker ask the listener to do?",
+    "qk": "화자는 청자에게 무엇을 해 달라고 하나요?",
+    "o": [
+     "Visit the store on Friday",
+     "Return the call by Wednesday",
+     "Choose a different model",
+     "Pay a deposit"
+    ],
+    "a": 1,
+    "why": "\"please call me back by Wednesday\"라고 했어요. 다른 모델이 아니라 같은 모델의 다른 색을 제안했어요."
+   }
+  ]
+ },
+ {
+  "id": "l4:02",
+  "title": "Supermarket announcement",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Attention, Freshway Market shoppers."
+   },
+   {
+    "s": "N",
+    "t": "The store will be closing in fifteen minutes, at nine o'clock."
+   },
+   {
+    "s": "N",
+    "t": "Please bring your final purchases to the registers at the front of the store."
+   },
+   {
+    "s": "N",
+    "t": "Also, we'd like to remind you that our annual Summer Savings Week begins tomorrow morning."
+   },
+   {
+    "s": "N",
+    "t": "All fresh fruit and vegetables will be twenty percent off, and bakery items will be buy one, get one free."
+   },
+   {
+    "s": "N",
+    "t": "To receive these discounts, just show your Freshway rewards card at checkout."
+   },
+   {
+    "s": "N",
+    "t": "If you don't have one yet, you can sign up at the customer service desk."
+   },
+   {
+    "s": "N",
+    "t": "It only takes a minute, and it's free."
+   },
+   {
+    "s": "N",
+    "t": "Thank you for shopping at Freshway."
+   }
+  ],
+  "k": "프레시웨이 마켓 고객 여러분께 안내 말씀드립니다.\n매장은 15분 뒤인 9시에 문을 닫습니다.\n마지막 구매 물품은 매장 앞쪽 계산대로 가져와 주세요.\n또한 매년 열리는 여름 할인 주간이 내일 아침 시작된다는 점을 알려 드립니다.\n모든 신선 과일과 채소는 20퍼센트 할인되고, 베이커리 제품은 하나 사면 하나를 무료로 드립니다.\n이 할인을 받으시려면 계산할 때 프레시웨이 리워드 카드만 보여 주세요.\n아직 카드가 없으시면 고객 서비스 데스크에서 가입하실 수 있습니다.\n1분이면 되고 무료입니다.\n프레시웨이에서 쇼핑해 주셔서 감사합니다.",
+  "qs": [
+   {
+    "q": "What is the purpose of the announcement?",
+    "qk": "안내 방송의 목적은?",
+    "o": [
+     "To report a problem at the registers",
+     "To introduce a new store manager",
+     "To say that the store is about to close",
+     "To announce a change in parking rules"
+    ],
+    "a": 2,
+    "why": "\"The store will be closing in fifteen minutes\"라고 하며 마지막 구매를 계산대로 가져오라고 해요. 곧 문을 닫는다는 안내예요."
+   },
+   {
+    "q": "What will begin tomorrow?",
+    "qk": "내일 무엇이 시작되나요?",
+    "o": [
+     "A bakery renovation",
+     "A cooking class",
+     "Longer opening hours",
+     "A sales event"
+    ],
+    "a": 3,
+    "why": "\"our annual Summer Savings Week begins tomorrow morning\"이라고 했어요. 할인 행사예요."
+   },
+   {
+    "q": "How can listeners receive discounts?",
+    "qk": "청자들은 어떻게 할인을 받을 수 있나요?",
+    "o": [
+     "By paying in cash",
+     "By shopping in the morning",
+     "By filling out a survey",
+     "By presenting a membership card"
+    ],
+    "a": 3,
+    "why": "\"show your Freshway rewards card at checkout\"이라고 했어요. rewards card를 membership card로 바꿔 말했어요."
+   }
+  ]
+ },
+ {
+  "id": "l4:03",
+  "title": "Factory tour",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Good morning, everyone, and welcome to the Bellmont Ceramics factory."
+   },
+   {
+    "s": "N",
+    "t": "My name is Ji-woo, and I'll be your guide today."
+   },
+   {
+    "s": "N",
+    "t": "We'll start in the design studio, where our artists create new patterns for plates and cups."
+   },
+   {
+    "s": "N",
+    "t": "Then we'll move to the main production area to see how the clay is shaped and fired."
+   },
+   {
+    "s": "N",
+    "t": "Please note that the kilns in that area get very hot, so stay behind the yellow line at all times."
+   },
+   {
+    "s": "N",
+    "t": "Also, photography isn't permitted inside the production area, because some of our methods are confidential."
+   },
+   {
+    "s": "N",
+    "t": "At the end of the tour, you'll each receive a small coffee mug as a thank-you gift."
+   },
+   {
+    "s": "N",
+    "t": "All right, please follow me."
+   }
+  ],
+  "k": "좋은 아침입니다, 여러분. 벨몬트 세라믹 공장에 오신 것을 환영합니다.\n제 이름은 지우이고, 오늘 여러분의 가이드입니다.\n먼저 디자인 스튜디오에서 시작할 텐데, 그곳에서 아티스트들이 접시와 컵의 새 무늬를 만들어요.\n그다음에는 주 생산 구역으로 이동해서 점토를 어떻게 성형하고 굽는지 보겠습니다.\n그 구역의 가마는 매우 뜨거워지니 항상 노란 선 뒤에 있어 주세요.\n또한 일부 제조 방법은 기밀이라 생산 구역 안에서는 사진 촬영이 허용되지 않아요.\n투어가 끝나면 감사 선물로 작은 커피 머그잔을 한 개씩 받으실 거예요.\n자, 저를 따라오세요.",
+  "qs": [
+   {
+    "q": "What does the factory produce?",
+    "qk": "이 공장은 무엇을 생산하나요?",
+    "o": [
+     "Dishes",
+     "Furniture",
+     "Clothing",
+     "Coffee"
+    ],
+    "a": 0,
+    "why": "도자기 공장(Ceramics factory)에서 접시와 컵(plates and cups)을 만든다고 했어요. 이를 dishes로 바꿔 말했어요. coffee는 선물인 머그잔 얘기에서 나온 함정이에요."
+   },
+   {
+    "q": "Why are listeners asked not to take pictures?",
+    "qk": "청자들은 왜 사진을 찍지 말라는 요청을 받나요?",
+    "o": [
+     "The workers might be distracted.",
+     "The machines could be damaged.",
+     "Some processes are kept secret.",
+     "The lighting is too dark."
+    ],
+    "a": 2,
+    "why": "\"photography isn't permitted ... because some of our methods are confidential\"이라고 했어요. confidential을 kept secret으로 바꿔 말했어요."
+   },
+   {
+    "q": "What will listeners receive at the end of the tour?",
+    "qk": "투어가 끝나면 청자들은 무엇을 받나요?",
+    "o": [
+     "A discount coupon",
+     "A gift",
+     "A catalog",
+     "A lunch voucher"
+    ],
+    "a": 1,
+    "why": "\"you'll each receive a small coffee mug as a thank-you gift\"라고 했어요."
+   }
+  ]
+ },
+ {
+  "id": "l4:04",
+  "title": "Quarterly sales results",
+  "table": "Branch | Sales increase\nDowntown | 4 percent\nRiverside | 12 percent\nAirport | 7 percent\nHarbor | 9 percent",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Let's start today's meeting with the sales results from the last quarter."
+   },
+   {
+    "s": "N",
+    "t": "As you can see on the chart, all four of our branches had an increase this time."
+   },
+   {
+    "s": "N",
+    "t": "The Riverside branch had the biggest increase, which is great news."
+   },
+   {
+    "s": "N",
+    "t": "But I'm especially impressed with the branch that came in second, because their store was closed for renovations for two full weeks."
+   },
+   {
+    "s": "N",
+    "t": "I've asked that branch's manager to visit us next month and share what worked for them."
+   },
+   {
+    "s": "N",
+    "t": "Now, before we discuss next quarter's goals, I'd like each of you to take a few minutes and write down one idea for attracting more customers on weekdays."
+   }
+  ],
+  "k": "지난 분기 매출 결과로 오늘 회의를 시작하겠습니다.\n도표에서 보시다시피 이번에는 네 지점 모두 매출이 늘었어요.\n리버사이드 지점이 가장 크게 늘었는데, 아주 좋은 소식이에요.\n하지만 저는 2위를 한 지점에 특히 감명받았어요. 그 매장은 보수 공사 때문에 꼬박 2주 동안 문을 닫았거든요.\n그 지점 관리자에게 다음 달에 우리를 방문해서 효과가 있었던 방법을 공유해 달라고 부탁했어요.\n자, 다음 분기 목표를 논의하기 전에 각자 몇 분 동안 평일에 손님을 더 끌어들일 아이디어를 하나씩 적어 주세요.",
+  "qs": [
+   {
+    "q": "What is the speaker mainly discussing?",
+    "qk": "화자는 주로 무엇에 대해 이야기하나요?",
+    "o": [
+     "Sales results",
+     "Staff schedules",
+     "Renovation costs",
+     "A new branch opening"
+    ],
+    "a": 0,
+    "why": "\"the sales results from the last quarter\"로 회의를 시작해요."
+   },
+   {
+    "q": "Look at the graphic. Which branch was closed for renovations?",
+    "qk": "표를 보세요. 보수 공사로 문을 닫았던 지점은?",
+    "o": [
+     "Downtown",
+     "Riverside",
+     "Airport",
+     "Harbor"
+    ],
+    "a": 3,
+    "why": "2위를 한 지점이 2주 동안 공사로 닫았다고 했어요. 표에서 12퍼센트(Riverside) 다음으로 높은 9퍼센트는 Harbor예요."
+   },
+   {
+    "q": "What does the speaker ask the listeners to do?",
+    "qk": "화자는 청자들에게 무엇을 하라고 하나요?",
+    "o": [
+     "Write down an idea",
+     "Contact some customers",
+     "Review a budget",
+     "Visit another branch"
+    ],
+    "a": 0,
+    "why": "\"write down one idea for attracting more customers on weekdays\"라고 했어요. 다른 지점을 방문하는 건 그 지점 관리자가 이쪽으로 오는 거예요."
+   }
+  ]
+ },
+ {
+  "id": "l4:05",
+  "title": "Traffic report",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Good afternoon, this is Dana Ruiz with your WKBN traffic update."
+   },
+   {
+    "s": "N",
+    "t": "If you're heading downtown, expect delays on Highway 9."
+   },
+   {
+    "s": "N",
+    "t": "A truck has broken down in the left lane near the Morton Street exit, and traffic is backed up for about three miles."
+   },
+   {
+    "s": "N",
+    "t": "Crews are on the way, but it could take an hour to clear."
+   },
+   {
+    "s": "N",
+    "t": "Drivers are advised to use Lakeview Avenue instead."
+   },
+   {
+    "s": "N",
+    "t": "Also, remember that the Second Street bridge will be closed this weekend for painting."
+   },
+   {
+    "s": "N",
+    "t": "City buses will take a different route during that time, so check the transit website before you travel."
+   },
+   {
+    "s": "N",
+    "t": "I'll be back with another update after the news at four."
+   }
+  ],
+  "k": "안녕하세요, WKBN 교통 정보의 다나 루이스입니다.\n시내로 가시는 분들은 9번 고속도로에서 지연을 예상하세요.\n모턴 스트리트 출구 근처 1차로에서 트럭이 고장 나서 차량이 약 3마일 정도 밀려 있어요.\n작업반이 가고 있지만 정리되는 데 한 시간이 걸릴 수 있어요.\n운전자분들은 대신 레이크뷰 애비뉴를 이용하시기 바랍니다.\n또 세컨드 스트리트 다리는 이번 주말에 도색 작업으로 폐쇄된다는 점 기억하세요.\n그동안 시내버스는 다른 경로로 운행하니 이동 전에 대중교통 웹사이트를 확인하세요.\n4시 뉴스 후에 다른 소식으로 돌아오겠습니다.",
+  "qs": [
+   {
+    "q": "What has caused a delay on Highway 9?",
+    "qk": "9번 고속도로 지연의 원인은?",
+    "o": [
+     "A road is being repaved.",
+     "A vehicle has broken down.",
+     "There is heavy rain.",
+     "A bridge has been closed."
+    ],
+    "a": 1,
+    "why": "\"A truck has broken down in the left lane\"이라고 했어요. 다리 폐쇄는 주말 얘기예요."
+   },
+   {
+    "q": "What are drivers advised to do?",
+    "qk": "운전자들은 무엇을 하라는 권고를 받나요?",
+    "o": [
+     "Leave home early",
+     "Use public transportation",
+     "Take a different road",
+     "Listen for updates at noon"
+    ],
+    "a": 2,
+    "why": "\"Drivers are advised to use Lakeview Avenue instead.\"라고 했어요. 다른 길로 가라는 거예요."
+   },
+   {
+    "q": "What will happen this weekend?",
+    "qk": "이번 주말에 무슨 일이 있나요?",
+    "o": [
+     "Bus fares will increase.",
+     "A street festival will be held.",
+     "A bridge will be painted.",
+     "A new highway exit will open."
+    ],
+    "a": 2,
+    "why": "\"the Second Street bridge will be closed this weekend for painting\"이라고 했어요."
+   }
+  ]
+ },
+ {
+  "id": "l4:06",
+  "title": "Cleaning service advertisement",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Is your office starting to look a little messy?"
+   },
+   {
+    "s": "N",
+    "t": "Let Sparkle Pro Cleaning take care of it."
+   },
+   {
+    "s": "N",
+    "t": "For over fifteen years, we've been cleaning offices, clinics, and shops all across the Bay area."
+   },
+   {
+    "s": "N",
+    "t": "Our teams work in the evenings or on weekends, so your business never has to stop."
+   },
+   {
+    "s": "N",
+    "t": "And we use only natural cleaning products that are safe for people and pets."
+   },
+   {
+    "s": "N",
+    "t": "Not sure if we're right for you? Here's what we'll do."
+   },
+   {
+    "s": "N",
+    "t": "Your first cleaning is half price for any new customer who books before the end of May."
+   },
+   {
+    "s": "N",
+    "t": "Visit our website today to get a free price estimate in less than five minutes."
+   }
+  ],
+  "k": "사무실이 조금씩 어수선해 보이기 시작하나요?\n스파클 프로 클리닝에 맡기세요.\n저희는 15년 넘게 베이 지역 곳곳의 사무실, 병원, 상점을 청소해 왔습니다.\n저희 팀은 저녁이나 주말에 일하기 때문에 영업을 멈출 필요가 전혀 없어요.\n그리고 사람과 반려동물에게 안전한 천연 세제만 사용합니다.\n저희가 맞을지 확신이 안 서시나요? 이렇게 해 드릴게요.\n5월 말 전에 예약하는 신규 고객은 첫 청소가 반값입니다.\n오늘 웹사이트를 방문해서 5분 안에 무료 견적을 받아 보세요.",
+  "qs": [
+   {
+    "q": "What does the speaker say about the company's teams?",
+    "qk": "화자는 이 회사의 작업팀에 대해 뭐라고 하나요?",
+    "o": [
+     "They have just been trained.",
+     "They work outside normal business hours.",
+     "They specialize in homes.",
+     "They bring their own furniture."
+    ],
+    "a": 1,
+    "why": "\"Our teams work in the evenings or on weekends\"라고 했어요. 업무 시간 외에 일한다는 뜻이에요."
+   },
+   {
+    "q": "Why does the speaker say, \"Not sure if we're right for you?\"",
+    "qk": "화자가 \"저희가 맞을지 확신이 안 서시나요?\"라고 말한 의도는?",
+    "o": [
+     "To ask listeners to complete a survey",
+     "To admit that the service is expensive",
+     "To explain a change in the company's name",
+     "To introduce a special offer"
+    ],
+    "a": 3,
+    "why": "이 말 바로 뒤에 \"Here's what we'll do\"라며 첫 청소 반값 혜택을 소개해요. 특별 할인을 꺼내려는 말이에요."
+   },
+   {
+    "q": "What can listeners do on the company's website?",
+    "qk": "청자들은 회사 웹사이트에서 무엇을 할 수 있나요?",
+    "o": [
+     "Buy cleaning products",
+     "Read customer reviews",
+     "Apply for a job",
+     "Get a price estimate"
+    ],
+    "a": 3,
+    "why": "\"Visit our website today to get a free price estimate\"라고 했어요."
+   }
+  ]
+ },
+ {
+  "id": "l4:07",
+  "title": "Training workshop introduction",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Good morning, and thank you all for coming to today's workshop on customer communication."
+   },
+   {
+    "s": "N",
+    "t": "I'm Rosa Delgado, and I've worked in customer service for over twenty years."
+   },
+   {
+    "s": "N",
+    "t": "This morning we'll focus on handling complaints over the phone."
+   },
+   {
+    "s": "N",
+    "t": "After the break, you'll work in pairs and practice with some real situations our call center has dealt with."
+   },
+   {
+    "s": "N",
+    "t": "Before we begin, please turn to the first page of your handbook and fill out the short questionnaire there."
+   },
+   {
+    "s": "N",
+    "t": "It asks about the kinds of calls you find most difficult."
+   },
+   {
+    "s": "N",
+    "t": "I'll collect your answers and use them to plan this afternoon's session."
+   }
+  ],
+  "k": "좋은 아침입니다. 오늘 고객 커뮤니케이션 워크숍에 와 주셔서 모두 감사합니다.\n저는 로사 델가도이고, 20년 넘게 고객 서비스 분야에서 일했어요.\n오늘 오전에는 전화로 불만을 처리하는 데 집중할 거예요.\n휴식 후에는 둘씩 짝을 지어 저희 콜센터가 실제로 겪었던 상황으로 연습하게 됩니다.\n시작하기 전에 핸드북 첫 페이지를 펴서 거기 있는 짧은 설문지를 작성해 주세요.\n가장 어렵게 느끼는 통화 유형에 대해 묻는 설문이에요.\n답변을 걷어서 오늘 오후 세션을 계획하는 데 쓸게요.",
+  "qs": [
+   {
+    "q": "Who most likely are the listeners?",
+    "qk": "청자들은 누구일 것 같나요?",
+    "o": [
+     "University students",
+     "New sales managers",
+     "Customer service employees",
+     "Telephone repair workers"
+    ],
+    "a": 2,
+    "why": "고객 커뮤니케이션 워크숍에서 전화 불만 처리를 배우고, 우리 콜센터(our call center) 사례로 연습해요. 고객 서비스 직원이에요."
+   },
+   {
+    "q": "What will listeners do after the break?",
+    "qk": "휴식 후에 청자들은 무엇을 하나요?",
+    "o": [
+     "Watch a video",
+     "Practice in pairs",
+     "Take a written test",
+     "Tour the call center"
+    ],
+    "a": 1,
+    "why": "\"After the break, you'll work in pairs and practice\"라고 했어요."
+   },
+   {
+    "q": "What are the listeners asked to do first?",
+    "qk": "청자들은 먼저 무엇을 하라는 요청을 받나요?",
+    "o": [
+     "Read a chapter of a book",
+     "Introduce themselves",
+     "Make a phone call",
+     "Complete a questionnaire"
+    ],
+    "a": 3,
+    "why": "\"Before we begin, please ... fill out the short questionnaire there.\"라고 했어요."
+   }
+  ]
+ },
+ {
+  "id": "l4:08",
+  "title": "Conference schedule change",
+  "table": "Time | Session\n9:00 A.M. | Opening Remarks\n10:00 A.M. | Digital Marketing Trends\n11:30 A.M. | Customer Data and Privacy\n2:00 P.M. | Building a Global Brand",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Good morning, and welcome to the second day of the Westfield Business Forum."
+   },
+   {
+    "s": "N",
+    "t": "Before we begin, I have an announcement about today's schedule."
+   },
+   {
+    "s": "N",
+    "t": "Our eleven thirty speaker, Dr. Lena Hartmann, is stuck in traffic and won't arrive until after lunch."
+   },
+   {
+    "s": "N",
+    "t": "So her session will now take place at two o'clock, and the two o'clock session will move to eleven thirty."
+   },
+   {
+    "s": "N",
+    "t": "The rooms will stay the same."
+   },
+   {
+    "s": "N",
+    "t": "Also, lunch today will be served on the outdoor terrace, since the weather is so nice."
+   },
+   {
+    "s": "N",
+    "t": "If you haven't picked up your lunch ticket yet, please stop by the registration table during the morning break."
+   }
+  ],
+  "k": "좋은 아침입니다. 웨스트필드 비즈니스 포럼 둘째 날에 오신 것을 환영합니다.\n시작하기 전에 오늘 일정에 관해 안내드릴 게 있어요.\n11시 30분 강연자인 레나 하트만 박사님이 교통 체증에 갇혀서 점심 이후에나 도착하십니다.\n그래서 박사님 세션은 이제 2시에 열리고, 2시 세션이 11시 30분으로 옮겨집니다.\n장소는 그대로예요.\n또 오늘은 날씨가 아주 좋아서 점심이 야외 테라스에서 제공됩니다.\n아직 점심 식권을 받지 않으셨다면 오전 휴식 시간에 등록 테이블에 들러 주세요.",
+  "qs": [
+   {
+    "q": "Why is a session being moved?",
+    "qk": "세션이 옮겨지는 이유는?",
+    "o": [
+     "A speaker will arrive late.",
+     "A room is not available.",
+     "Too many people registered.",
+     "The equipment is not working."
+    ],
+    "a": 0,
+    "why": "\"Dr. Lena Hartmann, is stuck in traffic and won't arrive until after lunch\"라고 했어요. 장소는 그대로라고 했어요."
+   },
+   {
+    "q": "Look at the graphic. Which session will now take place in the afternoon?",
+    "qk": "표를 보세요. 이제 오후에 열리는 세션은?",
+    "o": [
+     "Opening Remarks",
+     "Digital Marketing Trends",
+     "Customer Data and Privacy",
+     "Building a Global Brand"
+    ],
+    "a": 2,
+    "why": "원래 11시 30분 세션(하트만 박사)이 2시로 옮겨져요. 표에서 11시 30분은 Customer Data and Privacy예요. Building a Global Brand는 오전으로 옮겨졌어요."
+   },
+   {
+    "q": "What are some listeners asked to do during the morning break?",
+    "qk": "일부 청자들은 오전 휴식 시간에 무엇을 하라는 요청을 받나요?",
+    "o": [
+     "Fill out a survey",
+     "Sign up for a workshop",
+     "Move to a different room",
+     "Pick up a ticket"
+    ],
+    "a": 3,
+    "why": "\"If you haven't picked up your lunch ticket yet, please stop by the registration table during the morning break.\"라고 했어요."
+   }
+  ]
+ },
+ {
+  "id": "l4:09",
+  "title": "Voicemail from a building manager",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Hi, this is Kevin Osei, the building manager at Maple Court Apartments."
+   },
+   {
+    "s": "N",
+    "t": "I'm leaving this message for all residents on the third floor."
+   },
+   {
+    "s": "N",
+    "t": "Next Tuesday, between nine A.M. and noon, plumbers will be replacing the water pipes on your floor."
+   },
+   {
+    "s": "N",
+    "t": "During that time, there won't be any running water in your units."
+   },
+   {
+    "s": "N",
+    "t": "We recommend filling a few bottles of water the night before."
+   },
+   {
+    "s": "N",
+    "t": "The plumbers won't need to enter your apartments, so you don't have to be home."
+   },
+   {
+    "s": "N",
+    "t": "If you have any questions, please stop by my office on the first floor."
+   },
+   {
+    "s": "N",
+    "t": "Sorry for the inconvenience, and thanks for your patience."
+   }
+  ],
+  "k": "안녕하세요, 메이플 코트 아파트 관리인 케빈 오세이예요.\n3층 모든 입주민께 이 메시지를 남겨요.\n다음 주 화요일 오전 9시부터 정오 사이에 배관공들이 3층 수도관을 교체할 거예요.\n그 시간 동안 세대 내에 수돗물이 나오지 않아요.\n전날 밤에 물을 몇 병 받아 두시길 권해요.\n배관공이 세대 안에 들어갈 필요는 없으니 집에 계시지 않아도 돼요.\n질문이 있으시면 1층 제 사무실에 들러 주세요.\n불편을 드려 죄송하고, 기다려 주셔서 감사해요.",
+  "qs": [
+   {
+    "q": "What will happen next Tuesday?",
+    "qk": "다음 주 화요일에 무슨 일이 있나요?",
+    "o": [
+     "A new manager will start work.",
+     "The building will be painted.",
+     "The elevators will be inspected.",
+     "Some pipes will be replaced."
+    ],
+    "a": 3,
+    "why": "\"plumbers will be replacing the water pipes on your floor\"라고 했어요."
+   },
+   {
+    "q": "What does the speaker recommend?",
+    "qk": "화자는 무엇을 권하나요?",
+    "o": [
+     "Storing some water in advance",
+     "Leaving a key at the office",
+     "Moving their cars",
+     "Staying at home that morning"
+    ],
+    "a": 0,
+    "why": "\"We recommend filling a few bottles of water the night before.\"라고 했어요. 집에 있을 필요는 없다고 했어요."
+   },
+   {
+    "q": "According to the speaker, where can residents ask questions?",
+    "qk": "화자에 따르면 입주민들은 어디에서 질문할 수 있나요?",
+    "o": [
+     "On the building's Web site",
+     "At the manager's office",
+     "By calling the plumbers",
+     "At a residents' meeting"
+    ],
+    "a": 1,
+    "why": "\"please stop by my office on the first floor\"라고 했어요."
+   }
+  ]
+ },
+ {
+  "id": "l4:10",
+  "title": "Local business news",
+  "lines": [
+   {
+    "s": "N",
+    "t": "In local business news, the Greenfield Public Library has announced that it will open a new branch in the Oak Hill neighborhood this fall."
+   },
+   {
+    "s": "N",
+    "t": "The branch will be located in the former post office building on Pine Street, which has been empty for three years."
+   },
+   {
+    "s": "N",
+    "t": "In addition to books, the new library will offer a computer lab and free classes in job skills, such as writing a résumé."
+   },
+   {
+    "s": "N",
+    "t": "The project is being paid for mostly by a donation from local software company Brightpath Systems."
+   },
+   {
+    "s": "N",
+    "t": "The library is now looking for volunteers to help organize the opening celebration."
+   },
+   {
+    "s": "N",
+    "t": "Anyone interested can sign up at any branch."
+   }
+  ],
+  "k": "지역 경제 소식입니다. 그린필드 공공 도서관이 올가을 오크 힐 지역에 새 분관을 연다고 발표했습니다.\n분관은 3년 동안 비어 있던 파인 스트리트의 옛 우체국 건물에 들어섭니다.\n새 도서관은 책 외에도 컴퓨터실과 이력서 쓰기 같은 취업 기술 무료 강좌를 제공할 예정입니다.\n이 사업은 대부분 지역 소프트웨어 회사인 브라이트패스 시스템즈의 기부금으로 진행됩니다.\n도서관은 현재 개관 기념행사 준비를 도울 자원봉사자를 찾고 있습니다.\n관심 있는 분은 어느 분관에서나 신청할 수 있습니다.",
+  "qs": [
+   {
+    "q": "What is the news report mainly about?",
+    "qk": "뉴스는 주로 무엇에 관한 것인가요?",
+    "o": [
+     "A post office closing",
+     "A software company's expansion",
+     "A new library branch",
+     "A job fair"
+    ],
+    "a": 2,
+    "why": "\"the Greenfield Public Library has announced that it will open a new branch\"로 시작해요. 우체국은 건물의 옛 용도일 뿐이에요."
+   },
+   {
+    "q": "How is the project mainly being funded?",
+    "qk": "이 사업은 주로 어떻게 자금을 마련하나요?",
+    "o": [
+     "Through a government loan",
+     "Through a city tax",
+     "Through membership fees",
+     "Through a donation from a business"
+    ],
+    "a": 3,
+    "why": "\"being paid for mostly by a donation from local software company Brightpath Systems\"라고 했어요."
+   },
+   {
+    "q": "What is the library looking for?",
+    "qk": "도서관은 무엇을 찾고 있나요?",
+    "o": [
+     "Used books",
+     "Volunteers for an event",
+     "A new building",
+     "Computer instructors"
+    ],
+    "a": 1,
+    "why": "\"looking for volunteers to help organize the opening celebration\"이라고 했어요."
+   }
+  ]
+ },
+ {
+  "id": "l4:11",
+  "title": "New expense report policy",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Before we finish, I want to mention a change to how we handle expense reports."
+   },
+   {
+    "s": "N",
+    "t": "Starting next month, all reports must be submitted through the new online system instead of on paper."
+   },
+   {
+    "s": "N",
+    "t": "You'll be able to take a photo of each receipt with your phone and upload it directly."
+   },
+   {
+    "s": "N",
+    "t": "This should help us process reimbursements in about five days instead of two weeks."
+   },
+   {
+    "s": "N",
+    "t": "I know some of you are used to the old forms. I was too."
+   },
+   {
+    "s": "N",
+    "t": "So Hye-jin from accounting will hold a short training session this Thursday at three."
+   },
+   {
+    "s": "N",
+    "t": "Please let me know by tomorrow if you plan to attend, so we can reserve a big enough room."
+   }
+  ],
+  "k": "마치기 전에 경비 보고서 처리 방식의 변경 사항을 말씀드릴게요.\n다음 달부터 모든 보고서는 종이 대신 새 온라인 시스템으로 제출해야 합니다.\n휴대폰으로 영수증마다 사진을 찍어서 바로 올릴 수 있을 거예요.\n이렇게 하면 비용 환급을 2주가 아니라 5일 정도 만에 처리할 수 있을 거예요.\n예전 양식에 익숙한 분들이 있다는 거 알아요. 저도 그랬어요.\n그래서 회계팀의 혜진 씨가 이번 목요일 3시에 짧은 교육을 진행할 거예요.\n충분히 큰 방을 예약할 수 있도록 참석할 계획이면 내일까지 알려 주세요.",
+  "qs": [
+   {
+    "q": "What change does the speaker announce?",
+    "qk": "화자는 어떤 변경 사항을 발표하나요?",
+    "o": [
+     "The accounting office will move.",
+     "Employees will receive new phones.",
+     "Expense reports will be submitted online.",
+     "Travel will require a manager's approval."
+    ],
+    "a": 2,
+    "why": "\"all reports must be submitted through the new online system instead of on paper\"라고 했어요. 휴대폰은 영수증 사진을 찍는 데 쓰는 것일 뿐이에요."
+   },
+   {
+    "q": "Why does the speaker say, \"I know some of you are used to the old forms\"?",
+    "qk": "화자가 \"예전 양식에 익숙한 분들이 있다는 거 알아요\"라고 말한 의도는?",
+    "o": [
+     "To apologize for a processing delay",
+     "To explain why a training session is offered",
+     "To suggest keeping the paper system",
+     "To ask listeners to return the old forms"
+    ],
+    "a": 1,
+    "why": "바로 이어서 \"So Hye-jin ... will hold a short training session\"이라고 해요. 새 시스템이 낯설 수 있어 교육을 마련했다는 흐름이에요."
+   },
+   {
+    "q": "What are listeners asked to do by tomorrow?",
+    "qk": "청자들은 내일까지 무엇을 하라는 요청을 받나요?",
+    "o": [
+     "Say whether they will attend a session",
+     "Reserve a meeting room",
+     "Download an application",
+     "Submit their receipts"
+    ],
+    "a": 0,
+    "why": "\"Please let me know by tomorrow if you plan to attend\"라고 했어요. 방 예약은 화자 쪽에서 할 일이에요."
+   }
+  ]
+ },
+ {
+  "id": "l4:12",
+  "title": "Museum tour",
+  "lines": [
+   {
+    "s": "N",
+    "t": "Welcome to the Harborview Maritime Museum."
+   },
+   {
+    "s": "N",
+    "t": "I'm Sam, and I'll be showing you around for the next hour."
+   },
+   {
+    "s": "N",
+    "t": "This building was originally a warehouse for a shipping company, and it was turned into a museum about thirty years ago."
+   },
+   {
+    "s": "N",
+    "t": "Our first stop is the gallery on your left, which displays models of ships that once sailed from this harbor."
+   },
+   {
+    "s": "N",
+    "t": "Later, we'll go up to the rooftop, where you can see the actual harbor and the old lighthouse."
+   },
+   {
+    "s": "N",
+    "t": "It can be windy up there, so you may want to keep your jacket with you."
+   },
+   {
+    "s": "N",
+    "t": "Oh, and the museum shop is offering ten percent off all books today for tour members."
+   }
+  ],
+  "k": "하버뷰 해양 박물관에 오신 것을 환영합니다.\n저는 샘이고, 앞으로 한 시간 동안 여러분을 안내해 드릴게요.\n이 건물은 원래 해운 회사의 창고였는데, 약 30년 전에 박물관으로 바뀌었어요.\n첫 번째로 들를 곳은 왼쪽에 있는 전시실인데, 한때 이 항구에서 출항했던 배들의 모형을 전시하고 있어요.\n나중에는 옥상으로 올라갈 텐데, 거기서 실제 항구와 옛 등대를 볼 수 있어요.\n그곳은 바람이 많이 불 수 있으니 재킷을 가지고 계시는 게 좋아요.\n아, 그리고 박물관 상점에서 오늘 투어 참가자에게 모든 책을 10퍼센트 할인해 드려요.",
+  "qs": [
+   {
+    "q": "What does the speaker say about the building?",
+    "qk": "화자는 건물에 대해 뭐라고 하나요?",
+    "o": [
+     "It was designed by a famous architect.",
+     "It used to be a warehouse.",
+     "It was recently renovated.",
+     "It is the oldest building in the city."
+    ],
+    "a": 1,
+    "why": "\"This building was originally a warehouse for a shipping company\"라고 했어요. used to be로 바꿔 말했어요."
+   },
+   {
+    "q": "Why does the speaker suggest that listeners keep their jackets?",
+    "qk": "화자는 왜 재킷을 가지고 있으라고 하나요?",
+    "o": [
+     "It may be windy on the roof.",
+     "The galleries are kept cold.",
+     "It might rain later.",
+     "The coat room is closed."
+    ],
+    "a": 0,
+    "why": "\"It can be windy up there\"라고 옥상 얘기를 하면서 재킷을 가지고 있으라고 했어요."
+   },
+   {
+    "q": "What is being offered today?",
+    "qk": "오늘 무엇이 제공되나요?",
+    "o": [
+     "A discount on books",
+     "A free boat ride",
+     "A guided lighthouse tour",
+     "Free admission for children"
+    ],
+    "a": 0,
+    "why": "\"the museum shop is offering ten percent off all books today\"라고 했어요."
+   }
+  ]
+ }
+]
