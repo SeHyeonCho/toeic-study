@@ -12,3 +12,13 @@ self.addEventListener('fetch', e => {
     return hit || net;
   }));
 });
+// daily reminder: the push has no payload, so the message is fixed here
+self.addEventListener('push', e => {
+  e.waitUntil(self.registration.showNotification('오늘의 토익', { body: '오늘 할 단어와 문제가 준비됐어요. 눌러서 시작해요.', icon: 'icons/icon-192.png', badge: 'icons/icon-192.png', tag: 'daily', lang: 'ko' }));
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(ws => {
+    const w = ws.find(c => 'focus' in c); return w ? w.focus() : self.clients.openWindow('./');
+  }));
+});

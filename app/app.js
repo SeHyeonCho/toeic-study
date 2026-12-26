@@ -473,6 +473,7 @@ const SCREENS = {
     <div class="sec-t">설정</div>
     <div class="list">
       <div class="field"><label>시험 날짜<small>${left != null ? (left > 0 ? `${left}일 남았어요. 오늘 할 분량이 여기에 맞춰져요.` : left === 0 ? '오늘이 시험일이에요.' : '지났어요. 새 날짜를 넣어 주세요.') : '비워 두면 하루 단어 Day 1개, Part 5 15문항이에요.'}</small></label><input type="date" class="inp" id="examIn" value="${esc(DB.st.exam)}">${DB.st.exam ? '<button class="spk" data-a="examClear">지우기</button>' : ''}</div>
+      ${pushRow()}
       <div class="field"><label>자동으로 소리 내기<small>끄면 스피커 버튼을 누를 때만 읽어요. 모의고사는 늘 켜져요.</small></label><input type="checkbox" id="soundIn" ${DB.local.sound !== false ? 'checked' : ''}></div>
       <div class="field"><label>음성 속도</label><div class="seg">${[[0.8, '느리게'], [0.9, '보통'], [1.0, '실전']].map(([r, n]) => `<button class="${DB.st.rate === r ? 'on' : ''}" data-rate="${r}">${n}</button>`).join('')}</div></div>
       <div class="field"><label>음성 확인</label><button class="spk" data-a="ttstest">${IC.spk}들어 보기</button></div>
@@ -488,6 +489,43 @@ const SCREENS = {
     <p class="muted" style="text-align:center;margin:18px 0 0;font-size:13px">버전 ${VERSION}. 문제는 모두 새로 만든 연습용이에요(ETS 기출 아님).</p>`;
   }
 };
+const isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const standalone = () => window.navigator.standalone === true || (window.matchMedia && matchMedia('(display-mode: standalone)').matches);
+function pushRow() {
+  const can = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+  let small, ctl = '';
+  if (isIOS() && !standalone()) small = 'iPhone은 홈 화면에 추가한 앱에서 켤 수 있어요.';
+  else if (!can) small = '이 브라우저는 알림을 받을 수 없어요.';
+  else if (!code()) small = '먼저 아래 폰·맥 기록 잇기에서 코드를 만들거나 넣어 주세요.';
+  else if (Notification.permission === 'denied') small = '알림이 막혀 있어요. 기기 설정에서 이 앱의 알림을 허용해 주세요.';
+  else if (DB.local.push) { small = '매일 오전 9시에 알려 드려요.'; ctl = '<button class="spk" data-a="pushTest">시험 알림</button><button class="spk" data-a="pushOff">끄기</button>'; }
+  else { small = '매일 오전 9시에 오늘 할 공부를 알려 드려요.'; ctl = '<button class="spk" data-a="pushOn">켜기</button>'; }
+  return `<div class="field"><label>아침 알림<small>${small}</small></label>${ctl}</div>`;
+}
+const fromB64u = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4)), c => c.charCodeAt(0));
+async function pushCall(path, body) {
+  const r = await fetch('api/push/' + path, { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + code() }, body: JSON.stringify(body || {}) });
+  if (r.status === 403) throw new Error('code');
+  if (!r.ok) throw new Error('http ' + r.status);
+  return r.json();
+}
+async function pushOn() {
+  const perm = await Notification.requestPermission();
+  if (perm !== 'granted') { toast('알림을 허용해야 받을 수 있어요.'); return render(); }
+  try {
+    const reg = await navigator.serviceWorker.ready;
+    const kr = await fetch('api/push/key'); if (!kr.ok) throw new Error('key');
+    const { key } = await kr.json();
+    const sub = (await reg.pushManager.getSubscription()) || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: fromB64u(key) });
+    await pushCall('subscribe', { endpoint: sub.endpoint });
+    DB.local.push = true; persist(); toast('매일 오전 9시에 알려 드릴게요.');
+  } catch (e) { toast(e.message === 'code' ? '기록 잇기 코드가 서버에 등록되지 않았어요. 지금 합치기를 먼저 눌러 주세요.' : '알림을 켜지 못했어요. 인터넷 연결을 확인하고 다시 해 주세요.'); }
+  render();
+}
+async function pushOff() {
+  try { const reg = await navigator.serviceWorker.ready; const sub = await reg.pushManager.getSubscription(); if (sub) { await pushCall('unsubscribe', { endpoint: sub.endpoint }).catch(() => { }); await sub.unsubscribe(); } } catch (e) { }
+  DB.local.push = false; persist(); toast('아침 알림을 껐어요.'); render();
+}
 function prog(name, txt, f) { return `<div class="prog"><div class="row"><span>${name}</span><span class="sp"></span><b>${txt}</b></div><div class="bar"><div style="width:${Math.round(f * 100)}%"></div></div></div>`; }
 function li(k, name, sub) { return `<button class="li" data-setup="${k}"><span class="tx"><b>${name}</b><small>${sub}</small></span><span class="go">${IC.r}</span></button>`; }
 const PNAME = { p5: 'Part 5', p6: 'Part 6', p7: 'Part 7', l1: 'Part 1', l2: 'Part 2', l3: 'Part 3', l4: 'Part 4', dict: '받아쓰기', cf: '헷갈리는 단어', rev: '다시 볼 단어', weak: '약한 유형', wrong: '틀린 문제' };
@@ -1220,6 +1258,9 @@ function act(a, b) {
     case 'ttsyes': DB.local.ttsOk = true; persist(); return render();
     case 'ttsno': DB.local.ttsOk = false; persist(); return render();
     case 'ttsreset': DB.local.ttsOk = null; persist(); return render();
+    case 'pushOn': return pushOn();
+    case 'pushOff': return pushOff();
+    case 'pushTest': return pushCall('test').then(r => toast(r.sent ? '시험 알림을 보냈어요.' : '보낼 기기가 없어요. 끄고 다시 켜 주세요.')).catch(() => toast('시험 알림을 보내지 못했어요.'));
     case 'export': return copyText(exportText());
     case 'importShow': $('#impBox').classList.toggle('hide'); return;
     case 'import': return importText($('#impTx').value);
