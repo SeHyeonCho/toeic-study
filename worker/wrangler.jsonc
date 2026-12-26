@@ -1,0 +1,11 @@
+{
+  // 토익 공부 앱: 정적 파일(../app) + 폰·맥 기록 동기화 API
+  "name": "toeic-study",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "../app", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "kv_namespaces": [
+    // Cloudflare에서 만든 KV(toeic-records)의 ID
+    { "binding": "RECORDS", "id": "REPLACE_WITH_KV_ID" }
+  ]
+}
