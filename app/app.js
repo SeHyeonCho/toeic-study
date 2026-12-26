@@ -165,7 +165,7 @@ const evIds = new Set(DB.ev.map(e => e.i));
 function persist() {
   LS.set('tk-ev', DB.ev); LS.set('tk-st', DB.st); LS.set('tk-pend', [...DB.pend]); LS.set('tk-local', DB.local);
 }
-function saveRun() { LS.set('tk-run', DB.run); }
+function saveRun() { LS.set('tk-run', DB.run); if (DB.run && typeof sess !== 'undefined' && DB.run === sess) saveSetState(); }
 function addEv(e) {
   e.i = e.i || uid(); e.t = e.t || Date.now();
   if (evIds.has(e.i)) return;
@@ -498,11 +498,11 @@ const SCREENS = {
     </div>`;
   },
   words() {
-    const sub = DB.local.wsub || 'c', st = DB.local.setState || {};
+    const sub = DB.local.wsub || 'c', st = DB.local.setState || {}, key = k => sub === 'c' ? String(k) : sub + k;
     const due = dueVocab().length, wrong = D.vocab.filter(v => wrongNow(v.id)).length;
     const sets = [];
     for (let k = 1; k <= vocabSets(); k++) {
-      const r = (S.rounds['v:s' + k] || []).slice(-1)[0], p = st[k], n = setWords(k).length;
+      const r = (S.rounds['v:s' + k] || []).slice(-1)[0], p = st[key(k)], n = setWords(k).length;
       const done = p ? Object.keys(p.ans || {}).length : 0;
       const info = p && done ? `${done}/${n} 하는 중` : r ? `${r.ok}/${r.tot} 맞음` : '';
       sets.push(`<button class="set ${r ? 'done' : ''} ${p && done ? 'part' : ''}" data-wset="${k}" aria-label="${setName(k)}번 단어${info ? ', ' + info : ''}"><b>${setName(k)}</b><small>${info || '&nbsp;'}</small></button>`);
@@ -711,10 +711,11 @@ function startCards(o) {
   startSession({ m: o.m, label: o.label, set: o.set || null, cards: true, units: ids.map(id => ({ t: 'c', q: id })), ans: saved ? Object.assign({}, saved.ans) : {}, pending: saved ? saved.pending || null : null, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
 }
 function startCardSet(k) { startCards({ ids: setWords(k).map(v => v.id), label: `단어 ${setName(k)} · 카드`, m: 'v:s' + k, set: k }); }
+const setKey = s => !s || !s.set || s.review || s.result || String(s.m || '').includes(':re') ? null : s.cards ? String(s.set) : s.setSub ? s.setSub + s.set : null;
 function saveSetState() {
-  if (!sess || !sess.cards || !sess.set) return;
+  const k = setKey(sess); if (!k) return;
   DB.local.setState = DB.local.setState || {};
-  DB.local.setState[sess.set] = { ids: sess.units.map(u => u.q), i: sess.i, ans: sess.ans, pending: sess.pending || null };
+  DB.local.setState[k] = { ids: sess.units.map(u => u.q), i: sess.i, ans: sess.ans, pending: sess.pending || null };
   persist();
 }
 function commitPending() {
@@ -742,7 +743,9 @@ function cardUndo() {
 function startVocabSet(k, sub) {
   sub = sub || DB.local.vsub || 'm';
   const pool = setWords(k);
-  startSession({ m: 'v:s' + k, label: `단어 ${setName(k)} · ${SUBN[sub]}`, set: k, units: shuffle(pool).map(x => vocabUnit(x, sub)) });
+  const saved = (DB.local.setState || {})[sub + k];
+  const ids = saved && saved.ids && saved.ids.length === pool.length ? saved.ids : shuffle(pool).map(x => x.id);
+  startSession({ m: 'v:s' + k, label: `단어 ${setName(k)} · ${SUBN[sub]}`, set: k, setSub: sub, units: ids.map(id => vocabUnit(byId[id], sub)), ans: saved ? Object.assign({}, saved.ans) : {}, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
 }
 function startReview() {
   const ids = shuffle(dueVocab()).slice(0, 40);
@@ -1132,7 +1135,7 @@ function finish() {
   TTS.stop();
   if (sess.review) { sess = null; render(); return; }
   commitPending();
-  if (sess.cards && sess.set && DB.local.setState) { delete DB.local.setState[sess.set]; persist(); }
+  { const k = setKey(sess); if (k && DB.local.setState) { delete DB.local.setState[k]; persist(); } }
   const qids = sess.units.flatMap(unitQids);
   const answered = qids.filter(q => sess.ans[q] != null);
   const isOk = q => { const a = sess.ans[q]; if (a && typeof a === 'object') return a.ok; const un = sess.units.find(u => unitQids(u).includes(q)); return a === correctOf(q, un); };
@@ -1365,7 +1368,7 @@ function quizAct(a) {
   if (a === 'prev') return moveTo(sess.i - 1);
   if (a === 'next') return moveTo(sess.i + 1);
   if (a === 'finish') return finish();
-  if (a === 'quit') { TTS.stop(); if (sess.cards) { commitPending(); saveSetState(); } const st = sess.cards || (sess.m || '').startsWith('v:') || sess.m === 'rev'; if (!sess.review) { DB.run = sess.result ? null : sess; saveRun(); } sess = null; return st && view.tab === 'words' ? go('words') : render(); }
+  if (a === 'quit') { TTS.stop(); if (sess.cards) commitPending(); saveSetState(); const st = sess.cards || (sess.m || '').startsWith('v:') || sess.m === 'rev'; if (!sess.review) { DB.run = sess.result ? null : sess; saveRun(); } sess = null; return st && view.tab === 'words' ? go('words') : render(); }
   if (a === 'dictCheck') return dictCheck();
   if (a === 'cok') return cardMark(true);
   if (a === 'cng') return cardMark(false);
