@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.1.4';
+const VERSION = '1.1.5';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -33,6 +33,23 @@ const IC = {
   timer: svg('<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M9.5 2.8h5"/>'),
   chart: svg('<path d="M5 20V11M12 20V5M19 20v-7"/>')
 };
+/* ---------------- long text ---------------- */
+// Advance widths (per 1000 em) of Source Serif 4 SemiBold, characters 32~126, at its widest optical size.
+const SERIF_W = [224,316,398,545,520,883,720,207,357,357,435,537,300,325,300,356,520,520,520,520,520,520,520,520,520,520,300,300,537,537,537,431,861,669,639,627,708,599,579,679,777,379,384,681,589,899,732,705,600,705,666,526,618,729,668,971,651,629,557,333,356,333,537,525,400,519,592,500,580,515,358,530,609,307,291,571,310,904,611,557,596,569,443,444,341,594,515,776,538,522,460,341,301,341,537];
+const emOf = t => [...t].reduce((n, c) => { const k = c.charCodeAt(0) - 32; return n + (k >= 0 && k < 95 ? SERIF_W[k] : 600); }, 0) / 1000 - 0.01 * t.length;
+// How many em wide the headword is laid out: one word stays on one line; a phrase may break at spaces, aiming for two lines.
+function wordEm(w) {
+  const toks = String(w).split(/\s+/).filter(Boolean);
+  if (toks.length < 2) return emOf(toks[0] || '');
+  // the narrowest two-line split of the phrase
+  let best = Infinity;
+  for (let k = 1; k < toks.length; k++) best = Math.min(best, Math.max(emOf(toks.slice(0, k).join(' ')), emOf(toks.slice(k).join(' '))));
+  return best;
+}
+// The headword shrinks to fit its line instead of breaking inside a word (container query, see .wfit in index.html).
+function wordEl(w) { return `<div class="wfit"><div class="word en" style="--em:${(wordEm(w) * 1.03).toFixed(2)}">${esc(w)}</div></div>`; }
+// A meaning with several senses ("a; b; c") shows one sense per line; notes in brackets are quieter.
+function meanHTML(m) { const ps = String(m).split(/\s*;\s*/).filter(Boolean); return ps.map((x, i) => `<span class="ml">${esc(x).replace(/\(([^)]*)\)/g, '<span class="par">($1)</span>')}${i < ps.length - 1 ? '<span class="sep">; </span>' : ''}</span>`).join(''); }
 /* ---------------- storage ---------------- */
 const LS = {
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -877,7 +894,7 @@ function quizBar(un, it, reveal) {
     const c = un.t === 'c', a = sess.ans[un.q], shown = a != null || (c ? sess.flip === sess.i : sess.peek === sess.i);
     if (!shown) return bar(prev + (c ? '<button class="btn" data-q="flip">뜻 보기</button>' : '<button class="btn" data-q="peek">정답 보기</button>'));
     const pick = (ok, cls, label) => `<button class="btn ${cls}${a && !!a.ok === ok ? ' on' : ''}" data-q="${c ? 'c' : 'v'}${ok ? 'ok' : 'ng'}" ${a ? `aria-pressed="${!!a.ok === ok}"` : ''}>${label}</button>`;
-    const fwd = a && !last ? `<button class="btn sec narrow" data-q="next" aria-label="다음">${IC.r}</button>` : '';
+    const fwd = a && !last ? `<button class="btn sec narrow fwd" data-q="next" aria-label="다음">${IC.r}</button>` : '';
     return `<div class="qbar"><p class="self">${a ? `전에 ${a.ok ? '맞았어요' : '틀렸어요'}를 골랐어요. 바꾸려면 다시 누르세요.` : '떠올린 뜻이 맞았나요?'}</p><div class="in">${prev}${pick(false, 'ng', '틀렸어요')}${pick(true, 'ok', '맞았어요')}${fwd}</div></div>`;
   }
   if (sess.review) return bar(prev + next('', '다음'), 'lined');
@@ -920,18 +937,18 @@ function hl(ex, w) {
   try { const re = new RegExp('\\b(' + stem + '[a-z]*)', 'i'); return esc(ex).replace(re, '<b>$1</b>'); } catch (e) { return esc(ex); }
 }
 function vocabBack(it) {
-  return `<div class="mean">${esc(it.m)}</div>
+  return `<div class="mean">${meanHTML(it.m)}</div>
     <div class="exs"><div class="exrow"><p>${hl(it.ex, it.w)}</p>${sayBtn(it.ex, '예문 듣기', 'sm')}</div><p class="ko">${esc(it.exk)}</p></div>
     ${it.col ? `<div class="note"><b>함께 쓰는 말</b><br><span class="en">${esc(it.col).replace(/ · /g, '<br>')}</span></div>` : ''}
     ${it.der ? `<div class="note"><b>관련어</b> ${esc(it.der)}</div>` : ''}${it.tip ? `<div class="note">${esc(it.tip)}</div>` : ''}`;
 }
-function vocabDetail(it) { return `<div class="wline"><div class="word en">${esc(it.w)}</div>${sayBtn(it.w)}</div><div class="wordhead"><span class="tag">${esc(posName(it.p))}</span></div>${vocabBack(it)}`; }
+function vocabDetail(it) { return `<div class="wline">${wordEl(it.w)}${sayBtn(it.w)}</div><div class="wordhead"><span class="tag">${esc(posName(it.p))}</span></div>${vocabBack(it)}`; }
 function rCard(un, reveal) {
   const it = byId[un.q], f = reveal || sess.flip === sess.i, a = sess.ans[un.q];
   const tag = reveal && a ? `<span class="tag ${a.ok ? 'acc' : ''}" style="${a.ok ? '' : 'background:var(--bad-soft);color:var(--bad)'}">${a.ok ? '맞았어요' : '틀렸어요'} 고름</span>` : '';
   return `<div class="wcard ${f ? 'open' : ''}" id="wcard" ${f ? '' : 'data-q="flip"'} role="button" tabindex="0" aria-expanded="${f}" aria-label="${f ? esc(it.w) : '눌러서 뜻 보기'}">
     <div class="wordhead"><span class="tag">${f ? esc(posName(it.p)) : '카드'}</span>${tag}</div>
-    <div class="wline"><div class="word en">${esc(it.w)}</div>${sayBtn(it.w)}</div>
+    <div class="wline">${wordEl(it.w)}${sayBtn(it.w)}</div>
     ${f ? `<div class="flipin">${vocabBack(it)}</div>${sess.review ? '' : '<p class="swipehint"><span>왼쪽으로 밀면 틀렸어요</span><span>오른쪽으로 밀면 맞았어요</span></p>'}` : '<p class="tap">뜻을 떠올린 뒤 눌러서 확인<br><span>뒤집은 뒤 옆으로 밀어서 체크할 수 있어요</span></p>'}
   </div>`;
 }
@@ -940,7 +957,7 @@ function rVocab(un, reveal) {
   const it = byId[un.q], a = sess.ans[un.q];
   const memo = (sess.memo || {})[un.q] || '';
   if (un.sub === 'r') {
-    const top = `<div class="wordhead"><span class="tag">뜻 보고 쓰기</span></div><div class="mean big">${esc(it.m)}</div>`;
+    const top = `<div class="wordhead"><span class="tag">뜻 보고 쓰기</span></div><div class="mean big">${meanHTML(it.m)}</div>`;
     if (!reveal) return top + `<p class="hint">이 뜻의 영어 단어를 써 보세요.</p><input class="inp en" id="vin" ${NOAUTO} enterkeyhint="done" placeholder="영어로 쓰기" aria-label="영어 단어">`;
     const typed = a && a.v != null ? a.v : '';
     return top + `${typed ? `<p class="hint">내가 쓴 답: <span class="en ${a.ok ? '' : 'strike'}">${esc(typed)}</span></p>` : ''}<div class="reveal" style="margin-top:10px">${vocabDetail(it)}</div>`;
@@ -948,8 +965,8 @@ function rVocab(un, reveal) {
   const peek = reveal || sess.peek === sess.i;
   const tag = `<div class="wordhead"><span class="tag">${peek ? esc(posName(it.p)) : SUBN[un.sub]}</span></div>`;
   const top = un.sub === 'm'
-    ? `<div ${peek ? '' : 'data-q="peek" class="tapzone"'}>${tag}<div class="wline"><div class="word en">${esc(it.w)}</div>${sayBtn(it.w)}</div></div>`
-    : `${tag}<div class="listen"><button class="playbtn" data-say="${esc(it.w)}" aria-label="다시 듣기">${IC.play}</button>${peek ? `<div class="word en">${esc(it.w)}</div>` : '<p class="hint">들리는 단어의 뜻을 떠올려요</p>'}</div>`;
+    ? `<div ${peek ? '' : 'data-q="peek" class="tapzone"'}>${tag}<div class="wline">${wordEl(it.w)}${sayBtn(it.w)}</div></div>`
+    : `${tag}<div class="listen"><button class="playbtn" data-say="${esc(it.w)}" aria-label="다시 듣기">${IC.play}</button>${peek ? `${wordEl(it.w)}` : '<p class="hint">들리는 단어의 뜻을 떠올려요</p>'}</div>`;
   if (!peek) return top + `${un.sub === 'm' ? '<p class="hint">뜻을 떠올린 뒤 단어나 정답 보기를 누르세요.</p>' : ''}<input class="inp" id="vmemo" ${NOAUTO} enterkeyhint="done" placeholder="떠올린 뜻 적어 두기 (안 적어도 돼요)" value="${esc(memo)}" aria-label="떠올린 뜻">`;
   return top + `<div class="reveal">${memo ? `<p class="hint" style="margin-top:14px">내가 적은 뜻: ${esc(memo)}</p>` : ''}${vocabBack(it)}</div>`;
 }

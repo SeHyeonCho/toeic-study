@@ -38,7 +38,10 @@
  --btn:#eceef0;--btn-ink:#111315;--mark:#1d4237;--shadow:none;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{background:var(--bg);color:var(--ink)}
-body{font-family:var(--sans);font-size:16px;line-height:1.5;letter-spacing:-.005em;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:16px;line-height:1.5;letter-spacing:-.005em;-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:break-word}
+/* Korean breaks only between words; a run too long for the line still breaks instead of running off screen */
+h1,h2,.ttl,.hero h2,.res .cap,.li .tx b,.btn,.fbhead b,.sec-t{text-wrap:balance}
+p,.note,.ex,.ko,.hint,.muted,.li .tx small,.mean,.self{text-wrap:pretty}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
 button:disabled{cursor:default}
 input,select,textarea{font:inherit;color:inherit}
@@ -93,7 +96,9 @@ svg.ic{width:22px;height:22px;flex:none;vertical-align:middle}
 .btn.narrow{width:auto;flex:0 0 auto;padding:0 20px}
 .btn.on{outline:3px solid var(--ink);outline-offset:2px}
 .btn[aria-pressed="false"]{opacity:.6}
-.qbar .in .btn.narrow{padding:0 16px}
+.qbar .in .btn{min-width:0;padding:0 12px;white-space:nowrap}
+.qbar .in .btn.narrow{width:48px;flex:0 0 48px;padding:0}
+@media (max-width:359px){.qbar .in .fwd{display:none}.qbar .in{gap:8px}}
 .btn.sm{display:inline-flex;width:auto;min-height:40px;padding:0 16px;font-size:15px}
 .btn:disabled{opacity:.35;pointer-events:none}
 .spk{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--tint2);font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap}
@@ -154,9 +159,9 @@ button.li:active{opacity:.6}
 :root[data-theme=dark] .seg button.on{background:var(--line)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .seg button.on{background:var(--line)}}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.chip{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;background:var(--tint2);font-size:14px;font-weight:600;color:var(--sub)}
+.chip{white-space:nowrap;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;background:var(--tint2);font-size:14px;font-weight:600;color:var(--sub)}
 button.chip.on{background:var(--btn);color:var(--btn-ink)}
-.tag{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:8px;background:var(--tint2);color:var(--sub);font-size:13px;font-weight:600}
+.tag{white-space:nowrap;display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:8px;background:var(--tint2);color:var(--sub);font-size:13px;font-weight:600}
 .tag.acc{background:var(--acc-soft);color:var(--acc-ink)}
 .daygrid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
 .day{aspect-ratio:1;border-radius:10px;background:var(--tint);font-size:13px;font-weight:600;color:var(--faint);font-variant-numeric:tabular-nums;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1.15}
@@ -164,9 +169,10 @@ button.chip.on{background:var(--btn);color:var(--btn-ink)}
 .day.done{background:var(--acc-soft);color:var(--acc-ink)}
 .day.next{background:var(--btn);color:var(--btn-ink)}
 .day:active{transform:scale(.94)}
-.setgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.setgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+@media (min-width:400px){.setgrid{grid-template-columns:repeat(4,1fr)}}
 .set{border-radius:14px;background:var(--tint);padding:12px 4px;text-align:center;font-variant-numeric:tabular-nums}
-.set b{display:block;font-size:15px;font-weight:700}
+.set b{display:block;font-size:15px;font-weight:700;white-space:nowrap;letter-spacing:-.02em}
 .set small{display:block;font-size:12px;color:var(--faint);margin-top:2px}
 .set.done{background:var(--acc-soft)}.set.done b,.set.done small{color:var(--acc-ink)}
 .set.part{box-shadow:inset 0 0 0 1.6px var(--acc-fill)}
@@ -205,9 +211,16 @@ button.chip.on{background:var(--btn);color:var(--btn-ink)}
 
 /* content */
 .wordhead{padding-top:14px;display:flex;gap:8px;align-items:center}
-.word{font-family:var(--serif);font-size:44px;line-height:1.1;font-weight:600;letter-spacing:-.01em;margin-top:12px;overflow-wrap:anywhere;hyphens:auto}
+.word{font-family:var(--serif);font-size:44px;line-height:1.1;font-weight:600;letter-spacing:-.01em;margin-top:12px;overflow-wrap:anywhere}
+/* headword: shrink to fit the line rather than break inside a word; phrases break only at spaces */
+.wfit{flex:1;min-width:0;container-type:inline-size}
+@supports (font-size:1cqw){.wfit .word{font-size:clamp(20px,calc(100cqw / var(--em,4)),44px);overflow-wrap:normal;word-break:normal}}
+.listen .wfit{width:100%;flex:none}
 .wline{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
-.mean{font-size:22px;font-weight:700;margin-top:18px;letter-spacing:-.02em}
+.mean{font-size:22px;font-weight:700;margin-top:18px;letter-spacing:-.02em;line-height:1.35}
+.mean .ml{display:block}.mean .ml+.ml{margin-top:4px}
+.mean .par{font-size:.78em;font-weight:500;color:var(--sub)}
+.mean .sep{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .mean.big{font-size:28px;margin-top:14px;line-height:1.35}
 .exs{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
 .exs .exrow{display:flex;gap:10px;align-items:flex-start}
@@ -248,7 +261,7 @@ textarea.inp{height:auto;min-height:96px;padding:12px 14px;font-size:14px;font-f
 .o{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:12px 16px;margin-bottom:10px;border-radius:16px;border:1.5px solid var(--line);background:var(--bg);text-align:left;transition:border-color .12s,background .12s}
 .o:active{background:var(--tint)}
 .o b{width:30px;height:30px;border-radius:50%;background:var(--tint2);display:grid;place-items:center;font-size:14px;font-weight:700;color:var(--sub);flex:none}
-.o span{flex:1;font-family:var(--serif);font-size:18px;line-height:1.4;overflow-wrap:anywhere}
+.o span{flex:1;min-width:0;font-family:var(--serif);font-size:18px;line-height:1.4}
 .o span .muted,.o span.ko{font-family:var(--sans)}
 .o.sel{border-color:var(--ink)}
 .o.sel b{background:var(--ink);color:var(--bg)}
