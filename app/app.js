@@ -267,7 +267,7 @@ const view = { tab: 'today', screen: null, opts: {} };
 function go(tab, screen = null, opts = {}) { TTS.stop(); view.tab = tab; view.screen = screen; view.opts = opts; window.scrollTo(0, 0); render(); }
 function setTabs(show) {
   const t = $('#tabs'); t.classList.toggle('hide', !show);
-  t.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.tab === view.tab));
+  t.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.tab === (view.tab === 'words' ? 'today' : view.tab)));
 }
 
 /* ---------------- daily plan ---------------- */
@@ -334,6 +334,7 @@ const SCREENS = {
       ${tasks.map((t, i) => `<button class="task" data-task="${i}"><span class="ck ${t.done ? 'on' : ''}">${t.done ? '✓' : ''}</span><span class="tx">${esc(t.label)}<small>${esc(t.sub)}</small></span><i>${t.done ? '끝' : '시작 ›'}</i></button>`).join('')}
     </div>
     ${run ? `<button class="btn" data-a="resume" style="margin-bottom:12px">이어서 하기 · ${esc(run.label)} (${(run.i || 0) + 1}/${run.units.length})</button>` : ''}
+    <button class="btn sec" data-go="words" style="margin-bottom:12px;text-align:left;display:flex;align-items:center"><span class="sp">단어만 공부하기<small class="muted" style="display:block;font-weight:400">외우기 · 시험 보기 · Day 고르기</small></span><span style="color:var(--acc)">›</span></button>
     <div class="card"><div class="t">전체 진도</div>
       ${prog('단어', `Day ${vd} / 40`, vd / 40)}${prog('Part 5', `${p5s} / ${D.p5.length}`, p5s / D.p5.length)}${prog('듣기 연습', `${lcs} / ${lcAll.length}`, lcs / lcAll.length)}
     </div>
@@ -341,6 +342,25 @@ const SCREENS = {
       <button class="tile" data-go="mock">모의고사<small>${[1, 2].map(k => { const r = (S.rounds['m' + k] || []).slice(-1)[0]; return `${k}회 ${r ? r.ok + '/200' : '안 풂'}`; }).join(' · ')}</small></button>
       <button class="tile" data-a="weak">약한 유형<small>${weak ? `${esc(weak.cat)} ${Math.round(weak.acc * 100)}%` : '문제를 더 풀면 보여요'}</small></button>
     </div>`;
+  },
+  words() {
+    const mode = DB.local.wmode || 'study';
+    const sub = DB.local.vsub || 'm';
+    const pos = DB.local.studyPos || {};
+    const nd = nextDay(), due = dueVocab().length;
+    const days = []; for (let d = 1; d <= 40; d++) { const r = dayScore(d); const p = pos[d]; days.push(`<button class="day ${r ? 'done' : ''} ${d === nd ? 'next' : ''}" data-wday="${d}"><b>${d}</b><small>${mode === 'study' ? (p != null ? `${p + 1}/25` : (r ? '시험 ' + r.ok : 'Day')) : (r ? r.ok + '/' + r.tot : 'Day')}</small></button>`); }
+    return `<div class="hd"><h1>단어 공부</h1><button class="pill" data-go="today">‹ 오늘</button></div>
+    <div class="seg">${[['study', '외우기'], ['test', '시험 보기']].map(([k, n]) => `<button class="${mode === k ? 'on' : ''}" data-wmode="${k}">${n}</button>`).join('')}</div>
+    ${mode === 'study' ? '<div class="muted" style="margin:-4px 2px 12px">단어·뜻·예문을 보며 넘기고 발음을 들어요. 외우기는 기록에 넣지 않아요.</div>'
+      : `<div class="seg">${[['m', '뜻 떠올리기'], ['l', '듣고 떠올리기'], ['r', '뜻 보고 쓰기']].map(([k, n]) => `<button class="${sub === k ? 'on' : ''}" data-vsub="${k}">${n}</button>`).join('')}</div>`}
+    <div class="t">Day를 골라요${mode === 'study' ? ' (외우던 Day는 이어서 시작해요)' : ''}</div>
+    <div class="daygrid">${days.join('')}</div>
+    <div class="grid2" style="margin-top:10px">
+      <button class="tile" data-a="wreview">복습할 단어만<small>${due ? due + '개' : '지금은 없어요'}</small></button>
+      <button class="tile" data-a="wwrong">틀린 단어 전부<small>${D.vocab.filter(v => wrongNow(v.id)).length}개</small></button>
+    </div>
+    <div class="sec-t">Day별 기록</div>
+    <div class="card"><div class="muted">${daysDone()}/40 Day 시험을 봤어요. 외우기만 한 Day는 진도에 안 들어가요.</div></div>`;
   },
   practice() {
     const sub = view.opts.vsub || DB.local.vsub || 'm';
@@ -493,6 +513,13 @@ function startVocab(d, sub) {
   const pool = VD[d] || [];
   startSession({ m: 'v:d' + d, label: `단어 Day ${d} · ${({ m: '뜻 떠올리기', l: '듣고 떠올리기', r: '뜻 보고 쓰기' })[sub]}`, units: shuffle(pool).map(x => vocabUnit(x, sub, pool)) });
 }
+function startStudy(d, ids, label) {
+  const list = ids ? ids.map(id => byId[id]).filter(Boolean) : (VD[d] || []);
+  if (!list.length) return toast('외울 단어가 없어요.');
+  const pos = (DB.local.studyPos || {});
+  const start = d && pos[d] != null ? Math.min(pos[d], list.length - 1) : 0;
+  startSession({ m: d ? 'study:d' + d : 'study', label: label || `단어 Day ${d} · 외우기`, study: true, day: d || null, units: list.map(x => ({ t: 's', q: x.id })), i: start });
+}
 function startReview() {
   const ids = shuffle(dueVocab()).slice(0, 40);
   if (!ids.length) return toast('지금 다시 볼 단어가 없어요.');
@@ -551,6 +578,7 @@ function startWrongIds(qids, label, m) {
 /* ---------------- quiz rendering ---------------- */
 let clockT = null;
 function unitQids(un) {
+  if (un.t === 's') return [];
   if (un.t === 'v' || un.t === 'cf') return [un.q];
   const it = byId[un.q]; if (!it) return [];
   if (it.kind === 'dict') return [it.id];
@@ -569,7 +597,8 @@ function renderQuiz() {
   const total = sess.units.length;
   const reveal = sess.review || isDone(un);
   let body = '';
-  if (un.t === 'v') body = rVocab(un, reveal);
+  if (un.t === 's') body = rStudy(un);
+  else if (un.t === 'v') body = rVocab(un, reveal);
   else if (un.t === 'cf') body = rCF(un, reveal);
   else if (it.kind === 'p5') body = rP5(it, reveal);
   else if (it.kind === 'p6') body = rP6(it, reveal);
@@ -585,7 +614,7 @@ function renderQuiz() {
   </div>
   <div class="qbar"><div class="in">
     <button data-q="prev" ${sess.i === 0 ? 'disabled' : ''}>← 이전</button>
-    ${sess.i < total - 1 ? `<button class="${reveal ? 'pri' : ''}" data-q="next">${reveal ? '다음 →' : '건너뛰기 →'}</button>` : `<button class="pri" data-q="finish">${sess.review ? '닫기' : answeredAll ? '결과 보기' : '끝내기'}</button>`}
+    ${sess.i < total - 1 ? `<button class="${reveal ? 'pri' : ''}" data-q="next">${reveal ? '다음 →' : '건너뛰기 →'}</button>` : `<button class="pri" data-q="finish">${sess.review ? '닫기' : sess.study ? '다 봤어요' : answeredAll ? '결과 보기' : '끝내기'}</button>`}
   </div></div>`;
   if (!reveal && !sess.review) {
     sess.ut = sess.ut || Date.now();
@@ -594,6 +623,7 @@ function renderQuiz() {
   }
   // autoplay listening once per unit visit
   if (it && /^l[1-4]$/.test(it.kind) && !reveal && sess._played !== sess.i) { sess._played = sess.i; playUnit(it); }
+  if (un.t === 's' && sess._played !== sess.i) { sess._played = sess.i; TTS.play([{ s: 'N', t: byId[un.q].w }]); }
   if (un.t === 'v' && un.sub === 'l' && !reveal && sess._played !== sess.i) { sess._played = sess.i; TTS.play([{ s: 'N', t: byId[un.q].w }]); }
   if (it && it.kind === 'dict' && !reveal && sess._played !== sess.i) { sess._played = sess.i; TTS.play([{ s: 'N', t: it.s }]); }
 }
@@ -604,6 +634,11 @@ function optBtn(qid, i, text, ans, correct, reveal, extraCls = '') {
   return `<button class="${cls}" data-ans="${esc(qid)}" data-i="${i}" ${reveal ? 'disabled' : ''}><b>${LET[i]}</b><span>${text}</span></button>`;
 }
 function head(ok) { return ok ? '<div class="h ok">정답이에요</div>' : '<div class="h ng">틀렸어요</div>'; }
+function rStudy(un) {
+  const it = byId[un.q];
+  return `<div class="wordcard"><div class="w">${esc(it.w)}</div><div class="p"><button class="spk" data-say="${esc(it.w)}">🔊 발음</button></div></div>
+  <div class="ex">${vocabDetail(it)}</div>`;
+}
 function vocabDetail(it) {
   return `<p><b style="font-size:18px">${esc(it.w)}</b> <span class="muted">${esc(it.p)}</span> <button class="spk" data-say="${esc(it.w)}">🔊</button></p>
     <p style="font-size:16px;font-weight:600">${esc(it.m)}</p>
@@ -787,11 +822,13 @@ function dictCheck() {
 function moveTo(i) {
   TTS.stop(); sess.i = Math.max(0, Math.min(sess.units.length - 1, i)); sess.ut = Date.now(); sess._played = null; sess.peek = null;
   if (!sess.mock) { DB.run = sess; saveRun(); }
+  if (sess.study && sess.day) { DB.local.studyPos = DB.local.studyPos || {}; DB.local.studyPos[sess.day] = sess.i; persist(); }
   window.scrollTo(0, 0); render();
 }
 function finish() {
   TTS.stop();
   if (sess.review) { sess = null; render(); return; }
+  if (sess.study) { if (sess.day && DB.local.studyPos) { delete DB.local.studyPos[sess.day]; persist(); } sess.result = { study: true, n: sess.units.length }; DB.run = null; saveRun(); render(); return; }
   const qids = sess.units.flatMap(unitQids);
   const answered = qids.filter(q => sess.ans[q] != null);
   const isOk = q => { const a = sess.ans[q]; if (a && typeof a === 'object') return a.ok; const un = sess.units.find(u => unitQids(u).includes(q)); return a === correctOf(q, un); };
@@ -803,6 +840,8 @@ function finish() {
 }
 function renderResult() {
   const r = sess.result;
+  if (r.study) return `<div class="qz"><div class="res"><div class="sub">${esc(sess.label)}</div><div class="big">${r.n}개</div><div class="sub">다 넘겨 봤어요</div></div>
+  <div style="display:grid;gap:8px">${sess.day ? `<button class="btn" data-q="studyTest">Day ${sess.day} 시험 보기</button>` : ''}<button class="btn sec" data-q="studyAgain">처음부터 다시 외우기</button><button class="btn sec" data-q="wordsHome">단어 공부로</button></div></div>`;
   const pct = r.tot ? Math.round(r.ok / r.tot * 100) : 0;
   return `<div class="qz"><div class="res"><div class="sub">${esc(sess.label)}</div><div class="big">${r.ok} / ${r.tot}</div><div class="sub">${pct}%${r.sk ? ` · 건너뛴 ${r.sk}문항은 기록에 안 넣었어요` : ''}</div></div>
   ${r.w.length ? `<div class="card"><div class="t">틀린 문제 ${r.w.length}개</div>${r.w.slice(0, 30).map(q => `<div style="padding:6px 0;border-top:1px solid var(--soft);font-size:14px">${esc(shortQ(q))}</div>`).join('')}</div>` : '<div class="card" style="text-align:center">전부 맞았어요.</div>'}
@@ -984,6 +1023,8 @@ document.addEventListener('click', e => {
   if (d.n) { view.opts.n = +d.n; return render(); }
   if (d.vsub) { DB.local.vsub = d.vsub; persist(); view.opts.vsub = d.vsub; return render(); }
   if (d.day) return startVocab(+d.day, DB.local.vsub || 'm');
+  if (d.wday) { view.tab = 'words'; return (DB.local.wmode || 'study') === 'study' ? startStudy(+d.wday) : startVocab(+d.wday, DB.local.vsub || 'm'); }
+  if (d.wmode) { DB.local.wmode = d.wmode; persist(); return render(); }
   if (d.wrong) { const ids = wrongPool(d.wrong); return startPart(d.wrong, { ids: shuffle(ids).slice(0, 15), label: `${PNAME[d.wrong]} 틀린 문제` }); }
   if (d.rwrong) { const r = DB.ev.find(x => x.i === d.rwrong); if (r) startWrongIds(r.w, `${r.l} · 틀린 것만`, r.m.startsWith('v:') ? r.m : 'wrong'); return; }
   if (d.mock) return go('mock', 'mockIntro', { k: +d.mock });
@@ -1012,8 +1053,11 @@ function quizAct(a) {
   if (a === 'prev') return moveTo(sess.i - 1);
   if (a === 'next') return moveTo(sess.i + 1);
   if (a === 'finish') return finish();
-  if (a === 'quit') { TTS.stop(); if (!sess.review) { DB.run = sess.result ? null : sess; saveRun(); } sess = null; return render(); }
+  if (a === 'quit') { TTS.stop(); const st = sess.study || (sess.m || '').startsWith('v:') || sess.m === 'rev'; if (!sess.review) { DB.run = sess.result ? null : sess; saveRun(); } sess = null; return st && view.tab === 'words' ? go('words') : render(); }
   if (a === 'dictCheck') return dictCheck();
+  if (a === 'studyTest') { const d = sess.day; sess = null; return startVocab(d); }
+  if (a === 'studyAgain') { const d = sess.day, ids = sess.units.map(u => u.q), l = sess.label; sess = null; return d ? startStudy(d) : startStudy(null, ids, l); }
+  if (a === 'wordsHome') { sess = null; return go('words'); }
   if (a === 'peek') { const m = $('#vmemo'); sess.memo = sess.memo || {}; if (m) sess.memo[sess.units[sess.i].q] = m.value.trim(); sess.peek = sess.i; return render(); }
   if (a === 'vok') return vocabSelf(true);
   if (a === 'vng') return vocabSelf(false);
@@ -1038,6 +1082,8 @@ function act(a, b) {
     case 'weak': return startWeak();
     case 'review': return startReview();
     case 'cf': return startCF();
+    case 'wreview': { view.tab = 'words'; const ids = dueVocab(); if (!ids.length) return toast('지금 복습할 단어가 없어요.'); return (DB.local.wmode || 'study') === 'study' ? startStudy(null, shuffle(ids).slice(0, 40), '복습할 단어 · 외우기') : startReview(); }
+    case 'wwrong': { view.tab = 'words'; const ids = D.vocab.filter(v => wrongNow(v.id)).map(v => v.id); if (!ids.length) return toast('틀린 단어가 없어요.'); return (DB.local.wmode || 'study') === 'study' ? startStudy(null, shuffle(ids).slice(0, 40), '틀린 단어 · 외우기') : startWrongIds(shuffle(ids).slice(0, 40), '틀린 단어 다시', 'rev'); }
     case 'startSetup': return startPart(view.opts.k, { n: view.opts.n || SETUP[view.opts.k].n[1], cat: view.opts.cat });
     case 'mockStart': return startMock(+b.dataset.k);
     case 'ttstest': TTS.play([{ s: 'W', t: 'Hello. This is the listening test.' }, { s: 'M', t: 'If you can hear both of us, you are ready.' }]); if (DB.local.ttsOk === false) { DB.local.ttsOk = null; persist(); } return;
