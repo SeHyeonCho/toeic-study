@@ -7,7 +7,7 @@
   // 매일 한국 시간 오전 9시(UTC 0시)에 공부 알림
   "triggers": { "crons": ["0 0 * * *"] },
   "kv_namespaces": [
-    // Cloudflare에서 만든 KV(toeic-records)의 ID
-    { "binding": "RECORDS", "id": "REPLACE_WITH_KV_ID" }
+    // ID 없이 두면 처음 배포할 때 Cloudflare가 KV를 만들어 연결해요(wrangler 4.45.0 이상)
+    { "binding": "RECORDS" }
   ]
 }
