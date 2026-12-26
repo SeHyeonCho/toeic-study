@@ -9,14 +9,39 @@
 - `DESIGN.md` 화면 디자인 기준(색, 글꼴, 부품).
 - `toeic-quiz.html` 예전 아티팩트 퀴즈(기록 복사 버튼 추가).
 
-## 올리기 (Cloudflare 화면에서)
-1. KV 저장 공간: Storage & Databases → KV → Create → 이름 `toeic-records` → 나온 ID를 `worker/wrangler.jsonc`의 `REPLACE_WITH_KV_ID` 자리에 넣기
-2. Workers & Pages → Create → Import a repository → `toeic-study` 고르기 → Root directory `worker` → Deploy
-3. 나온 주소 `https://toeic-study.<계정>.workers.dev`를 폰에서 열고 홈 화면에 추가
+## 처음 쓰는 순서
 
+### 1. Cloudflare에 올리기 (한 번만)
+1. Cloudflare 대시보드 → **Workers & Pages** → **Create application** → **GitHub** → `toeic-study` 고르기
+2. 설정 화면에서 Root directory(프로젝트 경로)를 `worker`로 넣고 **Save and Deploy**
+3. 배포가 끝나면 나오는 `https://toeic-study.<계정>.workers.dev` 주소를 복사해 두기
+
+- 기록 저장 공간(KV)은 따로 만들지 않아도 돼요. `wrangler.jsonc`의 KV에 ID가 없으면 wrangler 4.45.0 이상이 첫 배포 때 만들어 연결해요. 이 기능은 아직 Cloudflare 베타예요.
+- 첫 배포가 KV 오류로 실패하면: Storage & Databases → KV → Create로 `toeic-records`를 만들고, 그 ID를 `wrangler.jsonc`의 `{ "binding": "RECORDS" }`에 `"id": "..."`로 넣은 뒤 다시 배포해요.
+- 터미널로 할 때: `cd worker && npm install && npx wrangler deploy`
+
+### 2. iPhone 홈 화면에 추가
+1. Safari로 주소를 열기
+2. **더 보기(…)** → **공유** (탭이 위나 아래에 있는 배치면 바로 **공유**)
+3. **홈 화면에 추가** → **웹 앱으로 열기** 켜기 → **추가**
+4. 홈 화면의 토익 아이콘으로 열기 (이후로는 이 아이콘으로만 열기)
+
+### 3. 폰·맥 기록 잇기
+1. 폰 앱: 기록 탭 → 폰·맥 기록 잇기 → **새 코드 만들기** → **코드 보기**
+2. 맥: 같은 주소를 열고 기록 탭 → **다른 기기 코드 넣기** → 폰의 24자 코드를 직접 보고 입력 → **연결하기**
+- 코드는 이 앱의 열쇠예요. 채팅이나 메모에 적지 말고, 기기에 직접 옮겨 적어요.
+
+### 4. 아침 알림 켜기
+- 폰 앱: 기록 탭 → 설정 → 아침 알림 → **켜기** → 알림 허용 → **시험 알림**으로 바로 확인
+
+### 5. 예전 퀴즈 기록 옮기기
+1. 예전 토익 퀴즈 페이지에서 **기록 복사하기**
+2. 새 앱: 기록 탭 → 백업과 옮기기 → **붙여 넣기** → 붙여 넣고 **가져오기**
+
+### 운영 메모
 - 동기화 코드는 처음 만든 하나만 받아요(`MAX_USERS`, 기본 1). 코드를 잃어버리면 KV에서 `meta:users`와 `u:`로 시작하는 키를 지우고 새로 만들어요.
 - 무료 플랜 안에서 돌아가요(KV 쓰기 하루 1,000회 한도, 앱은 30초에 한 번·문제 세트 끝날 때만 저장).
-- 터미널로 할 때: `cd worker && npx wrangler deploy`
+- 앱을 고치면 `app/app.js`의 `VERSION`과 `app/sw.js`의 `CACHE`를 같이 올려요. 그래야 폰에 저장된 예전 파일 대신 새 파일이 나와요.
 
 ## 아침 알림
 - 폰 홈 화면에 추가한 앱에서 기록 탭 → 설정 → 아침 알림 → 켜기. iPhone은 iOS 16.4 이상, 홈 화면에 추가한 앱에서만 받을 수 있어요.
