@@ -1,0 +1,8 @@
+design/
+toeic-quiz.html
+src/verify/
+src/WORKER-RULES.md
+src/USED-WORDS.txt
+node_modules/
+.wrangler/
+.DS_Store
