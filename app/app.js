@@ -283,7 +283,7 @@ function plan() {
   doneDays.slice(0, Math.max(per, 1)).forEach(d => tasks.push({ id: 'vd' + d, label: `단어 Day ${d}`, sub: '25개 · 끝', done: true, act: () => startVocab(d) }));
   for (let d = 1, k = doneDays.length; d <= 40 && k < per; d++) {
     if (dayScore(d) || doneDays.includes(d)) continue;
-    const dd = d; tasks.push({ id: 'vd' + d, label: `단어 Day ${d}`, sub: '25개 · 뜻 고르기', done: false, act: () => startVocab(dd) }); k++;
+    const dd = d; tasks.push({ id: 'vd' + d, label: `단어 Day ${d}`, sub: '25개 · 뜻 떠올리기', done: false, act: () => startVocab(dd) }); k++;
   }
   const due = dueVocab().length;
   if (due) tasks.push({ id: 'rev', label: '다시 볼 단어', sub: `${due}개 · 틀린 지 1·3·7일 된 단어`, done: false, act: () => startReview() });
@@ -352,7 +352,7 @@ const SCREENS = {
     return `
     <div class="hd"><h1>연습</h1></div>
     <div class="sec-t">단어 1,000개 · Day 40</div>
-    <div class="seg">${[['m', '뜻 고르기'], ['l', '듣고 고르기'], ['r', '뜻 보고 단어']].map(([k, n]) => `<button class="${sub === k ? 'on' : ''}" data-vsub="${k}">${n}</button>`).join('')}</div>
+    <div class="seg">${[['m', '뜻 떠올리기'], ['l', '듣고 떠올리기'], ['r', '뜻 보고 쓰기']].map(([k, n]) => `<button class="${sub === k ? 'on' : ''}" data-vsub="${k}">${n}</button>`).join('')}</div>
     <div class="daygrid">${days.join('')}</div>
     <div class="grid2" style="margin-top:10px">
       <button class="tile" data-a="review">다시 볼 단어<small>${due ? due + '개 복습할 때' : '지금은 없어요'}</small></button>
@@ -481,13 +481,7 @@ function pickUnits(list, n) {
   const rest = shuffle(list.filter(u => !un.includes(u) && !wr.includes(u)));
   return [...un, ...wr, ...rest].slice(0, n).map(u => u.id);
 }
-function vocabUnit(item, sub, pool) {
-  const others = shuffle((pool.length >= 8 ? pool : D.vocab).filter(x => x.id !== item.id && x.m !== item.m && x.w !== item.w));
-  const same = others.filter(x => x.p === item.p);
-  const ds = [...same, ...others.filter(x => x.p !== item.p)].slice(0, 3);
-  const opts = shuffle([item, ...ds]).map(x => x.id);
-  return { t: 'v', sub, q: item.id, opts };
-}
+function vocabUnit(item, sub) { return { t: 'v', sub, q: item.id }; }
 function startSession(o) {
   TTS.stop();
   sess = Object.assign({ i: 0, ans: {}, t0: Date.now(), ut: Date.now(), mock: false, sec: {} }, o);
@@ -497,7 +491,7 @@ function startSession(o) {
 function startVocab(d, sub) {
   sub = sub || DB.local.vsub || 'm';
   const pool = VD[d] || [];
-  startSession({ m: 'v:d' + d, label: `단어 Day ${d} · ${({ m: '뜻 고르기', l: '듣고 고르기', r: '뜻 보고 단어' })[sub]}`, units: shuffle(pool).map(x => vocabUnit(x, sub, pool)) });
+  startSession({ m: 'v:d' + d, label: `단어 Day ${d} · ${({ m: '뜻 떠올리기', l: '듣고 떠올리기', r: '뜻 보고 쓰기' })[sub]}`, units: shuffle(pool).map(x => vocabUnit(x, sub, pool)) });
 }
 function startReview() {
   const ids = shuffle(dueVocab()).slice(0, 40);
@@ -610,20 +604,55 @@ function optBtn(qid, i, text, ans, correct, reveal, extraCls = '') {
   return `<button class="${cls}" data-ans="${esc(qid)}" data-i="${i}" ${reveal ? 'disabled' : ''}><b>${LET[i]}</b><span>${text}</span></button>`;
 }
 function head(ok) { return ok ? '<div class="h ok">정답이에요</div>' : '<div class="h ng">틀렸어요</div>'; }
-function rVocab(un, reveal) {
-  const it = byId[un.q], ans = sess.ans[un.q], correct = un.opts.indexOf(un.q);
-  const opts = un.opts.map(id => byId[id]);
-  let top = '';
-  if (un.sub === 'm') top = `<div class="wordcard"><div class="w">${esc(it.w)}</div><div class="p">${esc(it.p)} · <button class="spk" data-say="${esc(it.w)}">🔊 듣기</button></div></div>`;
-  else if (un.sub === 'l') top = `<div class="wordcard"><button class="spk big" data-say="${esc(it.w)}">▶ 다시 듣기</button>${reveal ? `<div class="w" style="margin-top:12px">${esc(it.w)}</div>` : '<div class="p">들리는 단어의 뜻을 골라요</div>'}</div>`;
-  else top = `<div class="wordcard"><div class="w" style="font-size:22px">${esc(it.m)}</div><div class="p">${esc(it.p)} · 이 뜻의 단어는?</div></div>`;
-  const label = x => un.sub === 'r' ? esc(x.w) : esc(x.m);
-  const ex = reveal ? `<div class="ex">${ans != null ? head(ans === correct) : ''}
-    <p><b style="font-size:17px">${esc(it.w)}</b> <span class="muted">${esc(it.p)}</span> · ${esc(it.m)}</p>
+function vocabDetail(it) {
+  return `<p><b style="font-size:18px">${esc(it.w)}</b> <span class="muted">${esc(it.p)}</span> <button class="spk" data-say="${esc(it.w)}">🔊</button></p>
+    <p style="font-size:16px;font-weight:600">${esc(it.m)}</p>
     <p>${esc(it.ex)} <button class="spk" data-say="${esc(it.ex)}">🔊</button><br><span class="muted">${esc(it.exk)}</span></p>
-    ${it.col ? `<p><span class="lbl">함께 쓰는 말</span>${esc(it.col)}</p>` : ''}${it.der ? `<p><span class="lbl">관련어</span>${esc(it.der)}</p>` : ''}${it.tip ? `<p><span class="lbl">주의</span>${esc(it.tip)}</p>` : ''}
-    ${ans != null && ans !== correct ? `<p class="muted">고른 ${un.sub === 'r' ? '단어' : '뜻'}: ${label(opts[ans])} → ${esc(opts[ans].w)} (${esc(opts[ans].m)})</p>` : ''}</div>` : '';
-  return top + opts.map((x, i) => optBtn(un.q, i, label(x), ans, correct, reveal)).join('') + ex;
+    ${it.col ? `<p><span class="lbl">함께 쓰는 말</span>${esc(it.col)}</p>` : ''}${it.der ? `<p><span class="lbl">관련어</span>${esc(it.der)}</p>` : ''}${it.tip ? `<p><span class="lbl">주의</span>${esc(it.tip)}</p>` : ''}`;
+}
+const NOAUTO = 'autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"';
+function rVocab(un, reveal) {
+  const it = byId[un.q], a = sess.ans[un.q];
+  const memo = (sess.memo || {})[un.q] || '';
+  if (un.sub === 'r') {
+    const top = `<div class="wordcard"><div class="w" style="font-size:22px">${esc(it.m)}</div><div class="p">${esc(it.p)} · 이 뜻의 영어를 써요</div></div>`;
+    if (!reveal) return top + `<input class="inp" id="vin" ${NOAUTO} enterkeyhint="done" placeholder="영어로 쓰기"><button class="btn" data-q="vcheck" style="margin-top:10px">확인</button>
+      <button class="btn sec" data-q="vgiveup" style="margin-top:8px">모르겠어요</button>`;
+    const typed = a && a.v != null ? a.v : '';
+    return top + `<div class="ex">${a ? head(a.ok) : ''}${typed ? `<p><span class="lbl">쓴 답</span>${a.ok ? '' : '<s>'}${esc(typed)}${a.ok ? '' : '</s>'}</p>` : ''}${vocabDetail(it)}</div>`;
+  }
+  const peek = reveal || sess.peek === sess.i;
+  let top;
+  if (un.sub === 'm') top = `<div class="wordcard"><div class="w">${esc(it.w)}</div><div class="p">${esc(it.p)} · <button class="spk" data-say="${esc(it.w)}">🔊 듣기</button></div></div>`;
+  else top = `<div class="wordcard"><button class="spk big" data-say="${esc(it.w)}">▶ 다시 듣기</button>${peek ? `<div class="w" style="margin-top:12px">${esc(it.w)}</div>` : '<div class="p" style="margin-top:8px">들리는 단어의 뜻을 떠올려요</div>'}</div>`;
+  if (!peek) return top + `<input class="inp" id="vmemo" ${NOAUTO} placeholder="뜻을 적어 봐도 돼요 (안 적어도 돼요)" value="${esc(memo)}"><button class="btn" data-q="peek" style="margin-top:10px">정답 보기</button>`;
+  const mine = memo ? `<p><span class="lbl">내가 쓴 뜻</span>${esc(memo)}</p>` : '';
+  if (!reveal) return top + `<div class="ex">${mine}${vocabDetail(it)}</div>
+    <div class="row" style="margin-top:10px"><button class="btn" data-q="vok" style="flex:1;background:var(--ok)">맞았어요</button><button class="btn" data-q="vng" style="flex:1;background:var(--ng)">틀렸어요</button></div>`;
+  return top + `<div class="ex">${a ? head(a.ok) : ''}${mine}${vocabDetail(it)}</div>`;
+}
+const vnorm = s => String(s || '').toLowerCase().replace(/\(.*?\)/g, ' ').replace(/[’`]/g, "'").replace(/[^a-z'\s-]/g, ' ').replace(/[-\s]+/g, ' ').trim();
+function vocabCorrect(it, typed) {
+  const t = vnorm(typed); if (!t) return false;
+  const forms = String(it.w).split(/[\/,]/).map(vnorm).filter(Boolean);
+  return forms.some(f => f === t || f.replace(/^be /, '') === t || f.replace(/ sb| sth| someone| something/g, '') === t);
+}
+function vocabSelf(ok) {
+  const un = sess.units[sess.i];
+  if (sess.ans[un.q] != null) return;
+  sess.ans[un.q] = { ok, self: 1 };
+  addEv({ k: 'a', q: un.q, m: sess.m, ok: ok ? 1 : 0, s: Math.round((Date.now() - sess.ut) / 1000) });
+  DB.run = sess; saveRun(); render();
+}
+function vocabCheck(giveup) {
+  const un = sess.units[sess.i], it = byId[un.q];
+  if (sess.ans[un.q] != null) return;
+  const v = giveup ? '' : ($('#vin') ? $('#vin').value.trim() : '');
+  if (!giveup && !v) return toast('영어 단어를 써 주세요. 모르면 "모르겠어요"를 눌러요.');
+  const ok = !giveup && vocabCorrect(it, v);
+  sess.ans[un.q] = { v, ok };
+  addEv({ k: 'a', q: un.q, m: sess.m, ok: ok ? 1 : 0, s: Math.round((Date.now() - sess.ut) / 1000) });
+  DB.run = sess; saveRun(); render();
 }
 function rCF(un, reveal) {
   const it = byId[un.q], p = it.pair, ans = sess.ans[un.q], correct = it.q.ans === 'a' ? 0 : 1;
@@ -635,8 +664,10 @@ function rCF(un, reveal) {
 function rP5(it, reveal) {
   const ans = sess.ans[it.id];
   const s = esc(it.q).replace('-------', `<span class="blank">${reveal ? esc(it.o[it.a]) : '&nbsp;'}</span>`);
-  return `<div class="t">Part 5 · ${esc(it.c)}</div><div class="q">${s}</div>
-  ${it.o.map((o, i) => optBtn(it.id, i, esc(o), ans, it.a, reveal)).join('')}
+  const hidden = !reveal && DB.local.hideOpts && !(sess.open || {})[it.id];
+  const tog = sess.review ? '' : `<button class="spk" data-q="toggleHide" style="float:right">보기 가리기 ${DB.local.hideOpts ? '켜짐' : '꺼짐'}</button>`;
+  return `<div class="t">${tog}Part 5 · ${esc(it.c)}</div><div class="q" style="clear:both">${s}</div>
+  ${hidden ? `<div class="card muted" style="text-align:center">빈칸에 들어갈 말을 먼저 떠올려 보세요.</div><button class="btn sec" data-q="openOpts">보기 열기</button>` : it.o.map((o, i) => optBtn(it.id, i, esc(o), ans, it.a, reveal)).join('')}
   ${reveal ? `<div class="ex">${ans != null ? head(ans === it.a) : ''}<p><span class="lbl">단서</span>${esc(it.clue)}</p><p>${esc(it.why)}</p><p class="muted">${esc(it.k)}</p>
    <div class="nos">${it.no.map((n, i) => n ? `<div>${LET[i]} ${esc(it.o[i])}: ${esc(n)}</div>` : '').join('')}</div>${timeNote(it.id)}</div>` : ''}`;
 }
@@ -725,7 +756,7 @@ const norm = s => String(s || '').toLowerCase().replace(/[^a-z']/g, '');
 
 /* ---------------- answering ---------------- */
 function correctOf(qid, un) {
-  if (un && un.t === 'v') return un.opts.indexOf(un.q);
+  if (un && un.t === 'v') return -1;
   const it = byId[qid];
   if (it && it.kind === 'cf') return it.q.ans === 'a' ? 0 : 1;
   if (it && (it.kind === 'p5' || it.kind === 'l1' || it.kind === 'l2')) return it.a;
@@ -754,7 +785,7 @@ function dictCheck() {
   DB.run = sess; saveRun(); render();
 }
 function moveTo(i) {
-  TTS.stop(); sess.i = Math.max(0, Math.min(sess.units.length - 1, i)); sess.ut = Date.now(); sess._played = null;
+  TTS.stop(); sess.i = Math.max(0, Math.min(sess.units.length - 1, i)); sess.ut = Date.now(); sess._played = null; sess.peek = null;
   if (!sess.mock) { DB.run = sess; saveRun(); }
   window.scrollTo(0, 0); render();
 }
@@ -965,8 +996,10 @@ document.addEventListener('change', e => {
   if (e.target.id === 'showOpts') { setSt({ showOpts: e.target.checked }); }
 });
 document.addEventListener('keydown', e => {
-  if (!sess || sess.result || e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') { if (sess && e.key === 'Enter' && e.target.dataset.gap != null) dictCheck(); return; }
+  if (!sess || sess.result || e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') { if (sess && e.key === 'Enter' && e.target.dataset.gap != null) dictCheck(); if (sess && e.key === 'Enter' && e.target.id === 'vin') vocabCheck(false); if (sess && e.key === 'Enter' && e.target.id === 'vmemo') quizAct('peek'); return; }
   const k = e.key.toLowerCase();
+  if (k === ' ' && document.querySelector('[data-q="peek"]')) { e.preventDefault(); return quizAct('peek'); }
+  if (document.querySelector('[data-q="vok"]') && (k === '1' || k === '2')) return quizAct(k === '1' ? 'vok' : 'vng');
   const idx = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
   if (idx >= 0) {
     const un = sess.units[sess.i]; const q = unitQids(un).find(q => sess.ans[q] == null);
@@ -981,6 +1014,13 @@ function quizAct(a) {
   if (a === 'finish') return finish();
   if (a === 'quit') { TTS.stop(); if (!sess.review) { DB.run = sess.result ? null : sess; saveRun(); } sess = null; return render(); }
   if (a === 'dictCheck') return dictCheck();
+  if (a === 'peek') { const m = $('#vmemo'); sess.memo = sess.memo || {}; if (m) sess.memo[sess.units[sess.i].q] = m.value.trim(); sess.peek = sess.i; return render(); }
+  if (a === 'vok') return vocabSelf(true);
+  if (a === 'vng') return vocabSelf(false);
+  if (a === 'vcheck') return vocabCheck(false);
+  if (a === 'vgiveup') return vocabCheck(true);
+  if (a === 'toggleHide') { DB.local.hideOpts = !DB.local.hideOpts; persist(); return render(); }
+  if (a === 'openOpts') { sess.open = sess.open || {}; sess.open[sess.units[sess.i].q] = 1; return render(); }
   if (a === 'retryWrong') { const r = sess.result; const label = sess.label.replace(/ · 틀린 것만$/, '') + ' · 틀린 것만'; const m = sess.m; sess = null; return startWrongIds(r.w, label, m); }
   if (a === 'reviewAll') { sess.review = true; sess.result = null; sess.i = 0; return render(); }
   if (a === 'home') { sess = null; return go('today'); }
