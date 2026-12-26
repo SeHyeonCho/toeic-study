@@ -6,3 +6,4 @@ src/USED-WORDS.txt
 node_modules/
 .wrangler/
 .DS_Store
+build/
