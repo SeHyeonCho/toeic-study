@@ -1,0 +1,61 @@
+# DESIGN.md
+
+Design notes for the TOEIC study app. The look is called "시험지" (exam paper): a white page, English set in a book serif, Korean UI in a clean sans, one green accent, and black pill buttons.
+
+The structure of this file follows the DESIGN.md templates from the `getdesign` package (MIT).
+
+## Principles
+
+- One thing at a time. The home screen leads with a single "지금 할 것" card and one start button. Everything else is a short list below it.
+- Questions get the whole screen. A question screen shows a thin progress bar, the question, and the options. Main actions sit at the bottom, where a thumb reaches.
+- Feedback comes from below. After an answer, a green (right) or red (wrong) band rises from the bottom with the result, the explanation, and a large next button.
+- English reads like a book. Every English word, sentence, passage and option uses the serif. Korean explanations and UI text use the sans.
+- No emoji. Icons are thin line SVGs (1.8px stroke, round caps) that take the text colour. Arrow and play characters are not used as text, because iOS can draw them as emoji. Every icon-only button has an `aria-label`.
+
+## Colour
+
+| Token | Light | Dark | Use |
+| --- | --- | --- | --- |
+| `--bg` | `#ffffff` | `#111315` | Page |
+| `--tint` | `#f4f5f6` | `#1b1e21` | Cards, lists, hero |
+| `--tint2` | `#eceef0` | `#24282c` | Secondary buttons, chips, tracks |
+| `--line` | `#e3e5e8` | `#2b2f34` | Dividers, option borders |
+| `--ink` | `#15171a` | `#eceef0` | Main text |
+| `--sub` | `#5b6168` | `#a3a9b0` | Secondary text |
+| `--faint` | `#6a7179` | `#8b929a` | Captions (kept at 4.5:1 or more on `--bg`) |
+| `--acc` | `#00785c` | `#45c59f` | Right answers, done states |
+| `--acc-soft` | `#e5f3ee` | `#14302a` | Right-answer band and option |
+| `--bad` | `#bf3a2b` | `#f0806f` | Wrong answers |
+| `--bad-soft` | `#fbebe8` | `#3a1f1b` | Wrong-answer band and option |
+| `--btn` / `--btn-ink` | `#15171a` / `#ffffff` | `#eceef0` / `#111315` | Primary button |
+
+Dark mode follows the device setting. The user can force light or dark in 기록 > 설정 > 화면 밝기 (`data-theme` on `<html>`).
+
+## Type
+
+- Sans: Pretendard Variable, subset to the characters the app uses (`app/fonts/pretendard.woff2`).
+- Serif: Source Serif 4 (`app/fonts/sourceserif.woff2`), class `.en`.
+- Sizes: 12, 13.5, 14, 15, 16, 18, 21, 26, 44 (word card), 80 (result score).
+- Text inputs are 16px or larger so iOS Safari does not zoom in.
+
+## Components
+
+- **Hero**: `--tint` card, 24px radius, label, title, one primary button.
+- **List row** (`.li`): 60px minimum height, bold title, small grey line, chevron on the right.
+- **Button** (`.btn`): 54px pill. Primary is black, `.sec` is grey, `.ok` green, `.bad` red, `.ng` soft red.
+- **Option** (`.o`): 58px row with a lettered circle. Selected = ink border; right = green; wrong = red.
+- **Word card** (`.wcard`): tap to flip to meaning and example, swipe left or right to move. Buttons do the same.
+- **Feedback band** (`.qbar.fb`): fixed to the bottom, up to 62% of the screen, scrolls inside.
+- **Question sheet** (`.qside`): on phones, Part 6/7 questions sit in a sheet over the passage that folds to 170px. On screens 900px and wider the passage and questions sit side by side.
+
+## Motion
+
+- Screens fade in (180ms). The feedback band slides up (240ms). Word cards flip with a short tilt (260ms).
+- Everything is turned off under `prefers-reduced-motion: reduce`.
+
+## Phone details
+
+- `viewport-fit=cover` with `env(safe-area-inset-*)` padding for the notch and home bar.
+- The bottom bar moves above the on-screen keyboard (Visual Viewport API).
+- Long words wrap with `overflow-wrap: anywhere`.
+- Touch targets are at least 44px.
