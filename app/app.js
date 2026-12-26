@@ -615,7 +615,7 @@ function rVocab(un, reveal) {
   const it = byId[un.q], a = sess.ans[un.q];
   const memo = (sess.memo || {})[un.q] || '';
   if (un.sub === 'r') {
-    const top = `<div class="wordcard"><div class="w" style="font-size:22px">${esc(it.m)}</div><div class="p">${esc(it.p)} · 이 뜻의 영어를 써요</div></div>`;
+    const top = `<div class="wordcard"><div class="w" style="font-size:22px">${esc(it.m)}</div><div class="p">이 뜻의 영어를 써요</div></div>`;
     if (!reveal) return top + `<input class="inp" id="vin" ${NOAUTO} enterkeyhint="done" placeholder="영어로 쓰기"><button class="btn" data-q="vcheck" style="margin-top:10px">확인</button>
       <button class="btn sec" data-q="vgiveup" style="margin-top:8px">모르겠어요</button>`;
     const typed = a && a.v != null ? a.v : '';
@@ -623,7 +623,7 @@ function rVocab(un, reveal) {
   }
   const peek = reveal || sess.peek === sess.i;
   let top;
-  if (un.sub === 'm') top = `<div class="wordcard"><div class="w">${esc(it.w)}</div><div class="p">${esc(it.p)} · <button class="spk" data-say="${esc(it.w)}">🔊 듣기</button></div></div>`;
+  if (un.sub === 'm') top = `<div class="wordcard"><div class="w">${esc(it.w)}</div><div class="p"><button class="spk" data-say="${esc(it.w)}">🔊 듣기</button></div></div>`;
   else top = `<div class="wordcard"><button class="spk big" data-say="${esc(it.w)}">▶ 다시 듣기</button>${peek ? `<div class="w" style="margin-top:12px">${esc(it.w)}</div>` : '<div class="p" style="margin-top:8px">들리는 단어의 뜻을 떠올려요</div>'}</div>`;
   if (!peek) return top + `<input class="inp" id="vmemo" ${NOAUTO} placeholder="뜻을 적어 봐도 돼요 (안 적어도 돼요)" value="${esc(memo)}"><button class="btn" data-q="peek" style="margin-top:10px">정답 보기</button>`;
   const mine = memo ? `<p><span class="lbl">내가 쓴 뜻</span>${esc(memo)}</p>` : '';
@@ -666,7 +666,7 @@ function rP5(it, reveal) {
   const s = esc(it.q).replace('-------', `<span class="blank">${reveal ? esc(it.o[it.a]) : '&nbsp;'}</span>`);
   const hidden = !reveal && DB.local.hideOpts && !(sess.open || {})[it.id];
   const tog = sess.review ? '' : `<button class="spk" data-q="toggleHide" style="float:right">보기 가리기 ${DB.local.hideOpts ? '켜짐' : '꺼짐'}</button>`;
-  return `<div class="t">${tog}Part 5 · ${esc(it.c)}</div><div class="q" style="clear:both">${s}</div>
+  return `<div class="t">${tog}Part 5${reveal ? ' · ' + esc(it.c) : ''}</div><div class="q" style="clear:both">${s}</div>
   ${hidden ? `<div class="card muted" style="text-align:center">빈칸에 들어갈 말을 먼저 떠올려 보세요.</div><button class="btn sec" data-q="openOpts">보기 열기</button>` : it.o.map((o, i) => optBtn(it.id, i, esc(o), ans, it.a, reveal)).join('')}
   ${reveal ? `<div class="ex">${ans != null ? head(ans === it.a) : ''}<p><span class="lbl">단서</span>${esc(it.clue)}</p><p>${esc(it.why)}</p><p class="muted">${esc(it.k)}</p>
    <div class="nos">${it.no.map((n, i) => n ? `<div>${LET[i]} ${esc(it.o[i])}: ${esc(n)}</div>` : '').join('')}</div>${timeNote(it.id)}</div>` : ''}`;
@@ -683,7 +683,7 @@ function rP6(it, reveal) {
   const fill = n => { const q = qs[n - 1], qid = it.id + '#' + n, a = sess.ans[qid]; const r = reveal || a != null; const txt = r ? (q.c === '문장 넣기' ? '[' + n + '] ' + esc(q.o[q.a]) : esc(q.o[q.a])) : a != null ? esc(q.o[a]) : `&nbsp;(${n})&nbsp;`; return `<span class="blank" style="${r ? 'color:var(--ok)' : ''}">${txt}</span>`; };
   const qh = qs.map((q, j) => {
     const qid = it.id + '#' + (j + 1), a = sess.ans[qid], r = reveal || a != null;
-    return `<div class="qn">빈칸 (${j + 1}) · ${esc(q.c)}</div>${q.o.map((o, i) => optBtn(qid, i, esc(o), a, q.a, r)).join('')}
+    return `<div class="qn">빈칸 (${j + 1})${r ? ' · ' + esc(q.c) : ''}</div>${q.o.map((o, i) => optBtn(qid, i, esc(o), a, q.a, r)).join('')}
     ${r ? `<div class="ex">${a != null ? head(a === q.a) : ''}<p>${esc(q.why)}</p><div class="nos">${q.no.map((n, i) => n ? `<div>${LET[i]}: ${esc(n)}</div>` : '').join('')}</div></div>` : ''}`;
   }).join('');
   return `<div class="split"><div class="passage"><div class="ptype">Part 6 · ${esc(it.type)}${it.title ? ' · ' + esc(it.title) : ''}</div>${passageHTML(it.text, fill)}${reveal ? `<hr><div class="muted" style="white-space:pre-wrap">${esc(it.k)}</div>` : ''}</div><div>${qh}</div></div>`;
