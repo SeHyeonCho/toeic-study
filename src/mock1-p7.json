@@ -1,0 +1,841 @@
+{
+ "p7": [
+  {
+   "id": "m1:p7:01",
+   "type": "문자 메시지",
+   "title": "Text-message chain",
+   "text": "Dana Whitfield (9:12 A.M.): Hi Marco, the shelving units for the new display area haven't arrived yet. Wasn't the delivery scheduled for 8:30?\nMarco Reyes (9:14 A.M.): It was. I just called Corwin Freight, and their truck got stuck in traffic near the bridge. They expect to be here by 10:15.\nDana Whitfield (9:15 A.M.): That's cutting it close. The staff from the sign company are coming at 11:00 to install the new banners above that area.\nMarco Reyes (9:17 A.M.): I can move some boxes out of the way so the driver can unload right at the side entrance. That should save us some time.\nDana Whitfield (9:18 A.M.): Good idea. I'll ask Priya to help you set up the units once they're here.\nMarco Reyes (9:19 A.M.): Sounds good.",
+   "k": "Dana Whitfield (오전 9:12): 안녕하세요, Marco. 새 진열 공간에 둘 선반이 아직 안 왔어요. 배송이 8시 30분 예정 아니었나요?\nMarco Reyes (오전 9:14): 맞아요. 방금 Corwin Freight에 전화했는데, 트럭이 다리 근처에서 교통 체증에 걸렸대요. 10시 15분까지는 도착할 거래요.\nDana Whitfield (오전 9:15): 시간이 빠듯하네요. 간판 업체 직원들이 11시에 와서 그 공간 위에 새 현수막을 설치하거든요.\nMarco Reyes (오전 9:17): 제가 상자 몇 개를 치워서 기사님이 옆문에서 바로 짐을 내릴 수 있게 할게요. 그러면 시간이 좀 절약될 거예요.\nDana Whitfield (오전 9:18): 좋은 생각이에요. 선반이 도착하면 설치를 도와 달라고 Priya에게 부탁할게요.\nMarco Reyes (오전 9:19): 좋아요.",
+   "qs": [
+    {
+     "q": "Why is the delivery late?",
+     "qk": "배송이 늦어진 이유는?",
+     "o": [
+      "The order was sent to the wrong address.",
+      "Some items were out of stock.",
+      "The side entrance was closed.",
+      "A vehicle was delayed on the road."
+     ],
+     "a": 3,
+     "why": "Marco가 트럭이 다리 근처에서 교통 체증에 걸렸다(stuck in traffic)고 했어요. 그래서 '차량이 도로에서 지연됐다'는 보기가 정답이에요.",
+     "ev": "their truck got stuck in traffic near the bridge"
+    },
+    {
+     "q": "At 9:15 A.M., what does Ms. Whitfield mean when she writes, \"That's cutting it close\"?",
+     "qk": "오전 9시 15분에 Whitfield 씨가 \"That's cutting it close\"라고 쓴 의미는?",
+     "o": [
+      "She thinks the driver should avoid the bridge.",
+      "She wants to cancel the banner installation.",
+      "She is worried about the time left before an installation.",
+      "She believes the shelves are too large for the area."
+     ],
+     "a": 2,
+     "why": "cutting it close는 '시간이 빠듯하다'는 뜻이에요. 선반은 10시 15분에 오는데 11시에 현수막 설치가 잡혀 있어서 시간이 모자랄까 걱정하는 말이에요.",
+     "ev": "The staff from the sign company are coming at 11:00 to install the new banners above that area."
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:02",
+   "type": "공지",
+   "title": "Notice to all tenants",
+   "text": "NOTICE TO ALL TENANTS — Harlow Tower\n\nElevator B will be out of service from Monday, March 9, through Wednesday, March 11, while technicians from Verity Lift Services replace its control panel. Elevators A and C will remain in operation during this period.\n\nBecause fewer elevators will be available, waiting times during the morning rush may be longer than usual. Tenants expecting large deliveries during these three days are asked to schedule them after 10:00 A.M. and to notify the front desk at least one day in advance so that the freight elevator can be reserved.\n\nWe apologize for any inconvenience. Questions may be directed to the building management office at extension 210.",
+   "k": "전 입주자 공지 — Harlow Tower\n\nVerity Lift Services 기술자들이 제어판을 교체하는 동안 B 엘리베이터는 3월 9일 월요일부터 3월 11일 수요일까지 운행하지 않습니다. 이 기간에 A, C 엘리베이터는 계속 운행합니다.\n\n이용할 수 있는 엘리베이터가 줄어들기 때문에 아침 출근 시간대에는 대기 시간이 평소보다 길어질 수 있습니다. 이 3일 동안 대형 배송이 예정된 입주자는 배송을 오전 10시 이후로 잡고, 화물 엘리베이터를 예약할 수 있도록 최소 하루 전에 안내 데스크에 알려 주시기 바랍니다.\n\n불편을 드려 죄송합니다. 문의는 건물 관리 사무소(내선 210)로 해 주십시오.",
+   "qs": [
+    {
+     "q": "What is the purpose of the notice?",
+     "qk": "공지의 목적은?",
+     "o": [
+      "To introduce a new building management company",
+      "To inform tenants that some equipment will be temporarily unavailable",
+      "To explain a change in rental fees",
+      "To request feedback on a recent repair"
+     ],
+     "a": 1,
+     "why": "첫 문장에서 B 엘리베이터가 3일 동안 운행하지 않는다(out of service)고 알리고 있어요. '설비를 잠시 쓸 수 없다'고 바꿔 말한 보기가 정답이에요.",
+     "ev": "Elevator B will be out of service from Monday, March 9, through Wednesday, March 11"
+    },
+    {
+     "q": "What are tenants who expect large deliveries asked to do?",
+     "qk": "대형 배송이 예정된 입주자가 요청받은 것은?",
+     "o": [
+      "Use Elevator B for the deliveries",
+      "Have the items delivered before 10:00 A.M.",
+      "Contact the front desk beforehand",
+      "Call Verity Lift Services directly"
+     ],
+     "a": 2,
+     "why": "최소 하루 전에 안내 데스크에 알려 달라(notify the front desk at least one day in advance)고 했어요. 배송은 10시 '이후'로 잡으라고 했으니 10시 전이라는 보기는 틀려요.",
+     "ev": "notify the front desk at least one day in advance"
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:03",
+   "type": "광고",
+   "title": "Brightway Office Cleaning",
+   "text": "Brightway Office Cleaning\n\nIs your team too busy to keep the workplace tidy? Brightway has been serving small and medium-sized businesses in the Eastfield area for over twelve years. Our trained staff can clean after hours, so your employees are never disturbed.\n\nWe offer:\n- Daily, weekly, or monthly cleaning plans\n- Carpet and window cleaning\n- Eco-friendly products at no extra charge\n\nNew clients who sign a six-month contract before April 30 will receive their first month of service at half price. To arrange a free on-site estimate, call 555-0148 or fill out the request form on our Web site.",
+   "k": "Brightway 사무실 청소\n\n팀이 너무 바빠서 사무실을 깔끔하게 유지하기 힘드신가요? Brightway는 12년 넘게 Eastfield 지역의 중소기업에 서비스를 제공해 왔습니다. 숙련된 직원이 업무 시간 이후에 청소하므로 직원들이 방해받을 일이 없습니다.\n\n제공 서비스:\n- 매일, 매주, 매월 청소 플랜\n- 카펫 및 유리창 청소\n- 추가 요금 없는 친환경 제품 사용\n\n4월 30일 전에 6개월 계약을 맺는 신규 고객은 첫 달 서비스를 반값에 받으실 수 있습니다. 무료 방문 견적을 원하시면 555-0148로 전화하시거나 웹사이트의 신청서를 작성해 주세요.",
+   "qs": [
+    {
+     "q": "What is indicated about Brightway?",
+     "qk": "Brightway에 대해 언급된 것은?",
+     "o": [
+      "It charges more for eco-friendly products.",
+      "It recently opened in Eastfield.",
+      "It serves only large corporations.",
+      "Its workers can clean when offices are closed."
+     ],
+     "a": 3,
+     "why": "직원이 업무 시간 이후(after hours)에 청소한다고 했으니 '사무실이 문 닫았을 때 청소할 수 있다'가 정답이에요. 친환경 제품은 추가 요금이 없고(no extra charge), 12년 넘게 영업했으며, 중소기업 대상이라 나머지는 틀려요.",
+     "ev": "Our trained staff can clean after hours, so your employees are never disturbed."
+    },
+    {
+     "q": "How can new clients receive a discount?",
+     "qk": "신규 고객이 할인을 받는 방법은?",
+     "o": [
+      "By committing to a six-month agreement",
+      "By requesting an estimate online",
+      "By choosing a daily cleaning plan",
+      "By referring another business"
+     ],
+     "a": 0,
+     "why": "4월 30일 전에 6개월 계약(six-month contract)을 맺으면 첫 달이 반값이라고 했어요. contract를 agreement로 바꿔 말한 보기가 정답이에요.",
+     "ev": "New clients who sign a six-month contract before April 30 will receive their first month of service at half price."
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:04",
+   "type": "이메일",
+   "title": "Your order #48217",
+   "text": "To: Helen Okafor <hokafor@mailbox.net>\nFrom: Customer Care <care@lumenhome.com>\nDate: May 14\nSubject: Your order #48217\n\nDear Ms. Okafor,\n\nThank you for your recent purchase from Lumen Home. We are writing to let you know that the floor lamp in your order (model FL-220, brushed silver) is temporarily unavailable because of high demand. The other two items, a set of table lamps and a ceiling light, were shipped this morning and should reach you by May 17.\n\nWe expect to receive more FL-220 lamps from our manufacturer by May 28. If you are willing to wait, we will send the lamp as soon as it arrives and refund the shipping charge for your entire order. Alternatively, you may choose the same model in matte black, which is in stock and can be shipped immediately.\n\nPlease reply to this e-mail by May 20 to let us know which option you prefer. If we do not hear from you, we will cancel the floor lamp and issue a full refund for that item.\n\nSincerely,\nGareth Lim\nLumen Home Customer Care",
+   "k": "수신: Helen Okafor\n발신: 고객 센터\n날짜: 5월 14일\n제목: 주문 번호 48217\n\nOkafor 고객님께,\n\n최근 Lumen Home에서 구매해 주셔서 감사합니다. 주문하신 스탠드 조명(모델 FL-220, 브러시드 실버)이 수요가 많아 일시적으로 재고가 없다는 점을 알려 드립니다. 나머지 두 상품인 테이블 조명 세트와 천장 조명은 오늘 아침 발송되었으며 5월 17일까지 도착할 예정입니다.\n\n제조사로부터 5월 28일까지 FL-220 조명을 추가로 받을 예정입니다. 기다려 주신다면 입고되는 대로 조명을 보내 드리고 주문 전체의 배송비를 환불해 드리겠습니다. 또는 재고가 있어 바로 발송 가능한 같은 모델의 무광 블랙 색상을 선택하실 수도 있습니다.\n\n원하시는 방법을 5월 20일까지 이 이메일에 회신해 알려 주십시오. 회신이 없으면 스탠드 조명 주문을 취소하고 해당 상품 금액을 전액 환불해 드리겠습니다.\n\nGareth Lim 드림\nLumen Home 고객 센터",
+   "qs": [
+    {
+     "q": "Why was the e-mail sent?",
+     "qk": "이메일을 보낸 이유는?",
+     "o": [
+      "To confirm that an order was canceled",
+      "To explain that one item cannot be sent yet",
+      "To ask Ms. Okafor to review a product",
+      "To announce a new line of lamps"
+     ],
+     "a": 1,
+     "why": "주문한 스탠드 조명이 일시적으로 재고가 없다(temporarily unavailable)고 알리는 게 이메일의 목적이에요.",
+     "ev": "the floor lamp in your order (model FL-220, brushed silver) is temporarily unavailable because of high demand"
+    },
+    {
+     "q": "What is Ms. Okafor offered if she waits for the floor lamp?",
+     "qk": "Okafor 씨가 스탠드 조명을 기다리면 무엇을 받을 수 있는가?",
+     "o": [
+      "A return of the delivery fees she paid",
+      "A discount on her next purchase",
+      "An upgraded lamp model",
+      "Faster delivery of the table lamps"
+     ],
+     "a": 0,
+     "why": "기다리면 주문 전체의 배송비를 환불해 준다(refund the shipping charge)고 했어요. shipping charge를 delivery fees로 바꿔 말한 보기가 정답이에요.",
+     "ev": "refund the shipping charge for your entire order"
+    },
+    {
+     "q": "What will most likely happen if Ms. Okafor does not reply by May 20?",
+     "qk": "Okafor 씨가 5월 20일까지 회신하지 않으면 어떻게 될 것 같은가?",
+     "o": [
+      "She will get her money back for one item.",
+      "A black lamp will be sent to her.",
+      "Her whole order will be canceled.",
+      "The silver lamp will be shipped on May 28."
+     ],
+     "a": 0,
+     "why": "회신이 없으면 스탠드 조명만 취소하고 그 상품 금액을 환불한다고 했어요. 주문 전체가 아니라 상품 하나만 환불되는 거예요.",
+     "ev": "we will cancel the floor lamp and issue a full refund for that item"
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:05",
+   "type": "양식",
+   "title": "Invoice",
+   "text": "Saffron Table Catering\n418 Merriwether Avenue, Lakeport\n\nINVOICE\nInvoice number: ST-3092\nDate issued: October 3\nClient: Dunmore Architects (attn: Ms. Ingrid Solberg)\nEvent: Staff appreciation lunch, September 29\n\nGrilled vegetable platters (4): $180.00\nChicken and rice boxes (40): $520.00\nFruit tarts (40): $160.00\nBeverage station, coffee, tea, and juice (1): $95.00\nDelivery and setup: $45.00\nSubtotal: $1,000.00\nDeposit received (September 15): -$100.00\nTotal due: $900.00\n\nPayment is due within 30 days of the invoice date. Please note that the fruit tarts replaced the chocolate cake originally requested, as discussed with Ms. Solberg by phone on September 26.",
+   "k": "Saffron Table 케이터링\nLakeport, Merriwether 가 418번지\n\n청구서\n청구서 번호: ST-3092\n발행일: 10월 3일\n고객: Dunmore Architects (담당: Ingrid Solberg 씨)\n행사: 직원 감사 점심, 9월 29일\n\n구운 채소 플래터 (4): 180.00달러\n치킨 라이스 도시락 (40): 520.00달러\n과일 타르트 (40): 160.00달러\n음료 코너 — 커피, 차, 주스 (1): 95.00달러\n배달 및 세팅: 45.00달러\n소계: 1,000.00달러\n선금 수령 (9월 15일): -100.00달러\n청구 금액: 900.00달러\n\n대금은 청구서 발행일로부터 30일 이내에 지불해야 합니다. 9월 26일 Solberg 씨와 전화로 협의한 대로, 처음 요청하신 초콜릿 케이크 대신 과일 타르트가 제공되었음을 알려 드립니다.",
+   "qs": [
+    {
+     "q": "What is indicated about Dunmore Architects?",
+     "qk": "Dunmore Architects에 대해 언급된 것은?",
+     "o": [
+      "It has booked a second event.",
+      "It paid for delivery separately.",
+      "It has already paid part of the cost.",
+      "It received a discount for a large order."
+     ],
+     "a": 2,
+     "why": "9월 15일에 선금(deposit) 100달러를 받았다고 나와 있으니 비용 일부를 이미 냈다는 보기가 정답이에요.",
+     "ev": "Deposit received (September 15): -$100.00"
+    },
+    {
+     "q": "What change was made to the original order?",
+     "qk": "원래 주문에서 바뀐 것은?",
+     "o": [
+      "More lunch boxes were added.",
+      "The beverage station was removed.",
+      "The event date was moved.",
+      "A different dessert was provided."
+     ],
+     "a": 3,
+     "why": "처음 요청한 초콜릿 케이크 대신 과일 타르트가 나갔다고 했어요. 둘 다 디저트이므로 '다른 디저트가 제공됐다'가 정답이에요.",
+     "ev": "the fruit tarts replaced the chocolate cake originally requested"
+    },
+    {
+     "q": "By what date should the payment most likely be made?",
+     "qk": "대금은 언제까지 지불해야 할 것 같은가?",
+     "o": [
+      "September 29",
+      "October 3",
+      "October 15",
+      "November 2"
+     ],
+     "a": 3,
+     "why": "청구서 발행일(10월 3일)로부터 30일 이내에 내야 해요. 10월은 31일까지 있으니 10월 3일 + 30일 = 11월 2일이에요. 9월 29일은 행사 날짜, 10월 3일은 발행일이에요.",
+     "ev": "Payment is due within 30 days of the invoice date."
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:06",
+   "type": "기사",
+   "title": "Fenwick Bicycles to open second store",
+   "text": "LAKEPORT (June 2) — Fenwick Bicycles, a family-owned shop on Harbor Street, will open a second location in the Northgate neighborhood next month. [1] The new store, which will be roughly twice the size of the original, will include a repair workshop where customers can watch mechanics at work.\n\nOwner Lucia Fenwick said the decision came after a steady rise in sales over the past three years. \"More people are commuting by bike, and our current shop simply doesn't have enough space,\" she explained. [2]\n\nThe Northgate store will also host free weekend classes on basic bicycle maintenance. [3] Ms. Fenwick hopes the classes will encourage new riders to feel more confident on the road.\n\nThe Harbor Street shop will remain open with its regular hours. [4] A grand opening celebration at the new location is planned for July 12, with discounts on helmets and accessories.",
+   "k": "LAKEPORT (6월 2일) — Harbor 가에 있는 가족 운영 자전거 가게 Fenwick Bicycles가 다음 달 Northgate 지역에 두 번째 매장을 연다. [1] 기존 매장보다 약 두 배 큰 새 매장에는 손님이 정비사의 작업을 지켜볼 수 있는 수리 공간이 들어선다.\n\n대표 Lucia Fenwick는 지난 3년간 매출이 꾸준히 늘어 이번 결정을 내렸다고 말했다. \"자전거로 출퇴근하는 사람이 늘고 있는데 지금 가게는 공간이 그냥 부족해요\"라고 그녀는 설명했다. [2]\n\nNorthgate 매장에서는 주말마다 기본 자전거 정비 무료 강좌도 연다. [3] Fenwick 씨는 이 강좌가 초보 라이더들이 도로에서 더 자신감을 갖는 데 도움이 되길 바란다.\n\nHarbor 가 매장은 평소 영업시간대로 계속 운영한다. [4] 새 매장 개업 기념 행사는 7월 12일로 예정되어 있으며, 헬멧과 액세서리 할인 행사가 열린다.",
+   "qs": [
+    {
+     "q": "What is the article mainly about?",
+     "qk": "기사의 주된 내용은?",
+     "o": [
+      "A shop that is moving to a new neighborhood",
+      "A city program to promote cycling",
+      "A bicycle manufacturer's new product",
+      "A store's plan to open an additional branch"
+     ],
+     "a": 3,
+     "why": "첫 문장에서 두 번째 매장(second location)을 연다고 했어요. Harbor 가 매장은 계속 운영하니까 '이전한다(moving)'는 보기는 함정이에요.",
+     "ev": "will open a second location in the Northgate neighborhood next month"
+    },
+    {
+     "q": "According to Ms. Fenwick, why is the business expanding?",
+     "qk": "Fenwick 씨에 따르면 사업을 확장하는 이유는?",
+     "o": [
+      "Its present location is too small.",
+      "Rent on Harbor Street has increased.",
+      "A competitor has closed.",
+      "The city requested more repair services."
+     ],
+     "a": 0,
+     "why": "지금 가게에 공간이 부족하다(doesn't have enough space)고 했으니 '현재 매장이 너무 작다'가 정답이에요.",
+     "ev": "our current shop simply doesn't have enough space"
+    },
+    {
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Registration for the first sessions is already open on the shop's Web site.\"",
+     "qk": "다음 문장이 들어가기에 가장 알맞은 곳은? \"첫 강좌 등록은 이미 가게 웹사이트에서 받고 있다.\"",
+     "o": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "a": 2,
+     "why": "넣을 문장의 the first sessions(첫 강좌)는 바로 앞에서 말한 무료 주말 강좌를 가리켜요. 그래서 강좌를 처음 소개한 문장 뒤인 [3]이 맞아요.",
+     "ev": "The Northgate store will also host free weekend classes on basic bicycle maintenance."
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:07",
+   "type": "웹페이지",
+   "title": "Orchardvale Museum of Science — Membership",
+   "text": "Orchardvale Museum of Science — Membership\n\nBecome a member and enjoy the museum all year long! All memberships include unlimited general admission, early entry to special exhibitions, and a 15 percent discount at the museum café and gift shop.\n\nIndividual — $45 per year: admits one adult.\nFamily — $95 per year: admits two adults and up to four children under 18.\nSupporter — $150 per year: all Family benefits plus two guest passes per visit and invitations to members-only evening lectures.\n\nMemberships can be purchased online or at the front desk and take effect immediately. Please note that planetarium shows are not included in general admission; members may reserve planetarium seats for $4 each, half the regular price.\n\nMembers who renew before their membership expires receive one free month added to their next term.",
+   "k": "Orchardvale 과학 박물관 — 회원권\n\n회원이 되어 1년 내내 박물관을 즐기세요! 모든 회원권에는 일반 입장 무제한, 특별 전시 조기 입장, 박물관 카페와 기념품점 15퍼센트 할인이 포함됩니다.\n\n개인 — 연 45달러: 성인 1명 입장.\n가족 — 연 95달러: 성인 2명과 18세 미만 자녀 최대 4명 입장.\n후원자 — 연 150달러: 가족 회원 혜택 전부 + 방문 시마다 동반 입장권 2장, 회원 전용 저녁 강연 초대.\n\n회원권은 온라인이나 안내 데스크에서 구입할 수 있으며 즉시 효력이 생깁니다. 천체투영관 상영은 일반 입장에 포함되지 않는다는 점에 유의하세요. 회원은 천체투영관 좌석을 정가의 절반인 1석당 4달러에 예약할 수 있습니다.\n\n회원권 만료 전에 갱신하는 회원은 다음 기간에 1개월이 무료로 추가됩니다.",
+   "qs": [
+    {
+     "q": "What is NOT mentioned as a benefit of all memberships?",
+     "qk": "모든 회원권의 혜택으로 언급되지 않은 것은?",
+     "o": [
+      "Free access to planetarium shows",
+      "Reduced prices at the gift shop",
+      "Early entry to special exhibitions",
+      "Unlimited general admission"
+     ],
+     "a": 0,
+     "why": "천체투영관 상영은 일반 입장에 포함되지 않고 따로 4달러를 내야 해요. 나머지 셋(기념품점 할인, 특별 전시 조기 입장, 무제한 입장)은 모두 혜택으로 나와 있어요.",
+     "ev": "planetarium shows are not included in general admission"
+    },
+    {
+     "q": "What is offered only with the Supporter membership?",
+     "qk": "후원자 회원권에만 제공되는 것은?",
+     "o": [
+      "Admission for children",
+      "A discount at the café",
+      "Immediate start of membership",
+      "Invitations to special talks"
+     ],
+     "a": 3,
+     "why": "후원자 회원권에만 회원 전용 저녁 강연(evening lectures) 초대가 있어요. lectures를 talks로 바꿔 말했어요. 자녀 입장은 가족 회원권에도 있어요.",
+     "ev": "invitations to members-only evening lectures"
+    },
+    {
+     "q": "What is the regular price of a planetarium seat?",
+     "qk": "천체투영관 좌석의 정가는?",
+     "o": [
+      "$4",
+      "$8",
+      "$15",
+      "$45"
+     ],
+     "a": 1,
+     "why": "회원가 4달러가 정가의 절반(half the regular price)이라고 했으니 정가는 4 × 2 = 8달러예요.",
+     "ev": "members may reserve planetarium seats for $4 each, half the regular price"
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:08",
+   "type": "메모",
+   "title": "New expense reporting system",
+   "text": "MEMO\nTo: All Sales Staff\nFrom: Rachel Novak, Finance Department\nDate: August 21\nRe: New expense reporting system\n\nStarting September 1, all travel and entertainment expenses must be submitted through ClearLedger, our new online reporting system. Paper forms will no longer be accepted after that date.\n\nClearLedger allows you to photograph receipts with your phone and attach them directly to a report. Reports will be sent automatically to your manager for approval, and reimbursements will be deposited into your bank account within five business days of approval. Under the current system, this process often takes up to three weeks.\n\nTo help you get started, the finance team will hold two 45-minute training sessions in Conference Room 4 on August 27 and August 29. Attendance at one session is mandatory for anyone who submits expense reports. Please sign up with Tomas Ferreira by August 25. Any reports for August expenses should still be submitted on paper by August 31.",
+   "k": "메모\n수신: 영업부 전 직원\n발신: 재무부 Rachel Novak\n날짜: 8월 21일\n제목: 새 경비 보고 시스템\n\n9월 1일부터 모든 출장비와 접대비는 새 온라인 보고 시스템인 ClearLedger로 제출해야 합니다. 그날 이후로는 종이 양식을 받지 않습니다.\n\nClearLedger에서는 휴대폰으로 영수증을 촬영해 보고서에 바로 첨부할 수 있습니다. 보고서는 승인을 위해 관리자에게 자동으로 전송되며, 환급금은 승인 후 영업일 기준 5일 이내에 은행 계좌로 입금됩니다. 현재 시스템에서는 이 과정이 최대 3주까지 걸리는 경우가 많습니다.\n\n시작을 돕기 위해 재무팀이 8월 27일과 8월 29일에 4번 회의실에서 45분짜리 교육을 두 번 엽니다. 경비 보고서를 제출하는 사람은 누구나 한 번은 반드시 참석해야 합니다. 8월 25일까지 Tomas Ferreira에게 신청해 주세요. 8월 경비 보고서는 8월 31일까지 기존처럼 종이로 제출해야 합니다.",
+   "qs": [
+    {
+     "q": "What is the main purpose of the memo?",
+     "qk": "메모의 주된 목적은?",
+     "o": [
+      "To explain new limits on travel spending",
+      "To remind staff of an upcoming audit",
+      "To announce a change in how expenses are reported",
+      "To introduce a new finance manager"
+     ],
+     "a": 2,
+     "why": "9월 1일부터 경비를 새 온라인 시스템으로 제출해야 한다고 알리는 메모예요. 경비 '보고 방식'이 바뀐다는 보기가 정답이에요.",
+     "ev": "all travel and entertainment expenses must be submitted through ClearLedger, our new online reporting system"
+    },
+    {
+     "q": "What is one advantage of ClearLedger that is mentioned?",
+     "qk": "언급된 ClearLedger의 장점 하나는?",
+     "o": [
+      "Managers will no longer need to approve reports.",
+      "Employees will not need to keep receipts.",
+      "Spending limits will be increased.",
+      "Employees will be repaid more quickly."
+     ],
+     "a": 3,
+     "why": "환급금이 승인 후 5영업일 안에 들어오는데, 지금은 최대 3주가 걸린다고 했어요. 그래서 '더 빨리 돈을 돌려받는다'가 정답이에요. 보고서는 여전히 관리자 승인을 받아요.",
+     "ev": "reimbursements will be deposited into your bank account within five business days of approval"
+    },
+    {
+     "q": "The word \"mandatory\" in paragraph 3 is closest in meaning to",
+     "qk": "3번째 단락의 \"mandatory\"와 의미가 가장 가까운 것은?",
+     "o": [
+      "required",
+      "optional",
+      "convenient",
+      "popular"
+     ],
+     "a": 0,
+     "why": "mandatory는 '의무적인, 필수의'라는 뜻이라 required(필수인)와 같아요. optional(선택의)은 반대말이에요.",
+     "ev": "Attendance at one session is mandatory for anyone who submits expense reports."
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:09",
+   "type": "온라인 채팅",
+   "title": "Online chat discussion",
+   "text": "Kenji Watanabe (2:03 P.M.): Quick update on the Halvorsen account. They've asked to move Thursday's presentation up to Wednesday morning.\nAmara Osei (2:05 P.M.): Wednesday? The sales figures from the regional offices won't be finalized until Tuesday night.\nKenji Watanabe (2:06 P.M.): I know. Their director is flying to Singapore on Thursday, so that's the only time she's available.\nLuis Moreno (2:08 P.M.): I can get the slides ready with last quarter's numbers and leave space for the new figures. Then we'd just need to plug them in Tuesday night.\nAmara Osei (2:09 P.M.): That works. I'll ask the regional managers to send me their data as soon as it's done instead of waiting for the full report.\nKenji Watanabe (2:10 P.M.): Great. Has anyone booked a room?\nLuis Moreno (2:11 P.M.): Room 6B is free on Wednesday from 9 to 11.\nKenji Watanabe (2:12 P.M.): Grab it. I'll let the client know we're confirmed for 9:30.",
+   "k": "Kenji Watanabe (오후 2:03): Halvorsen 거래처 관련 간단한 소식이에요. 목요일 발표를 수요일 오전으로 앞당겨 달라고 요청했어요.\nAmara Osei (오후 2:05): 수요일요? 지역 사무소 매출 수치는 화요일 밤에야 확정되는데요.\nKenji Watanabe (오후 2:06): 알아요. 그쪽 이사님이 목요일에 싱가포르로 출국해서 그때밖에 시간이 안 된대요.\nLuis Moreno (오후 2:08): 제가 지난 분기 수치로 슬라이드를 준비하고 새 수치 들어갈 자리는 비워 둘게요. 그러면 화요일 밤에 숫자만 넣으면 돼요.\nAmara Osei (오후 2:09): 좋아요. 지역 관리자들에게 전체 보고서를 기다리지 말고 데이터가 나오는 대로 바로 보내 달라고 할게요.\nKenji Watanabe (오후 2:10): 좋네요. 회의실 예약한 사람 있어요?\nLuis Moreno (오후 2:11): 6B호가 수요일 9시부터 11시까지 비어 있어요.\nKenji Watanabe (오후 2:12): 잡아 주세요. 고객에게 9시 30분으로 확정됐다고 알릴게요.",
+   "qs": [
+    {
+     "q": "Why was the presentation rescheduled?",
+     "qk": "발표 일정이 바뀐 이유는?",
+     "o": [
+      "The sales figures were completed early.",
+      "A conference room was unavailable on Thursday.",
+      "A client representative has a trip planned.",
+      "Mr. Watanabe will be out of the office."
+     ],
+     "a": 2,
+     "why": "고객사 이사가 목요일에 싱가포르로 출국해서(flying to Singapore) 수요일밖에 안 된다고 했어요. 고객 측 담당자에게 출장이 있다는 보기가 정답이에요.",
+     "ev": "Their director is flying to Singapore on Thursday, so that's the only time she's available."
+    },
+    {
+     "q": "At 2:05 P.M., what does Ms. Osei imply when she writes, \"Wednesday?\"",
+     "qk": "오후 2시 5분에 Osei 씨가 \"Wednesday?\"라고 쓴 의도는?",
+     "o": [
+      "She did not hear the date clearly.",
+      "She has another meeting on Wednesday.",
+      "She is concerned about having data ready in time.",
+      "She thinks the client made a mistake."
+     ],
+     "a": 2,
+     "why": "바로 뒤에서 매출 수치가 화요일 밤에야 확정된다고 했어요. 수요일 오전 발표까지 자료가 준비될지 걱정하는 말이에요.",
+     "ev": "The sales figures from the regional offices won't be finalized until Tuesday night."
+    },
+    {
+     "q": "What does Mr. Moreno offer to do?",
+     "qk": "Moreno 씨가 하겠다고 한 것은?",
+     "o": [
+      "Contact the regional managers",
+      "Travel to Singapore",
+      "Call the client to confirm a time",
+      "Prepare a presentation in advance"
+     ],
+     "a": 3,
+     "why": "지난 분기 수치로 슬라이드를 미리 만들어 두겠다고 했어요. 지역 관리자 연락은 Osei 씨, 고객 연락은 Watanabe 씨가 하기로 했어요.",
+     "ev": "I can get the slides ready with last quarter's numbers and leave space for the new figures."
+    },
+    {
+     "q": "When will the presentation most likely begin?",
+     "qk": "발표는 언제 시작할 것 같은가?",
+     "o": [
+      "At 9:00 A.M. on Wednesday",
+      "At 9:30 A.M. on Wednesday",
+      "At 11:00 A.M. on Wednesday",
+      "At 9:30 A.M. on Thursday"
+     ],
+     "a": 1,
+     "why": "회의실은 수요일 9~11시로 잡았고, Watanabe 씨가 고객에게 9시 30분으로 확정됐다고 알리겠다고 했어요. 그래서 수요일 오전 9시 30분이에요.",
+     "ev": "I'll let the client know we're confirmed for 9:30."
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:10",
+   "type": "기사",
+   "title": "Greenmoor Library adds digital studio",
+   "text": "Greenmoor Library Adds Digital Studio\n\nGREENMOOR (April 18) — Visitors to the Greenmoor Public Library will soon have access to a fully equipped digital media studio. The studio, located on the library's second floor, will open to the public on May 5. [1]\n\nThe space includes two soundproof recording booths, a video editing station, and a large-format printer. According to head librarian Owen Castellano, the project was funded mainly through a grant from the Ridley Community Foundation, with additional support from local businesses. [2]\n\n\"We've noticed that many residents, from students to small-business owners, need tools to create professional-looking content but can't afford the equipment,\" Mr. Castellano said. [3] Library staff have completed training so they can assist first-time users.\n\nAccess to the studio is free for library card holders, but sessions must be booked in advance and are limited to two hours per day. [4] Introductory workshops on podcast recording and photo editing will be held every Saturday in May.",
+   "k": "Greenmoor 도서관, 디지털 스튜디오 마련\n\nGREENMOOR (4월 18일) — Greenmoor 공공도서관 이용자들은 곧 장비를 완비한 디지털 미디어 스튜디오를 이용할 수 있게 된다. 도서관 2층에 있는 이 스튜디오는 5월 5일에 일반에 공개된다. [1]\n\n이 공간에는 방음 녹음 부스 2개, 영상 편집 장비, 대형 프린터가 있다. 수석 사서 Owen Castellano에 따르면 이 사업은 주로 Ridley 지역 재단의 보조금으로 자금을 마련했고, 지역 업체들도 추가로 지원했다. [2]\n\n\"학생부터 소상공인까지 많은 주민이 전문가 수준의 콘텐츠를 만들 도구가 필요하지만 장비를 살 여유가 없다는 걸 알게 됐어요\"라고 Castellano 씨는 말했다. [3] 도서관 직원들은 처음 이용하는 사람을 도울 수 있도록 교육을 마쳤다.\n\n스튜디오는 도서관 카드 소지자에게 무료지만, 미리 예약해야 하며 하루 2시간으로 제한된다. [4] 5월 매주 토요일에는 팟캐스트 녹음과 사진 편집 입문 워크숍이 열린다.",
+   "qs": [
+    {
+     "q": "What is the article mainly about?",
+     "qk": "기사의 주된 내용은?",
+     "o": [
+      "The renovation of a library building",
+      "A recording company owned by a local business",
+      "A competition for student filmmakers",
+      "A new resource at a public library"
+     ],
+     "a": 3,
+     "why": "첫 문장에서 도서관에 디지털 미디어 스튜디오가 생긴다고 했어요. 건물 보수(renovation) 이야기는 없어요.",
+     "ev": "Visitors to the Greenmoor Public Library will soon have access to a fully equipped digital media studio."
+    },
+    {
+     "q": "According to Mr. Castellano, why was the studio created?",
+     "qk": "Castellano 씨에 따르면 스튜디오를 만든 이유는?",
+     "o": [
+      "Library staff requested a new workspace.",
+      "Local businesses needed a place to hold meetings.",
+      "Many people cannot pay for expensive equipment.",
+      "Students needed more study rooms."
+     ],
+     "a": 2,
+     "why": "많은 주민이 도구가 필요하지만 장비를 살 여유가 없다(can't afford the equipment)고 했어요. can't afford를 cannot pay for로 바꿔 말한 보기가 정답이에요.",
+     "ev": "need tools to create professional-looking content but can't afford the equipment"
+    },
+    {
+     "q": "The word \"limited\" in paragraph 4 is closest in meaning to",
+     "qk": "4번째 단락의 \"limited\"와 의미가 가장 가까운 것은?",
+     "o": [
+      "described",
+      "restricted",
+      "delayed",
+      "shared"
+     ],
+     "a": 1,
+     "why": "are limited to two hours는 '2시간으로 제한된다'는 뜻이라 restricted(제한된)와 같아요.",
+     "ev": "sessions must be booked in advance and are limited to two hours per day"
+    },
+    {
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The remaining costs were covered by the library's annual budget.\"",
+     "qk": "다음 문장이 들어가기에 가장 알맞은 곳은? \"나머지 비용은 도서관 연간 예산으로 충당했다.\"",
+     "o": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "a": 1,
+     "why": "The remaining costs(나머지 비용)는 앞에서 비용 이야기가 나와야 이어져요. 보조금과 지역 업체 지원으로 자금을 마련했다는 문장 뒤인 [2]가 맞아요.",
+     "ev": "the project was funded mainly through a grant from the Ridley Community Foundation, with additional support from local businesses."
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:11",
+   "type": "이중 지문 (광고 + 이메일)",
+   "title": "Riverside Business Center",
+   "text": "[Advertisement]\nRiverside Business Center — Meeting Rooms for Rent\n\nNeed a professional space for your next meeting? Riverside Business Center, located two blocks from Central Station, offers modern rooms equipped with high-speed Wi-Fi, a projector, and video-conferencing equipment.\n\nWillow Room — up to 8 people — half day $120, full day $200\nCedar Room — up to 16 people — half day $180, full day $300\nMaple Room — up to 30 people — half day $260, full day $450\nOak Hall — up to 60 people — half day $400, full day $700\n(Half day = 4 hours)\n\nCatering can be arranged for groups of 10 or more. Bookings made at least 14 days in advance receive a 10 percent discount on the room rate. Free parking is available for up to five vehicles per booking.\n\n---\n\n[E-mail]\nTo: bookings@riversidebc.com\nFrom: Simone Achterberg <s.achterberg@kelvinoptics.com>\nDate: February 2\nSubject: Room reservation\n\nHello,\n\nI would like to reserve a room for a full-day training session for our new sales representatives on February 24. There will be 22 participants, plus two trainers from our head office. We would also like to order lunch for everyone.\n\nSeveral of the participants will be driving from out of town, so I'd also like to know whether additional parking spaces can be arranged, even for a fee.\n\nFinally, one of our trainers will be presenting remotely from our office in Toronto, so we will need a reliable video connection. Could you confirm that the room you recommend has this capability?\n\nBest regards,\nSimone Achterberg\nKelvin Optics",
+   "k": "[광고]\nRiverside 비즈니스 센터 — 회의실 대여\n\n다음 회의를 위한 전문적인 공간이 필요하신가요? Central 역에서 두 블록 떨어진 Riverside 비즈니스 센터는 고속 와이파이, 프로젝터, 화상 회의 장비를 갖춘 현대적인 회의실을 제공합니다.\n\nWillow 룸 — 최대 8명 — 반일 120달러, 종일 200달러\nCedar 룸 — 최대 16명 — 반일 180달러, 종일 300달러\nMaple 룸 — 최대 30명 — 반일 260달러, 종일 450달러\nOak 홀 — 최대 60명 — 반일 400달러, 종일 700달러\n(반일 = 4시간)\n\n10명 이상 단체는 케이터링을 준비해 드릴 수 있습니다. 최소 14일 전에 예약하시면 대여료를 10퍼센트 할인해 드립니다. 예약 1건당 차량 5대까지 무료 주차가 가능합니다.\n\n---\n\n[이메일]\n수신: bookings@riversidebc.com\n발신: Simone Achterberg\n날짜: 2월 2일\n제목: 회의실 예약\n\n안녕하세요.\n\n2월 24일에 신입 영업 사원 대상 종일 교육을 위해 회의실을 예약하고 싶습니다. 참가자는 22명이고, 본사에서 오는 강사 2명이 추가됩니다. 전원 점심 식사도 주문하고 싶습니다.\n\n참가자 몇 명이 다른 지역에서 차를 몰고 오기 때문에, 요금을 내더라도 주차 공간을 추가로 마련할 수 있는지도 알고 싶습니다.\n\n마지막으로, 강사 한 명이 토론토 사무실에서 원격으로 발표할 예정이라 안정적인 화상 연결이 필요합니다. 추천해 주시는 회의실에 이 기능이 있는지 확인해 주실 수 있을까요?\n\nSimone Achterberg 드림\nKelvin Optics",
+   "qs": [
+    {
+     "q": "What is indicated about Riverside Business Center?",
+     "qk": "Riverside 비즈니스 센터에 대해 언급된 것은?",
+     "o": [
+      "It is close to a train station.",
+      "It provides catering for groups of any size.",
+      "It has rooms for up to 100 people.",
+      "It offers free parking for all participants."
+     ],
+     "a": 0,
+     "why": "Central 역에서 두 블록(two blocks from Central Station) 떨어져 있다고 했어요. 케이터링은 10명 이상만, 가장 큰 방은 60명, 무료 주차는 5대까지라 나머지는 틀려요.",
+     "ev": "located two blocks from Central Station"
+    },
+    {
+     "q": "Why is Ms. Achterberg planning an event?",
+     "qk": "Achterberg 씨가 행사를 계획하는 이유는?",
+     "o": [
+      "To meet with clients from Toronto",
+      "To train recently hired employees",
+      "To interview job candidates",
+      "To launch a new product"
+     ],
+     "a": 1,
+     "why": "신입 영업 사원(new sales representatives)을 위한 종일 교육이라고 했어요. new를 recently hired로 바꿔 말한 보기가 정답이에요.",
+     "ev": "a full-day training session for our new sales representatives"
+    },
+    {
+     "q": "Which room will Ms. Achterberg most likely reserve?",
+     "qk": "Achterberg 씨가 예약할 가능성이 가장 높은 방은?",
+     "o": [
+      "The Willow Room",
+      "The Cedar Room",
+      "The Maple Room",
+      "Oak Hall"
+     ],
+     "a": 2,
+     "why": "이메일에서 참가자 22명 + 강사 2명 = 24명이라고 했어요. 광고에서 24명이 들어가는 가장 알맞은 방은 최대 30명인 Maple 룸이에요. Cedar 룸은 16명까지라 부족해요. (두 지문 연계)",
+     "ev": "There will be 22 participants, plus two trainers from our head office."
+    },
+    {
+     "q": "How much will Ms. Achterberg most likely pay for the room?",
+     "qk": "Achterberg 씨가 회의실 대여료로 낼 금액은 얼마일 것 같은가?",
+     "o": [
+      "$260",
+      "$300",
+      "$405",
+      "$450"
+     ],
+     "a": 2,
+     "why": "Maple 룸 종일 요금은 450달러예요. 이메일은 2월 2일, 행사는 2월 24일이라 22일 전에 예약하는 셈이니 14일 전 예약 10퍼센트 할인이 붙어요. 450 × 0.9 = 405달러예요. (두 지문 연계)",
+     "ev": "Bookings made at least 14 days in advance receive a 10 percent discount on the room rate."
+    },
+    {
+     "q": "What is suggested about the trainer in Toronto?",
+     "qk": "토론토에 있는 강사에 대해 암시된 것은?",
+     "o": [
+      "The trainer will arrive by car.",
+      "The trainer will lead the session in person.",
+      "The trainer must pay an additional fee.",
+      "The room will have the equipment the trainer needs."
+     ],
+     "a": 3,
+     "why": "이메일에서 원격 발표용 화상 연결이 필요하다고 했는데, 광고에서 모든 회의실에 화상 회의 장비(video-conferencing equipment)가 있다고 했어요. 그래서 필요한 장비가 있을 거예요. (두 지문 연계)",
+     "ev": "offers modern rooms equipped with high-speed Wi-Fi, a projector, and video-conferencing equipment"
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:12",
+   "type": "이중 지문 (채용 공고 + 이메일)",
+   "title": "Front desk supervisor",
+   "text": "[Job posting]\nPosition: Front Desk Supervisor\nEmployer: Hotel Marlowe, Port Selby\n\nHotel Marlowe, a 120-room hotel in downtown Port Selby, is seeking an experienced front desk supervisor. The successful candidate will oversee a team of eight receptionists, prepare weekly staff schedules, and handle guest complaints.\n\nRequirements:\n- At least three years of experience in hotel reception, including one year in a supervisory role\n- Excellent communication skills\n- Ability to work evenings and weekends\n- Knowledge of a second language preferred\n\nTo apply, send a résumé and a cover letter to Leon Baptiste, Human Resources Manager, at careers@hotelmarlowe.com by July 15. Interviews will be held during the week of July 22.\n\n---\n\n[E-mail]\nTo: careers@hotelmarlowe.com\nFrom: Yuna Seo\nDate: July 9\nSubject: Front Desk Supervisor position\n\nDear Mr. Baptiste,\n\nI am writing to apply for the front desk supervisor position advertised on your Web site. For the past four years, I have worked at the reception desk of the Bayview Inn in Clareton, where I was promoted to assistant supervisor eighteen months ago. In this role, I train new staff and create the monthly work schedule for our team of six.\n\nI am fluent in Korean and English and have a working knowledge of Spanish, which has been useful in assisting our many international guests.\n\nI am available for an interview at any time, although I will be attending a family event out of town from July 23 to July 25. My résumé is attached.\n\nSincerely,\nYuna Seo",
+   "k": "[채용 공고]\n직책: 프런트 데스크 책임자\n고용주: Port Selby, Hotel Marlowe\n\nPort Selby 시내에 있는 객실 120개 규모의 Hotel Marlowe에서 경력 있는 프런트 데스크 책임자를 찾습니다. 합격자는 리셉션 직원 8명으로 이루어진 팀을 관리하고, 주간 근무표를 짜고, 고객 불만을 처리하게 됩니다.\n\n자격 요건:\n- 호텔 리셉션 경력 3년 이상(관리직 1년 포함)\n- 뛰어난 의사소통 능력\n- 저녁 및 주말 근무 가능\n- 제2외국어 가능자 우대\n\n지원하려면 7월 15일까지 이력서와 자기소개서를 인사부장 Leon Baptiste(careers@hotelmarlowe.com)에게 보내 주십시오. 면접은 7월 22일이 있는 주에 진행됩니다.\n\n---\n\n[이메일]\n수신: careers@hotelmarlowe.com\n발신: 서유나\n날짜: 7월 9일\n제목: 프런트 데스크 책임자 직책\n\nBaptiste 님께,\n\n귀사 웹사이트에 게시된 프런트 데스크 책임자 직책에 지원하고자 메일을 드립니다. 저는 지난 4년간 Clareton의 Bayview Inn 리셉션에서 근무했으며, 18개월 전에 부책임자로 승진했습니다. 이 직책에서 신입 직원을 교육하고 6명으로 이루어진 저희 팀의 월간 근무표를 짭니다.\n\n저는 한국어와 영어에 능통하고 스페인어도 업무에 쓸 정도로 할 수 있어서, 많은 외국인 고객을 응대할 때 도움이 되었습니다.\n\n면접은 언제든 가능하지만, 7월 23일부터 25일까지는 가족 행사로 다른 지역에 가 있을 예정입니다. 이력서를 첨부합니다.\n\n서유나 드림",
+   "qs": [
+    {
+     "q": "What is NOT mentioned as a duty of the advertised position?",
+     "qk": "공고된 직책의 업무로 언급되지 않은 것은?",
+     "o": [
+      "Creating work schedules",
+      "Training new receptionists",
+      "Responding to guest complaints",
+      "Supervising a team of employees"
+     ],
+     "a": 1,
+     "why": "공고에 나온 업무는 팀 관리(oversee a team), 주간 근무표 작성, 고객 불만 처리예요. 신입 교육은 서유나 씨의 '현재' 업무이지 공고된 업무가 아니에요.",
+     "ev": "The successful candidate will oversee a team of eight receptionists, prepare weekly staff schedules, and handle guest complaints."
+    },
+    {
+     "q": "How long has Ms. Seo held a supervisory position?",
+     "qk": "서유나 씨가 관리직에 있었던 기간은?",
+     "o": [
+      "About six months",
+      "About a year and a half",
+      "Three years",
+      "Four years"
+     ],
+     "a": 1,
+     "why": "18개월 전에 부책임자로 승진했다고 했으니 약 1년 반이에요. 4년은 리셉션 전체 근무 기간이에요.",
+     "ev": "where I was promoted to assistant supervisor eighteen months ago"
+    },
+    {
+     "q": "What qualification does Ms. Seo have that the employer prefers but does not require?",
+     "qk": "고용주가 필수는 아니지만 우대하는 자격 중 서유나 씨가 가진 것은?",
+     "o": [
+      "She has a degree in hotel management.",
+      "She has worked at a 120-room hotel.",
+      "She can speak more than one language.",
+      "She lives in Port Selby."
+     ],
+     "a": 2,
+     "why": "공고에서 제2외국어는 우대 사항(preferred)이라고 했고, 서유나 씨는 한국어, 영어, 스페인어를 할 수 있어요. (두 지문 연계)",
+     "ev": "Knowledge of a second language preferred"
+    },
+    {
+     "q": "How is Ms. Seo's current scheduling task different from the one in the job posting?",
+     "qk": "서유나 씨의 현재 근무표 업무는 공고된 업무와 어떻게 다른가?",
+     "o": [
+      "The new job does not involve scheduling.",
+      "Her current schedules cover only evening shifts.",
+      "She currently makes schedules for a larger team.",
+      "The new job requires schedules to be made more often."
+     ],
+     "a": 3,
+     "why": "지금은 월간(monthly) 근무표를 6명 팀에 짜지만, 공고는 주간(weekly) 근무표를 8명 팀에 짜야 해요. 그래서 더 자주 짜야 한다는 보기가 정답이에요. 지금 팀(6명)이 더 작으니 '지금 더 큰 팀의 근무표를 짠다'는 보기는 틀려요. (두 지문 연계)",
+     "ev": "create the monthly work schedule for our team of six"
+    },
+    {
+     "q": "What problem might Ms. Seo have?",
+     "qk": "서유나 씨에게 생길 수 있는 문제는?",
+     "o": [
+      "She has missed the application deadline.",
+      "She will be away during part of the interview week.",
+      "She lacks supervisory experience.",
+      "She is unable to work on weekends."
+     ],
+     "a": 1,
+     "why": "면접은 7월 22일이 있는 주에 진행되는데, 서유나 씨는 7월 23~25일에 다른 지역에 가 있어요. 지원 마감(7월 15일) 전인 7월 9일에 지원했으니 마감을 놓친 건 아니에요. (두 지문 연계)",
+     "ev": "I will be attending a family event out of town from July 23 to July 25."
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:13",
+   "type": "삼중 지문 (웹페이지 + 이메일 + 후기)",
+   "title": "Copperleaf Lodge",
+   "text": "[Web page]\nCopperleaf Lodge — Autumn Packages\n\nRelax in the mountains this autumn with one of our special packages, available from September 15 to November 30.\n\nHiker's Escape — $310 for two nights: standard room, packed lunches for two days, and guided-walk vouchers.\nSpa Retreat — $420 for two nights: deluxe room, one 60-minute massage per guest, and full access to the hot pools.\nHarvest Weekend — $380 for two nights (Friday and Saturday only): deluxe room, a cooking class with our head chef, and dinner at the Ember Grill.\n\nAll packages include daily breakfast. Prices are for two guests. A $50 fee applies to changes made less than seven days before arrival.\n\n---\n\n[E-mail]\nTo: reservations@copperleaflodge.com\nFrom: Martin Kowalczyk\nDate: October 6\nSubject: Booking CL-7741\n\nHello,\n\nMy wife and I are booked for the Harvest Weekend package, arriving on Friday, October 17. Unfortunately, I have just learned that I must attend a work meeting that Friday afternoon, so we won't be able to arrive until Saturday morning.\n\nWould it be possible to switch to a package that would let us stay Saturday and Sunday nights instead? We were especially looking forward to the cooking class, but my wife is also interested in a massage, so we're open to options.\n\nThank you,\nMartin Kowalczyk\n\n---\n\n[Online review]\nRating: 4 out of 5\nReviewed by M. Kowalczyk, October 22\n\nThe staff at Copperleaf Lodge were extremely helpful when I had to change our plans. Our room had a beautiful view of the valley, and the massage was the highlight of the trip for my wife. The hot pools were a bit crowded on Sunday afternoon, but otherwise everything was excellent. We missed the cooking class this time, but we plan to come back next autumn for it.",
+   "k": "[웹페이지]\nCopperleaf Lodge — 가을 패키지\n\n9월 15일부터 11월 30일까지 이용 가능한 특별 패키지로 올가을 산에서 휴식을 즐기세요.\n\n하이커 이스케이프 — 2박 310달러: 스탠더드 룸, 이틀간 도시락, 가이드 산책 이용권.\n스파 리트리트 — 2박 420달러: 디럭스 룸, 1인당 60분 마사지 1회, 온천탕 자유 이용.\n하베스트 위크엔드 — 2박 380달러(금요일과 토요일 숙박만 가능): 디럭스 룸, 수석 셰프의 요리 강습, Ember Grill 저녁 식사.\n\n모든 패키지에는 매일 조식이 포함됩니다. 요금은 2인 기준입니다. 도착 7일 전 이내에 변경하면 50달러의 수수료가 부과됩니다.\n\n---\n\n[이메일]\n수신: reservations@copperleaflodge.com\n발신: Martin Kowalczyk\n날짜: 10월 6일\n제목: 예약 CL-7741\n\n안녕하세요.\n\n아내와 저는 10월 17일 금요일 도착으로 하베스트 위크엔드 패키지를 예약했습니다. 그런데 그 금요일 오후에 업무 회의에 꼭 참석해야 한다는 것을 방금 알게 되어, 토요일 아침에야 도착할 수 있습니다.\n\n대신 토요일과 일요일 밤에 묵을 수 있는 패키지로 바꿀 수 있을까요? 요리 강습을 특히 기대했지만, 아내가 마사지에도 관심이 있어서 다른 선택지도 괜찮습니다.\n\n감사합니다.\nMartin Kowalczyk\n\n---\n\n[온라인 후기]\n평점: 5점 만점에 4점\n작성자 M. Kowalczyk, 10월 22일\n\n일정을 바꿔야 했을 때 Copperleaf Lodge 직원들이 정말 많이 도와주었습니다. 방에서는 계곡이 아름답게 보였고, 아내에게는 마사지가 여행의 하이라이트였습니다. 일요일 오후에 온천탕이 조금 붐볐지만 그 밖에는 모두 훌륭했습니다. 이번에는 요리 강습을 놓쳤지만, 내년 가을에 그걸 위해 다시 올 계획입니다.",
+   "qs": [
+    {
+     "q": "What is true about all of the packages?",
+     "qk": "모든 패키지에 대해 맞는 것은?",
+     "o": [
+      "They include a morning meal.",
+      "They include a cooking class.",
+      "They are available all year.",
+      "They come with a deluxe room."
+     ],
+     "a": 0,
+     "why": "모든 패키지에 매일 조식(daily breakfast)이 포함된다고 했어요. breakfast를 a morning meal로 바꿔 말했어요. 하이커 이스케이프는 스탠더드 룸이라 마지막 보기는 틀려요.",
+     "ev": "All packages include daily breakfast."
+    },
+    {
+     "q": "Why did Mr. Kowalczyk send the e-mail?",
+     "qk": "Kowalczyk 씨가 이메일을 보낸 이유는?",
+     "o": [
+      "To cancel a work meeting",
+      "To complain about his room",
+      "To ask about the chef's schedule",
+      "To ask to change his reservation"
+     ],
+     "a": 3,
+     "why": "토요일과 일요일 밤에 묵을 수 있는 패키지로 바꿀 수 있는지(switch to a package) 묻고 있어요. 예약 변경 요청이 목적이에요.",
+     "ev": "Would it be possible to switch to a package that would let us stay Saturday and Sunday nights instead?"
+    },
+    {
+     "q": "Why was Mr. Kowalczyk most likely unable to keep the Harvest Weekend package?",
+     "qk": "Kowalczyk 씨가 하베스트 위크엔드 패키지를 유지할 수 없었던 이유는 무엇일 것 같은가?",
+     "o": [
+      "It was fully booked.",
+      "It is offered only for certain nights.",
+      "It cost more than he expected.",
+      "It did not include breakfast."
+     ],
+     "a": 1,
+     "why": "이메일에서 토요일·일요일 밤으로 바꾸고 싶다고 했는데, 웹페이지에서 하베스트 위크엔드는 금요일과 토요일 숙박만(Friday and Saturday only) 된다고 했어요. (두 지문 연계)",
+     "ev": "$380 for two nights (Friday and Saturday only)"
+    },
+    {
+     "q": "Which package did Mr. Kowalczyk most likely use?",
+     "qk": "Kowalczyk 씨가 실제로 이용한 패키지는 무엇일 것 같은가?",
+     "o": [
+      "Hiker's Escape",
+      "Spa Retreat",
+      "Harvest Weekend",
+      "A room without a package"
+     ],
+     "a": 1,
+     "why": "후기에서 아내가 마사지를 받았고 요리 강습은 놓쳤다고 했어요. 웹페이지에서 마사지가 포함된 패키지는 스파 리트리트예요. (세 지문 연계)",
+     "ev": "the massage was the highlight of the trip for my wife"
+    },
+    {
+     "q": "What is suggested about Mr. Kowalczyk's change to his booking?",
+     "qk": "Kowalczyk 씨의 예약 변경에 대해 암시된 것은?",
+     "o": [
+      "It was made less than a week before his arrival.",
+      "It required him to arrive on Friday.",
+      "It was handled by the head chef.",
+      "He most likely did not have to pay a change fee."
+     ],
+     "a": 3,
+     "why": "10월 6일에 이메일을 보냈고 원래 도착일은 10월 17일이라 11일 전에 변경을 요청했어요. 웹페이지에서 수수료는 7일 전 이내 변경에만 붙는다고 했으니 수수료를 안 냈을 거예요. (두 지문 연계)",
+     "ev": "A $50 fee applies to changes made less than seven days before arrival."
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:14",
+   "type": "삼중 지문 (기사 + 일정표 + 이메일)",
+   "title": "Westbrook Food Festival",
+   "text": "[Article]\nWestbrook Food Festival Returns\n\nWESTBROOK (August 3) — The Westbrook Food Festival will return to Lindqvist Park on the weekend of September 6 and 7. Now in its eighth year, the festival is expected to draw more than 15,000 visitors.\n\nThis year, organizers have added a cooking stage where local chefs will give demonstrations throughout both days. \"Visitors told us they wanted to learn, not just taste,\" said festival director Paula Esteves.\n\nMore than 60 vendors will sell food from around the world. Vendors who wish to take part must submit an application by August 15. Because of limited electrical capacity in the park, vendors requiring power for cooking equipment will be placed along the park's east side, near the main power supply.\n\n---\n\n[Schedule]\nWestbrook Food Festival — Cooking Stage Schedule\n\nSaturday, September 6\n11:00 A.M. — Fresh Pasta Basics — Chef Dario Conti\n1:00 P.M. — Spices of North Africa — Chef Leila Haddad\n3:30 P.M. — Baking with Seasonal Fruit — Chef Anna Lindgren\n\nSunday, September 7\n11:00 A.M. — Quick Weeknight Stir-Fries — Chef Tomás Rivera\n1:00 P.M. — Street Tacos at Home — Chef Tomás Rivera\n3:30 P.M. — Plant-Based Desserts — Chef Mi-rae Kang\n\nEach demonstration lasts about 45 minutes. Seating is first-come, first-served.\n\n---\n\n[E-mail]\nTo: Paula Esteves <pesteves@westbrookfest.org>\nFrom: Leila Haddad <leila@saharakitchen.com>\nDate: August 28\nSubject: Saturday demonstration\n\nDear Ms. Esteves,\n\nI'm looking forward to the festival. However, my restaurant has just received a large catering order for the afternoon of September 6, and I won't be able to leave the kitchen until about 4 P.M. that day. Would it be possible to exchange time slots with another chef, either later on Saturday or at any time on Sunday? I understand that Chef Rivera's two sessions are meant to be presented together, so I would rather not disturb those.\n\nAlso, my staff will be running a food stall at the festival, and we will need electricity for two hot plates. Please let me know if our stall location will be adjusted accordingly.\n\nBest wishes,\nLeila Haddad",
+   "k": "[기사]\nWestbrook 음식 축제가 돌아온다\n\nWESTBROOK (8월 3일) — Westbrook 음식 축제가 9월 6~7일 주말에 Lindqvist 공원에서 다시 열린다. 올해로 8회째인 이 축제에는 1만 5천 명 이상이 찾을 것으로 예상된다.\n\n올해 주최 측은 지역 셰프들이 이틀 내내 시연을 하는 요리 무대를 새로 마련했다. 축제 책임자 Paula Esteves는 \"방문객들이 맛보기만이 아니라 배우고 싶다고 말했어요\"라고 했다.\n\n60개가 넘는 판매업체가 세계 각국의 음식을 판매한다. 참가를 원하는 업체는 8월 15일까지 신청서를 내야 한다. 공원의 전기 용량이 제한되어 있어 조리 장비에 전기가 필요한 업체는 주 전원 근처인 공원 동쪽에 배치된다.\n\n---\n\n[일정표]\nWestbrook 음식 축제 — 요리 무대 일정\n\n9월 6일 토요일\n오전 11:00 — 생파스타 기초 — Dario Conti 셰프\n오후 1:00 — 북아프리카의 향신료 — Leila Haddad 셰프\n오후 3:30 — 제철 과일로 굽는 베이킹 — Anna Lindgren 셰프\n\n9월 7일 일요일\n오전 11:00 — 평일 저녁용 간단 볶음 요리 — Tomás Rivera 셰프\n오후 1:00 — 집에서 만드는 길거리 타코 — Tomás Rivera 셰프\n오후 3:30 — 식물성 디저트 — 강미래 셰프\n\n시연은 각각 약 45분이며 좌석은 선착순입니다.\n\n---\n\n[이메일]\n수신: Paula Esteves\n발신: Leila Haddad\n날짜: 8월 28일\n제목: 토요일 시연\n\nEsteves 님께,\n\n축제를 기대하고 있습니다. 그런데 저희 식당이 9월 6일 오후에 대량 케이터링 주문을 막 받아서, 그날은 오후 4시쯤까지 주방을 떠날 수 없습니다. 토요일 더 늦은 시간이나 일요일 아무 시간대로 다른 셰프와 시간을 바꿀 수 있을까요? Rivera 셰프의 두 시연은 이어서 진행하도록 되어 있는 걸로 알고 있어서, 그 시간들은 건드리지 않았으면 합니다.\n\n또한 저희 직원들이 축제에서 음식 판매대를 운영할 예정인데, 핫플레이트 두 대에 쓸 전기가 필요합니다. 그에 맞게 판매대 위치가 조정되는지 알려 주세요.\n\nLeila Haddad 드림",
+   "qs": [
+    {
+     "q": "What is the article mainly about?",
+     "qk": "기사의 주된 내용은?",
+     "o": [
+      "Plans for an upcoming yearly event",
+      "The opening of a new park",
+      "A chef's new restaurant",
+      "Changes to the city's electricity rates"
+     ],
+     "a": 0,
+     "why": "음식 축제가 9월에 다시 열린다는 소식과 세부 내용을 다룬 기사예요. 올해 8회째(eighth year)이니 매년 열리는 행사예요.",
+     "ev": "The Westbrook Food Festival will return to Lindqvist Park on the weekend of September 6 and 7."
+    },
+    {
+     "q": "What is new at the festival this year?",
+     "qk": "올해 축제에서 새로 생긴 것은?",
+     "o": [
+      "Food from international vendors",
+      "A second park location",
+      "Live cooking presentations",
+      "Free admission for visitors"
+     ],
+     "a": 2,
+     "why": "올해 셰프들이 시연하는 요리 무대(cooking stage)를 새로 추가했다고 했어요. demonstrations를 presentations로 바꿔 말했어요.",
+     "ev": "This year, organizers have added a cooking stage where local chefs will give demonstrations throughout both days."
+    },
+    {
+     "q": "Why does Ms. Haddad want to change her time slot?",
+     "qk": "Haddad 씨가 시간대를 바꾸려는 이유는?",
+     "o": [
+      "She has a large order to prepare.",
+      "She will be traveling on Saturday.",
+      "Her food stall needs more staff.",
+      "The cooking stage is too small."
+     ],
+     "a": 0,
+     "why": "식당이 9월 6일 오후에 대량 케이터링 주문을 받아서 주방을 떠날 수 없다고 했어요.",
+     "ev": "my restaurant has just received a large catering order for the afternoon of September 6"
+    },
+    {
+     "q": "With whom would Ms. Haddad most likely be able to exchange time slots?",
+     "qk": "Haddad 씨가 시간대를 바꿀 수 있을 가능성이 가장 높은 사람은?",
+     "o": [
+      "Dario Conti",
+      "Anna Lindgren",
+      "Mi-rae Kang",
+      "Paula Esteves"
+     ],
+     "a": 2,
+     "why": "Haddad 씨는 4시까지 주방을 못 떠나니 토요일 3시 30분(Lindgren)도 안 되고, 오전 11시(Conti)는 요청한 '더 늦은 시간'이 아니에요. 일요일 중 Rivera 셰프 시간은 건드리지 않겠다고 했으니 남은 건 일요일 3시 30분의 강미래(Mi-rae Kang) 셰프예요. Esteves 씨는 셰프가 아니라 축제 책임자예요. (두 지문 연계)",
+     "ev": "I understand that Chef Rivera's two sessions are meant to be presented together, so I would rather not disturb those."
+    },
+    {
+     "q": "What is suggested about Ms. Haddad's food stall?",
+     "qk": "Haddad 씨의 음식 판매대에 대해 암시된 것은?",
+     "o": [
+      "It will probably be on the east side of the park.",
+      "It will be located next to the cooking stage.",
+      "It will not be allowed to use hot plates.",
+      "It will be open only on Sunday."
+     ],
+     "a": 0,
+     "why": "이메일에서 핫플레이트용 전기가 필요하다고 했고, 기사에서 조리 장비에 전기가 필요한 업체는 공원 동쪽에 배치된다고 했어요. (두 지문 연계)",
+     "ev": "vendors requiring power for cooking equipment will be placed along the park's east side, near the main power supply"
+    }
+   ]
+  },
+  {
+   "id": "m1:p7:15",
+   "type": "삼중 지문 (공지 + 신청서 + 이메일)",
+   "title": "Pinecrest spring workshops",
+   "text": "[Notice]\nPinecrest Small Business Association — Spring Workshop Series\n\nAll workshops take place at the Pinecrest Community Center from 7:00 to 9:00 P.M.\n\nApril 8 — Bookkeeping Basics for New Owners (Room 101)\nApril 15 — Using Social Media to Find Customers (Room 204)\nApril 22 — Understanding Commercial Leases (Room 101)\nApril 29 — Hiring Your First Employee (Room 204)\n\nFees: $25 per workshop for members, $40 for nonmembers. Members who register for all four workshops pay $80. Space is limited to 25 participants per session. Online registration closes three days before each workshop.\n\n---\n\n[Registration form]\nPinecrest Small Business Association — Workshop Registration\n\nName: Farid Nasser\nBusiness: Nasser Print and Design\nE-mail: fnasser@nasserprint.com\nMember: Yes\nWorkshops selected: April 8, April 22, April 29\nAmount paid: $75\nDate submitted: April 1\nComments: I may need to leave the April 22 session a little early. Will a recording be available?\n\n---\n\n[E-mail]\nTo: Farid Nasser <fnasser@nasserprint.com>\nFrom: Grace Mbeki <gmbeki@pinecrestsba.org>\nDate: April 3\nSubject: Your workshop registration\n\nDear Mr. Nasser,\n\nThank you for registering for our spring workshops. I'm writing because the April 22 workshop has been moved to Room 305 to accommodate higher-than-expected demand. Please note the change.\n\nUnfortunately, we do not record our sessions. However, the presenter for that evening, attorney Hugo Brandt, has agreed to share his slides with all participants afterward, so you won't miss any of the material if you have to leave early.\n\nAlso, since you've signed up for three sessions, you might consider adding the remaining one. If you do, you'd pay only $5 more, as the full-series rate would apply.\n\nBest regards,\nGrace Mbeki\nProgram Coordinator",
+   "k": "[공지]\nPinecrest 소상공인 협회 — 봄 워크숍 시리즈\n\n모든 워크숍은 Pinecrest 주민 센터에서 오후 7시부터 9시까지 열립니다.\n\n4월 8일 — 신규 사업주를 위한 장부 관리 기초 (101호)\n4월 15일 — 소셜 미디어로 고객 찾기 (204호)\n4월 22일 — 상업용 임대차 계약 이해하기 (101호)\n4월 29일 — 첫 직원 채용하기 (204호)\n\n참가비: 회원은 워크숍당 25달러, 비회원은 40달러. 4개 워크숍을 모두 신청하는 회원은 80달러입니다. 회차당 정원은 25명입니다. 온라인 신청은 각 워크숍 3일 전에 마감됩니다.\n\n---\n\n[신청서]\nPinecrest 소상공인 협회 — 워크숍 신청\n\n이름: Farid Nasser\n업체: Nasser Print and Design\n이메일: fnasser@nasserprint.com\n회원: 예\n선택한 워크숍: 4월 8일, 4월 22일, 4월 29일\n결제 금액: 75달러\n제출일: 4월 1일\n요청 사항: 4월 22일 강좌는 조금 일찍 나가야 할 수도 있습니다. 녹화본을 받을 수 있을까요?\n\n---\n\n[이메일]\n수신: Farid Nasser\n발신: Grace Mbeki\n날짜: 4월 3일\n제목: 워크숍 신청 건\n\nNasser 님께,\n\n봄 워크숍에 신청해 주셔서 감사합니다. 예상보다 신청이 많아 4월 22일 워크숍 장소가 305호로 바뀌어 연락드립니다. 변경 사항을 참고해 주세요.\n\n아쉽게도 저희는 강좌를 녹화하지 않습니다. 하지만 그날 강연자인 Hugo Brandt 변호사님이 끝난 뒤 모든 참가자에게 슬라이드를 공유해 주기로 하셨으니, 일찍 나가셔도 내용을 놓치지 않으실 거예요.\n\n또한 세 강좌를 신청하셨으니 남은 하나도 추가해 보시는 건 어떨까요? 추가하시면 전체 시리즈 요금이 적용되어 5달러만 더 내시면 됩니다.\n\nGrace Mbeki 드림\n프로그램 코디네이터",
+   "qs": [
+    {
+     "q": "What is indicated about the workshops?",
+     "qk": "워크숍에 대해 언급된 것은?",
+     "o": [
+      "They are free for members.",
+      "They take place in different buildings.",
+      "They are open only to members.",
+      "They are held in the evening."
+     ],
+     "a": 3,
+     "why": "모든 워크숍이 오후 7시~9시에 열린다고 했으니 저녁 시간이에요. 같은 주민 센터에서 방만 다르고, 비회원도 40달러에 참가할 수 있어요.",
+     "ev": "All workshops take place at the Pinecrest Community Center from 7:00 to 9:00 P.M."
+    },
+    {
+     "q": "Which workshop has Mr. Nasser NOT registered for?",
+     "qk": "Nasser 씨가 신청하지 않은 워크숍은?",
+     "o": [
+      "Bookkeeping Basics for New Owners",
+      "Using Social Media to Find Customers",
+      "Understanding Commercial Leases",
+      "Hiring Your First Employee"
+     ],
+     "a": 1,
+     "why": "신청서에 4월 8일, 22일, 29일만 있어요. 공지에서 빠진 4월 15일 워크숍은 '소셜 미디어로 고객 찾기'예요. (두 지문 연계)",
+     "ev": "Workshops selected: April 8, April 22, April 29"
+    },
+    {
+     "q": "Why did Ms. Mbeki write to Mr. Nasser?",
+     "qk": "Mbeki 씨가 Nasser 씨에게 메일을 쓴 이유는?",
+     "o": [
+      "To tell him that a session's location has changed",
+      "To inform him that a workshop was canceled",
+      "To ask him to pay an additional fee",
+      "To invite him to give a presentation"
+     ],
+     "a": 0,
+     "why": "4월 22일 워크숍이 305호로 옮겨졌다(moved to Room 305)고 알리려고 메일을 썼다고 했어요. 5달러 추가는 '선택' 제안일 뿐 요구가 아니에요.",
+     "ev": "the April 22 workshop has been moved to Room 305"
+    },
+    {
+     "q": "What is suggested about Hugo Brandt?",
+     "qk": "Hugo Brandt에 대해 암시된 것은?",
+     "o": [
+      "He will teach the bookkeeping workshop.",
+      "He will lead a session about renting business space.",
+      "He plans to record his workshop.",
+      "He works for the business association."
+     ],
+     "a": 1,
+     "why": "이메일에서 Brandt 변호사는 4월 22일('that evening') 강연자예요. 공지에서 4월 22일 워크숍은 상업용 임대차 계약(Commercial Leases)이에요. 녹화는 하지 않는다고 했어요. (두 지문 연계)",
+     "ev": "the presenter for that evening, attorney Hugo Brandt, has agreed to share his slides with all participants afterward"
+    },
+    {
+     "q": "How much would Mr. Nasser pay in total if he followed Ms. Mbeki's suggestion?",
+     "qk": "Nasser 씨가 Mbeki 씨의 제안을 따르면 총 얼마를 내게 되는가?",
+     "o": [
+      "$80",
+      "$100",
+      "$105",
+      "$160"
+     ],
+     "a": 0,
+     "why": "남은 하나를 추가하면 4개 전부를 신청하게 되고, 공지에서 회원이 4개 모두 신청하면 80달러라고 했어요. 이미 낸 75달러 + 5달러 = 80달러로도 맞아요. (세 지문 연계)",
+     "ev": "Members who register for all four workshops pay $80."
+    }
+   ]
+  }
+ ]
+}

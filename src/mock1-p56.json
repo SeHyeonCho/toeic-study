@@ -1,0 +1,944 @@
+{
+ "p5": [
+  {
+   "id": "m1:p5:01",
+   "c": "품사",
+   "q": "The marketing team worked ------- to finish the campaign before the product launch.",
+   "o": [
+    "diligent",
+    "diligence",
+    "diligently",
+    "more diligent"
+   ],
+   "a": 2,
+   "k": "마케팅팀은 제품 출시 전에 캠페인을 끝내려고 부지런히 일했다.",
+   "clue": "자동사 worked 뒤 + to부정사",
+   "why": "worked는 목적어가 필요 없는 자동사라 뒤에서 동사를 꾸미는 부사 diligently(부지런히)가 와요.",
+   "no": [
+    "diligent는 형용사라 동사 worked를 꾸밀 수 없어요.",
+    "diligence는 명사(근면)라 동사를 꾸밀 수 없어요.",
+    "",
+    "more diligent는 형용사 비교급이라 동사를 꾸미지 못해요."
+   ]
+  },
+  {
+   "id": "m1:p5:02",
+   "c": "품사",
+   "q": "The ------- of the new warehouse will reduce delivery times across the region.",
+   "o": [
+    "construction",
+    "construct",
+    "constructive",
+    "constructed"
+   ],
+   "a": 0,
+   "k": "새 물류 창고 건설로 지역 전체의 배송 시간이 줄어들 것이다.",
+   "clue": "The ___ of ~ (주어 자리)",
+   "why": "관사 The와 전치사 of 사이는 명사 자리예요. construction(건설)이 명사예요.",
+   "no": [
+    "",
+    "construct는 동사라 관사 The 뒤 주어 자리에 못 와요.",
+    "constructive는 형용사(건설적인)라 뒤에 꾸밀 명사가 없어요.",
+    "constructed는 과거분사라 주어(명사) 자리에 못 와요."
+   ]
+  },
+  {
+   "id": "m1:p5:03",
+   "c": "품사",
+   "q": "Westfield Bank's new mobile app is ------- easier to use than the previous version.",
+   "o": [
+    "consider",
+    "considerable",
+    "consideration",
+    "considerably"
+   ],
+   "a": 3,
+   "k": "웨스트필드 은행의 새 모바일 앱은 이전 버전보다 훨씬 쓰기 쉽다.",
+   "clue": "is ___ easier than",
+   "why": "비교급 형용사 easier를 꾸미는 자리라 부사 considerably(상당히, 훨씬)가 맞아요.",
+   "no": [
+    "consider는 동사라 형용사 앞에서 꾸밀 수 없어요.",
+    "considerable은 형용사라 다른 형용사(easier)를 꾸미지 못해요.",
+    "consideration은 명사라 형용사를 꾸미지 못해요.",
+    ""
+   ]
+  },
+  {
+   "id": "m1:p5:04",
+   "c": "품사",
+   "q": "Ms. Okafor was praised for her ------- approach to solving customer complaints.",
+   "o": [
+    "create",
+    "creative",
+    "creation",
+    "creatively"
+   ],
+   "a": 1,
+   "k": "오카포 씨는 고객 불만을 해결하는 창의적인 방식으로 칭찬받았다.",
+   "clue": "her ___ approach",
+   "why": "소유격 her와 명사 approach 사이는 형용사 자리예요. creative(창의적인)가 형용사예요.",
+   "no": [
+    "create는 동사라 명사 approach를 꾸미지 못해요.",
+    "",
+    "creation은 명사(창작)라 approach 앞에서 뜻이 통하지 않아요.",
+    "creatively는 부사라 명사를 꾸미지 못해요."
+   ]
+  },
+  {
+   "id": "m1:p5:05",
+   "c": "품사",
+   "q": "The board members found the proposal ------- and approved it unanimously.",
+   "o": [
+    "persuade",
+    "persuasive",
+    "persuasively",
+    "persuasion"
+   ],
+   "a": 1,
+   "k": "이사회 구성원들은 그 제안이 설득력 있다고 생각해 만장일치로 승인했다.",
+   "clue": "find + 목적어 + ___",
+   "why": "find A 형용사(A가 ~하다고 생각하다) 구조라 목적격 보어 자리에 형용사 persuasive(설득력 있는)가 와요.",
+   "no": [
+    "persuade는 동사원형이라 목적어 뒤 보어 자리에 맞지 않아요.",
+    "",
+    "persuasively는 부사라 목적격 보어가 될 수 없어요.",
+    "persuasion은 명사(설득)라 '제안서 = 설득'이 되어 뜻이 맞지 않아요."
+   ]
+  },
+  {
+   "id": "m1:p5:06",
+   "c": "품사",
+   "q": "Delivery of the replacement parts is expected to take ------- two weeks.",
+   "o": [
+    "approximate",
+    "approximation",
+    "approximated",
+    "approximately"
+   ],
+   "a": 3,
+   "k": "교체 부품 배송에는 약 2주가 걸릴 것으로 예상된다.",
+   "clue": "take ___ two weeks (숫자 앞)",
+   "why": "숫자 표현 앞에서 '약, 대략'을 뜻하는 부사 approximately가 와요.",
+   "no": [
+    "approximate는 형용사라 숫자 표현(two weeks) 앞에서 쓰지 않아요.",
+    "approximation은 명사(근사치)라 자리에 맞지 않아요.",
+    "approximated는 과거분사라 숫자를 꾸미지 못해요.",
+    ""
+   ]
+  },
+  {
+   "id": "m1:p5:07",
+   "c": "품사",
+   "q": "To ensure -------, all job candidates are evaluated using the same set of criteria.",
+   "o": [
+    "fairness",
+    "fair",
+    "fairly",
+    "fairer"
+   ],
+   "a": 0,
+   "k": "공정성을 보장하기 위해 모든 지원자는 같은 기준으로 평가받는다.",
+   "clue": "타동사 ensure 뒤 목적어 자리",
+   "why": "ensure(보장하다)는 목적어가 필요한 타동사예요. 콤마 앞까지 목적어가 없으니 명사 fairness(공정성)가 와요.",
+   "no": [
+    "",
+    "fair는 형용사라 ensure의 목적어가 될 수 없어요.",
+    "fairly는 부사라 목적어 자리에 못 와요.",
+    "fairer는 형용사 비교급이라 목적어가 될 수 없어요."
+   ]
+  },
+  {
+   "id": "m1:p5:08",
+   "c": "동사",
+   "q": "By the time the inspectors arrived, the maintenance crew ------- the broken pipe.",
+   "o": [
+    "repairs",
+    "will repair",
+    "had repaired",
+    "has repaired"
+   ],
+   "a": 2,
+   "k": "점검관들이 도착했을 때 정비팀은 이미 고장 난 배관을 수리해 두었다.",
+   "clue": "By the time + 과거(arrived)",
+   "why": "과거 시점(arrived)보다 더 먼저 끝난 일이라 과거완료 had repaired가 맞아요.",
+   "no": [
+    "repairs는 현재형이라 과거 arrived와 시제가 맞지 않아요.",
+    "will repair는 미래라 과거 이야기와 맞지 않아요.",
+    "",
+    "현재완료는 과거 시점(arrived) 기준 이야기에 쓰지 않아요."
+   ]
+  },
+  {
+   "id": "m1:p5:09",
+   "c": "동사",
+   "q": "The quarterly report ------- to all shareholders next Monday.",
+   "o": [
+    "sent",
+    "is sending",
+    "has sent",
+    "will be sent"
+   ],
+   "a": 3,
+   "k": "분기 보고서는 다음 주 월요일에 모든 주주에게 발송될 것이다.",
+   "clue": "주어 report(보내지는 쪽) + next Monday",
+   "why": "보고서는 '보내지는' 쪽이라 수동태이고, next Monday라 미래예요. will be sent가 맞아요.",
+   "no": [
+    "sent는 과거(또는 능동)라 next Monday와 맞지 않아요.",
+    "보고서가 직접 보내는 게 아니라 능동은 맞지 않아요.",
+    "has sent도 능동이고 미래 시점과 맞지 않아요.",
+    ""
+   ]
+  },
+  {
+   "id": "m1:p5:10",
+   "c": "동사",
+   "q": "Each of the new interns ------- a mentor from the engineering department.",
+   "o": [
+    "is assigned",
+    "assign",
+    "are assigned",
+    "assigning"
+   ],
+   "a": 0,
+   "k": "새 인턴 각자에게 엔지니어링 부서의 멘토가 한 명씩 배정된다.",
+   "clue": "Each of + 복수명사 → 단수 / 인턴은 배정받는 쪽",
+   "why": "Each of the interns는 단수 취급이에요. 인턴은 멘토를 '배정받는' 쪽이라 수동태 is assigned(+ a mentor)가 맞아요.",
+   "no": [
+    "",
+    "Each는 단수라 assign과 수가 맞지 않고, 인턴이 배정하는 쪽도 아니에요.",
+    "Each of ~는 단수 취급이라 are는 쓸 수 없어요.",
+    "assigning만으로는 문장의 동사가 될 수 없어요."
+   ]
+  },
+  {
+   "id": "m1:p5:11",
+   "c": "동사",
+   "q": "Ms. Tanaka ------- as head of the design team for the past six years.",
+   "o": [
+    "serve",
+    "has served",
+    "will serve",
+    "is served"
+   ],
+   "a": 1,
+   "k": "다나카 씨는 지난 6년 동안 디자인팀장으로 일해 왔다.",
+   "clue": "for the past six years",
+   "why": "for the past + 기간은 과거부터 지금까지 이어진 일을 나타내서 현재완료 has served가 맞아요.",
+   "no": [
+    "주어가 3인칭 단수라 serve는 수가 맞지 않아요.",
+    "",
+    "for the past six years(지난 6년간)와 미래는 맞지 않아요.",
+    "is served는 수동태라 '대접받다'가 되어 뜻이 맞지 않아요."
+   ]
+  },
+  {
+   "id": "m1:p5:12",
+   "c": "동사",
+   "q": "The manager requested that every employee ------- the new security training by March 31.",
+   "o": [
+    "completes",
+    "completed",
+    "complete",
+    "will complete"
+   ],
+   "a": 2,
+   "k": "관리자는 모든 직원이 3월 31일까지 새 보안 교육을 마칠 것을 요청했다.",
+   "clue": "requested that + 주어 + ___",
+   "why": "request, require, suggest 같은 요구·제안 동사 뒤 that절에는 (should) 동사원형을 써요. 그래서 complete가 맞아요.",
+   "no": [
+    "request that 뒤에는 3인칭 단수형을 쓰지 않아요.",
+    "request that 절에 과거형은 쓰지 않아요.",
+    "",
+    "request that 절에는 will을 쓰지 않아요."
+   ]
+  },
+  {
+   "id": "m1:p5:13",
+   "c": "연결어",
+   "q": "Please keep your receipt ------- you need to return or exchange the item.",
+   "o": [
+    "in case",
+    "so that",
+    "unless",
+    "whereas"
+   ],
+   "a": 0,
+   "k": "물건을 반품하거나 교환해야 할 경우에 대비해 영수증을 보관해 주세요.",
+   "clue": "영수증 보관 ↔ 반품할 수도 있음",
+   "why": "in case(~할 경우에 대비해)가 '반품할지도 모르니 미리 보관'이라는 뜻을 만들어요.",
+   "no": [
+    "",
+    "so that은 '~하도록'이라 '반품해야 하도록 보관하라'가 되어 뜻이 이상해요.",
+    "unless는 '~하지 않는 한'이라 뜻이 반대가 돼요.",
+    "whereas는 '반면에'라 대조할 내용이 없어요."
+   ]
+  },
+  {
+   "id": "m1:p5:14",
+   "c": "연결어",
+   "q": "The restaurant will be closed for two weeks ------- the kitchen is being remodeled.",
+   "o": [
+    "during",
+    "despite",
+    "while",
+    "because of"
+   ],
+   "a": 2,
+   "k": "주방을 개조하는 동안 식당은 2주간 문을 닫는다.",
+   "clue": "빈칸 뒤 the kitchen is being remodeled (절)",
+   "why": "뒤에 주어 the kitchen + 동사 is being remodeled가 있는 절이라 접속사가 와야 해요. while(~하는 동안)이 접속사예요.",
+   "no": [
+    "during은 전치사라 뒤에 주어+동사가 있는 절이 올 수 없어요.",
+    "despite는 전치사이고 뜻(~에도 불구하고)도 맞지 않아요.",
+    "",
+    "because of는 전치사구라 절을 받을 수 없어요."
+   ]
+  },
+  {
+   "id": "m1:p5:15",
+   "c": "연결어",
+   "q": "------- the company's recent growth, the main office has hired twelve new staff members.",
+   "o": [
+    "Because",
+    "Therefore",
+    "Whereas",
+    "Because of"
+   ],
+   "a": 3,
+   "k": "최근 회사의 성장 때문에 본사는 새 직원 12명을 채용했다.",
+   "clue": "빈칸 뒤 the company's recent growth (명사구)",
+   "why": "뒤에 동사 없이 명사구만 있으니 전치사(구)가 와야 해요. Because of(~ 때문에)가 맞아요.",
+   "no": [
+    "Because는 접속사라 뒤에 주어+동사가 있는 절이 와야 해요.",
+    "Therefore는 접속부사라 명사구 앞에 쓰지 않아요.",
+    "Whereas는 접속사이고 뜻(반면에)도 맞지 않아요.",
+    ""
+   ]
+  },
+  {
+   "id": "m1:p5:16",
+   "c": "연결어",
+   "q": "The training sessions are mandatory for new hires; -------, they are optional for current staff.",
+   "o": [
+    "although",
+    "however",
+    "despite",
+    "unless"
+   ],
+   "a": 1,
+   "k": "교육은 신입 사원에게는 필수이지만, 기존 직원에게는 선택이다.",
+   "clue": "; ___, (두 문장 연결) / 필수 ↔ 선택",
+   "why": "세미콜론 뒤에서 앞 문장과 반대 내용을 이어 주는 접속부사 however(그러나)가 맞아요.",
+   "no": [
+    "although는 접속사라 세미콜론과 콤마 사이에 혼자 올 수 없어요.",
+    "",
+    "despite는 전치사라 뒤에 명사가 와야 해요.",
+    "unless는 접속사이고 '~하지 않는 한'이라 뜻도 맞지 않아요."
+   ]
+  },
+  {
+   "id": "m1:p5:17",
+   "c": "연결어",
+   "q": "Neither the printer ------- the scanner in the copy room is working this morning.",
+   "o": [
+    "nor",
+    "or",
+    "and",
+    "but"
+   ],
+   "a": 0,
+   "k": "오늘 아침 복사실의 프린터도 스캐너도 작동하지 않는다.",
+   "clue": "Neither A ___ B",
+   "why": "Neither A nor B(A도 B도 아닌)로 짝을 이뤄요.",
+   "no": [
+    "",
+    "or는 either와 짝이에요(either A or B).",
+    "and는 both와 짝이에요(both A and B).",
+    "but은 not only A but (also) B로 써요."
+   ]
+  },
+  {
+   "id": "m1:p5:18",
+   "c": "대명사·관계사",
+   "q": "Ms. Alvarez reviewed the budget proposal ------- before submitting it to the director.",
+   "o": [
+    "she",
+    "her",
+    "hers",
+    "herself"
+   ],
+   "a": 3,
+   "k": "알바레즈 씨는 예산안을 이사에게 내기 전에 직접 검토했다.",
+   "clue": "완전한 문장 뒤 ___ (강조)",
+   "why": "목적어까지 갖춘 완전한 문장 뒤에서 '직접, 스스로'를 강조하는 재귀대명사 herself가 와요.",
+   "no": [
+    "she는 주격이라 문장 끝 이 자리에 못 와요.",
+    "her를 목적어로 보면 목적어가 두 개가 되어 문장이 깨져요.",
+    "hers는 '그녀의 것'이라 뜻이 맞지 않아요.",
+    ""
+   ]
+  },
+  {
+   "id": "m1:p5:19",
+   "c": "대명사·관계사",
+   "q": "The firm hired a consultant ------- experience in the retail sector is extensive.",
+   "o": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "a": 2,
+   "k": "그 회사는 소매 분야 경험이 풍부한 컨설턴트를 고용했다.",
+   "clue": "a consultant ___ experience ~ is",
+   "why": "빈칸 뒤 명사 experience가 '컨설턴트의 경험'이라는 뜻이라 소유격 관계대명사 whose가 맞아요.",
+   "no": [
+    "who 뒤에는 주어 없이 동사가 와야 하는데, 여기는 experience ~ is로 주어와 동사가 다 있어요.",
+    "which는 사물 선행사에 쓰고 뒤에 불완전한 절이 와요.",
+    "",
+    "whom은 목적격이라 뒤 절에 목적어가 빠져 있어야 해요."
+   ]
+  },
+  {
+   "id": "m1:p5:20",
+   "c": "대명사·관계사",
+   "q": "------- impressed the judges most was the team's attention to detail.",
+   "o": [
+    "That",
+    "What",
+    "Which",
+    "Whose"
+   ],
+   "a": 1,
+   "k": "심사위원들에게 가장 깊은 인상을 준 것은 그 팀의 세심함이었다.",
+   "clue": "___ impressed ~ / 동사 was",
+   "why": "선행사 없이 '~하는 것'이라는 명사절을 만들고, 절 안에 주어가 빠져 있으니 what이 맞아요. What ~ most가 문장 전체의 주어예요.",
+   "no": [
+    "That은 '~라는 것'일 때 뒤에 완전한 절이 와야 하는데, 여기는 주어가 빠져 있어요.",
+    "",
+    "Which는 선행사가 필요해요. 문장 맨 앞에서 선행사 없이 쓸 수 없어요.",
+    "Whose 뒤에는 명사가 와야 해요."
+   ]
+  },
+  {
+   "id": "m1:p5:21",
+   "c": "준동사·비교",
+   "q": "Ridgeway Electronics offers the ------- selection of home appliances in the city.",
+   "o": [
+    "wide",
+    "wider",
+    "widely",
+    "widest"
+   ],
+   "a": 3,
+   "k": "리지웨이 일렉트로닉스는 시내에서 가장 다양한 가전제품을 갖추고 있다.",
+   "clue": "the ___ ~ in the city",
+   "why": "the와 범위(in the city)가 있으니 최상급 widest(가장 폭넓은)가 맞아요.",
+   "no": [
+    "the + ___ + in the city 구조라 원급은 맞지 않아요.",
+    "비교급은 than과 쓰는데 than이 없어요.",
+    "widely는 부사라 명사 selection을 꾸미지 못해요.",
+    ""
+   ]
+  },
+  {
+   "id": "m1:p5:22",
+   "c": "준동사·비교",
+   "q": "We look forward to ------- with you on future projects.",
+   "o": [
+    "working",
+    "work",
+    "worked",
+    "be working"
+   ],
+   "a": 0,
+   "k": "앞으로의 프로젝트에서 함께 일하기를 기대합니다.",
+   "clue": "look forward to + ___",
+   "why": "look forward to(~을 기대하다)의 to는 전치사라 뒤에 동명사 working이 와요.",
+   "no": [
+    "",
+    "look forward to의 to는 전치사라 동사원형이 올 수 없어요.",
+    "worked는 과거형·과거분사라 전치사 뒤에 못 와요.",
+    "be working도 동사원형 형태라 전치사 뒤에 못 와요."
+   ]
+  },
+  {
+   "id": "m1:p5:23",
+   "c": "준동사·비교",
+   "q": "Passengers ------- for international flights should arrive at the airport three hours early.",
+   "o": [
+    "travel",
+    "traveling",
+    "traveled",
+    "travels"
+   ],
+   "a": 1,
+   "k": "국제선을 이용하는 승객은 3시간 일찍 공항에 도착해야 한다.",
+   "clue": "Passengers ___ for ~ should arrive (동사는 should arrive)",
+   "why": "문장의 동사는 should arrive예요. 빈칸부터 flights까지가 Passengers를 꾸며야 하고, 승객이 '여행하는' 능동이라 현재분사 traveling이 맞아요.",
+   "no": [
+    "동사 should arrive가 이미 있어서 동사 travel이 또 올 수 없어요.",
+    "",
+    "traveled를 '여행된 승객'이라는 수동 의미로 쓰면 뜻이 맞지 않아요.",
+    "travels도 동사라 문장에 동사가 두 개가 돼요."
+   ]
+  },
+  {
+   "id": "m1:p5:24",
+   "c": "어휘",
+   "q": "Due to high demand, the conference room must be ------- at least two days in advance.",
+   "o": [
+    "preserved",
+    "deserved",
+    "reserved",
+    "observed"
+   ],
+   "a": 2,
+   "k": "수요가 많아서 회의실은 최소 이틀 전에 예약해야 한다.",
+   "clue": "conference room / in advance",
+   "why": "회의실을 '미리(in advance)' 하는 일은 예약이라 reserved가 맞아요.",
+   "no": [
+    "preserve는 '보존하다'라 회의실과 맞지 않아요.",
+    "deserve는 '~을 받을 만하다'예요.",
+    "",
+    "observe는 '관찰하다, 준수하다'예요."
+   ]
+  },
+  {
+   "id": "m1:p5:25",
+   "c": "어휘",
+   "q": "Mr. Hassan was ------- for his outstanding contributions to the research team.",
+   "o": [
+    "recognized",
+    "realized",
+    "reminded",
+    "resolved"
+   ],
+   "a": 0,
+   "k": "하산 씨는 연구팀에 대한 뛰어난 공헌으로 공로를 인정받았다.",
+   "clue": "be ___ for one's contributions",
+   "why": "be recognized for(~으로 인정받다)가 '공헌'과 어울려요.",
+   "no": [
+    "",
+    "realize는 '깨닫다, 실현하다'라 사람을 주어로 한 수동태와 맞지 않아요.",
+    "be reminded of가 '상기하다'라 for와 뜻이 맞지 않아요.",
+    "resolve는 '해결하다'라 사람에게 쓰면 뜻이 이상해요."
+   ]
+  },
+  {
+   "id": "m1:p5:26",
+   "c": "어휘",
+   "q": "Sales of electric bicycles have risen ------- since the city added new bike lanes.",
+   "o": [
+    "accurately",
+    "tightly",
+    "nearly",
+    "steadily"
+   ],
+   "a": 3,
+   "k": "시에서 새 자전거 도로를 만든 이후 전기 자전거 판매가 꾸준히 늘었다.",
+   "clue": "have risen ___ since",
+   "why": "rise(오르다)와 잘 어울리는 부사는 steadily(꾸준히)예요.",
+   "no": [
+    "accurately는 '정확하게'라 매출 증가와 맞지 않아요.",
+    "tightly는 '단단히, 꽉'이라 맞지 않아요.",
+    "nearly는 '거의'라 숫자나 정도 앞에 와야 해요. 동사 뒤에 혼자 오면 뜻이 안 돼요.",
+    ""
+   ]
+  },
+  {
+   "id": "m1:p5:27",
+   "c": "어휘",
+   "q": "All employees must wear identification badges that are clearly ------- at all times.",
+   "o": [
+    "visual",
+    "vivid",
+    "visible",
+    "voluntary"
+   ],
+   "a": 2,
+   "k": "모든 직원은 항상 잘 보이도록 사원증을 착용해야 한다.",
+   "clue": "badges that are clearly ___",
+   "why": "사원증이 '잘 보이는' 상태여야 하니 visible(눈에 보이는)이 맞아요.",
+   "no": [
+    "visual은 '시각의'라는 뜻으로 명사 앞에 쓰고(visual aids), '잘 보이는'이라는 뜻이 없어요.",
+    "vivid는 '선명한, 생생한'이라 색·기억에 써요.",
+    "",
+    "voluntary는 '자발적인'이라 뜻이 맞지 않아요."
+   ]
+  },
+  {
+   "id": "m1:p5:28",
+   "c": "어휘",
+   "q": "Ms. Jung has been ------- to oversee the opening of the Seoul branch.",
+   "o": [
+    "applied",
+    "appointed",
+    "admitted",
+    "attached"
+   ],
+   "a": 1,
+   "k": "정 씨는 서울 지점 개점을 총괄하도록 임명되었다.",
+   "clue": "be ___ to oversee",
+   "why": "be appointed to do(~하도록 임명되다)가 직책을 맡는 뜻이라 맞아요.",
+   "no": [
+    "apply는 '지원하다, 적용하다'라 be applied to do 형태로 쓰지 않아요.",
+    "",
+    "admit는 '인정하다, 입장을 허락하다'라 맞지 않아요.",
+    "attach는 '붙이다, 첨부하다'예요."
+   ]
+  },
+  {
+   "id": "m1:p5:29",
+   "c": "어휘",
+   "q": "The new printer is ------- with most laptops and tablets used in the office.",
+   "o": [
+    "compatible",
+    "comparable",
+    "considerate",
+    "competent"
+   ],
+   "a": 0,
+   "k": "새 프린터는 사무실에서 쓰는 대부분의 노트북·태블릿과 호환된다.",
+   "clue": "be ___ with laptops",
+   "why": "기기끼리 '호환되는'은 be compatible with예요.",
+   "no": [
+    "",
+    "comparable은 '비교할 만한, 비슷한'이라 프린터와 노트북을 비교하는 뜻이 되어 맞지 않아요.",
+    "considerate는 '사려 깊은'이라 사람에게 써요.",
+    "competent는 '유능한'이라 주로 사람에게 쓰고 with와 맞지 않아요."
+   ]
+  },
+  {
+   "id": "m1:p5:30",
+   "c": "어휘",
+   "q": "Bayside Catering received several positive ------- from clients after the annual banquet.",
+   "o": [
+    "revisions",
+    "reviews",
+    "reminders",
+    "renewals"
+   ],
+   "a": 1,
+   "k": "베이사이드 케이터링은 연례 연회 뒤 고객들에게서 긍정적인 평가를 여러 건 받았다.",
+   "clue": "positive ___ from clients",
+   "why": "고객이 행사 뒤에 주는 '긍정적인 평가'는 positive reviews예요.",
+   "no": [
+    "revision은 '수정, 개정'이라 고객에게서 받는 것으로 맞지 않아요.",
+    "",
+    "reminder는 '상기시키는 알림'이라 positive와 어울리지 않아요.",
+    "renewal은 '갱신'이라 뜻이 맞지 않아요."
+   ]
+  }
+ ],
+ "p6": [
+  {
+   "id": "m1:p6:1",
+   "type": "이메일",
+   "title": "Your catering order for March 14",
+   "text": "Dear Ms. Delgado,\n\nThank you for choosing Maple Street Catering for your company's anniversary luncheon on March 14. This e-mail {{1}} the details of your order.\n\nYou requested lunch for 45 guests, including six vegetarian meals. {{2}}, you asked us to provide coffee and tea throughout the afternoon. Our staff will arrive at your office at 10:30 A.M. to set up the tables and serving area.\n\nA deposit of 30 percent is due by March 7. {{3}} Once we receive it, your reservation will be fully confirmed.\n\nIf you need to change the number of guests, please let us know at least five days before the event. We look forward to {{4}} you and your colleagues.\n\nSincerely,\n\nOwen Harlow\nEvent Coordinator, Maple Street Catering",
+   "k": "델가도 씨께,\n\n3월 14일 귀사 창립 기념 오찬에 메이플 스트리트 케이터링을 선택해 주셔서 감사합니다. 이 이메일로 주문 내용을 확인해 드립니다.\n\n채식 식사 6인분을 포함해 45명분의 점심을 요청하셨습니다. 또한 오후 내내 커피와 차를 제공해 달라고 하셨습니다. 저희 직원이 오전 10시 30분에 사무실에 도착해 테이블과 배식 공간을 설치하겠습니다.\n\n30퍼센트의 계약금은 3월 7일까지 내셔야 합니다. 청구서에 있는 링크를 통해 온라인으로 결제하실 수 있습니다. 계약금을 받으면 예약이 최종 확정됩니다.\n\n인원을 변경하셔야 하면 행사 최소 5일 전에 알려 주세요. 귀하와 동료분들께 음식을 대접할 날을 기대하겠습니다.\n\n오언 할로우 드림\n메이플 스트리트 케이터링 행사 코디네이터",
+   "qs": [
+    {
+     "c": "동사",
+     "o": [
+      "confirm",
+      "confirms",
+      "is confirmed",
+      "confirming"
+     ],
+     "a": 1,
+     "why": "주어 This e-mail(단수) 뒤 동사 자리이고, 뒤에 목적어 the details가 있으니 능동 현재형 confirms가 맞아요.",
+     "no": [
+      "주어 This e-mail이 3인칭 단수라 confirm은 수가 맞지 않아요.",
+      "",
+      "수동태 뒤에 목적어 the details가 올 수 없어요.",
+      "confirming만으로는 문장의 동사가 될 수 없어요."
+     ]
+    },
+    {
+     "c": "연결어",
+     "o": [
+      "However",
+      "Otherwise",
+      "For example",
+      "In addition"
+     ],
+     "a": 3,
+     "why": "앞 문장의 점심 주문에 커피·차 요청을 '덧붙이는' 내용이라 In addition(또한)이 맞아요.",
+     "no": [
+      "앞 문장(점심 주문)과 반대되는 내용이 아니라 맞지 않아요.",
+      "Otherwise는 '그렇지 않으면'이라 뜻이 맞지 않아요.",
+      "커피·차는 앞의 점심 주문의 예가 아니라 추가 요청이에요.",
+      ""
+     ]
+    },
+    {
+     "c": "문장 넣기",
+     "o": [
+      "You can pay it online through the link on your invoice.",
+      "The luncheon will be held in the hotel's main hall.",
+      "Vegetarian meals are available at no extra cost.",
+      "Our chefs have more than 20 years of experience."
+     ],
+     "a": 0,
+     "why": "앞 문장은 계약금 마감일, 뒤 문장은 'Once we receive it(그것을 받으면)'이에요. 계약금을 내는 방법을 알려 주는 문장이 들어가야 it이 계약금을 가리키며 자연스럽게 이어져요.",
+     "no": [
+      "",
+      "직원이 '귀사 사무실'로 간다고 했으니 장소가 맞지 않아요.",
+      "바로 뒤 'Once we receive it'의 it(계약금)과 이어지지 않아요.",
+      "계약금 이야기 사이에 들어가면 흐름이 끊기고 뒤의 it이 가리킬 것이 없어요."
+     ]
+    },
+    {
+     "c": "준동사·비교",
+     "o": [
+      "serve",
+      "served",
+      "serving",
+      "server"
+     ],
+     "a": 2,
+     "why": "look forward to의 to는 전치사라 동명사가 와요. 뒤에 목적어 you가 있으니 serving이 맞아요.",
+     "no": [
+      "look forward to의 to는 전치사라 동사원형이 올 수 없어요.",
+      "served는 과거형·과거분사라 전치사 뒤에서 목적어 you를 받지 못해요.",
+      "",
+      "server는 명사(서버, 종업원)라 뒤에 목적어 you가 올 수 없어요."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1:p6:2",
+   "type": "공지",
+   "title": "Elevator maintenance",
+   "text": "Notice to All Tenants of the Corwin Building\n\nPlease be advised that the east elevator will be out of service from Monday, June 9, to Wednesday, June 11. During this time, technicians from Lift-Pro Services will replace the motor and {{1}} the control panel. The work is part of the building's regular safety program.\n\nThe west elevator will remain in operation as usual. {{2}}, because it will be the only elevator available, it may be crowded during the morning rush hour. Tenants who are expecting large deliveries during these three days are asked to schedule {{3}} for later in the week. {{4}}\n\nWe apologize for any inconvenience and thank you for your patience.\n\nCorwin Building Management",
+   "k": "코윈 빌딩 전 입주자께 알립니다\n\n6월 9일 월요일부터 6월 11일 수요일까지 동쪽 엘리베이터 운행이 중단됨을 알려 드립니다. 이 기간에 리프트프로 서비스 기술자들이 모터를 교체하고 제어판을 업그레이드할 예정입니다. 이 작업은 건물 정기 안전 프로그램의 일부입니다.\n\n서쪽 엘리베이터는 평소대로 운행합니다. 그러나 유일하게 이용할 수 있는 엘리베이터이므로 아침 출근 시간에는 붐빌 수 있습니다. 이 사흘 동안 대형 배송을 받을 예정인 입주자께서는 배송 일정을 그 주 후반으로 잡아 주시기 바랍니다. 그러면 서쪽 엘리베이터를 다른 입주자들도 이용할 수 있게 됩니다.\n\n불편을 드려 죄송하며 양해해 주셔서 감사합니다.\n\n코윈 빌딩 관리사무소",
+   "qs": [
+    {
+     "c": "동사",
+     "o": [
+      "upgraded",
+      "upgrading",
+      "upgrade",
+      "upgrades"
+     ],
+     "a": 2,
+     "why": "will replace the motor and ___ the control panel 구조예요. and가 will 뒤의 동사 두 개를 잇기 때문에 동사원형 upgrade가 와요.",
+     "no": [
+      "and로 will replace와 나란히 이어지므로 will 뒤 동사원형이 와야 해요.",
+      "will 뒤에 이어지는 동사라 -ing형은 맞지 않아요.",
+      "",
+      "will 뒤에는 3인칭 단수형을 쓰지 않아요."
+     ]
+    },
+    {
+     "c": "연결어",
+     "o": [
+      "However",
+      "Therefore",
+      "Similarly",
+      "Instead"
+     ],
+     "a": 0,
+     "why": "앞 문장은 '서쪽은 평소대로 운행한다'는 좋은 소식이고, 뒤는 '하지만 붐빌 수 있다'는 단서예요. 대조를 나타내는 However가 맞아요.",
+     "no": [
+      "",
+      "'평소대로 운행한다 → 그러므로 붐빈다'는 원인과 결과가 맞지 않아요.",
+      "Similarly는 비슷한 내용을 이을 때 써요.",
+      "Instead는 앞의 것을 대신할 때 써요."
+     ]
+    },
+    {
+     "c": "대명사·관계사",
+     "o": [
+      "it",
+      "theirs",
+      "themselves",
+      "them"
+     ],
+     "a": 3,
+     "why": "일정을 잡는 대상은 앞에 나온 large deliveries(복수)라 목적격 복수 them이 맞아요.",
+     "no": [
+      "it은 단수라 복수 deliveries를 가리킬 수 없어요.",
+      "theirs는 '그들의 것'이라 배송 일정 대상이 아니에요.",
+      "재귀대명사는 주어(Tenants)와 같은 대상일 때 쓰는데, 입주자 자신을 일정에 잡는 게 아니에요.",
+      ""
+     ]
+    },
+    {
+     "c": "문장 넣기",
+     "o": [
+      "The new motor was installed in the east elevator last month.",
+      "This will help keep the west elevator available for other tenants.",
+      "The east elevator was recently repainted.",
+      "Rent payments are due at the end of each month."
+     ],
+     "a": 1,
+     "why": "바로 앞에서 대형 배송을 뒤로 미뤄 달라고 했어요. '그러면 서쪽 엘리베이터를 다른 입주자도 쓸 수 있다'는 이유가 이어지는 게 자연스러워요.",
+     "no": [
+      "모터 교체는 6월 9~11일에 할 예정이라 내용이 맞지 않아요.",
+      "",
+      "배송 일정 이야기 뒤에 오기에는 관계가 없어요.",
+      "엘리베이터 공지와 관계없는 내용이에요."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1:p6:3",
+   "type": "광고",
+   "title": "Greenleaf Fitness opening",
+   "text": "Greenleaf Fitness Is Coming to Downtown Riverton!\n\nGreenleaf Fitness is excited to announce the opening of its newest location at 220 Harbor Avenue on September 1. The 2,000-square-meter facility {{1}} modern exercise equipment, a heated indoor pool, and three studios for group classes.\n\nTo celebrate, we are offering a special rate to anyone who signs up during the month of September. New members will pay just $25 per month for their first year, a {{2}} of 40 percent off our regular price. {{3}}\n\nIn addition, all new members receive two free sessions with a personal trainer. Our trainers will design a program that fits your schedule and goals, {{4}} you are a beginner or an experienced athlete.\n\nVisit www.greenleaffitness.com to book a tour today!",
+   "k": "그린리프 피트니스가 리버턴 시내에 옵니다!\n\n그린리프 피트니스가 9월 1일 하버 애비뉴 220번지에 최신 지점을 연다는 소식을 기쁘게 알려 드립니다. 2,000제곱미터 규모의 시설에는 최신 운동 기구, 실내 온수 수영장, 그룹 수업용 스튜디오 3곳이 갖춰질 예정입니다.\n\n이를 기념해 9월 한 달 동안 가입하는 모든 분께 특별 요금을 제공합니다. 신규 회원은 첫해 동안 월 25달러만 내시면 되는데, 정상가에서 40퍼센트 할인된 가격입니다. 이 혜택은 9월 30일 전에 가입하는 분만 받으실 수 있습니다.\n\n또한 모든 신규 회원은 개인 트레이너와의 무료 수업 2회를 받습니다. 초보자든 숙련된 운동선수든 트레이너가 일정과 목표에 맞는 프로그램을 짜 드립니다.\n\n오늘 www.greenleaffitness.com에서 시설 둘러보기를 예약하세요!",
+   "qs": [
+    {
+     "c": "동사",
+     "o": [
+      "will feature",
+      "featured",
+      "has featured",
+      "was featuring"
+     ],
+     "a": 0,
+     "why": "앞 문장에서 9월 1일에 '새로 연다(Is Coming, announce the opening)'고 했으니 아직 열지 않은 시설이에요. 앞으로 갖출 것이라 미래 will feature가 맞아요.",
+     "no": [
+      "",
+      "아직 문을 열지 않은 시설이라 과거형은 맞지 않아요.",
+      "9월 1일에 처음 여는 곳이라 지금까지 갖춰 왔다는 현재완료는 맞지 않아요.",
+      "과거진행형이라 앞으로 열 시설과 맞지 않아요."
+     ]
+    },
+    {
+     "c": "어휘",
+     "o": [
+      "refund",
+      "deposit",
+      "discount",
+      "payment"
+     ],
+     "a": 2,
+     "why": "'정상가에서 40퍼센트를 깎은(off our regular price)' 것은 할인이라 discount가 맞아요.",
+     "no": [
+      "refund는 이미 낸 돈을 돌려받는 것이라 가입 요금과 맞지 않아요.",
+      "deposit은 계약금·보증금이라 '40퍼센트 할인'과 맞지 않아요.",
+      "",
+      "payment는 '지불(금)'이라 'off our regular price(정상가에서 빼는)'와 어울리지 않아요."
+     ]
+    },
+    {
+     "c": "문장 넣기",
+     "o": [
+      "The pool will be closed for repairs throughout September.",
+      "This offer is available only to those who join before September 30.",
+      "Our downtown location has been open for ten years.",
+      "Personal training sessions are not offered at this location."
+     ],
+     "a": 1,
+     "why": "앞에서 특별 요금을 소개했으니, 그 혜택(This offer)의 조건을 덧붙이는 문장이 이어지는 게 자연스러워요.",
+     "no": [
+      "앞에서 수영장을 시설 자랑으로 소개했고, 새로 여는 곳이라 9월 내내 수리한다는 건 흐름에 맞지 않아요.",
+      "",
+      "'최신 지점을 새로 연다'는 내용과 모순돼요.",
+      "바로 뒤에서 개인 트레이너 무료 수업 2회를 준다고 해서 모순돼요."
+     ]
+    },
+    {
+     "c": "연결어",
+     "o": [
+      "either",
+      "both",
+      "unless",
+      "whether"
+     ],
+     "a": 3,
+     "why": "___ you are a beginner or an experienced athlete에서 or와 짝을 이뤄 '~이든 ~이든'을 뜻하는 whether가 맞아요.",
+     "no": [
+      "either는 either A or B로 써서 절을 이끄는 접속사가 아니에요.",
+      "both는 both A and B로 and와 짝이에요.",
+      "unless는 '~하지 않는 한'이라 뜻이 맞지 않아요.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1:p6:4",
+   "type": "메모",
+   "title": "New expense reporting system",
+   "text": "MEMO\n\nTo: All Sales Staff\nFrom: Priya Raman, Finance Director\nDate: April 2\nSubject: New expense reporting system\n\nStarting May 1, all travel expenses must be submitted through ExpensePoint, our new online reporting system. Paper forms will no longer be accepted after that date.\n\nThe new system will make the process faster and more {{1}}. Instead of mailing receipts to the finance office, you will simply take a photo of each receipt with your phone and upload it. {{2}}, reimbursements will be processed within five business days rather than three weeks.\n\nTo help everyone get used to the system, the finance team {{3}} training sessions on April 15 and April 22. Each session lasts about one hour. {{4}}\n\nPlease contact me if you have any questions.",
+   "k": "메모\n\n수신: 영업부 전 직원\n발신: 프리야 라만, 재무 이사\n날짜: 4월 2일\n제목: 새 경비 보고 시스템\n\n5월 1일부터 모든 출장 경비는 새 온라인 보고 시스템인 익스펜스포인트로 제출해야 합니다. 그날 이후에는 종이 양식을 더 이상 받지 않습니다.\n\n새 시스템은 처리 과정을 더 빠르고 정확하게 해 줄 것입니다. 영수증을 재무팀에 우편으로 보내는 대신 휴대전화로 영수증을 하나씩 찍어 올리기만 하면 됩니다. 그 결과 경비 환급이 3주가 아니라 영업일 기준 5일 안에 처리됩니다.\n\n모두가 시스템에 익숙해지도록 재무팀은 4월 15일과 4월 22일에 교육을 진행할 예정입니다. 교육은 각각 약 1시간입니다. 자리를 예약하려면 4월 10일까지 사내 인트라넷에서 신청해 주세요.\n\n궁금한 점이 있으면 저에게 연락해 주세요.",
+   "qs": [
+    {
+     "c": "품사",
+     "o": [
+      "accurately",
+      "accuracy",
+      "accurateness",
+      "accurate"
+     ],
+     "a": 3,
+     "why": "make the process faster and more ___ 구조로, faster(형용사)와 and로 나란히 이어지는 목적격 보어 자리예요. 형용사 accurate가 맞아요.",
+     "no": [
+      "accurately는 부사라 make A ___ 구조의 보어가 될 수 없어요.",
+      "accuracy는 명사라 more와 함께 형용사 faster와 나란히 놓일 수 없어요.",
+      "accurateness도 명사라 보어인 형용사 자리에 맞지 않아요.",
+      ""
+     ]
+    },
+    {
+     "c": "연결어",
+     "o": [
+      "Nevertheless",
+      "As a result",
+      "In contrast",
+      "Even so"
+     ],
+     "a": 1,
+     "why": "앞 문장은 '사진으로 바로 올린다'는 원인, 뒤 문장은 '환급이 5일 안에 처리된다'는 결과예요. As a result(그 결과)가 맞아요.",
+     "no": [
+      "Nevertheless는 '그럼에도 불구하고'라 앞뒤가 반대일 때 써요.",
+      "",
+      "In contrast는 대조할 때 써요.",
+      "Even so도 '그렇다 해도'라 양보·대조예요."
+     ]
+    },
+    {
+     "c": "동사",
+     "o": [
+      "held",
+      "has held",
+      "will hold",
+      "was holding"
+     ],
+     "a": 2,
+     "why": "메모 날짜(Date: April 2)보다 뒤인 4월 15일과 22일의 일이라 미래 will hold가 맞아요.",
+     "no": [
+      "메모 날짜가 4월 2일이라 4월 15·22일 교육은 아직 오지 않은 일이에요.",
+      "현재완료는 이미 한 일에 써서 앞으로 있을 교육과 맞지 않아요.",
+      "",
+      "과거진행형이라 미래 일정과 맞지 않아요."
+     ]
+    },
+    {
+     "c": "문장 넣기",
+     "o": [
+      "To reserve a spot, please sign up on the company intranet by April 10.",
+      "The sessions were well attended by the sales team.",
+      "Paper forms will continue to be accepted until the end of the year.",
+      "Receipts should be mailed to the finance office within a week."
+     ],
+     "a": 0,
+     "why": "앞에서 교육 날짜와 시간을 알렸으니, 교육 신청 방법이 이어지는 게 자연스러워요.",
+     "no": [
+      "",
+      "교육은 아직 열리지 않았으니 과거형 내용과 맞지 않아요.",
+      "5월 1일 이후 종이 양식을 받지 않는다는 내용과 모순돼요.",
+      "영수증을 우편 대신 사진으로 올린다는 내용과 모순돼요."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2260 @@
+{
+ "p1": [
+  {
+   "id": "m2:l1:01",
+   "scene": "박물관 전시실. 한 남자가 사다리 위에 올라서서 벽 높은 곳에 액자를 다는 중이다. 바닥에는 공구 상자가 뚜껑이 열린 채 놓여 있고, 관람객은 보이지 않는다.",
+   "st": [
+    "A man is climbing down a ladder.",
+    "Some visitors are looking at a painting.",
+    "A toolbox is being closed.",
+    "A man is hanging a frame on a wall."
+   ],
+   "a": 3,
+   "sk": [
+    "남자가 사다리에서 내려오고 있다.",
+    "관람객들이 그림을 보고 있다.",
+    "공구 상자가 닫히고 있다.",
+    "남자가 벽에 액자를 걸고 있다."
+   ],
+   "why": "남자는 사다리 위에서 액자를 거는 중이라 hanging a frame on a wall 문장이 맞아요. 사다리는 있지만 내려오는 동작은 아니고(사물은 맞고 동작이 틀린 함정), 관람객은 없어요. 공구 상자는 열려 있는 상태라 is being closed(닫히는 중)도 틀려요."
+  },
+  {
+   "id": "m2:l1:02",
+   "scene": "농장 헛간 앞에 건초 더미 여러 개가 층층이 쌓여 있다. 그 옆 나무 울타리에 손수레 한 대가 기대어 세워져 있고, 사람은 보이지 않는다.",
+   "st": [
+    "A farmer is loading a cart.",
+    "A cart is being pushed along a path.",
+    "Bales of hay have been stacked near a barn.",
+    "A fence is being painted."
+   ],
+   "a": 2,
+   "sk": [
+    "농부가 수레에 짐을 싣고 있다.",
+    "수레가 길을 따라 밀려가고 있다.",
+    "건초 더미가 헛간 근처에 쌓여 있다.",
+    "울타리가 페인트칠되고 있다."
+   ],
+   "why": "사람이 없는 사진은 have been stacked처럼 '이미 놓여 있는 상태'를 말하는 문장이 정답이 되기 쉬워요. 사람이 없으니 농부가 싣는 동작, 수레를 미는 동작(is being pushed), 칠하는 동작(is being painted)은 모두 틀려요."
+  },
+  {
+   "id": "m2:l1:03",
+   "scene": "치과 접수 데스크에서 여자가 직원에게 카드를 건네고 있다. 대기실 의자에는 남자 한 명이 앉아 잡지를 펼쳐 보고 있다.",
+   "st": [
+    "A man is reading a magazine in a waiting area.",
+    "A woman is filling out a form at a counter.",
+    "Some chairs are being arranged in a row.",
+    "A dentist is examining a patient."
+   ],
+   "a": 0,
+   "sk": [
+    "남자가 대기실에서 잡지를 읽고 있다.",
+    "여자가 카운터에서 양식을 작성하고 있다.",
+    "의자들이 일렬로 배치되고 있다.",
+    "치과의사가 환자를 진찰하고 있다."
+   ],
+   "why": "대기실 의자에 앉은 남자가 잡지를 보고 있으니 첫 문장이 맞아요. 여자는 카운터에서 카드를 건네는 중이지 양식을 쓰는 게 아니에요. 의자를 옮기는 사람은 없고(is being arranged 함정), 치과의사와 환자는 장면에 없어요."
+  },
+  {
+   "id": "m2:l1:04",
+   "scene": "여객선 선착장. 부두에 배 한 척이 밧줄로 묶여 정박해 있고, 부두 위에는 구명조끼가 담긴 상자 몇 개가 한 줄로 놓여 있다. 사람은 없다.",
+   "st": [
+    "Passengers are boarding a ferry.",
+    "A boat is docked at a pier.",
+    "Some life jackets are being handed out.",
+    "A boat is sailing under a bridge."
+   ],
+   "a": 1,
+   "sk": [
+    "승객들이 여객선에 타고 있다.",
+    "배가 부두에 정박해 있다.",
+    "구명조끼가 나눠지고 있다.",
+    "배가 다리 아래로 항해하고 있다."
+   ],
+   "why": "배가 부두에 묶여 있으니 is docked(정박해 있다)가 맞아요. 사람이 없으니 승객이 타는 장면이나 구명조끼를 나눠 주는 동작(are being handed out)은 틀려요. 배는 멈춰 있고 다리도 없어서 마지막 문장도 틀려요."
+  },
+  {
+   "id": "m2:l1:05",
+   "scene": "출판사 사무실. 여자가 책장 앞에 서서 팔을 뻗어 맨 위 칸에 있는 책 한 권을 꺼내고 있다. 옆 책상에는 원고 뭉치가 쌓여 있다.",
+   "st": [
+    "She's reaching for a book on a shelf.",
+    "She's stacking some papers on a desk.",
+    "She's sitting at a desk.",
+    "She's shelving some books."
+   ],
+   "a": 0,
+   "sk": [
+    "그녀는 선반의 책을 잡으려고 손을 뻗고 있다.",
+    "그녀는 책상 위에 서류를 쌓고 있다.",
+    "그녀는 책상에 앉아 있다.",
+    "그녀는 책들을 책장에 꽂고 있다."
+   ],
+   "why": "맨 위 칸 책을 꺼내려고 팔을 뻗고 있으니 reaching for가 맞아요. 원고가 쌓여 있는 건 상태일 뿐 여자가 쌓는 동작은 아니에요. 여자는 서 있고, shelving(책장에 꽂다)은 꺼내는 것과 반대 동작이라 shelf와 소리만 비슷하게 만든 함정이에요."
+  },
+  {
+   "id": "m2:l1:06",
+   "scene": "실내 체육관에서 두 사람이 네트를 사이에 두고 배드민턴을 치고 있다. 코트 옆 벤치에는 물병 두 개와 수건 몇 장이 놓여 있고, 벤치에 앉은 사람은 없다.",
+   "st": [
+    "They're putting up a net.",
+    "Some towels have been left on a bench.",
+    "A man is sitting on a bench.",
+    "Some water is being poured into bottles."
+   ],
+   "a": 1,
+   "sk": [
+    "그들은 네트를 설치하고 있다.",
+    "수건 몇 장이 벤치 위에 놓여 있다.",
+    "남자가 벤치에 앉아 있다.",
+    "물이 병에 부어지고 있다."
+   ],
+   "why": "벤치 위에 수건이 놓여 있으니 have been left(놓여 있다)가 맞아요. 네트는 이미 설치되어 있고 두 사람은 경기 중이라 putting up(설치하는 중)은 틀려요. 벤치에 앉은 사람은 없고, 물을 따르는 사람도 없어요."
+  }
+ ],
+ "p2": [
+  {
+   "id": "m2:l2:01",
+   "q": "Where is the new staff lounge?",
+   "r": [
+    "On the third floor, next to the elevators.",
+    "Yes, it's very new.",
+    "I'd like a more comfortable chair."
+   ],
+   "a": 0,
+   "k": "새 직원 휴게실은 어디에 있나요?",
+   "rk": [
+    "3층 엘리베이터 옆에요.",
+    "네, 아주 새것이에요.",
+    "더 편한 의자가 있으면 좋겠어요."
+   ],
+   "why": "Where(어디)로 물었으니 위치로 답한 응답이 맞아요.",
+   "no": [
+    "",
+    "의문사 의문문에는 Yes/No로 답하지 않아요. new를 반복한 함정이에요.",
+    "휴게실을 떠올리게 하는 chair로 연상시킨 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:02",
+   "q": "Who's leading the museum tour this afternoon?",
+   "r": [
+    "It's about two hours long.",
+    "Ms. Okafor from the education team.",
+    "Yes, I toured it last year."
+   ],
+   "a": 1,
+   "k": "오늘 오후 박물관 투어는 누가 진행하나요?",
+   "rk": [
+    "두 시간 정도 걸려요.",
+    "교육팀의 오카포 씨요.",
+    "네, 작년에 둘러봤어요."
+   ],
+   "why": "Who(누구)로 물었으니 사람 이름으로 답한 응답이 맞아요.",
+   "no": [
+    "How long(얼마나 오래)에 맞는 답이에요.",
+    "",
+    "의문사 의문문에 Yes로 답했고, tour를 반복한 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:03",
+   "q": "When will the winter ferry schedule be posted?",
+   "r": [
+    "Probably by the end of the week.",
+    "At the ticket office by the pier.",
+    "I already mailed the letter."
+   ],
+   "a": 0,
+   "k": "겨울 여객선 시간표는 언제 게시되나요?",
+   "rk": [
+    "아마 이번 주 말까지는요.",
+    "부두 옆 매표소에서요.",
+    "편지는 이미 부쳤어요."
+   ],
+   "why": "When(언제)으로 물었으니 시점(이번 주 말까지)으로 답한 응답이 맞아요.",
+   "no": [
+    "",
+    "Where에 맞는 장소 답이에요.",
+    "post(게시하다)를 '우편으로 보내다'로 연상시킨 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:04",
+   "q": "Why was my dental appointment moved?",
+   "r": [
+    "At two thirty on Thursday.",
+    "Dr. Kwan had to leave for an emergency.",
+    "Yes, I'll move it for you."
+   ],
+   "a": 1,
+   "k": "제 치과 예약이 왜 변경됐나요?",
+   "rk": [
+    "목요일 2시 반에요.",
+    "콴 선생님께서 응급 상황으로 자리를 비우셔야 했어요.",
+    "네, 제가 옮겨 드릴게요."
+   ],
+   "why": "Why(왜)로 물었으니 이유(응급 상황)를 말한 응답이 맞아요.",
+   "no": [
+    "When에 맞는 시간 답이에요.",
+    "",
+    "Why 의문문에 Yes로 답했고, move를 반복한 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:05",
+   "q": "How many copies of the catalog should I print?",
+   "r": [
+    "Let's see how many people registered first.",
+    "It's printed on recycled paper.",
+    "Yes, the copier is working now."
+   ],
+   "a": 0,
+   "k": "카탈로그를 몇 부 인쇄해야 하나요?",
+   "rk": [
+    "먼저 몇 명이 등록했는지 확인해 봐요.",
+    "그건 재생지에 인쇄돼요.",
+    "네, 복사기는 이제 작동해요."
+   ],
+   "why": "숫자를 바로 말하지 않고 '등록 인원부터 확인하자'고 답한 간접 응답이 자연스러워요.",
+   "no": [
+    "",
+    "print를 반복했을 뿐 수량과 상관없어요.",
+    "How many 의문문에 Yes로 답했고 copies와 비슷한 copier로 만든 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:06",
+   "q": "Would you like me to e-mail you the manuscript?",
+   "r": [
+    "He's a well-known author.",
+    "Yes, I sent it yesterday.",
+    "A printed copy would be easier for me to read."
+   ],
+   "a": 2,
+   "k": "원고를 이메일로 보내 드릴까요?",
+   "rk": [
+    "그는 유명한 작가예요.",
+    "네, 어제 보냈어요.",
+    "저는 인쇄본이 읽기 더 편할 것 같아요."
+   ],
+   "why": "이메일로 보내 주겠다는 제안에 '인쇄본이 더 좋다'고 다른 방법을 원한 간접 응답이 맞아요.",
+   "no": [
+    "manuscript에서 author를 연상시킨 함정이고, He가 누군지도 알 수 없어요.",
+    "상대가 보내 주겠다는 제안인데 내가 보냈다고 하면 맞지 않아요.",
+    ""
+   ]
+  },
+  {
+   "id": "m2:l2:07",
+   "q": "Are you going to the farmers market on Saturday or Sunday?",
+   "r": [
+    "Saturday morning, before it gets crowded.",
+    "Yes, the vegetables there are fresh.",
+    "I bought it at the market."
+   ],
+   "a": 0,
+   "k": "농산물 시장에 토요일에 가세요, 일요일에 가세요?",
+   "rk": [
+    "붐비기 전에 토요일 아침에요.",
+    "네, 거기 채소가 신선해요.",
+    "그건 시장에서 샀어요."
+   ],
+   "why": "둘 중 하나를 고르는 선택 의문문이라 토요일을 고른 응답이 맞아요.",
+   "no": [
+    "",
+    "선택 의문문에는 보통 Yes/No로 답하지 않아요.",
+    "market을 반복했을 뿐 요일을 고르지 않았어요."
+   ]
+  },
+  {
+   "id": "m2:l2:08",
+   "q": "Didn't the sports center extend its opening hours?",
+   "r": [
+    "It's about ten minutes from here.",
+    "I extended my lease last month.",
+    "Only on weekdays."
+   ],
+   "a": 2,
+   "k": "스포츠센터가 운영 시간을 늘리지 않았나요?",
+   "rk": [
+    "여기서 10분 정도 거리예요.",
+    "저는 지난달에 임대 계약을 연장했어요.",
+    "평일에만요."
+   ],
+   "why": "부정 의문문은 일반 의문문처럼 풀면 돼요. '평일에만 늘렸다'는 뜻으로 답한 응답이 맞아요.",
+   "no": [
+    "거리를 묻는 질문에 맞는 답이에요.",
+    "extend를 반복한 함정이에요.",
+    ""
+   ]
+  },
+  {
+   "id": "m2:l2:09",
+   "q": "The projector in Room B isn't working.",
+   "r": [
+    "No, I didn't project that.",
+    "Room B is larger than Room A.",
+    "I'll call the technician right away."
+   ],
+   "a": 2,
+   "k": "B 회의실 프로젝터가 작동하지 않아요.",
+   "rk": [
+    "아니요, 저는 그걸 예상하지 않았어요.",
+    "B 회의실이 A 회의실보다 더 커요.",
+    "바로 기술자를 부를게요."
+   ],
+   "why": "문제 상황을 알리는 평서문에 해결책(기술자 호출)으로 답한 응답이 맞아요.",
+   "no": [
+    "projector와 소리가 비슷한 project(예상하다)로 만든 함정이에요.",
+    "Room B를 반복했을 뿐 문제와 상관없어요.",
+    ""
+   ]
+  },
+  {
+   "id": "m2:l2:10",
+   "q": "Why don't we have the team lunch at the new Thai restaurant?",
+   "r": [
+    "Sure, I've heard good things about it.",
+    "Because lunch was served late.",
+    "About twelve people."
+   ],
+   "a": 0,
+   "k": "팀 점심을 새로 생긴 태국 음식점에서 하는 게 어때요?",
+   "rk": [
+    "좋아요, 거기 평이 좋다고 들었어요.",
+    "점심이 늦게 나와서요.",
+    "열두 명쯤이요."
+   ],
+   "why": "Why don't we ~?는 이유를 묻는 게 아니라 '~하는 게 어때요?'라는 제안이에요. 수락한 응답이 맞아요.",
+   "no": [
+    "",
+    "Why를 이유 질문으로 착각하게 만든 함정이에요.",
+    "인원수를 묻는 질문에 맞는 답이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:11",
+   "q": "Has the paper shipment from the supplier arrived?",
+   "r": [
+    "I'd prefer paper plates.",
+    "It was delivered this morning.",
+    "He ships them overseas."
+   ],
+   "a": 1,
+   "k": "공급업체에서 보낸 종이 배송품이 도착했나요?",
+   "rk": [
+    "저는 종이 접시가 더 좋아요.",
+    "오늘 아침에 배달됐어요.",
+    "그는 그것들을 해외로 배송해요."
+   ],
+   "why": "도착했는지 묻는 질문에 '오늘 아침 배달됐다'고 답한 응답이 맞아요. Yes 없이도 정답이 될 수 있어요.",
+   "no": [
+    "paper를 반복한 함정이에요.",
+    "",
+    "shipment와 비슷한 ships로 만든 함정이고 He가 누군지도 알 수 없어요."
+   ]
+  },
+  {
+   "id": "m2:l2:12",
+   "q": "Which booth will we have at the trade fair?",
+   "r": [
+    "The organizers haven't assigned them yet.",
+    "Yes, it was a fair price.",
+    "For three days in May."
+   ],
+   "a": 0,
+   "k": "무역 박람회에서 우리는 어느 부스를 쓰게 되나요?",
+   "rk": [
+    "주최 측에서 아직 배정하지 않았어요.",
+    "네, 적당한 가격이었어요.",
+    "5월에 사흘 동안이요."
+   ],
+   "why": "'아직 배정되지 않았다(모른다)'는 간접 응답이 맞아요. TOEIC에서 자주 나오는 정답 유형이에요.",
+   "no": [
+    "",
+    "fair(박람회)를 '공정한'이라는 다른 뜻으로 쓴 함정이고, Which 의문문에 Yes로 답했어요.",
+    "기간(How long)에 맞는 답이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:13",
+   "q": "Could you help me move these boxes to the storage room?",
+   "r": [
+    "I moved to a new apartment last month.",
+    "Sure, just give me a minute.",
+    "The storage fee went up."
+   ],
+   "a": 1,
+   "k": "이 상자들을 창고로 옮기는 것 좀 도와줄 수 있어요?",
+   "rk": [
+    "저는 지난달에 새 아파트로 이사했어요.",
+    "그럼요, 잠깐만 기다려 주세요.",
+    "보관료가 올랐어요."
+   ],
+   "why": "도움 요청에 수락(Sure)으로 답한 응답이 맞아요.",
+   "no": [
+    "move를 '이사하다'라는 뜻으로 반복한 함정이에요.",
+    "",
+    "storage를 반복한 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:14",
+   "q": "You've reviewed the contract, haven't you?",
+   "r": [
+    "It's a two-year contract.",
+    "I'm still going through the last section.",
+    "Yes, the view from here is great."
+   ],
+   "a": 1,
+   "k": "계약서 검토하셨죠, 그렇죠?",
+   "rk": [
+    "2년짜리 계약이에요.",
+    "아직 마지막 부분을 보고 있어요.",
+    "네, 여기서 보는 경치가 멋져요."
+   ],
+   "why": "검토했는지 확인하는 부가 의문문에 '아직 보는 중이다(다 못 했다)'라고 답한 간접 응답이 맞아요.",
+   "no": [
+    "contract를 반복했을 뿐 검토 여부와 상관없어요.",
+    "",
+    "reviewed와 소리가 비슷한 view로 만든 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:15",
+   "q": "What time does the last ferry leave for the island?",
+   "r": [
+    "It takes about forty minutes.",
+    "I left it on the island.",
+    "There's one at nine fifteen."
+   ],
+   "a": 2,
+   "k": "섬으로 가는 마지막 여객선은 몇 시에 떠나나요?",
+   "rk": [
+    "40분 정도 걸려요.",
+    "그건 섬에 두고 왔어요.",
+    "9시 15분에 한 대 있어요."
+   ],
+   "why": "What time(몇 시)으로 물었으니 시각으로 답한 응답이 맞아요.",
+   "no": [
+    "소요 시간(How long)에 맞는 답이에요.",
+    "leave의 과거형 left와 island를 반복한 함정이에요.",
+    ""
+   ]
+  },
+  {
+   "id": "m2:l2:16",
+   "q": "How did the author's book signing go?",
+   "r": [
+    "At the bookstore downtown.",
+    "We sold out of copies in an hour.",
+    "She signed up for the class."
+   ],
+   "a": 1,
+   "k": "그 작가 사인회는 어떻게 됐어요?",
+   "rk": [
+    "시내 서점에서요.",
+    "한 시간 만에 책이 다 팔렸어요.",
+    "그녀는 그 수업에 등록했어요."
+   ],
+   "why": "How did ~ go?는 '어떻게 됐어요?'라는 결과 질문이에요. '한 시간 만에 매진됐다'는 결과로 답한 응답이 맞아요.",
+   "no": [
+    "Where에 맞는 장소 답이에요.",
+    "",
+    "signing과 비슷한 signed up(등록하다)으로 만든 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:17",
+   "q": "Should I book the large meeting room or the small one?",
+   "r": [
+    "Yes, please book it.",
+    "The meeting went well.",
+    "The small one should be enough."
+   ],
+   "a": 2,
+   "k": "큰 회의실을 예약할까요, 작은 회의실을 예약할까요?",
+   "rk": [
+    "네, 예약해 주세요.",
+    "회의는 잘 진행됐어요.",
+    "작은 걸로 충분할 거예요."
+   ],
+   "why": "선택 의문문이라 둘 중 작은 회의실을 고른 응답이 맞아요.",
+   "no": [
+    "선택 의문문에 Yes로 답하면 무엇을 고른 건지 알 수 없어요.",
+    "meeting을 반복한 함정이에요.",
+    ""
+   ]
+  },
+  {
+   "id": "m2:l2:18",
+   "q": "I can't find the visitor badges for tomorrow.",
+   "r": [
+    "Tomorrow at ten o'clock.",
+    "I found the book very interesting.",
+    "Ms. Reyes keeps them in her desk drawer."
+   ],
+   "a": 2,
+   "k": "내일 쓸 방문객 출입증을 못 찾겠어요.",
+   "rk": [
+    "내일 10시에요.",
+    "저는 그 책이 아주 재미있었어요.",
+    "레예스 씨가 책상 서랍에 보관해요."
+   ],
+   "why": "못 찾겠다는 말에 보관 위치를 알려 준 응답이 맞아요.",
+   "no": [
+    "tomorrow를 반복했을 뿐 찾는 문제와 상관없어요.",
+    "find(찾다)의 과거형 found를 '~라고 생각하다'라는 다른 뜻으로 쓴 함정이에요.",
+    ""
+   ]
+  },
+  {
+   "id": "m2:l2:19",
+   "q": "Where can I park during the renovation?",
+   "r": [
+    "It'll take about three weeks.",
+    "There's a temporary lot behind the gym.",
+    "The park closes at sunset."
+   ],
+   "a": 1,
+   "k": "공사 기간에는 어디에 주차할 수 있나요?",
+   "rk": [
+    "3주 정도 걸릴 거예요.",
+    "체육관 뒤에 임시 주차장이 있어요.",
+    "공원은 해 질 녘에 문을 닫아요."
+   ],
+   "why": "Where(어디)로 물었으니 장소(임시 주차장)로 답한 응답이 맞아요.",
+   "no": [
+    "공사 기간(How long)에 맞는 답이에요.",
+    "",
+    "park(주차하다)를 '공원'이라는 뜻으로 쓴 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:20",
+   "q": "Do you know who's in charge of the volunteer program?",
+   "r": [
+    "Yes, there's no charge for it.",
+    "Mr. Lindqvist took it over last month.",
+    "They volunteered on Saturday."
+   ],
+   "a": 1,
+   "k": "자원봉사 프로그램 담당자가 누군지 아세요?",
+   "rk": [
+    "네, 그건 무료예요.",
+    "린드크비스트 씨가 지난달에 맡았어요.",
+    "그들은 토요일에 자원봉사를 했어요."
+   ],
+   "why": "Do you know who ~?는 결국 '누구'를 묻는 질문이라 담당자 이름으로 답한 응답이 맞아요.",
+   "no": [
+    "charge(담당)를 '요금'이라는 뜻으로 쓴 함정이에요.",
+    "",
+    "volunteer를 반복한 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:21",
+   "q": "Why is the gallery closed today?",
+   "r": [
+    "Didn't you see the notice about the new exhibit?",
+    "It closes at six on weekdays.",
+    "I live close to the gallery."
+   ],
+   "a": 0,
+   "k": "오늘 미술관이 왜 문을 닫았나요?",
+   "rk": [
+    "새 전시 준비에 관한 공지 못 보셨어요?",
+    "평일에는 6시에 닫아요.",
+    "저는 미술관 근처에 살아요."
+   ],
+   "why": "되묻는 형태지만 '새 전시 때문'이라는 이유를 알려 주는 간접 응답이라 맞아요.",
+   "no": [
+    "",
+    "오늘 문을 닫은 이유가 아니라 평소 마감 시간이에요.",
+    "closed와 철자가 같은 close(가까운)로 만든 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:22",
+   "q": "Would you mind looking over my sales report before the meeting?",
+   "r": [
+    "The meeting room is on the left.",
+    "It sold very well last year.",
+    "Not at all. Send it over."
+   ],
+   "a": 2,
+   "k": "회의 전에 제 영업 보고서 좀 봐 주실 수 있을까요?",
+   "rk": [
+    "회의실은 왼쪽에 있어요.",
+    "그건 작년에 아주 잘 팔렸어요.",
+    "그럼요. 보내 주세요."
+   ],
+   "why": "Would you mind ~?에 Not at all(전혀 꺼리지 않아요)은 '해 줄게요'라는 수락이에요.",
+   "no": [
+    "meeting을 반복한 함정이에요.",
+    "sales에서 sold를 연상시킨 함정이에요.",
+    ""
+   ]
+  },
+  {
+   "id": "m2:l2:23",
+   "q": "The client wants to move the deadline up by two days.",
+   "r": [
+    "Then we'll need extra help with the design.",
+    "He moved to Chicago.",
+    "About two hours ago."
+   ],
+   "a": 0,
+   "k": "고객이 마감일을 이틀 앞당기고 싶어 해요.",
+   "rk": [
+    "그럼 디자인 작업에 추가 인력이 필요하겠네요.",
+    "그는 시카고로 이사했어요.",
+    "두 시간쯤 전에요."
+   ],
+   "why": "마감이 당겨진다는 말에 '그럼 인력이 더 필요하다'고 대응한 응답이 자연스러워요.",
+   "no": [
+    "",
+    "move를 '이사하다'로 반복한 함정이에요.",
+    "two를 반복했을 뿐 내용과 상관없어요."
+   ]
+  },
+  {
+   "id": "m2:l2:24",
+   "q": "Isn't the orchard tour included in the ticket price?",
+   "r": [
+    "Only for groups of ten or more.",
+    "We picked about twenty kilos.",
+    "The price tag is missing."
+   ],
+   "a": 0,
+   "k": "과수원 투어는 입장권 가격에 포함되어 있지 않나요?",
+   "rk": [
+    "10명 이상 단체에만요.",
+    "우리는 20킬로그램 정도 땄어요.",
+    "가격표가 없어요."
+   ],
+   "why": "포함 여부를 묻는 부정 의문문에 '단체에만 포함된다'는 조건으로 답한 응답이 맞아요.",
+   "no": [
+    "",
+    "과수원에서 과일 따기를 연상시켰을 뿐 질문에 답하지 않았어요.",
+    "price를 반복한 함정이에요."
+   ]
+  },
+  {
+   "id": "m2:l2:25",
+   "q": "When are you planning to take your vacation?",
+   "r": [
+    "To the coast, probably.",
+    "For about a week.",
+    "I haven't decided yet."
+   ],
+   "a": 2,
+   "k": "휴가는 언제 갈 계획이에요?",
+   "rk": [
+    "아마 해안 쪽으로요.",
+    "일주일 정도요.",
+    "아직 안 정했어요."
+   ],
+   "why": "'아직 안 정했다'는 간접 응답은 거의 모든 질문에 정답이 될 수 있어요.",
+   "no": [
+    "Where에 맞는 답이에요.",
+    "기간(How long)에 맞는 답이에요.",
+    ""
+   ]
+  }
+ ],
+ "p3": [
+  {
+   "id": "m2:l3:01",
+   "title": "Changing a ferry time",
+   "table": "Harbor Line Ferry - Weekday Departures\nDeparture | Arrival at Pell Island\n7:40 A.M. | 8:30 A.M.\n9:15 A.M. | 10:05 A.M.\n11:00 A.M. | 11:50 A.M.\n1:30 P.M. | 2:20 P.M.",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Harbor Line Ferries, this is Tomas. How can I help you?"
+    },
+    {
+     "s": "W",
+     "t": "Hi. I have a ticket for the seven forty ferry to Pell Island tomorrow, but my meeting there was moved to later in the day. Can I take a later boat?"
+    },
+    {
+     "s": "M",
+     "t": "Sure. There's no fee for changing times on the same day. Which departure would you like?"
+    },
+    {
+     "s": "W",
+     "t": "My meeting starts at noon, and the office is a twenty-minute walk from the terminal, so I need to arrive by eleven thirty."
+    },
+    {
+     "s": "M",
+     "t": "All right. I'll put you on the latest boat that gets you there in time."
+    },
+    {
+     "s": "W",
+     "t": "Great. Also, is there somewhere at the terminal to leave a bicycle?"
+    },
+    {
+     "s": "M",
+     "t": "Yes, there's a covered bike rack next to the ticket office. It's free, but you'll need to bring your own lock."
+    }
+   ],
+   "k": "남: 하버 라인 페리, 토마스입니다. 무엇을 도와드릴까요?\n여: 안녕하세요. 내일 펠 섬으로 가는 7시 40분 배표가 있는데, 그곳 회의가 더 늦은 시간으로 바뀌었어요. 더 늦은 배로 바꿀 수 있을까요?\n남: 물론이죠. 같은 날 시간을 바꾸는 건 수수료가 없어요. 어느 출발편을 원하세요?\n여: 회의가 정오에 시작하고, 사무실이 터미널에서 걸어서 20분 걸려서 11시 30분까지는 도착해야 해요.\n남: 알겠습니다. 시간 안에 도착하는 가장 늦은 배로 바꿔 드릴게요.\n여: 좋아요. 그리고 터미널에 자전거를 둘 곳이 있나요?\n남: 네, 매표소 옆에 지붕 있는 자전거 거치대가 있어요. 무료지만 자물쇠는 직접 가져오셔야 해요.",
+   "qs": [
+    {
+     "q": "Why is the woman calling?",
+     "qk": "여자가 전화한 이유는?",
+     "o": [
+      "To report a lost item",
+      "To change a reservation",
+      "To complain about a delay",
+      "To ask about a group discount"
+     ],
+     "a": 1,
+     "why": "여자가 7시 40분 배표를 '더 늦은 배로 바꿀 수 있는지' 물었어요. 예약 변경이 목적이에요."
+    },
+    {
+     "q": "Look at the graphic. Which ferry will the woman most likely take?",
+     "qk": "시각 자료를 보세요. 여자는 어느 배를 탈 것 같은가요?",
+     "o": [
+      "7:40 A.M.",
+      "9:15 A.M.",
+      "11:00 A.M.",
+      "1:30 P.M."
+     ],
+     "a": 1,
+     "why": "11시 30분까지 도착해야 하고, 남자는 '시간 안에 도착하는 가장 늦은 배'로 바꿔 준다고 했어요. 표에서 11시 30분 전에 도착하는 가장 늦은 배는 10시 5분 도착인 9시 15분 배예요. 11시 배는 11시 50분 도착이라 늦어요."
+    },
+    {
+     "q": "What does the man say the woman must do?",
+     "qk": "남자는 여자가 무엇을 해야 한다고 말하나요?",
+     "o": [
+      "Bring her own lock",
+      "Pay a small fee",
+      "Arrive at the terminal early",
+      "Show a photo ID"
+     ],
+     "a": 0,
+     "why": "자전거 거치대는 무료지만 '자물쇠는 직접 가져와야 한다(bring your own lock)'고 했어요. 시간 변경 수수료는 없다고 했으니 Pay a small fee는 틀려요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:02",
+   "title": "Rescheduling a dental cleaning",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Good morning, Brookside Dental. This is Hannah."
+    },
+    {
+     "s": "M",
+     "t": "Hi, this is Daniel Ortiz. I have a cleaning scheduled for Thursday at nine, but I just found out I have to fly to Denver for work that day."
+    },
+    {
+     "s": "W",
+     "t": "No problem, Mr. Ortiz. Would next Monday at the same time work for you?"
+    },
+    {
+     "s": "M",
+     "t": "Hmm, Mondays are when we have our weekly team meeting."
+    },
+    {
+     "s": "W",
+     "t": "I see. Well, Dr. Patel also has an opening on Tuesday at four thirty."
+    },
+    {
+     "s": "M",
+     "t": "That's perfect. Oh, and I've changed insurance companies since my last visit."
+    },
+    {
+     "s": "W",
+     "t": "Then please bring your new insurance card with you so we can update your file."
+    }
+   ],
+   "k": "여: 안녕하세요, 브룩사이드 치과의 해나입니다.\n남: 안녕하세요, 대니얼 오티스입니다. 목요일 9시에 스케일링 예약이 있는데, 그날 출장으로 덴버에 가야 한다는 걸 방금 알았어요.\n여: 괜찮습니다, 오티스 씨. 다음 주 월요일 같은 시간은 괜찮으세요?\n남: 음, 월요일은 저희 주간 팀 회의가 있는 날이에요.\n여: 그렇군요. 그럼 파텔 선생님이 화요일 4시 30분에도 비어 있어요.\n남: 딱 좋네요. 아, 그리고 지난번 방문 이후로 보험사를 바꿨어요.\n여: 그럼 기록을 갱신할 수 있게 새 보험 카드를 가져와 주세요.",
+   "qs": [
+    {
+     "q": "Why is the man calling?",
+     "qk": "남자가 전화한 이유는?",
+     "o": [
+      "To reschedule an appointment",
+      "To ask about a bill",
+      "To request a referral to a specialist",
+      "To cancel a business trip"
+     ],
+     "a": 0,
+     "why": "목요일 예약이 있는데 출장 때문에 갈 수 없다고 하고, 다른 날짜를 잡았어요. 예약 변경이 목적이에요. 출장은 취소하는 게 아니라 가야 하는 상황이에요."
+    },
+    {
+     "q": "What does the man imply when he says, \"Mondays are when we have our weekly team meeting\"?",
+     "qk": "남자가 \"월요일은 주간 팀 회의가 있는 날이에요\"라고 말한 의도는?",
+     "o": [
+      "He wants to invite the woman to a meeting.",
+      "He forgot about a meeting.",
+      "He is not available at the suggested time.",
+      "He usually works from home on Mondays."
+     ],
+     "a": 2,
+     "why": "여자가 월요일 같은 시간을 제안하자 회의가 있다고 답했고, 이어서 여자가 다른 날을 제안했어요. '그 시간은 안 된다'는 뜻이에요."
+    },
+    {
+     "q": "What is the man asked to bring?",
+     "qk": "남자는 무엇을 가져오라는 요청을 받나요?",
+     "o": [
+      "A payment receipt",
+      "His previous dental records",
+      "A completed health form",
+      "An updated insurance card"
+     ],
+     "a": 3,
+     "why": "보험사를 바꿨다고 하자 여자가 '새 보험 카드를 가져와 달라(bring your new insurance card)'고 했어요. new를 updated로 바꿔 말했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:03",
+   "title": "A rejected book cover",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Kenji, Martin, thanks for coming. I wanted to check on the cover for Lena Brandt's new novel. The printer needs the final files by the twentieth."
+    },
+    {
+     "s": "M",
+     "t": "That's actually why I asked Martin to join us. The author didn't like any of the three designs we sent her."
+    },
+    {
+     "s": "M2",
+     "t": "Right. She felt they all looked like covers for a thriller, but the book is really a quiet family drama."
+    },
+    {
+     "s": "W",
+     "t": "I see. Can you come up with something new in time?"
+    },
+    {
+     "s": "M2",
+     "t": "I can, if I get her feedback quickly. I'd like to set up a video call with her this week."
+    },
+    {
+     "s": "W",
+     "t": "Good idea. Kenji, could you contact her agent and arrange that?"
+    },
+    {
+     "s": "M",
+     "t": "Sure. I'll e-mail the agent this afternoon."
+    }
+   ],
+   "k": "여: 켄지, 마틴, 와 줘서 고마워요. 레나 브란트의 새 소설 표지가 어떻게 되고 있는지 확인하고 싶었어요. 인쇄소는 20일까지 최종 파일이 필요해요.\n남: 사실 그래서 마틴에게도 오라고 했어요. 작가가 우리가 보낸 시안 세 개를 모두 마음에 들어 하지 않았어요.\n남2: 맞아요. 전부 스릴러 표지처럼 보인다고 했는데, 그 책은 사실 잔잔한 가족 드라마거든요.\n여: 그렇군요. 시간 안에 새 시안을 만들 수 있어요?\n남2: 작가 의견을 빨리 받으면 가능해요. 이번 주에 작가와 화상 통화를 잡고 싶어요.\n여: 좋은 생각이에요. 켄지, 작가 에이전트에게 연락해서 일정을 잡아 줄래요?\n남: 그럼요. 오늘 오후에 에이전트에게 이메일을 보낼게요.",
+   "qs": [
+    {
+     "q": "What are the speakers mainly discussing?",
+     "qk": "화자들은 주로 무엇에 대해 이야기하나요?",
+     "o": [
+      "The price of a printing job",
+      "An author's travel schedule",
+      "The design of a book cover",
+      "The plot of a new thriller"
+     ],
+     "a": 2,
+     "why": "처음부터 소설 표지(cover)를 확인하고 싶다고 했고, 작가가 시안을 거절해서 새로 만드는 이야기를 해요."
+    },
+    {
+     "q": "Why did the author reject the designs?",
+     "qk": "작가가 시안을 거절한 이유는?",
+     "o": [
+      "They did not suit the type of story.",
+      "They were too costly to print.",
+      "They showed the wrong title.",
+      "They were sent after a deadline."
+     ],
+     "a": 0,
+     "why": "'스릴러 표지처럼 보이는데 책은 가족 드라마'라고 했어요. 책의 장르와 맞지 않았다는 뜻이에요. thriller라는 단어가 나오지만 책이 스릴러인 건 아니에요."
+    },
+    {
+     "q": "What will Kenji do this afternoon?",
+     "qk": "켄지는 오늘 오후에 무엇을 할 건가요?",
+     "o": [
+      "Revise a cover design",
+      "Contact the author's agent",
+      "Visit a printing company",
+      "Read a manuscript"
+     ],
+     "a": 1,
+     "why": "여자가 '켄지, 에이전트에게 연락해 달라'고 하자 남자(켄지)가 '오늘 오후에 에이전트에게 이메일을 보내겠다'고 했어요. 표지 수정은 마틴의 일이에요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:04",
+   "title": "Ordering fruit from a farm",
+   "table": "Greenhollow Farm - Wholesale Prices (per crate)\nStrawberries | $42\nBlueberries | $48\nPeaches | $36\nCherries | $55",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Greenhollow Farm, Ruth speaking."
+    },
+    {
+     "s": "M",
+     "t": "Hi, Ruth. It's Owen from Juniper Cafe. I'd like to place my order for the weekend."
+    },
+    {
+     "s": "W",
+     "t": "Of course. The usual two crates of strawberries?"
+    },
+    {
+     "s": "M",
+     "t": "Yes, and we're adding a summer tart to the menu, so I need one crate of something else, too. Our chef said either peaches or cherries would work, so whichever costs less."
+    },
+    {
+     "s": "W",
+     "t": "Got it. And will you pick it up, or should we deliver?"
+    },
+    {
+     "s": "M",
+     "t": "Delivery, please. Our van is in the repair shop this week."
+    },
+    {
+     "s": "W",
+     "t": "OK. Deliveries go out Friday morning. I'll send you a text when the truck leaves the farm."
+    }
+   ],
+   "k": "여: 그린할로 농장, 루스입니다.\n남: 안녕하세요, 루스. 주니퍼 카페의 오언이에요. 주말 주문을 하고 싶어요.\n여: 네. 늘 하시던 딸기 두 상자요?\n남: 네, 그리고 메뉴에 여름 타르트를 추가해서 다른 과일도 한 상자 필요해요. 셰프가 복숭아나 체리 둘 다 괜찮다고 해서, 더 싼 쪽으로 주세요.\n여: 알겠습니다. 직접 가져가실 건가요, 배달해 드릴까요?\n남: 배달해 주세요. 이번 주에 저희 밴이 정비소에 있어서요.\n여: 네. 배달은 금요일 아침에 나가요. 트럭이 농장을 출발하면 문자 드릴게요.",
+   "qs": [
+    {
+     "q": "Where does the man most likely work?",
+     "qk": "남자는 어디에서 일할 것 같은가요?",
+     "o": [
+      "At a grocery store",
+      "At a café",
+      "At a farm",
+      "At a repair shop"
+     ],
+     "a": 1,
+     "why": "주니퍼 카페(Juniper Cafe)의 오언이라고 소개했고, 메뉴에 타르트를 추가한다며 셰프(chef)도 언급했어요. 카페에서 일해요. 농장은 전화를 받은 여자의 직장이고, 정비소는 밴이 맡겨진 곳일 뿐이에요."
+    },
+    {
+     "q": "Look at the graphic. How much will the man pay for the new item?",
+     "qk": "시각 자료를 보세요. 남자는 새 품목에 얼마를 낼까요?",
+     "o": [
+      "$42",
+      "$48",
+      "$36",
+      "$55"
+     ],
+     "a": 2,
+     "why": "복숭아와 체리 중 더 싼 쪽을 달라고 했어요. 표에서 복숭아는 36달러, 체리는 55달러라 복숭아 36달러예요. 42달러는 원래 주문하는 딸기 가격이에요."
+    },
+    {
+     "q": "Why does the man request a delivery?",
+     "qk": "남자가 배달을 요청하는 이유는?",
+     "o": [
+      "His vehicle is being repaired.",
+      "His café is short of staff.",
+      "The farm is far from his business.",
+      "He needs the order early in the morning."
+     ],
+     "a": 0,
+     "why": "'밴이 이번 주에 정비소에 있다(in the repair shop)'고 했어요. 차량이 수리 중이라는 뜻이에요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:05",
+   "title": "Museum audio guides",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Priya, have you seen the visitor survey results for the new audio guides?"
+    },
+    {
+     "s": "W",
+     "t": "I just read them. Most people liked the content, but a lot of them said the devices were hard to use."
+    },
+    {
+     "s": "M",
+     "t": "I noticed that, too. Older visitors especially had trouble changing tracks."
+    },
+    {
+     "s": "W",
+     "t": "What if we let people listen on their own phones instead? We could put a code next to each painting."
+    },
+    {
+     "s": "M",
+     "t": "Well, not everyone brings headphones."
+    },
+    {
+     "s": "W",
+     "t": "True. But we could sell inexpensive ones at the front desk."
+    },
+    {
+     "s": "M",
+     "t": "That might work. Let's bring it up at Thursday's staff meeting."
+    }
+   ],
+   "k": "남: 프리야, 새 오디오 가이드에 대한 관람객 설문 결과 봤어요?\n여: 방금 읽었어요. 대부분 내용은 좋아했는데, 기기가 쓰기 어렵다는 사람이 많았어요.\n남: 저도 봤어요. 특히 나이 드신 관람객들이 트랙을 바꾸는 걸 어려워했어요.\n여: 대신 각자 휴대폰으로 듣게 하면 어때요? 그림마다 옆에 코드를 붙여 두면 돼요.\n남: 글쎄요, 모두가 헤드폰을 가져오는 건 아니잖아요.\n여: 맞아요. 그래도 안내 데스크에서 저렴한 헤드폰을 팔 수 있어요.\n남: 그거 괜찮겠네요. 목요일 직원 회의에서 이야기해 봐요.",
+   "qs": [
+    {
+     "q": "What are the speakers discussing?",
+     "qk": "화자들은 무엇에 대해 이야기하나요?",
+     "o": [
+      "A new painting exhibition",
+      "Ticket prices for older visitors",
+      "Problems with a Web site",
+      "Feedback about audio guides"
+     ],
+     "a": 3,
+     "why": "새 오디오 가이드에 대한 관람객 설문 결과(feedback)를 두고 이야기해요."
+    },
+    {
+     "q": "Why does the man say, \"not everyone brings headphones\"?",
+     "qk": "남자가 \"모두가 헤드폰을 가져오는 건 아니잖아요\"라고 말한 이유는?",
+     "o": [
+      "To request more headphones for staff",
+      "To point out a drawback of an idea",
+      "To explain why sales have been low",
+      "To agree with a decision"
+     ],
+     "a": 1,
+     "why": "여자가 '각자 휴대폰으로 듣자'고 제안하자 남자가 이 말을 했고, 여자가 '맞아요, 그래도 헤드폰을 팔면 된다'고 보완했어요. 제안의 문제점을 지적한 거예요."
+    },
+    {
+     "q": "What does the man suggest?",
+     "qk": "남자는 무엇을 제안하나요?",
+     "o": [
+      "Conducting another survey",
+      "Hiring more front desk staff",
+      "Replacing the paintings' labels",
+      "Discussing an idea at a meeting"
+     ],
+     "a": 3,
+     "why": "마지막에 '목요일 직원 회의에서 이야기해 보자(bring it up)'고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:06",
+   "title": "A pool closure",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Excuse me, I'm a member here. I just saw a sign saying the pool is closed. Do you know when it'll reopen?"
+    },
+    {
+     "s": "M",
+     "t": "I'm sorry about that. One of the water pumps broke last night, and the replacement part won't arrive until Wednesday."
+    },
+    {
+     "s": "W",
+     "t": "Oh, no. I'm training for a triathlon next month, so I swim almost every day."
+    },
+    {
+     "s": "M",
+     "t": "I understand. In the meantime, our partner center on Lake Street is letting our members use their pool for free. You just need to show your membership card."
+    },
+    {
+     "s": "W",
+     "t": "That's helpful. Is it far from here?"
+    },
+    {
+     "s": "M",
+     "t": "It's about ten minutes by bus. Here, let me print a map for you."
+    }
+   ],
+   "k": "여: 실례합니다, 저 여기 회원인데요. 수영장이 문을 닫았다는 안내문을 방금 봤어요. 언제 다시 여는지 아세요?\n남: 죄송합니다. 어젯밤 수조 펌프 하나가 고장 났는데, 교체 부품이 수요일에야 도착해요.\n여: 아, 이런. 다음 달 철인 3종 경기 준비 중이라 거의 매일 수영하거든요.\n남: 이해합니다. 그동안 레이크 가에 있는 제휴 센터에서 저희 회원들이 수영장을 무료로 이용할 수 있어요. 회원 카드만 보여 주시면 돼요.\n여: 도움이 되네요. 여기서 먼가요?\n남: 버스로 10분 정도예요. 여기, 지도를 출력해 드릴게요.",
+   "qs": [
+    {
+     "q": "What problem does the man mention?",
+     "qk": "남자는 어떤 문제를 언급하나요?",
+     "o": [
+      "Some equipment is broken.",
+      "A class has been canceled.",
+      "A membership card has expired.",
+      "The pool is too crowded."
+     ],
+     "a": 0,
+     "why": "'수조 펌프 하나가 고장 났다(broke)'고 했어요. 장비 고장이 문제예요."
+    },
+    {
+     "q": "Why does the woman swim almost every day?",
+     "qk": "여자가 거의 매일 수영하는 이유는?",
+     "o": [
+      "She works as a swimming coach.",
+      "Her doctor recommended it.",
+      "She is preparing for a competition.",
+      "She lives close to the center."
+     ],
+     "a": 2,
+     "why": "'다음 달 철인 3종 경기(triathlon)를 준비 중'이라고 했어요. 경기 준비를 competition으로 바꿔 말했어요."
+    },
+    {
+     "q": "What will the man most likely do next?",
+     "qk": "남자는 다음에 무엇을 할 것 같은가요?",
+     "o": [
+      "Print a map",
+      "Call a bus company",
+      "Issue a refund",
+      "Order a replacement part"
+     ],
+     "a": 0,
+     "why": "마지막에 '지도를 출력해 드릴게요(let me print a map)'라고 했어요. 부품은 이미 주문되어 수요일에 온다고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:07",
+   "title": "Switching to new accounting software",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Hi, Grace, Aisha. Do you have a minute? It's about the switch to the new accounting software next week."
+    },
+    {
+     "s": "W",
+     "t": "Sure, Paul. Is it still happening on Monday?"
+    },
+    {
+     "s": "M",
+     "t": "Yes, but transferring the data will take longer than we expected. The system won't be available until noon."
+    },
+    {
+     "s": "W2",
+     "t": "That's a problem for my team. We usually process supplier payments first thing Monday morning."
+    },
+    {
+     "s": "M",
+     "t": "Could you do them on Friday afternoon instead?"
+    },
+    {
+     "s": "W2",
+     "t": "I think so. A few invoices still need approval, but I'll ask the managers to sign them by Thursday."
+    },
+    {
+     "s": "W",
+     "t": "What about training? Most of us haven't even seen the program yet."
+    },
+    {
+     "s": "M",
+     "t": "The vendor is holding an online session on Friday at ten. I'll send everyone the link today."
+    }
+   ],
+   "k": "남: 그레이스, 아이샤, 잠깐 시간 있어요? 다음 주 새 회계 소프트웨어로 바꾸는 것 때문에요.\n여: 그럼요, 폴. 여전히 월요일에 하는 거예요?\n남: 네, 그런데 데이터를 옮기는 데 예상보다 오래 걸려요. 시스템이 정오까지는 사용할 수 없어요.\n여2: 그건 우리 팀에 문제예요. 우리는 보통 월요일 아침 일찍 공급업체 대금을 처리하거든요.\n남: 대신 금요일 오후에 처리할 수 있어요?\n여2: 될 것 같아요. 아직 승인이 필요한 송장이 몇 개 있는데, 관리자들께 목요일까지 서명해 달라고 할게요.\n여: 교육은요? 우리 대부분은 아직 그 프로그램을 본 적도 없어요.\n남: 공급업체가 금요일 10시에 온라인 교육을 해요. 오늘 모두에게 링크를 보낼게요.",
+   "qs": [
+    {
+     "q": "What will happen next week?",
+     "qk": "다음 주에 무슨 일이 있나요?",
+     "o": [
+      "An office will be moved to a new location.",
+      "A supplier contract will be renewed.",
+      "Some managers will visit a client.",
+      "A new computer program will be introduced."
+     ],
+     "a": 3,
+     "why": "다음 주에 '새 회계 소프트웨어로 바꾼다(switch)'고 했어요. 새 프로그램 도입이에요."
+    },
+    {
+     "q": "What does one of the women say her team usually does on Monday mornings?",
+     "qk": "여자 중 한 명은 자기 팀이 월요일 아침에 보통 무엇을 한다고 하나요?",
+     "o": [
+      "Makes payments to suppliers",
+      "Holds a weekly meeting",
+      "Prepares sales reports",
+      "Trains new employees"
+     ],
+     "a": 0,
+     "why": "'월요일 아침 일찍 공급업체 대금(supplier payments)을 처리한다'고 했어요."
+    },
+    {
+     "q": "What does the man say he will do today?",
+     "qk": "남자는 오늘 무엇을 하겠다고 하나요?",
+     "o": [
+      "Sign some invoices",
+      "Share a link to a training session",
+      "Call the software vendor",
+      "Back up some data"
+     ],
+     "a": 1,
+     "why": "'공급업체의 온라인 교육이 금요일 10시에 있고, 오늘 모두에게 링크를 보내겠다'고 했어요. 송장 서명은 관리자들이 할 일이에요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:08",
+   "title": "Finding an office in a building",
+   "table": "Corbett Tower Directory\nFloor 2 | Halvorsen Insurance\nFloor 3 | Mira Design Studio\nFloor 4 | Talbot Wren Law Offices\nFloor 5 | Eastgate Recruiting",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Excuse me. I have a job interview at Mira Design Studio at two o'clock. Is this the right building?"
+    },
+    {
+     "s": "M",
+     "t": "It is, but the directory is out of date. Mira switched floors with the recruiting agency last month."
+    },
+    {
+     "s": "W",
+     "t": "Oh, thanks for letting me know. Do I need to sign in somewhere?"
+    },
+    {
+     "s": "M",
+     "t": "Yes. All visitors have to show photo identification at the security desk. Then you'll get a pass for the elevator."
+    },
+    {
+     "s": "W",
+     "t": "OK. I'm a bit early. Is there anywhere to get coffee nearby?"
+    },
+    {
+     "s": "M",
+     "t": "There's a cafe in the lobby, just around the corner."
+    }
+   ],
+   "k": "여: 실례합니다. 2시에 미라 디자인 스튜디오에서 면접이 있는데요. 이 건물이 맞나요?\n남: 맞아요. 그런데 안내판이 옛날 거예요. 미라는 지난달에 채용 대행사와 층을 바꿨어요.\n여: 아, 알려 주셔서 감사해요. 어디서 방문 등록을 해야 하나요?\n남: 네. 모든 방문객은 보안 데스크에서 사진이 있는 신분증을 보여 줘야 해요. 그러면 엘리베이터 출입증을 받으실 거예요.\n여: 네. 제가 좀 일찍 왔는데, 근처에 커피 마실 곳이 있나요?\n남: 로비 모퉁이를 돌면 바로 카페가 있어요.",
+   "qs": [
+    {
+     "q": "Why is the woman visiting the building?",
+     "qk": "여자가 건물을 방문한 이유는?",
+     "o": [
+      "To deliver some designs",
+      "To attend a job interview",
+      "To meet a lawyer",
+      "To buy an insurance policy"
+     ],
+     "a": 1,
+     "why": "'2시에 미라 디자인 스튜디오에서 면접(job interview)이 있다'고 했어요."
+    },
+    {
+     "q": "Look at the graphic. Which floor will the woman go to?",
+     "qk": "시각 자료를 보세요. 여자는 몇 층으로 갈까요?",
+     "o": [
+      "Floor 2",
+      "Floor 3",
+      "Floor 4",
+      "Floor 5"
+     ],
+     "a": 3,
+     "why": "미라는 채용 대행사와 층을 바꿨다고 했어요. 표에서 채용 대행사(Eastgate Recruiting)는 5층이니 미라는 이제 5층이에요. 안내판에 적힌 3층은 옛날 정보예요."
+    },
+    {
+     "q": "What does the man tell the woman to do?",
+     "qk": "남자는 여자에게 무엇을 하라고 하나요?",
+     "o": [
+      "Use the stairs",
+      "Wait in the lobby",
+      "Show identification",
+      "Call the studio"
+     ],
+     "a": 2,
+     "why": "'모든 방문객은 보안 데스크에서 사진 신분증을 보여 줘야 한다'고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:09",
+   "title": "Catering a retirement party",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Hi, I'm calling from Westbrook Engineering. We're having a retirement party for one of our directors on the fifteenth, and I'd like to order food for about forty people."
+    },
+    {
+     "s": "W",
+     "t": "Congratulations to your director. We'd be happy to help. Would you like a buffet or individual boxed meals?"
+    },
+    {
+     "s": "M",
+     "t": "A buffet, I think. People will be walking around and chatting rather than sitting at tables."
+    },
+    {
+     "s": "W",
+     "t": "Great. Our buffet packages start at eighteen dollars per person. Do any of your guests have dietary restrictions?"
+    },
+    {
+     "s": "M",
+     "t": "A few people are vegetarian, but I'll have to check about allergies."
+    },
+    {
+     "s": "W",
+     "t": "No problem. I'll e-mail you our menu now, and you can send me the final details by Friday."
+    }
+   ],
+   "k": "남: 안녕하세요, 웨스트브룩 엔지니어링에서 전화드려요. 15일에 이사님 한 분의 은퇴 파티가 있는데, 40명 정도 먹을 음식을 주문하고 싶어요.\n여: 이사님께 축하드려요. 기꺼이 도와드릴게요. 뷔페로 하시겠어요, 개별 도시락으로 하시겠어요?\n남: 뷔페가 좋겠어요. 사람들이 테이블에 앉아 있기보다는 돌아다니면서 이야기를 나눌 거라서요.\n여: 좋아요. 뷔페 패키지는 1인당 18달러부터예요. 손님 중에 식단 제한이 있는 분이 있나요?\n남: 몇 명은 채식주의자인데, 알레르기는 확인해 봐야 해요.\n여: 괜찮아요. 지금 메뉴를 이메일로 보내 드릴 테니, 금요일까지 최종 내용을 보내 주세요.",
+   "qs": [
+    {
+     "q": "What event is the man planning?",
+     "qk": "남자는 어떤 행사를 계획하고 있나요?",
+     "o": [
+      "A retirement celebration",
+      "A product launch",
+      "A client dinner",
+      "A training workshop"
+     ],
+     "a": 0,
+     "why": "'이사님 한 분의 은퇴 파티(retirement party)'라고 했어요."
+    },
+    {
+     "q": "Why does the man choose a buffet?",
+     "qk": "남자가 뷔페를 고른 이유는?",
+     "o": [
+      "Guests will be moving around and talking.",
+      "It is cheaper than boxed meals.",
+      "The event room has no tables.",
+      "Many guests are vegetarian."
+     ],
+     "a": 0,
+     "why": "'사람들이 앉아 있기보다 돌아다니며 이야기할 것'이라고 했어요. 가격 비교는 하지 않았고, 테이블이 없다는 말도 없어요."
+    },
+    {
+     "q": "What does the man need to find out?",
+     "qk": "남자는 무엇을 알아봐야 하나요?",
+     "o": [
+      "How many guests will attend",
+      "Where the party will be held",
+      "When the menu will be sent",
+      "Whether any guests have allergies"
+     ],
+     "a": 3,
+     "why": "'알레르기는 확인해 봐야 한다(I'll have to check about allergies)'고 했어요. 인원은 이미 40명 정도라고 말했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:10",
+   "title": "A moving date problem",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Marcus, the moving company just called. They can't come on Saturday because one of their trucks broke down."
+    },
+    {
+     "s": "M",
+     "t": "Seriously? We've already told all the staff to pack their desks by Friday."
+    },
+    {
+     "s": "W",
+     "t": "I know. They offered to come on Sunday instead, at no extra charge."
+    },
+    {
+     "s": "M",
+     "t": "Sunday is fine for us, but the building manager said the freight elevator is reserved for another tenant that day."
+    },
+    {
+     "s": "W",
+     "t": "I'll call the building manager and see if we can share it. If not, the movers could come the following Saturday."
+    },
+    {
+     "s": "M",
+     "t": "Let's try for Sunday first. People won't be able to work if their things are packed in boxes for a whole week."
+    }
+   ],
+   "k": "여: 마커스, 이사업체에서 방금 전화 왔어요. 트럭 한 대가 고장 나서 토요일에 못 온대요.\n남: 정말요? 이미 직원들한테 금요일까지 책상을 다 싸라고 말해 뒀는데요.\n여: 알아요. 대신 일요일에 추가 요금 없이 오겠다고 했어요.\n남: 일요일은 우리는 괜찮은데, 건물 관리인이 그날 화물 엘리베이터는 다른 입주사가 예약했다고 했어요.\n여: 건물 관리인에게 전화해서 같이 쓸 수 있는지 알아볼게요. 안 되면 이사업체가 그다음 토요일에 올 수 있대요.\n남: 일단 일요일로 해 봐요. 짐이 일주일 내내 상자에 들어 있으면 사람들이 일을 못 하잖아요.",
+   "qs": [
+    {
+     "q": "What problem does the woman report?",
+     "qk": "여자는 어떤 문제를 알리나요?",
+     "o": [
+      "Some boxes were damaged.",
+      "An elevator is out of order.",
+      "A moving company must change its schedule.",
+      "A moving fee has increased."
+     ],
+     "a": 2,
+     "why": "'이사업체가 트럭 고장으로 토요일에 못 온다'고 했어요. 엘리베이터는 고장이 아니라 다른 입주사가 예약한 상태이고, 추가 요금은 없다고 했어요."
+    },
+    {
+     "q": "What does the man mean when he says, \"We've already told all the staff to pack their desks by Friday\"?",
+     "qk": "남자가 \"이미 직원들한테 금요일까지 책상을 다 싸라고 말해 뒀는데요\"라고 말한 의도는?",
+     "o": [
+      "He wants the staff to work more quickly.",
+      "He needs more packing materials.",
+      "He is worried about the effect of a change.",
+      "He thinks Friday is a holiday."
+     ],
+     "a": 2,
+     "why": "일정이 바뀐다는 소식에 '이미 직원들에게 공지했다'고 반응했어요. 일정 변경이 곤란하다는 걱정을 나타낸 거예요. 마지막에도 짐이 오래 상자에 있으면 일을 못 한다고 걱정해요."
+    },
+    {
+     "q": "What will the woman most likely do next?",
+     "qk": "여자는 다음에 무엇을 할 것 같은가요?",
+     "o": [
+      "Cancel the moving service",
+      "Contact the building manager",
+      "Tell the staff to unpack",
+      "Rent another truck"
+     ],
+     "a": 1,
+     "why": "'건물 관리인에게 전화해서(I'll call the building manager) 엘리베이터를 같이 쓸 수 있는지 알아보겠다'고 했고, 남자도 일요일부터 시도하자고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:11",
+   "title": "An interview invitation",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Hello, is this Ms. Achebe? This is Robert Lane from the Rialto Community Theater. You applied for our box office manager position."
+    },
+    {
+     "s": "W",
+     "t": "Yes, hello! Thank you for calling."
+    },
+    {
+     "s": "M",
+     "t": "We were impressed with your application, and we'd like to invite you for an interview. Are you available next Wednesday morning?"
+    },
+    {
+     "s": "W",
+     "t": "Wednesday morning is fine. Should I bring anything?"
+    },
+    {
+     "s": "M",
+     "t": "Yes, please bring the names and contact details of two references. Also, part of the interview is a short test on our ticketing software, so you might want to try the free demo on our Web site beforehand."
+    },
+    {
+     "s": "W",
+     "t": "I'll do that. Thanks so much."
+    }
+   ],
+   "k": "남: 안녕하세요, 아체베 씨인가요? 리알토 지역 극장의 로버트 레인입니다. 매표소 관리자 자리에 지원하셨죠.\n여: 네, 안녕하세요! 전화 주셔서 감사해요.\n남: 지원서가 인상적이어서 면접에 모시고 싶어요. 다음 주 수요일 오전에 시간 되세요?\n여: 수요일 오전 괜찮아요. 뭘 가져가야 할까요?\n남: 네, 추천인 두 분의 이름과 연락처를 가져와 주세요. 그리고 면접 중에 저희 발권 소프트웨어로 짧은 시험이 있으니, 미리 웹사이트에서 무료 체험판을 써 보시면 좋을 거예요.\n여: 그렇게 할게요. 정말 감사합니다.",
+   "qs": [
+    {
+     "q": "Why is the man calling?",
+     "qk": "남자가 전화한 이유는?",
+     "o": [
+      "To sell theater tickets",
+      "To confirm a performance time",
+      "To offer a refund",
+      "To arrange an interview"
+     ],
+     "a": 3,
+     "why": "지원서가 인상적이어서 '면접에 초대하고 싶다'며 날짜를 정했어요."
+    },
+    {
+     "q": "What is the woman asked to bring?",
+     "qk": "여자는 무엇을 가져오라는 요청을 받나요?",
+     "o": [
+      "A copy of her diploma",
+      "Contact information for references",
+      "A list of past performances",
+      "Her own laptop computer"
+     ],
+     "a": 1,
+     "why": "'추천인 두 명의 이름과 연락처(names and contact details of two references)'를 가져오라고 했어요."
+    },
+    {
+     "q": "What does the man recommend doing?",
+     "qk": "남자는 무엇을 하라고 권하나요?",
+     "o": [
+      "Arriving early to see the theater",
+      "Reading reviews of a play",
+      "Updating her résumé",
+      "Trying out some software online"
+     ],
+     "a": 3,
+     "why": "면접에 발권 소프트웨어 시험이 있으니 '웹사이트에서 무료 체험판을 미리 써 보라'고 권했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:12",
+   "title": "No compact cars left",
+   "lines": [
+    {
+     "s": "M",
+     "t": "Hi, I reserved a compact car under the name Felix Sandoval."
+    },
+    {
+     "s": "W",
+     "t": "Welcome, Mr. Sandoval. Let me check. I'm afraid all our compact cars are out right now. Some flights were canceled yesterday, and a lot of customers kept their cars an extra day."
+    },
+    {
+     "s": "M",
+     "t": "Oh, no. I have a meeting downtown in an hour."
+    },
+    {
+     "s": "W",
+     "t": "Let me ask my manager. Jessica, do we have anything else available?"
+    },
+    {
+     "s": "W2",
+     "t": "There's a midsize sedan ready in the garage. Mr. Sandoval, you can have it for the compact price."
+    },
+    {
+     "s": "M",
+     "t": "That would be great. Thank you."
+    },
+    {
+     "s": "W2",
+     "t": "You're welcome. Just pick up the keys from the attendant on level two of the garage."
+    }
+   ],
+   "k": "남: 안녕하세요, 펠릭스 산도발 이름으로 소형차를 예약했어요.\n여: 어서 오세요, 산도발 씨. 확인해 볼게요. 죄송하지만 지금 소형차가 모두 나가 있어요. 어제 항공편이 몇 개 취소돼서 많은 고객이 차를 하루 더 쓰셨거든요.\n남: 아, 이런. 한 시간 후에 시내에서 회의가 있는데요.\n여: 매니저에게 물어볼게요. 제시카, 다른 차 남은 거 있어요?\n여2: 주차장에 중형 세단이 준비돼 있어요. 산도발 씨, 소형차 가격으로 이용하시면 돼요.\n남: 정말 좋네요. 감사합니다.\n여2: 천만에요. 주차장 2층 직원에게서 열쇠를 받아 가세요.",
+   "qs": [
+    {
+     "q": "Where most likely are the speakers?",
+     "qk": "화자들은 어디에 있을 것 같은가요?",
+     "o": [
+      "At a car rental counter",
+      "At an airline check-in desk",
+      "At a hotel front desk",
+      "At an auto repair shop"
+     ],
+     "a": 0,
+     "why": "소형차를 예약했다고 하고, 차가 다 나갔다며 다른 차와 열쇠를 주는 대화예요. 렌터카 카운터예요. 항공편 취소 이야기는 차가 없는 이유일 뿐이에요."
+    },
+    {
+     "q": "Why are no compact cars available?",
+     "qk": "소형차가 없는 이유는?",
+     "o": [
+      "The cars are being cleaned.",
+      "A reservation was entered incorrectly.",
+      "Customers kept their cars longer than planned.",
+      "The garage is closed for repairs."
+     ],
+     "a": 2,
+     "why": "'항공편이 취소돼서 많은 고객이 차를 하루 더 썼다'고 했어요."
+    },
+    {
+     "q": "What does Jessica offer the man?",
+     "qk": "제시카는 남자에게 무엇을 제안하나요?",
+     "o": [
+      "A discount on a future rental",
+      "A ride to his meeting",
+      "A larger car at no extra cost",
+      "A refund of his deposit"
+     ],
+     "a": 2,
+     "why": "제시카(여2)가 '중형 세단을 소형차 가격으로 주겠다'고 했어요. 더 큰 차를 추가 비용 없이 주는 거예요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l3:13",
+   "title": "A mistake on some brochures",
+   "lines": [
+    {
+     "s": "W",
+     "t": "Hi, I'm here to pick up the brochures I ordered. The name is Silvia Moretti."
+    },
+    {
+     "s": "M",
+     "t": "Let me check. Here they are. Five hundred brochures for Lakeview Yoga Studio."
+    },
+    {
+     "s": "W",
+     "t": "That's right. Oh, wait. The phone number on the back is wrong. The last two digits are switched."
+    },
+    {
+     "s": "M",
+     "t": "Hmm, this is the file you approved on Monday, though."
+    },
+    {
+     "s": "W",
+     "t": "You're right. I must have missed it. How quickly could you reprint them?"
+    },
+    {
+     "s": "M",
+     "t": "We're busy this week, but I can have them ready by Thursday morning. There's a charge for reprinting, but I'll give you twenty percent off."
+    },
+    {
+     "s": "W",
+     "t": "Thank you. I'll send you the corrected file as soon as I get back to my office."
+    }
+   ],
+   "k": "여: 안녕하세요, 주문한 브로슈어를 찾으러 왔어요. 이름은 실비아 모레티예요.\n남: 확인해 볼게요. 여기 있네요. 레이크뷰 요가 스튜디오 브로슈어 500부요.\n여: 맞아요. 아, 잠깐만요. 뒷면 전화번호가 틀렸어요. 마지막 두 자리가 바뀌었어요.\n남: 음, 그런데 이건 월요일에 승인해 주신 파일이에요.\n여: 맞아요. 제가 놓쳤나 봐요. 얼마나 빨리 다시 인쇄할 수 있나요?\n남: 이번 주는 바쁘지만 목요일 아침까지는 준비해 드릴 수 있어요. 재인쇄 비용이 있지만 20퍼센트 할인해 드릴게요.\n여: 감사해요. 사무실에 돌아가자마자 수정한 파일을 보내 드릴게요.",
+   "qs": [
+    {
+     "q": "What problem does the woman notice?",
+     "qk": "여자는 어떤 문제를 발견하나요?",
+     "o": [
+      "Some brochures are missing.",
+      "Some contact information is incorrect.",
+      "The wrong paper was used.",
+      "The order is not ready yet."
+     ],
+     "a": 1,
+     "why": "'뒷면 전화번호가 틀렸다'고 했어요. 전화번호를 contact information으로 바꿔 말했어요."
+    },
+    {
+     "q": "Why does the man say, \"this is the file you approved on Monday, though\"?",
+     "qk": "남자가 \"그런데 이건 월요일에 승인해 주신 파일이에요\"라고 말한 이유는?",
+     "o": [
+      "To explain why the order was finished early",
+      "To ask the woman to approve a new design",
+      "To indicate that the shop did not make the error",
+      "To show that the order was placed by someone else"
+     ],
+     "a": 2,
+     "why": "여자가 오류를 지적하자 '당신이 승인한 파일'이라고 했고, 여자도 '제가 놓쳤나 보다'라고 인정했어요. 가게 잘못이 아니라는 뜻이에요. 그래서 재인쇄 비용도 받아요."
+    },
+    {
+     "q": "What does the man offer the woman?",
+     "qk": "남자는 여자에게 무엇을 제안하나요?",
+     "o": [
+      "Free delivery",
+      "A faster printing method",
+      "Additional copies",
+      "A discount"
+     ],
+     "a": 3,
+     "why": "재인쇄 비용이 있지만 '20퍼센트 할인해 주겠다'고 했어요."
+    }
+   ]
+  }
+ ],
+ "p4": [
+  {
+   "id": "m2:l4:01",
+   "title": "A museum tour",
+   "lines": [
+    {
+     "s": "N",
+     "t": "Good morning, everyone, and welcome to the Harwell Museum of Maritime History. My name is Elena, and I'll be your guide for the next hour."
+    },
+    {
+     "s": "N",
+     "t": "We'll start here in the main hall, where you can see a full-size model of a nineteenth-century fishing boat."
+    },
+    {
+     "s": "N",
+     "t": "After that, we'll go upstairs to the map room. It holds charts that sailors once used to cross the Atlantic."
+    },
+    {
+     "s": "N",
+     "t": "Photography is allowed throughout the museum. However, please don't use a flash in the map room, because bright light can damage the old paper."
+    },
+    {
+     "s": "N",
+     "t": "At the end of the tour, feel free to stop by our gift shop. If you show your ticket at the register, you'll get ten percent off anything you buy."
+    }
+   ],
+   "k": "안녕하세요, 여러분. 하웰 해양사 박물관에 오신 것을 환영합니다. 저는 엘레나이고, 앞으로 한 시간 동안 안내를 맡겠습니다.\n먼저 이곳 중앙 홀에서 시작하는데, 19세기 어선의 실물 크기 모형을 보실 수 있어요.\n그다음 위층 지도실로 갑니다. 그곳에는 선원들이 대서양을 건널 때 쓰던 해도가 있어요.\n박물관 전체에서 사진 촬영이 가능합니다. 하지만 지도실에서는 밝은 빛이 오래된 종이를 손상시킬 수 있으니 플래시는 쓰지 말아 주세요.\n투어가 끝나면 기념품점에 들러 보세요. 계산대에서 입장권을 보여 주시면 구매하시는 모든 상품을 10퍼센트 할인해 드려요.",
+   "qs": [
+    {
+     "q": "Who most likely is the speaker?",
+     "qk": "화자는 누구일 것 같은가요?",
+     "o": [
+      "A ship captain",
+      "A gift shop clerk",
+      "A history professor",
+      "A tour guide"
+     ],
+     "a": 3,
+     "why": "'앞으로 한 시간 동안 안내를 맡겠다(I'll be your guide)'고 하고 투어 순서를 설명해요."
+    },
+    {
+     "q": "Why are listeners asked not to use a flash?",
+     "qk": "청자들이 플래시를 쓰지 말라는 요청을 받는 이유는?",
+     "o": [
+      "It may disturb other visitors.",
+      "It is not allowed in the gift shop.",
+      "It can affect a video recording.",
+      "It could harm some old documents."
+     ],
+     "a": 3,
+     "why": "'밝은 빛이 오래된 종이를 손상시킬 수 있다'고 했어요. 지도실의 오래된 해도를 old documents로 바꿔 말했어요."
+    },
+    {
+     "q": "How can listeners receive a discount?",
+     "qk": "청자들은 어떻게 할인을 받을 수 있나요?",
+     "o": [
+      "By joining a membership program",
+      "By completing a survey",
+      "By showing their ticket",
+      "By buying two items"
+     ],
+     "a": 2,
+     "why": "'계산대에서 입장권을 보여 주면 10퍼센트 할인'이라고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l4:02",
+   "title": "A message from an editor",
+   "lines": [
+    {
+     "s": "N",
+     "t": "Hi, this is Wendy Cho from Fairmount Press, calling for Mr. Abubakar. I'm the editor who'll be working on your cookbook."
+    },
+    {
+     "s": "N",
+     "t": "I've finished reading the first five chapters, and I have to say, the recipes are wonderful."
+    },
+    {
+     "s": "N",
+     "t": "I do have one concern, though. Several recipes call for ingredients that are hard to find outside of big cities."
+    },
+    {
+     "s": "N",
+     "t": "Since our readers live all over the country, I'd like you to suggest a common substitute for each of those ingredients."
+    },
+    {
+     "s": "N",
+     "t": "I've marked them in the document I'm sending you by e-mail. Could you send me your changes by the end of the month?"
+    },
+    {
+     "s": "N",
+     "t": "That way we can stay on our publishing schedule. Thanks, and talk to you soon."
+    }
+   ],
+   "k": "안녕하세요, 페어마운트 출판사의 웬디 조입니다. 아부바카르 씨께 전화드렸어요. 저는 선생님의 요리책을 맡을 편집자예요.\n처음 다섯 장을 다 읽었는데, 정말이지 레시피가 훌륭해요.\n그런데 한 가지 걱정이 있어요. 몇몇 레시피에 대도시 밖에서는 구하기 어려운 재료가 들어가요.\n저희 독자들은 전국 곳곳에 살고 있으니, 그런 재료마다 흔한 대체 재료를 제안해 주셨으면 해요.\n이메일로 보내 드리는 문서에 해당 부분을 표시해 두었어요. 이달 말까지 수정본을 보내 주실 수 있을까요?\n그래야 출간 일정을 지킬 수 있어요. 감사합니다, 곧 다시 이야기해요.",
+   "qs": [
+    {
+     "q": "Who most likely is the listener?",
+     "qk": "청자는 누구일 것 같은가요?",
+     "o": [
+      "A chef at a restaurant",
+      "An author",
+      "A bookstore owner",
+      "A graphic designer"
+     ],
+     "a": 1,
+     "why": "화자가 '당신의 요리책(your cookbook)을 맡을 편집자'라고 했으니 청자는 책을 쓴 저자예요. 요리책이라 chef를 연상시키는 함정에 주의하세요."
+    },
+    {
+     "q": "What concern does the speaker mention?",
+     "qk": "화자는 어떤 걱정을 언급하나요?",
+     "o": [
+      "Some ingredients are difficult to obtain.",
+      "Some chapters are too long.",
+      "Some recipes have errors in them.",
+      "Some photos are of poor quality."
+     ],
+     "a": 0,
+     "why": "'몇몇 레시피 재료가 대도시 밖에서는 구하기 어렵다(hard to find)'고 했어요."
+    },
+    {
+     "q": "What does the speaker ask the listener to do by the end of the month?",
+     "qk": "화자는 청자에게 이달 말까지 무엇을 해 달라고 하나요?",
+     "o": [
+      "Sign a contract",
+      "Test some recipes",
+      "Send some revisions",
+      "Choose a book title"
+     ],
+     "a": 2,
+     "why": "'이달 말까지 수정본(your changes)을 보내 달라'고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l4:03",
+   "title": "A ferry delay announcement",
+   "lines": [
+    {
+     "s": "N",
+     "t": "Attention, passengers. This is your captain speaking."
+    },
+    {
+     "s": "N",
+     "t": "We'll be leaving for Marlow Harbor about twenty minutes later than scheduled. Strong winds this morning delayed our fuel delivery, and we're refueling now."
+    },
+    {
+     "s": "N",
+     "t": "We expect to arrive in Marlow at about eleven forty."
+    },
+    {
+     "s": "N",
+     "t": "If you have a train ticket for a connection at Marlow, don't worry. The railway has been informed, and your ticket will be accepted on the next train at no charge."
+    },
+    {
+     "s": "N",
+     "t": "While you wait, the cafe on the upper deck is open. And to apologize for the delay, all hot drinks are free this morning."
+    }
+   ],
+   "k": "승객 여러분께 알려 드립니다. 선장입니다.\n말로 항으로 예정보다 약 20분 늦게 출발하겠습니다. 오늘 아침 강풍으로 연료 배송이 늦어져 지금 연료를 채우고 있습니다.\n말로에는 11시 40분쯤 도착할 예정입니다.\n말로에서 갈아탈 기차표가 있으신 분은 걱정하지 마세요. 철도 회사에 알렸고, 다음 기차에서 추가 요금 없이 표를 쓰실 수 있습니다.\n기다리시는 동안 위층 갑판 카페가 문을 엽니다. 그리고 지연에 대한 사과의 뜻으로 오늘 아침 따뜻한 음료는 모두 무료입니다.",
+   "qs": [
+    {
+     "q": "What has caused the delay?",
+     "qk": "지연의 원인은 무엇인가요?",
+     "o": [
+      "A crew member is sick.",
+      "Some passengers are missing.",
+      "A delivery arrived late.",
+      "An engine needs repairs."
+     ],
+     "a": 2,
+     "why": "'강풍 때문에 연료 배송이 늦어졌다'고 했어요. 날씨는 배송이 늦어진 이유이고, 지연의 직접 원인은 늦게 도착한 연료예요."
+    },
+    {
+     "q": "What does the speaker say about train tickets?",
+     "qk": "화자는 기차표에 대해 무엇이라고 하나요?",
+     "o": [
+      "They can be used on a later train.",
+      "They can be bought on board.",
+      "They will be fully refunded.",
+      "They must be shown to the crew."
+     ],
+     "a": 0,
+     "why": "'다음 기차에서 추가 요금 없이 표를 쓸 수 있다'고 했어요. next train을 a later train으로 바꿔 말했어요."
+    },
+    {
+     "q": "What is being offered to passengers?",
+     "qk": "승객들에게 무엇이 제공되나요?",
+     "o": [
+      "A discount on future trips",
+      "Seats on the upper deck",
+      "Snacks from the café",
+      "Free hot drinks"
+     ],
+     "a": 3,
+     "why": "'사과의 뜻으로 따뜻한 음료는 모두 무료'라고 했어요. 카페가 연다고 했지만 간식이 무료라는 말은 없어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l4:04",
+   "title": "An indoor climbing center",
+   "lines": [
+    {
+     "s": "N",
+     "t": "Looking for a fun way to stay in shape this winter? Come to Summit Peak, the city's newest indoor climbing center."
+    },
+    {
+     "s": "N",
+     "t": "With more than sixty climbing routes for all skill levels, there's something for everyone, from complete beginners to experienced climbers."
+    },
+    {
+     "s": "N",
+     "t": "Not sure where to start? Our certified instructors teach a one-hour introductory class every evening at six."
+    },
+    {
+     "s": "N",
+     "t": "And this month only, first-time visitors can try us out with a free day pass. Just download the Summit Peak app and register before your visit."
+    },
+    {
+     "s": "N",
+     "t": "We're located right across from Fernwood Station, so getting here couldn't be easier."
+    }
+   ],
+   "k": "이번 겨울 즐겁게 건강을 유지할 방법을 찾고 계신가요? 시에서 가장 새로운 실내 클라이밍 센터, 서밋 피크로 오세요.\n모든 실력 수준에 맞는 60개 이상의 클라이밍 코스가 있어 완전 초보자부터 숙련자까지 누구나 즐길 수 있어요.\n어디서부터 시작할지 모르시겠다고요? 자격을 갖춘 강사들이 매일 저녁 6시에 한 시간짜리 입문 수업을 진행해요.\n그리고 이번 달에만 처음 오시는 분은 무료 1일 이용권으로 체험해 보실 수 있어요. 서밋 피크 앱을 내려받아 방문 전에 등록만 하세요.\n저희는 펀우드 역 바로 맞은편에 있어서 오시기가 아주 쉬워요.",
+   "qs": [
+    {
+     "q": "What is being advertised?",
+     "qk": "무엇을 광고하고 있나요?",
+     "o": [
+      "An outdoor equipment store",
+      "A ski resort",
+      "A fitness app",
+      "A sports facility"
+     ],
+     "a": 3,
+     "why": "'시에서 가장 새로운 실내 클라이밍 센터'를 소개해요. 앱은 등록 방법으로 나왔을 뿐 광고 대상이 아니에요."
+    },
+    {
+     "q": "What is available this month?",
+     "qk": "이번 달에 무엇을 이용할 수 있나요?",
+     "o": [
+      "A free trial for new visitors",
+      "Discounted private lessons",
+      "A climbing competition",
+      "Extended opening hours"
+     ],
+     "a": 0,
+     "why": "'이번 달에만 처음 오는 사람은 무료 1일 이용권'으로 체험할 수 있다고 했어요."
+    },
+    {
+     "q": "What does the speaker say about the center's location?",
+     "qk": "화자는 센터 위치에 대해 무엇이라고 하나요?",
+     "o": [
+      "It has a large parking area.",
+      "It is close to a train station.",
+      "It is next to a shopping mall.",
+      "It will move next year."
+     ],
+     "a": 1,
+     "why": "'펀우드 역 바로 맞은편(right across from Fernwood Station)'이라고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l4:05",
+   "title": "E-book sales meeting",
+   "table": "E-book Sales by Genre (Last Quarter)\nMystery | 12,400 copies\nRomance | 9,800 copies\nScience Fiction | 7,100 copies\nHistory | 3,500 copies",
+   "lines": [
+    {
+     "s": "N",
+     "t": "OK, let's move on to e-book sales. As you can see on the chart, it was another strong quarter for us."
+    },
+    {
+     "s": "N",
+     "t": "Mystery titles were our best sellers again, which is no surprise."
+    },
+    {
+     "s": "N",
+     "t": "But I want to point out the genre in second place. A year ago, it was near the bottom of the list, and since then it has grown faster than any other category."
+    },
+    {
+     "s": "N",
+     "t": "I think the main reason is the series of short novels we released in the spring at a lower price."
+    },
+    {
+     "s": "N",
+     "t": "So next quarter, I'd like to try the same approach with our history titles. Mina, please go through our list and choose about five history books we could offer at a reduced price."
+    }
+   ],
+   "k": "자, 전자책 판매로 넘어가죠. 차트에서 보시다시피 이번 분기도 실적이 좋았어요.\n미스터리 도서가 또 가장 많이 팔렸는데, 놀랄 일은 아니죠.\n그런데 2위 장르를 짚고 싶어요. 1년 전에는 목록 거의 맨 아래였는데, 그 뒤로 어느 분야보다 빠르게 성장했어요.\n가장 큰 이유는 봄에 더 낮은 가격으로 낸 단편 소설 시리즈라고 생각해요.\n그래서 다음 분기에는 역사 도서로 같은 방식을 시도해 보고 싶어요. 미나, 목록을 살펴보고 할인가로 낼 수 있는 역사 책 다섯 권 정도를 골라 주세요.",
+   "qs": [
+    {
+     "q": "Where do the listeners most likely work?",
+     "qk": "청자들은 어디에서 일할 것 같은가요?",
+     "o": [
+      "At a public library",
+      "At a publishing company",
+      "At a movie studio",
+      "At a market research firm"
+     ],
+     "a": 1,
+     "why": "전자책 판매, 책 출간, 할인가로 낼 책 고르기 등을 이야기하니 출판사 직원들이에요."
+    },
+    {
+     "q": "Look at the graphic. Which genre does the speaker say grew the fastest?",
+     "qk": "시각 자료를 보세요. 화자는 어느 장르가 가장 빠르게 성장했다고 하나요?",
+     "o": [
+      "Mystery",
+      "Romance",
+      "Science Fiction",
+      "History"
+     ],
+     "a": 1,
+     "why": "'2위 장르가 어느 분야보다 빠르게 성장했다'고 했어요. 표에서 2위는 9,800부인 로맨스예요. 미스터리는 1위라 '놀랍지 않다'고 했을 뿐이에요."
+    },
+    {
+     "q": "What is Mina asked to do?",
+     "qk": "미나는 무엇을 해 달라는 요청을 받나요?",
+     "o": [
+      "Write a series of short novels",
+      "Prepare a chart for the next meeting",
+      "Select some books for a price reduction",
+      "Contact some history authors"
+     ],
+     "a": 2,
+     "why": "'할인가로 낼 수 있는 역사 책 다섯 권 정도를 골라 달라'고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l4:06",
+   "title": "A local radio update",
+   "lines": [
+    {
+     "s": "N",
+     "t": "You're listening to KVRT Local Radio. I'm Sam Delgado with your community update."
+    },
+    {
+     "s": "N",
+     "t": "This weekend, Willow Creek Farm is holding its annual harvest festival. Visitors can pick their own pumpkins, go on a hayride, and taste apple cider made right on the farm."
+    },
+    {
+     "s": "N",
+     "t": "Admission is free, but parking is limited, so organizers are asking people to take the shuttle bus. It runs every fifteen minutes from the Oakdale Library."
+    },
+    {
+     "s": "N",
+     "t": "Also, the farm is still looking for a few volunteers to staff the information booth. You can sign up on the farm's Web site."
+    },
+    {
+     "s": "N",
+     "t": "Now let's check the weather and find out whether it'll stay dry for the festival."
+    }
+   ],
+   "k": "KVRT 지역 라디오를 듣고 계십니다. 지역 소식을 전해 드릴 샘 델가도입니다.\n이번 주말 윌로 크릭 농장에서 연례 수확 축제가 열립니다. 방문객들은 호박을 직접 따고, 건초 마차를 타고, 농장에서 직접 만든 사과 사이다를 맛볼 수 있어요.\n입장은 무료지만 주차 공간이 부족해서, 주최 측은 셔틀버스를 이용해 달라고 요청하고 있어요. 오크데일 도서관에서 15분마다 운행합니다.\n또한 농장에서는 안내 부스를 맡아 줄 자원봉사자를 아직 몇 명 찾고 있어요. 농장 웹사이트에서 신청할 수 있습니다.\n이제 날씨를 확인해서 축제 동안 비가 오지 않을지 알아보겠습니다.",
+   "qs": [
+    {
+     "q": "What is the broadcast mainly about?",
+     "qk": "방송은 주로 무엇에 관한 것인가요?",
+     "o": [
+      "A new library branch",
+      "A farm that is for sale",
+      "A local festival",
+      "A change in bus routes"
+     ],
+     "a": 2,
+     "why": "윌로 크릭 농장의 연례 수확 축제를 소개하고 있어요."
+    },
+    {
+     "q": "Why are people asked to take a shuttle bus?",
+     "qk": "사람들이 셔틀버스를 타 달라는 요청을 받는 이유는?",
+     "o": [
+      "The roads will be closed.",
+      "Parking spaces are limited.",
+      "The bus ride is free of charge.",
+      "The farm is far from the city."
+     ],
+     "a": 1,
+     "why": "'주차 공간이 부족해서(parking is limited) 셔틀버스를 이용해 달라'고 했어요. 무료인 건 입장료예요."
+    },
+    {
+     "q": "What will listeners hear next?",
+     "qk": "청자들은 다음에 무엇을 듣게 되나요?",
+     "o": [
+      "An interview with a farmer",
+      "A list of volunteers",
+      "A weather report",
+      "A music program"
+     ],
+     "a": 2,
+     "why": "마지막에 '이제 날씨를 확인하겠다'고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l4:07",
+   "title": "Introducing a speaker",
+   "lines": [
+    {
+     "s": "N",
+     "t": "Good afternoon, and thank you all for coming to the final session of the Regional Small Business Conference."
+    },
+    {
+     "s": "N",
+     "t": "Our next speaker is Dr. Amara Nwosu, who teaches marketing at Halden University. Before she began teaching, she ran her own online clothing store for eight years."
+    },
+    {
+     "s": "N",
+     "t": "Today she'll be talking about how small companies can use customer reviews to improve their products."
+    },
+    {
+     "s": "N",
+     "t": "Dr. Nwosu's latest book on the topic is available at the registration table, and she has kindly agreed to sign copies after her talk."
+    },
+    {
+     "s": "N",
+     "t": "Before we begin, please make sure your mobile phones are set to silent. Now, let's give a warm welcome to Dr. Nwosu."
+    }
+   ],
+   "k": "안녕하세요, 지역 소상공인 콘퍼런스의 마지막 세션에 와 주셔서 감사합니다.\n다음 연사는 할든 대학교에서 마케팅을 가르치시는 아마라 은워수 박사님입니다. 강의를 시작하기 전에는 8년 동안 온라인 의류 매장을 직접 운영하셨어요.\n오늘은 작은 회사가 고객 후기를 활용해 제품을 개선하는 방법에 대해 말씀해 주실 거예요.\n이 주제에 관한 박사님의 최신 저서는 등록 테이블에서 구하실 수 있고, 강연 후에 책에 사인을 해 주기로 하셨어요.\n시작하기 전에 휴대폰을 무음으로 해 주세요. 자, 은워수 박사님을 따뜻하게 맞아 주세요.",
+   "qs": [
+    {
+     "q": "Where is the talk most likely taking place?",
+     "qk": "강연은 어디에서 열리고 있을 것 같은가요?",
+     "o": [
+      "At a business conference",
+      "At a clothing store",
+      "At a university graduation",
+      "At a bookstore opening"
+     ],
+     "a": 0,
+     "why": "'지역 소상공인 콘퍼런스의 마지막 세션'이라고 했어요."
+    },
+    {
+     "q": "What did Dr. Nwosu do before she began teaching?",
+     "qk": "은워수 박사는 강의를 시작하기 전에 무엇을 했나요?",
+     "o": [
+      "She worked as a fashion designer.",
+      "She wrote product reviews for a magazine.",
+      "She organized conferences.",
+      "She operated an online business."
+     ],
+     "a": 3,
+     "why": "'8년 동안 온라인 의류 매장을 운영했다(ran her own online clothing store)'고 했어요."
+    },
+    {
+     "q": "According to the speaker, what will happen after the talk?",
+     "qk": "화자에 따르면 강연 후에 무슨 일이 있나요?",
+     "o": [
+      "Attendees will fill out a survey.",
+      "A lunch will be served.",
+      "Dr. Nwosu will sign books.",
+      "Registration will open."
+     ],
+     "a": 2,
+     "why": "'강연 후에 책에 사인을 해 주기로 했다'고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l4:08",
+   "title": "A garden center announcement",
+   "table": "This Week's Discounts\nGarden tools | 10% off\nFlower seeds | 15% off\nOutdoor furniture | 20% off\nFertilizer | 25% off",
+   "lines": [
+    {
+     "s": "N",
+     "t": "Good morning, shoppers, and welcome to Green Acre Garden Center."
+    },
+    {
+     "s": "N",
+     "t": "Spring planting season is here, and this week we're offering discounts throughout the store. Please check the signs in each section for details."
+    },
+    {
+     "s": "N",
+     "t": "If you're planning a vegetable garden, don't miss our free workshop this Saturday at ten. Our expert, Leon, will show you how to get your soil ready for planting."
+    },
+    {
+     "s": "N",
+     "t": "Everyone who attends will receive this week's fertilizer discount, even after the sale ends."
+    },
+    {
+     "s": "N",
+     "t": "Finally, our parking lot will be repainted tomorrow, so please use the side entrance on Birch Road."
+    }
+   ],
+   "k": "안녕하세요, 고객 여러분. 그린 에이커 원예 센터에 오신 것을 환영합니다.\n봄 파종 철이 돌아와 이번 주에는 매장 전체에서 할인을 하고 있어요. 자세한 내용은 각 코너의 안내판을 확인해 주세요.\n채소밭을 계획하고 계신다면 이번 토요일 10시 무료 워크숍을 놓치지 마세요. 저희 전문가 레온이 심기 전에 흙을 준비하는 방법을 알려 드려요.\n참석하시는 분은 모두 할인 행사가 끝난 뒤에도 이번 주 비료 할인을 받으실 수 있어요.\n마지막으로, 내일은 주차장 도색 작업이 있으니 버치 로드 쪽 옆문을 이용해 주세요.",
+   "qs": [
+    {
+     "q": "What will the workshop be about?",
+     "qk": "워크숍은 무엇에 관한 것인가요?",
+     "o": [
+      "Preparing soil for planting",
+      "Choosing outdoor furniture",
+      "Growing flowers indoors",
+      "Using garden tools safely"
+     ],
+     "a": 0,
+     "why": "'심기 전에 흙을 준비하는 방법(how to get your soil ready)'을 알려 준다고 했어요."
+    },
+    {
+     "q": "Look at the graphic. What discount will workshop participants receive?",
+     "qk": "시각 자료를 보세요. 워크숍 참가자는 얼마의 할인을 받나요?",
+     "o": [
+      "10% off",
+      "15% off",
+      "20% off",
+      "25% off"
+     ],
+     "a": 3,
+     "why": "참석자는 '이번 주 비료 할인'을 받는다고 했어요. 표에서 비료(Fertilizer)는 25퍼센트 할인이에요."
+    },
+    {
+     "q": "Why should customers use a side entrance tomorrow?",
+     "qk": "고객들이 내일 옆문을 이용해야 하는 이유는?",
+     "o": [
+      "The main entrance is being replaced.",
+      "A delivery is expected.",
+      "The parking lot will be painted.",
+      "A workshop will be held there."
+     ],
+     "a": 2,
+     "why": "'내일 주차장 도색 작업(repainted)이 있다'고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l4:09",
+   "title": "A new expense app",
+   "lines": [
+    {
+     "s": "N",
+     "t": "Before we finish today's meeting, I have an update about expense reports."
+    },
+    {
+     "s": "N",
+     "t": "Starting next month, we'll use a mobile app called ClearClaim to submit all travel expenses. Instead of keeping paper receipts, you'll simply take a photo of each one with your phone."
+    },
+    {
+     "s": "N",
+     "t": "Reimbursements will be faster, too. Most claims will be paid within five business days instead of three weeks."
+    },
+    {
+     "s": "N",
+     "t": "I know some of you are worried about learning a new system, so the finance team will hold two short training sessions next Tuesday."
+    },
+    {
+     "s": "N",
+     "t": "I'll send around a sign-up sheet after this meeting. Please choose one of the sessions by Friday."
+    }
+   ],
+   "k": "오늘 회의를 마치기 전에 경비 보고서 관련 소식이 있어요.\n다음 달부터 모든 출장 경비는 클리어클레임이라는 모바일 앱으로 제출합니다. 종이 영수증을 보관하는 대신 휴대폰으로 영수증마다 사진만 찍으면 돼요.\n환급도 더 빨라져요. 대부분의 청구 건이 3주가 아니라 영업일 기준 5일 안에 지급될 거예요.\n새 시스템을 배우는 걸 걱정하는 분들이 있는 것 알아요. 그래서 재무팀이 다음 주 화요일에 짧은 교육을 두 번 진행할 거예요.\n회의 후에 신청서를 돌릴게요. 금요일까지 두 교육 중 하나를 골라 주세요.",
+   "qs": [
+    {
+     "q": "What is the speaker mainly talking about?",
+     "qk": "화자는 주로 무엇에 대해 이야기하나요?",
+     "o": [
+      "A change in travel policy",
+      "A delay in salary payments",
+      "A new phone for employees",
+      "A new way to submit expenses"
+     ],
+     "a": 3,
+     "why": "다음 달부터 출장 경비를 모바일 앱으로 제출하는 새 방식을 설명해요."
+    },
+    {
+     "q": "According to the speaker, what is one advantage of the change?",
+     "qk": "화자에 따르면 이번 변경의 장점 하나는 무엇인가요?",
+     "o": [
+      "Employees will be repaid more quickly.",
+      "Travel costs will be lower.",
+      "Fewer approvals will be needed.",
+      "Training will no longer be required."
+     ],
+     "a": 0,
+     "why": "'환급이 더 빨라진다, 3주가 아니라 5일 안에 지급된다'고 했어요."
+    },
+    {
+     "q": "What are listeners asked to do by Friday?",
+     "qk": "청자들은 금요일까지 무엇을 해 달라는 요청을 받나요?",
+     "o": [
+      "Download an application",
+      "Register for a training session",
+      "Submit their receipts",
+      "Meet with the finance team"
+     ],
+     "a": 1,
+     "why": "'신청서를 돌릴 테니 금요일까지 교육 중 하나를 골라 달라'고 했어요."
+    }
+   ]
+  },
+  {
+   "id": "m2:l4:10",
+   "title": "A hotel staff briefing",
+   "lines": [
+    {
+     "s": "N",
+     "t": "Good morning, team. Before your shifts start, I have some news."
+    },
+    {
+     "s": "N",
+     "t": "As you know, the Hartley Hotel is hosting a large medical conference next week, and we'll be fully booked from Monday to Thursday."
+    },
+    {
+     "s": "N",
+     "t": "That means every room will need to be cleaned faster than usual, so I've asked the agency to send us four extra housekeepers for those days."
+    },
+    {
+     "s": "N",
+     "t": "Guests have also been asking for more towels at the pool. Now, I know the laundry room is already busy."
+    },
+    {
+     "s": "N",
+     "t": "But if we adjust the washing schedule a little, we can manage it. Carla will post the new schedule this afternoon."
+    }
+   ],
+   "k": "좋은 아침이에요, 여러분. 근무 시작 전에 알릴 소식이 있어요.\n아시다시피 하틀리 호텔에서 다음 주에 대규모 의학 학회가 열려서 월요일부터 목요일까지 객실이 꽉 찼어요.\n그래서 모든 객실을 평소보다 빨리 청소해야 하니, 그 기간에 객실 청소 직원 네 명을 더 보내 달라고 인력 업체에 요청했어요.\n또 손님들이 수영장에 수건을 더 놓아 달라고 요청하고 있어요. 자, 세탁실이 이미 바쁘다는 건 알아요.\n하지만 세탁 일정을 조금 조정하면 해낼 수 있어요. 칼라가 오늘 오후에 새 일정표를 게시할 거예요.",
+   "qs": [
+    {
+     "q": "What will take place at the hotel next week?",
+     "qk": "다음 주에 호텔에서 무슨 일이 있나요?",
+     "o": [
+      "A conference",
+      "A renovation",
+      "A staff training",
+      "A job fair"
+     ],
+     "a": 0,
+     "why": "'다음 주에 대규모 의학 학회(medical conference)가 열린다'고 했어요."
+    },
+    {
+     "q": "What does the speaker imply when saying, \"Now, I know the laundry room is already busy\"?",
+     "qk": "화자가 \"자, 세탁실이 이미 바쁘다는 건 알아요\"라고 말한 의도는?",
+     "o": [
+      "More laundry staff will be hired.",
+      "A request may seem difficult to handle.",
+      "The laundry room will be closed.",
+      "Guests have complained about slow service."
+     ],
+     "a": 1,
+     "why": "수건을 더 달라는 요청을 전한 뒤 이 말을 하고, 이어서 '하지만 일정을 조정하면 해낼 수 있다'고 했어요. 요청이 부담스러울 수 있음을 인정한 거예요. 추가 인력은 세탁실이 아니라 객실 청소 직원이에요."
+    },
+    {
+     "q": "What will Carla do this afternoon?",
+     "qk": "칼라는 오늘 오후에 무엇을 할 건가요?",
+     "o": [
+      "Post a new schedule",
+      "Contact a staffing agency",
+      "Deliver towels to the pool",
+      "Clean some guest rooms"
+     ],
+     "a": 0,
+     "why": "'칼라가 오늘 오후에 새 일정표를 게시할 것'이라고 했어요. 인력 업체에는 화자가 이미 요청했어요."
+    }
+   ]
+  }
+ ]
+}
