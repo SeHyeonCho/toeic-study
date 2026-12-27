@@ -60,7 +60,7 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 
 ### Phone features
 Each one is used only where the browser has it, and does nothing otherwise (the Claude preview, older phones).
-- **Back**: screens go into the browser history, so the back gesture and Android's back button return to the previous screen. Leaving a question this way saves the place, as 나가기 does. During a mock test it asks first. Card swipes that start within 24px of the screen edge are left to the back gesture. On iPhone a home-screen app has no back gesture, so this matters in Safari and on Android.
+- **Back**: screens go into the browser history, so the back gesture and Android's back button return to the previous screen. Leaving a question this way saves the place, as 나가기 does. During a mock test it asks first. Card swipes that start within 24px of the screen edge are left to the back gesture. Whether an iPhone home-screen app gets the swipe-back gesture on current iOS is still to be checked on the phone after installing; the handling is the same either way.
 - **Screen on**: a screen wake lock is held only while listening, taking dictation, 듣고 떠올리기 or a mock test, taken again after coming back from another app, and released when the question closes (home-screen apps on iOS 18.4 and later).
 - **Icon number**: the home-screen icon shows how many words are due for review today, cleared when none are left. The app saves its review dates in the `toeic-meta` cache so the service worker can recount them when the morning reminder arrives (iOS 16.4 and later, home-screen app only).
 - **Morning reminder**: tapping it opens what was in progress, or else today's first unfinished study. An app that is already open with a question on screen is left alone.
