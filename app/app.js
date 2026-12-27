@@ -458,10 +458,47 @@ function plan() {
   return { tasks, left };
 }
 
+
+/* ---------------- phone features ----------------
+   Each one checks that the browser has it and stays quiet when it doesn't (the Claude app preview, older phones). */
+// Back gesture and Android back button: screens go into the browser history.
+const MAIN_TABS = ['today', 'practice', 'mock', 'stats'];
+let navKey = null, navPopping = false;
+function navState() { return sess ? { q: 1 } : { v: { tab: view.tab, screen: view.screen, opts: view.opts } }; }
+function navTrack() {
+  const key = sess ? 'quiz' : JSON.stringify([view.tab, view.screen, view.opts]);
+  if (key === navKey) return;
+  const prev = navKey; navKey = key;
+  try {
+    const sub = !sess && (view.screen || !MAIN_TABS.includes(view.tab));
+    if (navPopping || prev == null || prev === 'quiz' || (!sess && !sub)) history.replaceState(navState(), '');
+    else history.pushState(navState(), '');
+  } catch (e) { }
+}
+window.addEventListener('popstate', e => {
+  const st = e.state || {};
+  if (!dataReady) return;
+  if (sess) {
+    if (sess.mock && !sess.result && !sess.review) {
+      // a slip of the thumb must not end a mock test
+      if (!confirm('모의고사를 그만둘까요? 지금까지 푼 답은 저장되지 않아요.')) { try { history.pushState({ q: 1 }, ''); } catch (er) { } return; }
+      clearTimeout(mockTimer);
+    } else {
+      if (sess.cards) commitPending();
+      saveSetState();
+      if (!sess.review && !sess.mock) { DB.run = sess.result ? null : sess; saveRun(); }
+    }
+    TTS.stop(); sess = null;
+  } else if (st.q) { try { history.replaceState(navState(), ''); } catch (er) { } return; }
+  if (st.v) Object.assign(view, { tab: st.v.tab || 'today', screen: st.v.screen || null, opts: st.v.opts || {} });
+  navPopping = true; try { render(); } finally { navPopping = false; }
+});
+
 /* ---------------- screens ---------------- */
 function render() {
   const app = $('#app');
   if (!dataReady) { app.innerHTML = '<div class="main"><div class="muted" style="padding:40px 0;text-align:center">불러오는 중…</div></div>'; setTabs(false); return; }
+  navTrack();
   if (sess) { renderQuiz(); return; }
   if (updateReady) { updateReady = false; location.reload(); return; }
   setTabs(true);
@@ -712,6 +749,7 @@ function pickUnits(list, n) {
   return [...un, ...wr, ...rest].slice(0, n).map(u => u.id);
 }
 function vocabUnit(item, sub) { return { t: 'v', sub, q: item.id }; }
+function resumeRun() { if (!DB.run) return; sess = DB.run; sess.ut = Date.now(); sess._played = null; if (sess.cards) sess.flip = null; window.scrollTo(0, 0); render(); }
 function startSession(o) {
   TTS.stop();
   sess = Object.assign({ i: 0, ans: {}, t0: Date.now(), ut: Date.now(), mock: false, sec: {} }, o);
@@ -1422,7 +1460,7 @@ function act(a, b) {
   switch (a) {
     case 'exam': return go('stats');
     case 'examClear': setSt({ exam: '' }); return render();
-    case 'resume': if (DB.run) { sess = DB.run; sess.ut = Date.now(); sess._played = null; if (sess.cards) sess.flip = null; render(); } return;
+    case 'resume': return resumeRun();
     case 'weak': return startWeak();
     case 'review': return startReview();
     case 'cf': return startCF();
@@ -1464,7 +1502,7 @@ function applyTheme() { const t = DB.local.theme || 'system'; if (t === 'system'
 applyTheme();
 /* word cards: tap to flip, swipe to move on */
 let swipeX = null, swipeY = 0, swipeEat = false;
-document.addEventListener('touchstart', e => { swipeX = sess && !sess.result && e.target.closest('#wcard') ? e.touches[0].clientX : null; swipeY = e.touches[0].clientY; }, { passive: true });
+document.addEventListener('touchstart', e => { const x = e.touches[0].clientX, edge = x < 24 || x > (window.innerWidth || 9999) - 24; swipeX = sess && !sess.result && !edge && e.target.closest('#wcard') ? x : null; swipeY = e.touches[0].clientY; }, { passive: true });
 document.addEventListener('touchmove', e => {
   if (swipeX == null) return; const dx = e.touches[0].clientX - swipeX;
   if (Math.abs(dx) < Math.abs(e.touches[0].clientY - swipeY)) return;

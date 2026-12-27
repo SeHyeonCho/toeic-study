@@ -89,6 +89,8 @@ svg.ic{width:22px;height:22px;flex:none;vertical-align:middle}
 /* buttons */
 .btn{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:54px;padding:0 20px;border-radius:999px;font-size:17px;font-weight:600;background:var(--btn);color:var(--btn-ink);text-align:center;transition:transform .08s,opacity .15s}
 .btn:active{transform:scale(.98)}
+/* long-press on a control or the word card should not select text or open the copy menu */
+.btn,.li,.chip,.set,.day,.tabs,.wcard,.o,.spk,.say,.iconbtn{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .btn.sec{background:var(--tint2);color:var(--ink)}
 .btn.ok{background:var(--acc);color:var(--btn-ink)}
 .btn.ng{background:var(--bad-soft);color:var(--bad)}
