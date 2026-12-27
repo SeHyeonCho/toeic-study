@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.1.5';
+const VERSION = '1.1.6';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -513,12 +513,40 @@ function syncWake() {
     wakeLock = w; w.addEventListener('release', () => { if (wakeLock === w) wakeLock = null; });
   }).catch(() => { wakeAsking = false; });
 }
+// The home-screen icon shows how many words are due for review today.
+let badgeLast = null;
+function syncBadge() {
+  if (!dataReady) return;
+  const n = dueVocab().length;
+  if (n === badgeLast) return;
+  badgeLast = n;
+  try {
+    if (n && navigator.setAppBadge) navigator.setAppBadge(n).catch(() => { });
+    else if (!n && navigator.clearAppBadge) navigator.clearAppBadge().catch(() => { });
+  } catch (e) { }
+  // the morning reminder has no data, so the service worker counts from these review dates
+  try { if (window.caches) caches.open('toeic-meta').then(c => c.put('badge', new Response(JSON.stringify(Object.values(S.srs).map(r => r.due))))).catch(() => { }); } catch (e) { }
+}
+// Opening the morning reminder goes straight to today's study, unless a question is on screen.
+function openToday() {
+  if (!dataReady) { pendingToday = true; return; }
+  pendingToday = false;
+  if (sess && !sess.result && !sess.review) return toast('지금 푸는 것을 마치면 오늘 할 공부로 이어져요.');
+  if (sess) { TTS.stop(); sess = null; }
+  if (DB.run) return resumeRun();
+  const t = plan().tasks.find(x => !x.done);
+  if (t) return t.act();
+  go('today');
+}
+let pendingToday = false;
+if ('serviceWorker' in navigator) navigator.serviceWorker.addEventListener('message', e => { if (e.data && e.data.t === 'today') openToday(); });
+try { if (new URLSearchParams(location.search).get('go') === 'today') { pendingToday = true; history.replaceState(null, '', location.pathname); } } catch (e) { }
 
 /* ---------------- screens ---------------- */
 function render() {
   const app = $('#app');
   if (!dataReady) { app.innerHTML = '<div class="main"><div class="muted" style="padding:40px 0;text-align:center">불러오는 중…</div></div>'; setTabs(false); return; }
-  navTrack(); syncWake();
+  navTrack(); syncWake(); syncBadge();
   if (sess) { renderQuiz(); return; }
   if (updateReady) { updateReady = false; location.reload(); return; }
   setTabs(true);
@@ -1550,4 +1578,4 @@ if (window.visualViewport) {
 TTS.init();
 if (ACCT.loading) $('#app').innerHTML = '<div class="main"><div class="card" role="status">기록을 불러오는 중이에요…</div></div>';
 else { derive(); render(); }
-Promise.all([loadData(), acctInit()]).then(() => { dropBrokenRun(); derive(); render(); if (code()) sync(); }).catch(err => { $('#app').innerHTML = `<div class="main"><div class="card">문제를 불러오지 못했어요. 인터넷에 연결한 뒤 다시 열어 주세요.<br><small class="muted">${esc(err.message)}</small></div></div>`; });
+Promise.all([loadData(), acctInit()]).then(() => { dropBrokenRun(); derive(); render(); if (pendingToday) openToday(); if (code()) sync(); }).catch(err => { $('#app').innerHTML = `<div class="main"><div class="card">문제를 불러오지 못했어요. 인터넷에 연결한 뒤 다시 열어 주세요.<br><small class="muted">${esc(err.message)}</small></div></div>`; });
