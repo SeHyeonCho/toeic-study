@@ -57,6 +57,15 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 - **Bottom bar**: buttons don't wrap their text. With four buttons (back, wrong, right, forward) the forward arrow is hidden under 360px, since tapping the same choice moves on.
 - **Word set grid**: 3 columns under 400px, 4 above, 5 on wide screens, so labels like 951~1000 stay on one line.
 
+
+### Phone features
+Each one is used only where the browser has it, and does nothing otherwise (the Claude preview, older phones).
+- **Back**: screens go into the browser history, so the back gesture and Android's back button return to the previous screen. Leaving a question this way saves the place, as 나가기 does. During a mock test it asks first. Card swipes that start within 24px of the screen edge are left to the back gesture. On iPhone a home-screen app has no back gesture, so this matters in Safari and on Android.
+- **Screen on**: a screen wake lock is held only while listening, taking dictation, 듣고 떠올리기 or a mock test, taken again after coming back from another app, and released when the question closes (home-screen apps on iOS 18.4 and later).
+- **Icon number**: the home-screen icon shows how many words are due for review today, cleared when none are left. The app saves its review dates in the `toeic-meta` cache so the service worker can recount them when the morning reminder arrives (iOS 16.4 and later, home-screen app only).
+- **Morning reminder**: tapping it opens what was in progress, or else today's first unfinished study. An app that is already open with a question on screen is left alone.
+- **Sound on silent**: the audio session is set to `playback`. Whether iPhone then speaks with the ring switch on silent is not confirmed for speech synthesis.
+
 ## Motion
 
 - Screens fade in (180ms). The feedback band slides up (240ms). Word cards flip with a short tilt (260ms).
