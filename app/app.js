@@ -170,7 +170,7 @@ function dropBrokenRun() {
 }
 function setCode(c) { if (c) localStorage.setItem('tk-code', c); else localStorage.removeItem('tk-code'); acctTouch('tk-code'); }
 window.addEventListener('pagehide', () => { if (sess && !sess.mock && !sess.result && !sess.review) { DB.run = sess; saveRun(); } acctFlush(); });
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') acctFlush(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') acctFlush(); else if (typeof syncWake === 'function' && dataReady) syncWake(); });
 const DB = {
   ev: LS.get('tk-ev', []),
   st: Object.assign({ t: 0, exam: '', rate: 0.9, showOpts: false }, LS.get('tk-st', {})),
@@ -327,6 +327,8 @@ const TTS = {
   voices: [], v: {}, token: 0,
   init() {
     if (!this.ok) return;
+    // On iPhone, sound marked as playback may play with the ring switch on silent; not confirmed for speech, so it is only a hint.
+    try { if (navigator.audioSession && 'type' in navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) { }
     const load = () => {
       const all = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang));
       if (!all.length) return;
@@ -493,12 +495,30 @@ window.addEventListener('popstate', e => {
   if (st.v) Object.assign(view, { tab: st.v.tab || 'today', screen: st.v.screen || null, opts: st.v.opts || {} });
   navPopping = true; try { render(); } finally { navPopping = false; }
 });
+// Keep the screen on while listening, taking dictation or sitting a mock test.
+let wakeLock = null, wakeAsking = false;
+function wantWake() {
+  if (!sess || sess.result || sess.review || document.visibilityState !== 'visible') return false;
+  if (sess.mock) return true;
+  return sess.units.some(u => (u.t === 'v' && u.sub === 'l') || (u.t === 'u' && byId[u.q] && /^(l[1-4]|dict)$/.test(byId[u.q].kind)));
+}
+function syncWake() {
+  const want = wantWake();
+  if (!want && wakeLock) { const w = wakeLock; wakeLock = null; w.release().catch(() => { }); return; }
+  if (!want || wakeLock || wakeAsking || !(navigator.wakeLock && navigator.wakeLock.request)) return;
+  wakeAsking = true;
+  navigator.wakeLock.request('screen').then(w => {
+    wakeAsking = false;
+    if (!wantWake()) { w.release().catch(() => { }); return; }
+    wakeLock = w; w.addEventListener('release', () => { if (wakeLock === w) wakeLock = null; });
+  }).catch(() => { wakeAsking = false; });
+}
 
 /* ---------------- screens ---------------- */
 function render() {
   const app = $('#app');
   if (!dataReady) { app.innerHTML = '<div class="main"><div class="muted" style="padding:40px 0;text-align:center">불러오는 중…</div></div>'; setTabs(false); return; }
-  navTrack();
+  navTrack(); syncWake();
   if (sess) { renderQuiz(); return; }
   if (updateReady) { updateReady = false; location.reload(); return; }
   setTabs(true);
