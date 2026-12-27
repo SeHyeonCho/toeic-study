@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.1.6';
+const VERSION = '1.1.7';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -27,7 +27,7 @@ const IC = {
   x: svg('<path d="M7 7l10 10M17 7L7 17"/>'),
   l: svg('<path d="M14.5 5.5L8 12l6.5 6.5"/>'),
   r: svg('<path d="M9.5 5.5L16 12l-6.5 6.5"/>'),
-  eye: svg('<path d="M2.5 12S[REDACTED-PAN]z"/><circle cx="12" cy="12" r="3"/>'),
+  eye: svg('<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>'),
   eyeoff: svg('<path d="M4 4l16 16"/><path d="M9.9 5.8A9.6 9.6 0 0112 5.5c6 0 9.5 6.5 9.5 6.5a16 16 0 01-3 3.7M6.3 7.6A16 16 0 002.5 12s3.5 6.5 9.5 6.5a9 9 0 004-.9"/><path d="M9.9 9.9a3 3 0 004.2 4.2"/>'),
   book: svg('<path d="M5 4.5h10.5a3 3 0 013 3V20H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h10.5"/>'),
   timer: svg('<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M9.5 2.8h5"/>'),

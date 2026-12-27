@@ -24,7 +24,7 @@
  --btn:#15171a;--btn-ink:#ffffff;--mark:#d9f0e7;
  --shadow:0 1px 2px rgba(21,23,26,.05),0 4px 16px rgba(21,23,26,.06);
  --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;
- --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
+ --serif:'Source Serif 4','Pretendard',Georgia,'Times New Roman',serif;
  --ease:cubic-bezier(.2,.7,.2,1);
  --safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px);
  color-scheme:light}
@@ -99,7 +99,8 @@ svg.ic{width:22px;height:22px;flex:none;vertical-align:middle}
 .btn.on{outline:3px solid var(--ink);outline-offset:2px}
 .btn[aria-pressed="false"]{opacity:.6}
 .qbar .in .btn{min-width:0;padding:0 12px;white-space:nowrap}
-.qbar .in .btn.narrow{width:48px;flex:0 0 48px;padding:0}
+.qbar .in .btn.narrow[aria-label]{width:48px;flex:0 0 48px;padding:0}
+.qbar .in .btn.narrow:not([aria-label]){flex:0 0 auto;padding:0 18px}
 @media (max-width:359px){.qbar .in .fwd{display:none}.qbar .in{gap:8px}}
 .btn.sm{display:inline-flex;width:auto;min-height:40px;padding:0 16px;font-size:15px}
 .btn:disabled{opacity:.35;pointer-events:none}
@@ -156,7 +157,7 @@ button.li:active{opacity:.6}
 
 /* choosers */
 .seg{display:flex;padding:4px;background:var(--tint2);border-radius:14px;gap:4px;margin-bottom:12px}
-.seg button{flex:1;min-height:38px;border-radius:10px;font-size:15px;font-weight:600;color:var(--sub);padding:0 6px}
+.seg button{flex:1;min-height:38px;border-radius:10px;font-size:15px;font-weight:600;color:var(--sub);padding:0 10px;white-space:nowrap}
 .seg button.on{background:var(--bg);color:var(--ink);box-shadow:var(--shadow)}
 :root[data-theme=dark] .seg button.on{background:var(--line)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .seg button.on{background:var(--line)}}
@@ -203,6 +204,7 @@ button.chip.on{background:var(--btn);color:var(--btn-ink)}
 .qbar.lined{border-top:1px solid var(--line)}
 .fb{animation:band .24s var(--ease);display:flex;flex-direction:column;gap:12px;max-height:62vh;max-height:62dvh}
 .fb.r{background:var(--acc-soft)}.fb.w{background:var(--bad-soft)}
+.fb .in{width:100%}
 .fbhead,.fbbody{max-width:680px;margin:0 auto;width:100%}
 .fbhead{display:flex;align-items:center;gap:8px;font-size:19px}
 .fb.r .fbhead{color:var(--acc-ink)}.fb.w .fbhead{color:var(--bad)}
@@ -335,7 +337,7 @@ details.nav summary{font-size:14px;color:var(--sub);min-height:44px;display:flex
 .toast{position:fixed;left:50%;bottom:calc(max(var(--qbar-h,0px), 64px + var(--safe-b)) + 16px);transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:999px;font-size:14.5px;font-weight:500;z-index:50;max-width:90vw;text-align:center;animation:up .2s var(--ease)}
 .field{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);min-height:56px;flex-wrap:wrap}
 .field:last-child{border-bottom:0}
-.field label{flex:1;font-weight:600;font-size:15.5px}
+.field label{flex:1 1 9em;font-weight:600;font-size:15.5px}
 .field label small{display:block;font-weight:400;font-size:13px;color:var(--sub)}
 .field .seg{margin:0}
 .field input[type=date]{margin:0;width:auto;height:40px}
