@@ -58,6 +58,11 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 - **Word set grid**: 3 columns under 400px, 4 above, 5 on wide screens, so labels like 951~1000 stay on one line.
 
 
+### Carrying on
+- Every unfinished session is kept by kind (`DB.runs`, keyed like `v:d3:m`, `p5`, `rev`, `cf`, `wrong:p5`); word sets keep theirs in `setState`. Tapping the same thing again carries on where it stopped, whichever way it was left (나가기, back gesture, closing the app, doing something else first). Finishing clears it. The setup screen for Part 5 to 7, listening and dictation offers 하던 것 이어서 하기 or 새 문제로 시작하기. 오늘's 하던 것 shows the session worked on last.
+- The place is saved on every answer and again whenever the app goes to the background (`visibilitychange`), since iOS may close a home-screen app without `pagehide`. The app also asks for persistent storage where the browser supports it.
+- Word sessions come in a new order each time they are opened: words already checked keep their order at the front, so going back still matches, and only the rest are shuffled. 틀린 것만 다시 is shuffled too.
+
 ### Phone features
 Each one is used only where the browser has it, and does nothing otherwise (the Claude preview, older phones).
 - **Back**: screens go into the browser history, so the back gesture and Android's back button return to the previous screen. Leaving a question this way saves the place, as 나가기 does. During a mock test it asks first. Card swipes that start within 24px of the screen edge are left to the back gesture. Whether an iPhone home-screen app gets the swipe-back gesture on current iOS is still to be checked on the phone after installing; the handling is the same either way.
