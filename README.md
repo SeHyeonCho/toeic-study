@@ -19,6 +19,7 @@
 - 기록 저장 공간(KV)은 따로 만들지 않아도 돼요. `wrangler.jsonc`의 KV에 ID가 없으면 wrangler 4.45.0 이상이 첫 배포 때 만들어 연결해요. 이 기능은 아직 Cloudflare 베타예요.
 - 첫 배포가 KV 오류로 실패하면: Storage & Databases → KV → Create로 `toeic-records`를 만들고, 그 ID를 `wrangler.jsonc`의 `{ "binding": "RECORDS" }`에 `"id": "..."`로 넣은 뒤 다시 배포해요.
 - 터미널로 할 때: `cd worker && npm install && npx wrangler deploy`
+- main에 올릴 때마다 자동으로 배포되는지 확인하기: Workers의 **Settings → Build**에 Git repository가 `toeic-study`, Branch control의 production branch가 `main`, Root directory가 `worker`로 나와야 해요. 연결돼 있으면 올린 커밋마다 GitHub에 Workers Builds 체크가 생기고, **Deployments**에 그 커밋이 올라와요. Git repository가 비어 있거나 저장소가 안 보이면 Connect로 다시 연결하고, GitHub의 Cloudflare 앱에 `toeic-study` 접근을 허락해요.
 
 ### 2. iPhone 홈 화면에 추가
 1. Safari로 주소를 열기
