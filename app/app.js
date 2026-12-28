@@ -820,8 +820,15 @@ function pickUnits(list, n) {
 }
 function vocabUnit(item, sub) { return { t: 'v', sub, q: item.id }; }
 const isWordUnit = u => u.t === 'c' || u.t === 'v';
+function reshuffleRest(r) {
+  if (!r.units.every(isWordUnit) || r.pending) return r;
+  const done = r.units.filter(u => r.ans[u.q] != null), rest = r.units.filter(u => r.ans[u.q] == null);
+  if (!rest.length) return r;
+  r.units = [...done, ...shuffle(rest)]; r.i = done.length;
+  return r;
+}
 function openRun(r) {
-  sess = r; sess.ut = Date.now(); sess._played = null; sess.flip = null; sess.peek = null; sess.lock = 0;
+  sess = reshuffleRest(r); sess.ut = Date.now(); sess._played = null; sess.flip = null; sess.peek = null; sess.lock = 0;
   DB.run = sess; saveRun(); window.scrollTo(0, 0); render();
 }
 function resumeRun() { const r = DB.run || Object.values(DB.runs).filter(x => x && x.units && !x.result).sort((a, b) => (b.saved || 0) - (a.saved || 0))[0]; if (r) openRun(r); }
@@ -850,10 +857,11 @@ function startVocabNew(d, sub) {
 function startCards(o) {
   // o: { ids, label, m, set }
   const saved = o.set ? (DB.local.setState || {})[o.set] : null;
-  let ids = saved && saved.ids && saved.ids.length === o.ids.length ? saved.ids : o.ids;
+  let ids = saved && saved.ids && saved.ids.length === o.ids.length ? saved.ids : shuffle(o.ids);
   if (!ids.length) return toast('볼 단어가 없어요.');
-  startSession({ m: o.m, label: o.label, set: o.set || null, cards: true, units: ids.map(id => ({ t: 'c', q: id })), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, pending: saved ? saved.pending || null : null, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
+  startSession(maybeReshuffle(saved, { m: o.m, label: o.label, set: o.set || null, cards: true, units: ids.map(id => ({ t: 'c', q: id })), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, pending: saved ? saved.pending || null : null, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 }));
 }
+const maybeReshuffle = (saved, o) => saved ? reshuffleRest(o) : o;
 function startCardSet(k) { startCards({ ids: setWords(k).map(v => v.id), label: `단어 ${setName(k)} · 카드`, m: 'v:s' + k, set: k }); }
 const setKey = s => !s || !s.set || s.review || s.result || String(s.m || '').includes(':re') ? null : s.cards ? String(s.set) : s.setSub ? s.setSub + s.set : null;
 function saveSetState() {
@@ -896,7 +904,7 @@ function startVocabSet(k, sub) {
   const pool = setWords(k);
   const saved = (DB.local.setState || {})[sub + k];
   const ids = saved && saved.ids && saved.ids.length === pool.length ? saved.ids : shuffle(pool).map(x => x.id);
-  startSession({ m: 'v:s' + k, label: `단어 ${setName(k)} · ${SUBN[sub]}`, set: k, setSub: sub, units: ids.map(id => vocabUnit(byId[id], sub)), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
+  startSession(maybeReshuffle(saved, { m: 'v:s' + k, label: `단어 ${setName(k)} · ${SUBN[sub]}`, set: k, setSub: sub, units: ids.map(id => vocabUnit(byId[id], sub)), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 }));
 }
 function startReview() { return resumeOr('rev', startReviewNew); }
 function startReviewNew() {
