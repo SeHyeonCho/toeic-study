@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.1.7';
+const VERSION = '1.1.8';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -61,7 +61,7 @@ const LS = {
    Outside the Claude app (the installed web app) window.claude is missing and this does nothing. */
 const ACCT = { on: false, ready: false, loading: !!(window.claude && typeof window.claude.use === 'function'), col: null, written: {}, busy: {}, again: {}, dirty: new Set(), timer: 0, warned: false,
   ts: (() => { try { return JSON.parse(localStorage.getItem('tk-ts') || '{}') || {}; } catch (e) { return {}; } })() };
-const ACCT_DOC = { 'tk-st': 'st', 'tk-pend': 'pend', 'tk-run': 'run', 'tk-local': 'local', 'tk-code': 'code' };
+const ACCT_DOC = { 'tk-st': 'st', 'tk-pend': 'pend', 'tk-run': 'run', 'tk-runs': 'runs', 'tk-local': 'local', 'tk-code': 'code' };
 const EV_CHUNK = 1000;
 const inClaude = () => !!(window.claude && typeof window.claude.use === 'function');
 function acctTouch(k) {
@@ -69,7 +69,7 @@ function acctTouch(k) {
   if (!ACCT.loading && (k === 'tk-ev' || ACCT_DOC[k])) { ACCT.ts[k] = Date.now(); try { localStorage.setItem('tk-ts', JSON.stringify(ACCT.ts)); } catch (e) { } }
   if (!ACCT.on) return;
   ACCT.dirty.add(k);
-  if (ACCT.ready) { clearTimeout(ACCT.timer); ACCT.timer = setTimeout(acctFlush, 300); }
+  if (ACCT.ready) { clearTimeout(ACCT.timer); ACCT.timer = setTimeout(acctFlush, 150); }
 }
 function evChunks() {
   const evs = DB.ev.slice().sort((a, b) => a.t - b.t || (a.i < b.i ? -1 : a.i > b.i ? 1 : 0));
@@ -144,6 +144,10 @@ function acctMerge(snap) {
   const newer = (k, doc) => docs[doc] && (+docs[doc].t || 0) > (ACCT.ts[k] || 0);
   if (docs.run) ACCT.written.run = docs.run.v;
   if (newer('tk-run', 'run')) { try { DB.run = JSON.parse(docs.run.v); } catch (e) { } }
+  if (docs.runs) {
+    ACCT.written.runs = docs.runs.v;
+    try { const r = JSON.parse(docs.runs.v) || {}; Object.keys(r).forEach(k => { const a = DB.runs[k], b = r[k]; if (b && (!a || (b.saved || 0) > (a.saved || 0))) DB.runs[k] = b; }); } catch (e) { }
+  }
   if (docs.local) ACCT.written.local = docs.local.v;
   if (newer('tk-local', 'local')) { try { const r = JSON.parse(docs.local.v); if (r) Object.assign(DB.local, r); } catch (e) { } }
   if (docs.code) ACCT.written.code = docs.code.v;
@@ -152,37 +156,53 @@ function acctMerge(snap) {
   const keepTs = Object.assign({}, ACCT.ts);
   ['tk-run', 'tk-local', 'tk-code'].forEach(k => { const d = ACCT_DOC[k]; if (newer(k, d)) keepTs[k] = +docs[d].t; });
   const on = ACCT.on; ACCT.on = false;
-  persist(); LS.set('tk-run', DB.run);
+  persist(); LS.set('tk-run', DB.run); LS.set('tk-runs', DB.runs);
   ACCT.on = on; ACCT.ts = keepTs; try { localStorage.setItem('tk-ts', JSON.stringify(ACCT.ts)); } catch (e) { }
   // write back anything the store doesn't have yet (also moves records left on this page before)
-  ['tk-ev', 'tk-st', 'tk-pend', 'tk-run', 'tk-local', 'tk-code'].forEach(k => ACCT.dirty.add(k));
+  ['tk-ev', 'tk-st', 'tk-pend', 'tk-run', 'tk-runs', 'tk-local', 'tk-code'].forEach(k => ACCT.dirty.add(k));
   ACCT.added = added;
 }
 // A run saved by an older version can hold unit kinds this version no longer has; drop it instead of failing on resume.
 function dropBrokenRun() {
   const okUnit = u => u && ['c', 'v', 'cf', 'u'].includes(u.t) && byId[u.q];
   const r = DB.run;
-  if (r && (!Array.isArray(r.units) || !r.units.length || !r.units.every(okUnit) || typeof r.i !== 'number')) { DB.run = null; saveRun(); }
+  const bad = x => !x || !Array.isArray(x.units) || !x.units.length || !x.units.every(okUnit) || typeof x.i !== 'number' || x.result;
+  if (r && bad(r)) { DB.run = null; saveRun(); }
   else if (r && (r.i < 0 || r.i >= r.units.length)) { r.i = 0; saveRun(); }
+  let rc = false; Object.keys(DB.runs).forEach(k => { if (bad(DB.runs[k])) { delete DB.runs[k]; rc = true; } });
+  // the latest run and its saved copy are the same object again after loading
+  if (DB.run && DB.run.rkey && DB.runs[DB.run.rkey]) { if ((DB.runs[DB.run.rkey].saved || 0) >= (DB.run.saved || 0)) DB.run = DB.runs[DB.run.rkey]; else DB.runs[DB.run.rkey] = DB.run; rc = true; }
+  if (rc) LS.set('tk-runs', DB.runs);
   const ss = DB.local.setState || {}; let ch = false;
   Object.keys(ss).forEach(k => { const x = ss[k]; if (!x || !Array.isArray(x.ids) || !x.ids.every(id => byId[id])) { delete ss[k]; ch = true; } });
   if (ch) persist();
 }
 function setCode(c) { if (c) localStorage.setItem('tk-code', c); else localStorage.removeItem('tk-code'); acctTouch('tk-code'); }
-window.addEventListener('pagehide', () => { if (sess && !sess.mock && !sess.result && !sess.review) { DB.run = sess; saveRun(); } acctFlush(); });
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') acctFlush(); else if (typeof syncWake === 'function' && dataReady) syncWake(); });
+window.addEventListener('pagehide', () => saveOnLeave());
+// iOS may close a home-screen app without pagehide, so the place is also saved whenever the app goes to the background
+function saveOnLeave() { if (typeof sess !== 'undefined' && sess && !sess.mock && !sess.result && !sess.review) { DB.run = sess; saveRun(); } acctFlush(); }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') saveOnLeave(); else if (typeof syncWake === 'function' && dataReady) syncWake(); });
+// ask the browser not to clear this app's storage when space runs low (no prompt on iPhone; ignored where unsupported)
+try { if (navigator.storage && navigator.storage.persist) navigator.storage.persisted().then(p => p || navigator.storage.persist()).catch(() => { }); } catch (e) { }
 const DB = {
   ev: LS.get('tk-ev', []),
   st: Object.assign({ t: 0, exam: '', rate: 0.9, showOpts: false }, LS.get('tk-st', {})),
   pend: new Set(LS.get('tk-pend', [])),
   run: LS.get('tk-run', null),
+  // every unfinished session by kind (Day 3 meanings, Part 5, ...), so tapping the same thing again carries on
+  runs: LS.get('tk-runs', {}) || {},
   local: Object.assign({ ttsOk: null, lastSync: 0, syncErr: '', sound: true, theme: 'system' }, LS.get('tk-local', {}))
 };
 const evIds = new Set(DB.ev.map(e => e.i));
 function persist() {
   LS.set('tk-ev', DB.ev); LS.set('tk-st', DB.st); LS.set('tk-pend', [...DB.pend]); LS.set('tk-local', DB.local);
 }
-function saveRun() { LS.set('tk-run', DB.run); if (DB.run && typeof sess !== 'undefined' && DB.run === sess) saveSetState(); }
+function saveRun() {
+  if (DB.run) { DB.run.saved = Date.now(); if (DB.run.rkey) { DB.runs[DB.run.rkey] = DB.run; LS.set('tk-runs', DB.runs); } }
+  LS.set('tk-run', DB.run);
+  if (DB.run && typeof sess !== 'undefined' && DB.run === sess) saveSetState();
+}
+function dropRunKey(k) { if (k && DB.runs[k]) { delete DB.runs[k]; LS.set('tk-runs', DB.runs); } }
 function addEv(e) {
   e.i = e.i || uid(); e.t = e.t || Date.now();
   if (evIds.has(e.i)) return;
@@ -575,7 +595,9 @@ const SCREENS = {
   today() {
     const { tasks, left } = plan();
     window._tasks = tasks;
-    const run = DB.run && DB.run.units && DB.run.units.length && !DB.run.mock ? DB.run : null;
+    // the last thing worked on; if that was finished, the most recent other unfinished one
+    const latest = Object.values(DB.runs).filter(r => r && r.units && r.units.length && !r.result).sort((a, b) => (b.saved || 0) - (a.saved || 0))[0];
+    const run = DB.run && DB.run.units && DB.run.units.length && !DB.run.mock ? DB.run : latest || null;
     const nxt = tasks.find(t => !t.done);
     const done = tasks.filter(t => t.done).length;
     const pill = DB.st.exam ? (left > 0 ? `시험 D-${left}` : left === 0 ? '오늘 시험' : '시험일 지남') : '시험 날짜 정하기';
@@ -654,7 +676,7 @@ const SCREENS = {
     <div class="t" style="margin-top:8px">${o.unit}</div>
     <div class="seg">${o.n.map(x => `<button class="${x === n ? 'on' : ''}" data-n="${x}">${x}${o.u}</button>`).join('')}</div>
     <p class="muted" style="margin-bottom:16px">안 푼 문제부터 섞어서 나와요.</p>
-    <button class="btn" data-a="startSetup">시작하기</button>
+    ${(() => { const r = DB.runs[k]; if (!r || r.result) return '<button class="btn" data-a="startSetup">시작하기</button>'; const n = r.units.filter(isDone2(r)).length; return `<button class="btn" data-a="resumeSetup">하던 것 이어서 하기 (${n}/${r.units.length})</button><button class="btn sec" style="margin-top:10px" data-a="startSetup">새 문제로 시작하기</button>`; })()}
     ${roundsCard(k)}`;
   },
   mock() {
@@ -797,22 +819,38 @@ function pickUnits(list, n) {
   return [...un, ...wr, ...rest].slice(0, n).map(u => u.id);
 }
 function vocabUnit(item, sub) { return { t: 'v', sub, q: item.id }; }
-function resumeRun() { if (!DB.run) return; sess = DB.run; sess.ut = Date.now(); sess._played = null; if (sess.cards) sess.flip = null; window.scrollTo(0, 0); render(); }
+const isWordUnit = u => u.t === 'c' || u.t === 'v';
+function openRun(r) {
+  sess = r; sess.ut = Date.now(); sess._played = null; sess.flip = null; sess.peek = null; sess.lock = 0;
+  DB.run = sess; saveRun(); window.scrollTo(0, 0); render();
+}
+function resumeRun() { const r = DB.run || Object.values(DB.runs).filter(x => x && x.units && !x.result).sort((a, b) => (b.saved || 0) - (a.saved || 0))[0]; if (r) openRun(r); }
+// Carry on with the same kind of session if one was left unfinished; otherwise start a new one.
+function resumeOr(rkey, fresh) {
+  const r = rkey && DB.runs[rkey];
+  if (r && Array.isArray(r.units) && r.units.length && !r.result) { openRun(r); toast(`하던 곳부터 이어서 해요 (${r.units.filter(isDone2(r)).length}/${r.units.length})`); return; }
+  fresh();
+}
+const isDone2 = r => u => unitQids(u).every(q => r.ans[q] != null);
 function startSession(o) {
   TTS.stop();
+  if (o.rkey) dropRunKey(o.rkey);
   sess = Object.assign({ i: 0, ans: {}, t0: Date.now(), ut: Date.now(), mock: false, sec: {} }, o);
   DB.run = sess.mock ? null : sess; saveRun();
   window.scrollTo(0, 0); render();
 }
 function startVocab(d, sub) {
   sub = sub || DB.local.vsub || 'm';
+  return resumeOr('v:d' + d + ':' + sub, () => startVocabNew(d, sub));
+}
+function startVocabNew(d, sub) {
   const pool = VD[d] || [];
-  startSession({ m: 'v:d' + d, label: `단어 Day ${d} · ${({ m: '뜻 떠올리기', l: '듣고 떠올리기', r: '뜻 보고 쓰기' })[sub]}`, units: shuffle(pool).map(x => vocabUnit(x, sub, pool)) });
+  startSession({ m: 'v:d' + d, rkey: 'v:d' + d + ':' + sub, label: `단어 Day ${d} · ${({ m: '뜻 떠올리기', l: '듣고 떠올리기', r: '뜻 보고 쓰기' })[sub]}`, units: shuffle(pool).map(x => vocabUnit(x, sub, pool)) });
 }
 function startCards(o) {
   // o: { ids, label, m, set }
   const saved = o.set ? (DB.local.setState || {})[o.set] : null;
-  const ids = saved && saved.ids && saved.ids.length === o.ids.length ? saved.ids : o.ids;
+  let ids = saved && saved.ids && saved.ids.length === o.ids.length ? saved.ids : o.ids;
   if (!ids.length) return toast('볼 단어가 없어요.');
   startSession({ m: o.m, label: o.label, set: o.set || null, cards: true, units: ids.map(id => ({ t: 'c', q: id })), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, pending: saved ? saved.pending || null : null, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
 }
@@ -860,27 +898,34 @@ function startVocabSet(k, sub) {
   const ids = saved && saved.ids && saved.ids.length === pool.length ? saved.ids : shuffle(pool).map(x => x.id);
   startSession({ m: 'v:s' + k, label: `단어 ${setName(k)} · ${SUBN[sub]}`, set: k, setSub: sub, units: ids.map(id => vocabUnit(byId[id], sub)), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 });
 }
-function startReview() {
+function startReview() { return resumeOr('rev', startReviewNew); }
+function startReviewNew() {
   const ids = shuffle(dueVocab()).slice(0, 40);
   if (!ids.length) return toast('지금 다시 볼 단어가 없어요.');
-  startSession({ m: 'rev', label: '다시 볼 단어', units: ids.map(id => { const it = byId[id]; return vocabUnit(it, 'm', VD[it.day]); }) });
+  startSession({ m: 'rev', rkey: 'rev', label: '다시 볼 단어', units: ids.map(id => { const it = byId[id]; return vocabUnit(it, 'm', VD[it.day]); }) });
 }
-function startCF() {
+function startCF() { return resumeOr('cf', startCFNew); }
+function startCFNew() {
   const all = D.cf.flatMap(p => [p.id + '#1', p.id + '#2']).map(id => byId[id]);
   const un = shuffle(all.filter(x => !seen(x.id))), wr = shuffle(all.filter(x => wrongNow(x.id))), rest = shuffle(all.filter(x => seen(x.id) && !wrongNow(x.id)));
-  startSession({ m: 'cf', label: '헷갈리는 단어', units: [...new Set([...wr, ...un, ...rest])].slice(0, 16).map(x => ({ t: 'cf', q: x.id })) });
+  startSession({ m: 'cf', rkey: 'cf', label: '헷갈리는 단어', units: [...new Set([...wr, ...un, ...rest])].slice(0, 16).map(x => ({ t: 'cf', q: x.id })) });
 }
 function startPart(k, o = {}) {
+  const rkey = o.ids ? 'wrong:' + k : k;
+  if (!o.fresh) return resumeOr(rkey, () => startPartNew(k, o, rkey));
+  return startPartNew(k, o, rkey);
+}
+function startPartNew(k, o, rkey) {
   if (k === 'dict') {
     const un = shuffle(DICT.filter(x => !seen(x.id))), wr = shuffle(DICT.filter(x => wrongNow(x.id)));
     const ids = [...wr, ...un, ...shuffle(DICT)].map(x => x.id);
-    return startSession({ m: 'dict', label: '받아쓰기', units: [...new Set(ids)].slice(0, o.n || 10).map(id => ({ t: 'u', q: id })) });
+    return startSession({ m: 'dict', rkey, label: '받아쓰기', units: [...new Set(ids)].slice(0, o.n || 10).map(id => ({ t: 'u', q: id })) });
   }
   let list = { p5: D.p5, p6: D.p6, p7: D.p7, l1: D.lc.p1, l2: D.lc.p2, l3: D.lc.p3, l4: D.lc.p4 }[k];
   if (k === 'p5' && o.cat && o.cat !== '전체') list = list.filter(u => u.c === o.cat);
   const ids = o.ids || pickUnits(list, o.n || 10);
   if (!ids.length) return toast('풀 문제가 없어요.');
-  startSession({ m: k, label: o.label || `${PNAME[k]}${o.cat && o.cat !== '전체' ? ' · ' + o.cat : ''} · ${ids.length}${k.match(/p5|l1|l2/) ? '문항' : '개'}`, units: ids.map(id => ({ t: 'u', q: id })) });
+  startSession({ m: k, rkey, label: o.label || `${PNAME[k]}${o.cat && o.cat !== '전체' ? ' · ' + o.cat : ''} · ${ids.length}${k.match(/p5|l1|l2/) ? '문항' : '개'}`, units: ids.map(id => ({ t: 'u', q: id })) });
 }
 function startWeak() {
   const wl = weakList();
@@ -901,7 +946,7 @@ function startWeak() {
     }
     if (cats.every(c => (byCat[c] || []).every(u => units.has(u.id)))) break;
   }
-  startSession({ m: 'weak', label: '약한 유형 · ' + cats.join(', '), units: shuffle([...units]).map(id => ({ t: 'u', q: id })) });
+  startSession({ m: 'weak', rkey: 'weak', label: '약한 유형 · ' + cats.join(', '), units: shuffle([...units]).map(id => ({ t: 'u', q: id })) });
 }
 function startWrongIds(qids, label, m) {
   const units = [], seenU = new Set();
@@ -1250,6 +1295,7 @@ function finish() {
   const ok = answered.length - w.length;
   if (answered.length) { const e = { k: 'r', m: sess.m, l: sess.label, ok, tot: answered.length, sk: qids.length - answered.length, w }; if (sess.resEv) e.fix = sess.resEv; addEv(e); sess.resEv = e.i; }
   sess.result = { ok, tot: answered.length, sk: qids.length - answered.length, w };
+  dropRunKey(sess.rkey);
   DB.run = null; saveRun(); render(); if (code()) sync();
 }
 function renderResult() {
@@ -1514,7 +1560,8 @@ function act(a, b) {
     case 'cf': return startCF();
     case 'wreview': { view.tab = 'words'; const ids = dueVocab(); if (!ids.length) return toast('지금 복습할 단어가 없어요.'); return startCards({ ids: shuffle(ids).slice(0, 40), label: '복습할 단어 · 카드', m: 'rev' }); }
     case 'wwrong': { view.tab = 'words'; const ids = D.vocab.filter(v => wrongNow(v.id)).map(v => v.id); if (!ids.length) return toast('틀린 단어가 없어요.'); return startCards({ ids: shuffle(ids).slice(0, 40), label: '틀린 단어 · 카드', m: 'v:wrong' }); }
-    case 'startSetup': return startPart(view.opts.k, { n: view.opts.n || SETUP[view.opts.k].n[1], cat: view.opts.cat });
+    case 'startSetup': return startPart(view.opts.k, { n: view.opts.n || SETUP[view.opts.k].n[1], cat: view.opts.cat, fresh: true });
+    case 'resumeSetup': return startPart(view.opts.k, {});
     case 'mockStart': return startMock(+b.dataset.k);
     case 'ttstest': TTS.play([{ s: 'W', t: 'Hello. This is the listening test.' }, { s: 'M', t: 'If you can hear both of us, you are ready.' }]); if (DB.local.ttsOk === false) { DB.local.ttsOk = null; persist(); } return;
     case 'ttsyes': DB.local.ttsOk = true; persist(); return render();
