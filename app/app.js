@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.1.8';
+const VERSION = '1.1.9';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -180,8 +180,11 @@ function dropBrokenRun() {
 function setCode(c) { if (c) localStorage.setItem('tk-code', c); else localStorage.removeItem('tk-code'); acctTouch('tk-code'); }
 window.addEventListener('pagehide', () => saveOnLeave());
 // iOS may close a home-screen app without pagehide, so the place is also saved whenever the app goes to the background
-function saveOnLeave() { if (typeof sess !== 'undefined' && sess && !sess.mock && !sess.result && !sess.review) { DB.run = sess; saveRun(); } acctFlush(); }
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') saveOnLeave(); else if (typeof syncWake === 'function' && dataReady) syncWake(); });
+function saveOnLeave() {
+  if (typeof sess !== 'undefined' && sess && !sess.result && !sess.review) { if (sess.mock) mockPause(); else { DB.run = sess; saveRun(); } }
+  acctFlush();
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') saveOnLeave(); else { if (typeof mockWake === 'function') mockWake(); if (typeof syncWake === 'function' && dataReady) syncWake(); } });
 // ask the browser not to clear this app's storage when space runs low (no prompt on iPhone; ignored where unsupported)
 try { if (navigator.storage && navigator.storage.persist) navigator.storage.persisted().then(p => p || navigator.storage.persist()).catch(() => { }); } catch (e) { }
 const DB = {
@@ -198,7 +201,11 @@ function persist() {
   LS.set('tk-ev', DB.ev); LS.set('tk-st', DB.st); LS.set('tk-pend', [...DB.pend]); LS.set('tk-local', DB.local);
 }
 function saveRun() {
-  if (DB.run) { DB.run.saved = Date.now(); if (DB.run.rkey) { DB.runs[DB.run.rkey] = DB.run; LS.set('tk-runs', DB.runs); } }
+  if (DB.run) {
+    DB.run.saved = Date.now();
+    // a mock test keeps the reading time that is left, so it carries on from there
+    if (DB.run.mock && DB.run.phase === 'rc' && DB.run.rcEnd && !DB.run.paused) DB.run.rcLeft = Math.max(0, DB.run.rcEnd - Date.now());
+    if (DB.run.rkey) { DB.runs[DB.run.rkey] = DB.run; LS.set('tk-runs', DB.runs); } }
   LS.set('tk-run', DB.run);
   if (DB.run && typeof sess !== 'undefined' && DB.run === sess) saveSetState();
 }
@@ -503,8 +510,8 @@ window.addEventListener('popstate', e => {
   if (sess) {
     if (sess.mock && !sess.result && !sess.review) {
       // a slip of the thumb must not end a mock test
-      if (!confirm('모의고사를 그만둘까요? 지금까지 푼 답은 저장되지 않아요.')) { try { history.pushState({ q: 1 }, ''); } catch (er) { } return; }
-      clearTimeout(mockTimer);
+      if (!confirm(MOCK_PAUSE_Q)) { try { history.pushState({ q: 1 }, ''); } catch (er) { } return; }
+      mockPause();
     } else {
       if (sess.cards) commitPending();
       saveSetState();
@@ -682,16 +689,20 @@ const SCREENS = {
   mock() {
     return `<div class="hd"><h1>모의고사</h1></div>
     <p class="muted">실제 시험처럼 200문항을 풀어요. 듣기 100문항은 다시 듣기 없이 이어서 나오고, 읽기 100문항은 75분 안에 풀어요.</p>
-    ${[1, 2].map(k => { const r = (S.rounds['m' + k] || []).slice(-1)[0]; return `<section class="hero" style="margin-top:16px"><div class="lbl">${r ? `${fmtDate(dayOf(r.t))}에 ${r.ok}/200 (듣기 ${r.lc}, 읽기 ${r.rc})` : '아직 안 풀었어요'}</div><h2>모의고사 ${k}회</h2><div class="meta">듣기 100문항, 읽기 100문항</div><button class="btn ${r ? 'sec' : ''}" data-mock="${k}">${r ? '다시 풀기' : '시작하기'}</button>${r ? `<button class="btn sec" style="margin-top:8px" data-mreview="${r.i}">채점 다시 보기</button>` : ''}</section>`; }).join('')}
-    <div class="note">이어폰을 끼고, 2시간을 비워 둔 때에 시작하세요. 중간에 나가면 처음부터 다시 풀어야 해요.</div>`;
+    ${[1, 2].map(k => {
+      const r = (S.rounds['m' + k] || []).slice(-1)[0], run = mockRun(k);
+      if (run) return `<section class="hero" style="margin-top:16px"><div class="lbl">푸는 중</div><h2>모의고사 ${k}회</h2><div class="meta">${mockWhere(run)}</div><button class="btn" data-a="mockResume" data-k="${k}">이어서 풀기</button><button class="btn sec" style="margin-top:8px" data-mock="${k}">처음부터 새로 풀기</button></section>`;
+      return `<section class="hero" style="margin-top:16px"><div class="lbl">${r ? `${fmtDate(dayOf(r.t))}에 ${r.ok}/200 (듣기 ${r.lc}, 읽기 ${r.rc})` : '아직 안 풀었어요'}</div><h2>모의고사 ${k}회</h2><div class="meta">듣기 100문항, 읽기 100문항</div><button class="btn ${r ? 'sec' : ''}" data-mock="${k}">${r ? '다시 풀기' : '시작하기'}</button>${r ? `<button class="btn sec" style="margin-top:8px" data-mreview="${r.i}">채점 다시 보기</button>` : ''}</section>`;
+    }).join('')}
+    <div class="note">이어폰을 끼고, 2시간을 비워 둔 때에 시작하세요. 중간에 나가도 푼 답과 남은 시간은 저장돼서 이어서 풀 수 있어요.</div>`;
   },
   mockIntro() {
     const k = view.opts.k;
     return `${hdBack('mock', '모의고사')}<h1 class="ttl">모의고사 ${k}회</h1>
-    <div style="margin:10px 0 20px"><div class="li"><span class="tx"><b>듣기 Part 1~4, 100문항</b><small>음성이 끝나면 답할 시간이 지나고 다음 문제로 넘어가요. 다시 듣기는 없어요.</small></span></div>
-    <div class="li"><span class="tx"><b>읽기 Part 5~7, 100문항</b><small>75분 타이머가 있고, 문제 사이를 자유롭게 오갈 수 있어요.</small></span></div></div>
+    <div style="margin:10px 0 20px"><div class="li"><span class="tx"><b>듣기 Part 1~4, 100문항</b><small>음성이 끝나면 답할 시간이 지나고 다음 문제로 넘어가요. 다시 듣기는 없어요. 중간에 나갔다 오면 멈춘 문제의 음성부터 다시 나와요.</small></span></div>
+    <div class="li"><span class="tx"><b>읽기 Part 5~7, 100문항</b><small>75분 타이머가 있고, 문제 사이를 자유롭게 오갈 수 있어요. 앱을 나가 있는 동안은 시간이 멈춰요.</small></span></div></div>
     ${noVoice() ? '<div class="note warn" style="margin-bottom:16px">이 기기에서 음성이 안 나와서, 듣기는 대본을 보며 풀게 돼요.</div>' : ''}
-    <button class="btn" data-a="mockStart" data-k="${k}">시작하기</button>`;
+    ${mockRun(k) ? `<div class="note" style="margin-bottom:16px">풀던 것이 있어요. ${mockWhere(mockRun(k))}</div><button class="btn" data-a="mockResume" data-k="${k}">이어서 풀기</button><button class="btn sec" style="margin-top:10px" data-a="mockStart" data-k="${k}">처음부터 새로 풀기</button>` : `<button class="btn" data-a="mockStart" data-k="${k}">시작하기</button>`}`;
   },
   stats() {
     const wl = weakList();
@@ -828,6 +839,7 @@ function reshuffleRest(r) {
   return r;
 }
 function openRun(r) {
+  if (r.mock) return openMockRun(r);
   sess = reshuffleRest(r); sess.ut = Date.now(); sess._played = null; sess.flip = null; sess.peek = null; sess.lock = 0;
   DB.run = sess; saveRun(); window.scrollTo(0, 0); render();
 }
@@ -843,7 +855,7 @@ function startSession(o) {
   TTS.stop();
   if (o.rkey) dropRunKey(o.rkey);
   sess = Object.assign({ i: 0, ans: {}, t0: Date.now(), ut: Date.now(), mock: false, sec: {} }, o);
-  DB.run = sess.mock ? null : sess; saveRun();
+  DB.run = sess; saveRun();
   window.scrollTo(0, 0); render();
 }
 function startVocab(d, sub) {
@@ -1260,7 +1272,7 @@ function correctOf(qid, un) {
 function answer(qid, i) {
   if (sess.ans[qid] != null || sess.review) return;
   const un = sess.units[sess.i];
-  if (sess.mock) { sess.ans[qid] = i; render(); return; }
+  if (sess.mock) { sess.ans[qid] = i; DB.run = sess; saveRun(); render(); return; }
   const ok = i === correctOf(qid, un);
   sess.ans[qid] = i;
   const secs = Math.round((Date.now() - (sess.ut || Date.now())) / 1000);
@@ -1287,7 +1299,7 @@ function dictCheck() {
 }
 function moveTo(i) {
   TTS.stop(); sess.i = Math.max(0, Math.min(sess.units.length - 1, i)); sess.ut = Date.now(); sess._played = null; sess.peek = null; sess.flip = null; sess.sheetOpen = false;
-  if (!sess.mock) { DB.run = sess; saveRun(); }
+  DB.run = sess; saveRun();
   saveSetState();
   window.scrollTo(0, 0); render();
 }
@@ -1336,7 +1348,7 @@ function startMock(k) {
   const m = D['m' + k];
   const lc = [...m.p1, ...m.p2, ...m.p3, ...m.p4].map(u => ({ t: 'u', q: u.id }));
   const rc = [...m.p5, ...m.p6, ...m.p7].map(u => ({ t: 'u', q: u.id }));
-  startSession({ m: 'm' + k, label: `모의고사 ${k}회`, units: [...lc, ...rc], mock: true, lcN: lc.length, phase: 'lc', i: 0 });
+  startSession({ m: 'm' + k, rkey: 'm' + k, label: `모의고사 ${k}회`, units: [...lc, ...rc], mock: true, lcN: lc.length, phase: 'lc', i: 0 });
   sess.lcStart = Date.now();
   mockLC();
 }
@@ -1355,8 +1367,8 @@ function mockLC() {
 }
 function mockNextLC() {
   TTS.stop(); clearTimeout(mockTimer);
-  if (sess.i + 1 >= sess.lcN) { sess.phase = 'rc'; sess.i = sess.lcN; sess.rcEnd = Date.now() + 75 * 60000; render(); return; }
-  sess.i++; mockLC();
+  if (sess.i + 1 >= sess.lcN) { sess.phase = 'rc'; sess.i = sess.lcN; sess.rcEnd = Date.now() + 75 * 60000; DB.run = sess; saveRun(); render(); return; }
+  sess.i++; DB.run = sess; saveRun(); mockLC();
 }
 function renderMock() {
   const app = $('#app');
@@ -1386,7 +1398,7 @@ function renderMock() {
   const tick = () => {
     const c = $('#clk'); if (!c || !sess) return;
     if (inLC) { if (sess.lcWait) { const s = Math.max(0, Math.ceil((sess.lcWait - Date.now()) / 1000)); c.textContent = s + '초'; } else c.textContent = ''; }
-    else { const s = Math.max(0, Math.round((sess.rcEnd - Date.now()) / 1000)); c.textContent = `${Math.floor(s / 60)}:${pad2(s % 60)}`; c.style.color = s < 300 ? 'var(--bad)' : ''; if (s <= 0) { clearInterval(clockT); mockSubmit(true); } }
+    else { const s = Math.max(0, Math.round((sess.paused ? sess.rcLeft : sess.rcEnd - Date.now()) / 1000)); c.textContent = `${Math.floor(s / 60)}:${pad2(s % 60)}`; c.style.color = s < 300 ? 'var(--bad)' : ''; if (s <= 0 && !sess.paused) { clearInterval(clockT); mockSubmit(true); } }
   };
   tick(); clockT = setInterval(tick, 1000);
 }
@@ -1404,12 +1416,44 @@ function mockSubmit(timeUp) {
   });
   const r = { k: 'r', m: sess.m, l: sess.label, ok, tot: 200, sk: qids.filter(q => sess.ans[q] == null).length, w, lc, rc, parts, ans: sess.ans, t: now + qids.length + 1 };
   addEv(r);
+  dropRunKey(sess.rkey); DB.run = null; saveRun();
   sess.mock = true; sess.review = false;
   sess.result = null;
   const label = sess.label;
   sess = null;
   view.tab = 'mock'; view.screen = 'mockResult'; view.opts = { rid: r.i, timeUp };
   render();
+}
+// Leaving a mock test (나가기, back, closing or hiding the app) keeps its answers and place.
+// Listening starts the stopped question's audio again; reading keeps the time that was left.
+const MOCK_PAUSE_Q = '모의고사를 멈출까요? 푼 답과 남은 시간은 저장돼서 나중에 이어서 풀 수 있어요.';
+function mockRun(k) { const r = DB.runs['m' + k]; return r && r.mock && Array.isArray(r.units) && r.units.length && !r.result ? r : null; }
+function mockWhere(r) {
+  const n = Object.keys(r.ans || {}).length;
+  if (r.phase === 'rc') { const m = Math.max(0, Math.round((r.rcLeft != null ? r.rcLeft : 75 * 60000) / 60000)); return `${n} / 200 답함, 읽기 남은 시간 ${m}분`; }
+  const q = r.units.slice(0, r.i || 0).reduce((t, u) => t + unitQids(u).length, 0) + 1;
+  return `${n} / 200 답함, 듣기 ${q}번부터`;
+}
+function mockPause() {
+  if (!sess || !sess.mock || sess.review || sess.result) return;
+  TTS.stop(); clearTimeout(mockTimer); clearInterval(clockT);
+  if (sess.phase === 'rc' && sess.rcEnd && !sess.paused) sess.rcLeft = Math.max(0, sess.rcEnd - Date.now());
+  sess.paused = true; sess.lcWait = null;
+  DB.run = sess; saveRun();
+}
+function mockWake() {
+  if (!sess || !sess.mock || !sess.paused || sess.review || sess.result || document.visibilityState === 'hidden') return;
+  sess.paused = false;
+  if (sess.phase === 'rc') { sess.rcEnd = Date.now() + (sess.rcLeft != null ? sess.rcLeft : 75 * 60000); DB.run = sess; saveRun(); render(); }
+  else mockLC();
+}
+function openMockRun(r) {
+  TTS.stop(); clearTimeout(mockTimer);
+  sess = r; sess.paused = true; sess.lcWait = null; sess.ut = Date.now();
+  if (sess.phase === 'rc' && sess.rcLeft == null) sess.rcLeft = 75 * 60000;
+  DB.run = sess; saveRun(); window.scrollTo(0, 0);
+  mockWake();
+  if (sess && sess.paused) render();
 }
 function addEvQuiet(e) { e.i = uid(); if (evIds.has(e.i)) return; DB.ev.push(e); evIds.add(e.i); DB.pend.add(e.i); }
 SCREENS.mockResult = function () {
@@ -1485,7 +1529,7 @@ document.addEventListener('click', e => {
   if (d.slow) { const r = DB.st.rate; DB.st.rate = 0.65; TTS.play([{ s: 'N', t: d.slow }]).then(() => { DB.st.rate = r; }); setTimeout(() => { DB.st.rate = r; }, 200); return; }
   if (d.play && sess) { const it = byId[sess.units[sess.i].q]; return playUnit(it); }
   if (d.q) return quizAct(d.q, b);
-  if (d.mj != null && sess) { sess.i = +d.mj; window.scrollTo(0, 0); return render(); }
+  if (d.mj != null && sess) { sess.i = +d.mj; DB.run = sess; saveRun(); window.scrollTo(0, 0); return render(); }
   if (d.task != null) { const t = window._tasks[+d.task]; return t && t.act(); }
   if (d.go) return go(d.go);
   if (d.setup) return go('practice', 'setup', { k: d.setup });
@@ -1553,10 +1597,10 @@ function quizAct(a) {
   if (a === 'reviewAll') { sess.review = true; sess.result = null; sess.i = 0; return render(); }
   if (a === 'home') { sess = null; return go('today'); }
   if (a === 'mnext') return mockNextLC();
-  if (a === 'mprev') { sess.i = Math.max(sess.lcN, sess.i - 1); window.scrollTo(0, 0); return render(); }
-  if (a === 'mfwd') { sess.i = Math.min(sess.units.length - 1, sess.i + 1); window.scrollTo(0, 0); return render(); }
+  if (a === 'mprev') { sess.i = Math.max(sess.lcN, sess.i - 1); DB.run = sess; saveRun(); window.scrollTo(0, 0); return render(); }
+  if (a === 'mfwd') { sess.i = Math.min(sess.units.length - 1, sess.i + 1); DB.run = sess; saveRun(); window.scrollTo(0, 0); return render(); }
   if (a === 'msubmit') { const left = sess.units.slice(sess.lcN).flatMap(unitQids).filter(q => sess.ans[q] == null).length; if (left && !confirm(`안 푼 문제가 ${left}개 있어요. 제출할까요?`)) return; return mockSubmit(false); }
-  if (a === 'mquit') { if (confirm('모의고사를 그만둘까요? 지금까지 푼 답은 저장되지 않아요.')) { TTS.stop(); clearTimeout(mockTimer); sess = null; go('mock'); } return; }
+  if (a === 'mquit') { if (confirm(MOCK_PAUSE_Q)) { mockPause(); sess = null; go('mock'); } return; }
 }
 function act(a, b) {
   switch (a) {
@@ -1570,7 +1614,8 @@ function act(a, b) {
     case 'wwrong': { view.tab = 'words'; const ids = D.vocab.filter(v => wrongNow(v.id)).map(v => v.id); if (!ids.length) return toast('틀린 단어가 없어요.'); return startCards({ ids: shuffle(ids).slice(0, 40), label: '틀린 단어 · 카드', m: 'v:wrong' }); }
     case 'startSetup': return startPart(view.opts.k, { n: view.opts.n || SETUP[view.opts.k].n[1], cat: view.opts.cat, fresh: true });
     case 'resumeSetup': return startPart(view.opts.k, {});
-    case 'mockStart': return startMock(+b.dataset.k);
+    case 'mockStart': { const k = +b.dataset.k, r = mockRun(k); if (r && Object.keys(r.ans || {}).length && !confirm(`풀던 답 ${Object.keys(r.ans).length}개를 지우고 처음부터 풀까요?`)) return; return startMock(k); }
+    case 'mockResume': { const r = mockRun(+b.dataset.k); if (r) openMockRun(r); else go('mock'); return; }
     case 'ttstest': TTS.play([{ s: 'W', t: 'Hello. This is the listening test.' }, { s: 'M', t: 'If you can hear both of us, you are ready.' }]); if (DB.local.ttsOk === false) { DB.local.ttsOk = null; persist(); } return;
     case 'ttsyes': DB.local.ttsOk = true; persist(); return render();
     case 'ttsno': DB.local.ttsOk = false; persist(); return render();
