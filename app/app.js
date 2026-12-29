@@ -343,7 +343,10 @@ function derive() {
 const seen = id => S.item[id] && S.item[id].n > 0;
 const wrongNow = id => S.item[id] && S.item[id].n > 0 && !S.item[id].lok;
 function dueVocab() { const td = today(); return Object.entries(S.srs).filter(([k, v]) => v.due <= td && byId[k]).map(([k]) => k); }
-function dayScore(d) { const r = S.rounds['v:d' + d]; if (!r || !r.length) return null; const x = r[r.length - 1]; return x; }
+// Retries of wrong words used to be saved under the Day or set itself; those rounds are skipped so the full score stays.
+const isRetry = r => /· 틀린 것만$/.test(r.l || '');
+const mainRounds = m => (S.rounds[m] || []).filter(r => !isRetry(r));
+function dayScore(d) { const r = mainRounds('v:d' + d); return r.length ? r[r.length - 1] : null; }
 function daysDone() { let n = 0; for (let d = 1; d <= 40; d++) if (dayScore(d)) n++; return n; }
 function nextDay() { for (let d = 1; d <= 40; d++) if (!dayScore(d)) return d; return null; }
 function seenCount(list) { return list.filter(u => qidsOf(u).some(seen)).length; }
@@ -459,7 +462,7 @@ function plan() {
   const tasks = [];
   const studyDays = left != null && left > 0 ? Math.max(1, left - 14) : null; // last two weeks: mocks + review
   // vocab days
-  const doneDays = [...new Set(S.allRounds.filter(r => dayOf(r.t) === td && /^v:d\d+$/.test(r.m)).map(r => +r.m.slice(3)))];
+  const doneDays = [...new Set(S.allRounds.filter(r => dayOf(r.t) === td && /^v:d\d+$/.test(r.m) && !isRetry(r)).map(r => +r.m.slice(3)))];
   const remain = 40 - daysDone() + doneDays.length;
   const per = Math.max(doneDays.length ? 1 : 0, studyDays ? Math.min(3, Math.max(1, Math.ceil(remain / studyDays))) : 1);
   doneDays.slice(0, Math.max(per, 1)).forEach(d => tasks.push({ id: 'vd' + d, day: d, label: `단어 Day ${d}`, sub: '25개 · 끝', done: true, act: () => startVocab(d) }));
@@ -636,7 +639,7 @@ const SCREENS = {
     const due = dueVocab().length, wrong = D.vocab.filter(v => wrongNow(v.id)).length;
     const sets = [];
     for (let k = 1; k <= vocabSets(); k++) {
-      const r = (S.rounds['v:s' + k] || []).slice(-1)[0], p = st[key(k)], n = setWords(k).length;
+      const r = mainRounds('v:s' + k).slice(-1)[0], p = st[key(k)], n = setWords(k).length;
       const done = p ? Object.keys(p.ans || {}).length : 0;
       const info = p && done ? `${done}/${n} 하는 중` : r ? `${r.ok}/${r.tot} 맞음` : '';
       sets.push(`<button class="set ${r ? 'done' : ''} ${p && done ? 'part' : ''}" data-wset="${k}" aria-label="${setName(k)}번 단어${info ? ', ' + info : ''}"><b>${setName(k)}</b><small>${info || '&nbsp;'}</small></button>`);
@@ -871,7 +874,7 @@ function startCards(o) {
   const saved = o.set ? (DB.local.setState || {})[o.set] : null;
   let ids = saved && saved.ids && saved.ids.length === o.ids.length ? saved.ids : shuffle(o.ids);
   if (!ids.length) return toast('볼 단어가 없어요.');
-  startSession(maybeReshuffle(saved, { m: o.m, label: o.label, set: o.set || null, cards: true, units: ids.map(id => ({ t: 'c', q: id })), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, pending: saved ? saved.pending || null : null, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 }));
+  startSession(maybeReshuffle(saved, { m: o.m, rkey: o.rkey || null, label: o.label, set: o.set || null, cards: true, units: ids.map(id => ({ t: 'c', q: id })), ans: saved ? Object.assign({}, saved.ans) : {}, evOf: saved ? Object.assign({}, saved.evOf) : {}, pending: saved ? saved.pending || null : null, i: saved ? Math.min(saved.i || 0, ids.length - 1) : 0 }));
 }
 const maybeReshuffle = (saved, o) => saved ? reshuffleRest(o) : o;
 function startCardSet(k) { startCards({ ids: setWords(k).map(v => v.id), label: `단어 ${setName(k)} · 카드`, m: 'v:s' + k, set: k }); }
@@ -947,7 +950,8 @@ function startPartNew(k, o, rkey) {
   if (!ids.length) return toast('풀 문제가 없어요.');
   startSession({ m: k, rkey, label: o.label || `${PNAME[k]}${o.cat && o.cat !== '전체' ? ' · ' + o.cat : ''} · ${ids.length}${k.match(/p5|l1|l2/) ? '문항' : '개'}`, units: ids.map(id => ({ t: 'u', q: id })) });
 }
-function startWeak() {
+function startWeak() { return resumeOr('weak', startWeakNew); }
+function startWeakNew() {
   const wl = weakList();
   if (!wl.length) return toast('문제를 조금 더 풀면 약한 유형이 보여요.');
   const cats = (wl.filter(w => w.acc < .8).length ? wl.filter(w => w.acc < .8) : wl).slice(0, 3).map(w => w.cat);
@@ -968,7 +972,7 @@ function startWeak() {
   }
   startSession({ m: 'weak', rkey: 'weak', label: '약한 유형 · ' + cats.join(', '), units: shuffle([...units]).map(id => ({ t: 'u', q: id })) });
 }
-function startWrongIds(qids, label, m) {
+function startWrongIds(qids, label, m, rkey) {
   const units = [], seenU = new Set();
   qids.forEach(q => {
     if (q.startsWith('v:')) { const it = byId[q]; if (it && !seenU.has(q)) { seenU.add(q); units.push(vocabUnit(it, 'm', VD[it.day])); } return; }
@@ -977,7 +981,7 @@ function startWrongIds(qids, label, m) {
     const u = info.unit; if (!seenU.has(u)) { seenU.add(u); units.push({ t: 'u', q: u }); }
   });
   if (!units.length) return toast('다시 풀 문제가 없어요.');
-  startSession({ m: m || 'wrong', label, units: shuffle(units) });
+  startSession({ m: m || 'wrong', rkey: rkey || null, label, units: shuffle(units) });
 }
 
 /* ---------------- quiz rendering ---------------- */
@@ -1541,7 +1545,12 @@ document.addEventListener('click', e => {
   if (d.theme) { DB.local.theme = d.theme; persist(); applyTheme(); return render(); }
   if (d.wsub) { DB.local.wsub = d.wsub; persist(); return render(); }
   if (d.wrong) { const ids = wrongPool(d.wrong); return startPart(d.wrong, { ids: shuffle(ids).slice(0, 15), label: `${PNAME[d.wrong]} 틀린 문제` }); }
-  if (d.rwrong) { const r = DB.ev.find(x => x.i === d.rwrong); if (r) startWrongIds(r.w, `${r.l} · 틀린 것만`, r.m.startsWith('v:') ? r.m : 'wrong'); return; }
+  if (d.rwrong) {
+    const r = DB.ev.find(x => x.i === d.rwrong);
+    // word retries are kept apart (':re') so the Day's or set's own score stays as it was
+    if (r) resumeOr('rw:' + r.i, () => startWrongIds(r.w, `${r.l.replace(/ · 틀린 것만$/, '')} · 틀린 것만`, r.m.startsWith('v:') ? r.m.replace(/:re$/, '') + ':re' : 'wrong', 'rw:' + r.i));
+    return;
+  }
   if (d.mock) return go('mock', 'mockIntro', { k: +d.mock });
   if (d.mreview) return mockReview(d.mreview);
   if (d.rate) { setSt({ rate: +d.rate }); TTS.play([{ s: 'N', t: 'This is the listening speed.' }]); return render(); }
@@ -1591,8 +1600,8 @@ function quizAct(a) {
   if (a === 'retryWrong') {
     const r = sess.result, label = sess.label.replace(/ · 틀린 것만$/, '') + ' · 틀린 것만', cards = sess.cards;
     // retries of a word set are kept apart, so the set's own last result stays as it was
-    const m = /^v:s\d+$/.test(sess.m) ? sess.m + ':re' : sess.m; sess = null;
-    return cards ? startCards({ ids: r.w, label, m }) : startWrongIds(r.w, label, m);
+    const m = /^v:[sd]\d+$/.test(sess.m) ? sess.m + ':re' : sess.m, rkey = 're:' + String(sess.rkey || sess.m).replace(/^re:/, ''); sess = null;
+    return cards ? startCards({ ids: r.w, label, m, rkey }) : startWrongIds(r.w, label, m, rkey);
   }
   if (a === 'reviewAll') { sess.review = true; sess.result = null; sess.i = 0; return render(); }
   if (a === 'home') { sess = null; return go('today'); }
@@ -1610,8 +1619,8 @@ function act(a, b) {
     case 'weak': return startWeak();
     case 'review': return startReview();
     case 'cf': return startCF();
-    case 'wreview': { view.tab = 'words'; const ids = dueVocab(); if (!ids.length) return toast('지금 복습할 단어가 없어요.'); return startCards({ ids: shuffle(ids).slice(0, 40), label: '복습할 단어 · 카드', m: 'rev' }); }
-    case 'wwrong': { view.tab = 'words'; const ids = D.vocab.filter(v => wrongNow(v.id)).map(v => v.id); if (!ids.length) return toast('틀린 단어가 없어요.'); return startCards({ ids: shuffle(ids).slice(0, 40), label: '틀린 단어 · 카드', m: 'v:wrong' }); }
+    case 'wreview': view.tab = 'words'; return resumeOr('wrev', () => { const ids = dueVocab(); if (!ids.length) return toast('지금 복습할 단어가 없어요.'); startCards({ ids: shuffle(ids).slice(0, 40), label: '복습할 단어 · 카드', m: 'rev', rkey: 'wrev' }); });
+    case 'wwrong': view.tab = 'words'; return resumeOr('wwrong', () => { const ids = D.vocab.filter(v => wrongNow(v.id)).map(v => v.id); if (!ids.length) return toast('틀린 단어가 없어요.'); startCards({ ids: shuffle(ids).slice(0, 40), label: '틀린 단어 · 카드', m: 'v:wrong', rkey: 'wwrong' }); });
     case 'startSetup': return startPart(view.opts.k, { n: view.opts.n || SETUP[view.opts.k].n[1], cat: view.opts.cat, fresh: true });
     case 'resumeSetup': return startPart(view.opts.k, {});
     case 'mockStart': { const k = +b.dataset.k, r = mockRun(k); if (r && Object.keys(r.ans || {}).length && !confirm(`풀던 답 ${Object.keys(r.ans).length}개를 지우고 처음부터 풀까요?`)) return; return startMock(k); }
