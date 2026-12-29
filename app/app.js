@@ -563,7 +563,6 @@ function openToday() {
   pendingToday = false;
   if (sess && !sess.result && !sess.review) return toast('지금 푸는 것을 마치면 오늘 할 공부로 이어져요.');
   if (sess) { TTS.stop(); sess = null; }
-  if (DB.run) return resumeRun();
   const t = plan().tasks.find(x => !x.done);
   if (t) return t.act();
   go('today');
@@ -606,14 +605,14 @@ const SCREENS = {
     const { tasks, left } = plan();
     window._tasks = tasks;
     // the last thing worked on; if that was finished, the most recent other unfinished one
-    const latest = Object.values(DB.runs).filter(r => r && r.units && r.units.length && !r.result).sort((a, b) => (b.saved || 0) - (a.saved || 0))[0];
-    const run = DB.run && DB.run.units && DB.run.units.length && !DB.run.mock ? DB.run : latest || null;
+    const runs = openRuns().slice(0, 3);
     const nxt = tasks.find(t => !t.done);
     const done = tasks.filter(t => t.done).length;
     const pill = DB.st.exam ? (left > 0 ? `시험 D-${left}` : left === 0 ? '오늘 시험' : '시험일 지남') : '시험 날짜 정하기';
     let hero;
-    if (run) hero = `<section class="hero" aria-label="하던 것"><div class="lbl">하던 것</div><h2>${esc(run.label)}</h2><div class="meta">${(run.i || 0) + 1} / ${run.units.length}부터 이어서</div><button class="btn" data-a="resume">이어서 하기</button></section>`;
-    else if (nxt) {
+    // unfinished things, newest first: each carries on or can be dropped, and today's next step stays in the big card
+    const cont = runs.length ? `<section class="cont" aria-label="하던 것">${runs.map(([k, run]) => `<div class="li"><button class="tx" data-a="resume" data-rk="${esc(k)}"><small>하던 것</small><b>${esc(run.label)}</b><small>${run.mock ? `${Object.keys(run.ans || {}).length} / 200 답함` : `${run.units.filter(isDone2(run)).length} / ${run.units.length} 했어요`}</small></button><button class="spk" data-a="resume" data-rk="${esc(k)}">이어서</button><button class="iconbtn" data-a="dropRun" data-rk="${esc(k)}" aria-label="${esc(run.label)} 지우기">${IC.x}</button></div>`).join('')}</section>` : '';
+    if (nxt) {
       const i = tasks.indexOf(nxt);
       const words = nxt.day ? (VD[nxt.day] || []).slice(0, 3).map(v => `<span>${esc(v.w)}</span>`).join('') + '<span>…</span>' : '';
       hero = `<section class="hero" aria-label="지금 할 것"><div class="lbl">지금 할 것</div><h2>${esc(nxt.label)}</h2><div class="meta">${esc(nxt.sub)}</div>${words ? `<div class="preview en">${words}</div>` : ''}<button class="btn" data-task="${i}">시작하기</button></section>`;
@@ -624,7 +623,7 @@ const SCREENS = {
       : !TTS.ok || DB.local.ttsOk === false ? `<div class="note warn"><b>이 기기에서는 음성이 안 나와요.</b> 듣기 문제는 대본을 보며 풀 수 있어요.<div class="row"><button class="spk" data-a="ttsreset">다시 확인</button></div></div>` : '';
     return `
     <div class="hd"><div><div class="date">${fmtDate(today())} ${wk(today())}요일</div><h1>오늘</h1></div><button class="pill" data-a="exam">${pill}</button></div>
-    ${hero}${voice}
+    ${cont}${hero}${voice}
     <div class="sec-t">오늘 남은 것 <small>${tasks.length}개 중 ${done}개 끝</small></div>
     <div>${tasks.map((t, i) => `<button class="li" data-task="${i}"><span class="dot ${t.done ? 'on' : ''}">${t.done ? IC.check : ''}</span><span class="tx"><b>${esc(t.label)}</b><small>${esc(t.sub)}</small></span><span class="go">${t.done ? '다시 하기' : IC.r}</span></button>`).join('')}</div>
     <div class="sec-t">이번 주 <small>${wkS.n}일 공부</small></div>${wkS.html}
@@ -846,7 +845,26 @@ function openRun(r) {
   sess = reshuffleRest(r); sess.ut = Date.now(); sess._played = null; sess.flip = null; sess.peek = null; sess.lock = 0;
   DB.run = sess; saveRun(); window.scrollTo(0, 0); render();
 }
-function resumeRun() { const r = DB.run || Object.values(DB.runs).filter(x => x && x.units && !x.result).sort((a, b) => (b.saved || 0) - (a.saved || 0))[0]; if (r) openRun(r); }
+// Unfinished sessions as [key, run], newest first. '_' is the current one when it has no kind of its own (a word set).
+function openRuns() {
+  const ok = r => r && Array.isArray(r.units) && r.units.length && !r.result;
+  const out = Object.entries(DB.runs).filter(([k, r]) => ok(r));
+  if (ok(DB.run) && !out.some(([k, r]) => r === DB.run || (DB.run.rkey && k === DB.run.rkey))) out.push(['_', DB.run]);
+  return out.sort((a, b) => (b[1].saved || 0) - (a[1].saved || 0));
+}
+const runByKey = k => k === '_' ? DB.run : k ? DB.runs[k] : (openRuns()[0] || [])[1];
+// 하던 것 지우기 on the home screen: answers already given stay in the records; the place is forgotten.
+function dropRun(key) {
+  const r = runByKey(key);
+  if (!r) return render();
+  if (!confirm(r.mock ? `${r.label}에서 푼 답은 아직 채점 전이라 지워져요. 지울까요?` : `${r.label}을 지울까요? 이미 푼 답은 기록에 남고, 다음에는 처음부터 시작해요.`)) return;
+  if (r.rkey) dropRunKey(r.rkey);
+  Object.keys(DB.runs).forEach(k => { if (DB.runs[k] === r) dropRunKey(k); });
+  const k = setKey(r); if (k && DB.local.setState) { delete DB.local.setState[k]; persist(); }
+  if (DB.run === r || (DB.run && r.rkey && DB.run.rkey === r.rkey)) DB.run = null;
+  saveRun(); render();
+}
+function resumeRun(key) { const r = runByKey(key) || (openRuns()[0] || [])[1]; if (r) openRun(r); }
 // Carry on with the same kind of session if one was left unfinished; otherwise start a new one.
 function resumeOr(rkey, fresh) {
   const r = rkey && DB.runs[rkey];
@@ -1615,7 +1633,8 @@ function act(a, b) {
   switch (a) {
     case 'exam': return go('stats');
     case 'examClear': setSt({ exam: '' }); return render();
-    case 'resume': return resumeRun();
+    case 'resume': return resumeRun(b.dataset.rk);
+    case 'dropRun': return dropRun(b.dataset.rk);
     case 'weak': return startWeak();
     case 'review': return startReview();
     case 'cf': return startCF();
