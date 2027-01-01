@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.1.9';
+const VERSION = '1.2.0';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -194,6 +194,8 @@ const DB = {
   run: LS.get('tk-run', null),
   // every unfinished session by kind (Day 3 meanings, Part 5, ...), so tapping the same thing again carries on
   runs: LS.get('tk-runs', {}) || {},
+  // when each place (r:<kind> run, s:<set> word-set position) last changed here; a place with a time and no value was finished or dropped
+  plT: LS.get('tk-plt', {}) || {},
   local: Object.assign({ ttsOk: null, lastSync: 0, syncErr: '', sound: true, theme: 'system' }, LS.get('tk-local', {}))
 };
 const evIds = new Set(DB.ev.map(e => e.i));
@@ -205,11 +207,13 @@ function saveRun() {
     DB.run.saved = Date.now();
     // a mock test keeps the reading time that is left, so it carries on from there
     if (DB.run.mock && DB.run.phase === 'rc' && DB.run.rcEnd && !DB.run.paused) DB.run.rcLeft = Math.max(0, DB.run.rcEnd - Date.now());
+    if (DB.run.rkey) markPl('r:' + DB.run.rkey, DB.run.saved);
     if (DB.run.rkey) { DB.runs[DB.run.rkey] = DB.run; LS.set('tk-runs', DB.runs); } }
   LS.set('tk-run', DB.run);
   if (DB.run && typeof sess !== 'undefined' && DB.run === sess) saveSetState();
 }
-function dropRunKey(k) { if (k && DB.runs[k]) { delete DB.runs[k]; LS.set('tk-runs', DB.runs); } }
+function dropRunKey(k) { if (k && DB.runs[k]) { delete DB.runs[k]; LS.set('tk-runs', DB.runs); markPl('r:' + k); } }
+function markPl(key, t) { DB.plT[key] = Math.max(t || Date.now(), (DB.plT[key] || 0) + 1); LS.set('tk-plt', DB.plT); }
 function addEv(e) {
   e.i = e.i || uid(); e.t = e.t || Date.now();
   if (evIds.has(e.i)) return;
@@ -447,7 +451,7 @@ async function sync(manual) {
   syncing = true;
   try {
     const sent = [...DB.pend];
-    const body = { ev: DB.ev.filter(e => DB.pend.has(e.i)), st: DB.st, v: VERSION };
+    const body = { ev: DB.ev.filter(e => DB.pend.has(e.i)), st: DB.st, pl: placesOut(), v: VERSION };
     const r = await fetch(API, { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + code() }, body: JSON.stringify(body) });
     if (r.status === 401) throw new Error('code');
     if (r.status === 403) throw new Error('other');
@@ -456,6 +460,8 @@ async function sync(manual) {
     let added = 0;
     for (const e of data.ev || []) if (e && e.i && !evIds.has(e.i)) { DB.ev.push(e); evIds.add(e.i); added++; }
     if (data.st && (data.st.t || 0) > (DB.st.t || 0)) DB.st = Object.assign(DB.st, data.st);
+    // a server from before 1.2.0 sends no places back; then places just stay on each device
+    if (data.pl && typeof data.pl === 'object') placesIn(data.pl);
     sent.forEach(i => DB.pend.delete(i));
     const sv = new Set((data.ev || []).map(e => e.i));
     DB.ev.forEach(e => { if (!sv.has(e.i)) DB.pend.add(e.i); });
@@ -469,6 +475,41 @@ async function sync(manual) {
     persist();
     if (manual) toast(DB.local.syncErr);
   } finally { syncing = false; }
+}
+// Unfinished places travel with the sync so a Part set or a mock test started on the phone carries on on the Mac.
+// Each place keeps the newer copy; a finished or dropped place stays gone. A mock test started once and answered
+// on both devices keeps every answer (same t0 means the same sitting).
+const PL_KEEP_GONE = 90 * 864e5;
+function placeNow(key) { return key.startsWith('r:') ? DB.runs[key.slice(2)] || null : (DB.local.setState || {})[key.slice(2)] || null; }
+function placesOut() {
+  const out = {}, old = Date.now() - PL_KEEP_GONE;
+  // places saved before 1.2.0 have no time yet
+  Object.keys(DB.runs).forEach(k => { if (!DB.plT['r:' + k]) DB.plT['r:' + k] = DB.runs[k].saved || 1; });
+  Object.keys(DB.local.setState || {}).forEach(k => { if (!DB.plT['s:' + k]) DB.plT['s:' + k] = 1; });
+  Object.keys(DB.plT).forEach(k => { const v = placeNow(k); if (!v && DB.plT[k] < old) { delete DB.plT[k]; return; } out[k] = { t: DB.plT[k], v }; });
+  return out;
+}
+const okPlace = (key, v) => !v || (typeof v === 'object' && (key.startsWith('s:') ? Array.isArray(v.ids) : Array.isArray(v.units) && v.units.length && !v.result));
+function placesIn(pl) {
+  let ch = false;
+  const active = typeof sess !== 'undefined' && sess && !sess.result && !sess.review ? [sess.rkey && 'r:' + sess.rkey, setKey(sess) && 's:' + setKey(sess)] : [];
+  Object.entries(pl).forEach(([key, p]) => {
+    if (!p || typeof p.t !== 'number' || !/^[rs]:/.test(key) || !okPlace(key, p.v) || active.includes(key)) return;
+    const mine = placeNow(key), newer = p.t > (DB.plT[key] || 0);
+    if (key.startsWith('r:') && p.v && mine && p.v.mock && mine.mock && p.v.t0 === mine.t0) {
+      // the same mock sitting answered on two devices: keep both sets of answers, the newer wins where they differ
+      const ans = newer ? Object.assign({}, mine.ans, p.v.ans) : Object.assign({}, p.v.ans, mine.ans);
+      if (newer) { DB.runs[key.slice(2)] = Object.assign(p.v, { ans }); DB.plT[key] = p.t; ch = true; }
+      else if (Object.keys(ans).length !== Object.keys(mine.ans || {}).length) { mine.ans = ans; markPl(key); ch = true; }
+      return;
+    }
+    if (!newer) return;
+    const k = key.slice(2);
+    if (key.startsWith('r:')) { if (p.v) DB.runs[k] = p.v; else delete DB.runs[k]; if (DB.run && DB.run.rkey === k) DB.run = p.v || null; }
+    else { DB.local.setState = DB.local.setState || {}; if (p.v) DB.local.setState[k] = p.v; else delete DB.local.setState[k]; if (DB.run && !DB.run.rkey && setKey(DB.run) === k && !p.v) DB.run = null; }
+    DB.plT[key] = p.t; ch = true;
+  });
+  if (ch) { LS.set('tk-runs', DB.runs); LS.set('tk-run', DB.run); LS.set('tk-plt', DB.plT); acctTouch('tk-runs'); }
 }
 function newCode() {
   const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; const b = new Uint8Array(24); crypto.getRandomValues(b);
@@ -908,7 +949,7 @@ function dropRun(key) {
   if (!confirm(r.mock ? `${r.label}에서 푼 답은 아직 채점 전이라 지워져요. 지울까요?` : `${r.label}을 지울까요? 이미 푼 답은 기록에 남고, 다음에는 처음부터 시작해요.`)) return;
   if (r.rkey) dropRunKey(r.rkey);
   Object.keys(DB.runs).forEach(k => { if (DB.runs[k] === r) dropRunKey(k); });
-  const k = setKey(r); if (k && DB.local.setState) { delete DB.local.setState[k]; persist(); }
+  const k = setKey(r); if (k && DB.local.setState) { delete DB.local.setState[k]; markPl('s:' + k); persist(); }
   if (DB.run === r || (DB.run && r.rkey && DB.run.rkey === r.rkey)) DB.run = null;
   saveRun(); render();
 }
@@ -949,6 +990,7 @@ function saveSetState() {
   const k = setKey(sess); if (!k) return;
   DB.local.setState = DB.local.setState || {};
   DB.local.setState[k] = { ids: sess.units.map(u => u.q), i: sess.i, ans: sess.ans, evOf: sess.evOf || {}, pending: sess.pending || null };
+  markPl('s:' + k);
   persist();
 }
 function commitPending() {
@@ -1377,7 +1419,7 @@ function finish() {
   TTS.stop();
   if (sess.review) { sess = null; render(); return; }
   commitPending();
-  { const k = setKey(sess); if (k && DB.local.setState) { delete DB.local.setState[k]; persist(); } }
+  { const k = setKey(sess); if (k && DB.local.setState && DB.local.setState[k]) { delete DB.local.setState[k]; markPl('s:' + k); persist(); } }
   const qids = sess.units.flatMap(unitQids);
   const answered = qids.filter(q => sess.ans[q] != null);
   const isOk = q => { const a = sess.ans[q]; if (a && typeof a === 'object') return a.ok; const un = sess.units.find(u => unitQids(u).includes(q)); return a === correctOf(q, un); };

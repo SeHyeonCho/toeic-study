@@ -26,7 +26,7 @@ export async function handleSync(req, env) {
   const merged = merge(stored, body);
   const text = JSON.stringify(merged);
   if (text.length > MAX_BYTES) return json({ error: 'too large' }, 413);
-  const changed = !stored || merged.ev.length !== stored.ev.length || merged.st !== stored.st;
+  const changed = !stored || merged.ev.length !== stored.ev.length || merged.st !== stored.st || JSON.stringify(merged.pl || null) !== JSON.stringify(stored.pl || null);
   if (changed) await env.RECORDS.put(key, text);
   return json(merged);
 }
