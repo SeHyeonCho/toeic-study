@@ -321,7 +321,7 @@ function hash(s) { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s
 /* ---------------- derived stats ---------------- */
 let S = null;
 function derive() {
-  const s = { item: {}, srs: {}, rounds: {}, todayM: {}, todayQ: new Set(), cat: {}, allRounds: [], retired: new Set(), kToday: 0 };
+  const s = { item: {}, srs: {}, rounds: {}, todayM: {}, todayQ: new Set(), cat: {}, allRounds: [], retired: new Set(), kToday: 0, todayQM: {}, catRecent: {} };
   const evs = liveEv().sort((a, b) => a.t - b.t);
   const td = today();
   for (const e of evs) {
@@ -343,7 +343,7 @@ function derive() {
           else r.due = addDays(d, RIGHT_GAPS[r.step]);
         }
       }
-      if (d === td) { s.todayM[e.m] = (s.todayM[e.m] || 0) + 1; s.todayQ.add(e.q); }
+      if (d === td) { s.todayM[e.m] = (s.todayM[e.m] || 0) + 1; s.todayQ.add(e.q); (s.todayQM[e.m] = s.todayQM[e.m] || new Set()).add(e.q); }
       const q = Q[e.q];
       if (q && q.cat !== '단어') { const c = s.cat[q.cat] || (s.cat[q.cat] = { n: 0, c: 0 }); c.n++; if (e.ok) c.c++; }
     } else if (e.k === 'r') {
@@ -386,6 +386,13 @@ const WSN = { c: '카드로 외우기', l: '듣고 떠올리기', r: '뜻 보고
 function openSet(k) { view.tab = 'words'; const sub = DB.local.wsub || 'c'; return sub === 'c' ? startCardSet(k) : startVocabSet(k, sub); }
 function daysDone() { let n = 0; for (let d = 1; d <= 40; d++) if (dayScore(d)) n++; return n; }
 function nextDay() { for (let d = 1; d <= 40; d++) if (!dayScore(d)) return d; return null; }
+// Units (a Part 5 question, a Part 1~2 question, a passage or talk) finished today in sessions of kind m:
+// a passage counts once all its questions were answered, so two short Part 7 passages finish 'two passages'.
+function doneUnitsToday(m) {
+  const qs = S.todayQM[m]; if (!qs) return 0;
+  const units = new Set([...qs].map(q => Q[q] && Q[q].unit).filter(Boolean));
+  return [...units].filter(u => byId[u] && qidsOf(byId[u]).every(q => qs.has(q))).length;
+}
 function seenCount(list) { return list.filter(u => qidsOf(u).some(seen)).length; }
 
 /* ---------------- speech ---------------- */
@@ -560,13 +567,13 @@ function plan() {
   // part 5
   const p5left = D.p5.filter(u => !seen(u.id)).length;
   let n5 = studyDays ? Math.ceil(p5left / studyDays) : 15; n5 = Math.max(10, Math.min(30, n5 || 10));
-  tasks.push({ id: 'p5', label: 'Part 5', sub: `${n5}문항`, done: (S.todayM.p5 || 0) >= n5, act: () => startPart('p5', { n: n5 }) });
+  tasks.push({ id: 'p5', label: 'Part 5', sub: `${n5}문항`, done: doneUnitsToday('p5') >= n5, act: () => startPart('p5', { n: n5 }) });
   // listening rotation
   const dn = Math.floor(new Date(td + 'T00:00:00').getTime() / 864e5);
   const lrot = [['l2', 10, 'Part 2', '10문항'], ['l3', 3, 'Part 3', '대화 3개'], ['l1', 6, 'Part 1', '6문항'], ['l4', 3, 'Part 4', '담화 3개']][dn % 4];
-  tasks.push({ id: 'lc', label: '듣기 ' + lrot[2], sub: lrot[3], done: (S.todayM[lrot[0]] || 0) >= (lrot[0] === 'l3' || lrot[0] === 'l4' ? lrot[1] * 3 : lrot[1]), act: () => startPart(lrot[0], { n: lrot[1] }) });
-  const rrot = dn % 2 ? ['p6', 2, 'Part 6', '지문 2개', 8] : ['p7', 2, 'Part 7', '지문 2개', 6];
-  tasks.push({ id: 'rc', label: '읽기 ' + rrot[2], sub: rrot[3], done: (S.todayM[rrot[0]] || 0) >= rrot[4], act: () => startPart(rrot[0], { n: rrot[1] }) });
+  tasks.push({ id: 'lc', label: '듣기 ' + lrot[2], sub: lrot[3], done: doneUnitsToday(lrot[0]) >= lrot[1], act: () => startPart(lrot[0], { n: lrot[1] }) });
+  const rrot = dn % 2 ? ['p6', 2, 'Part 6', '지문 2개'] : ['p7', 2, 'Part 7', '지문 2개'];
+  tasks.push({ id: 'rc', label: '읽기 ' + rrot[2], sub: rrot[3], done: doneUnitsToday(rrot[0]) >= rrot[1], act: () => startPart(rrot[0], { n: rrot[1] }) });
   if (left != null && left <= 21 && left >= 0) {
     const md = [1, 2].filter(k => !(S.rounds['m' + k] || []).length);
     if (md.length && [0, 6].includes(new Date(td + 'T00:00:00').getDay())) tasks.push({ id: 'mock', label: `모의고사 ${md[0]}회`, sub: '2시간 · 실전처럼', done: false, act: () => go('mock', 'mockIntro', { k: md[0] }) });
