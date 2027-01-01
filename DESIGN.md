@@ -70,6 +70,13 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 - 50-word set K holds exactly Day 2K-1 and Day 2K, so a finished set counts for both Days (the newer of the Day's own round and the set's round is shown). 오늘 offers the next unfinished set, in the 단어만 공부하기 mode last used, when a set was the last thing used for words; otherwise it offers Days.
 - Wrong words come back after 1, 3 and 7 days. Right words come back after 7 (plus 0 to 6 days, spread by the word so one day's words don't all return together), 21 and 60 days, then they are done; a wrong word that passes its 7-day check joins at 21 days. At most 20 right words are due a day, oldest first, so words seen before this came in return a little at a time; wrong words are never held back. The icon number follows the same cap.
 
+- 뜻 보고 쓰기: if the written word is another word from the list whose meaning shares a sense with this one (submit / hand in, approve / authorize), it isn't graded: the note says that word fits too but a different word is being learned, and asks once more, without showing the answer. A wrong mark can be changed with 맞은 걸로 바꾸기, recorded as a fix of the wrong answer.
+
+### Practice choices
+- 오늘's Part tasks count finished units of that kind today: a Part 5 or Part 1~2 question, or a passage/talk once all its questions are answered. So two short Part 7 passages finish 'two passages' however many questions they have.
+- Weak types go by each type's last 20 answers (at least 5 to show). 20 is about two sessions of one type: one slip moves it by 5%, and old mistakes stop counting once the type is learned. Weak-type practice draws from Part 1~7, dictation and confusable words; a session with no questions never opens, from any path.
+- Part 2's voices are picked from the question's id, so replaying it keeps the same speakers.
+
 ### Mock test estimate
 - ETS publishes no conversion table: each test form is equated, and its score user guide gives the measurement error as about 25 points per section. So the result shows a range: the middle follows a widely shared unofficial table (the same for listening and reading), and each section is widened by 25 points. It is labelled as an estimate and compared with 600 (needed) and 650 to 700 (comfortable). Old results show it too, since it is worked out from the numbers right.
 
