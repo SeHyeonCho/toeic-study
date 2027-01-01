@@ -1,6 +1,6 @@
 /* offline cache for the TOEIC app */
 // Keep this equal to VERSION in app.js and raise both on every release, so phones pick up the new files.
-const CACHE = 'toeic-v1.2.0';
+const CACHE = 'toeic-v1.2.1';
 const FILES = ['./', 'index.html', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'fonts/pretendard.woff2', 'fonts/sourceserif.woff2',
   'data/vocab.json', 'data/p5.json', 'data/p6.json', 'data/p7.json', 'data/lc.json', 'data/cf.json', 'data/mock1.json', 'data/mock2.json'];
 // cache: 'reload' skips the browser's HTTP cache, so a new version never stores old files

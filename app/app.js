@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.2.0';
+const VERSION = '1.2.1';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -1346,7 +1346,8 @@ function rP7(it, reveal) {
 }
 function linesFor(it) {
   if (it.kind === 'l1') return it.st.map((s, i) => ({ s: 'N', t: `${LET[i]}. ${s}`, gap: 700 }));
-  if (it.kind === 'l2') { const a = Math.random() < .5 ? 'W' : 'M', b = a === 'W' ? 'M' : 'W'; return [{ s: a, t: it.q, gap: 900 }, ...it.r.map((r, i) => ({ s: b, t: `${LET[i]}. ${r}`, gap: 600 }))]; }
+  // the question's id picks who asks, so replaying it keeps the same voices
+  if (it.kind === 'l2') { const a = parseInt(hash(it.id), 36) % 2 ? 'W' : 'M', b = a === 'W' ? 'M' : 'W'; return [{ s: a, t: it.q, gap: 900 }, ...it.r.map((r, i) => ({ s: b, t: `${LET[i]}. ${r}`, gap: 600 }))]; }
   return it.lines.map(l => ({ s: l.s, t: l.t, gap: 400 }));
 }
 function playUnit(it) {
@@ -1467,7 +1468,7 @@ function renderResult() {
   const wrongs = r.w.slice(0, 30).map(q => { const it = byId[q]; return it && it.kind === 'v' ? `<div class="wrow"><span class="en">${esc(it.w)}</span> <span class="muted">${esc(it.m)}</span></div>` : `<div class="wrow">${esc(shortQ(q))}</div>`; }).join('');
   const words = sess.cards || view.tab === 'words';
   return `<div class="qz"><div class="qtop"><button class="iconbtn" data-q="${words ? 'wordsHome' : 'home'}" aria-label="닫기">${IC.x}</button></div>
-  <div class="res"><div class="big">${r.ok}<small> / ${r.tot}</small></div><div class="cap">${esc(sess.label)}</div><div class="sub">${pct}% 맞혔어요${r.sk ? `. 건너뛴 ${r.sk}문항은 기록에 안 넣었어요` : ''}${r.w.length && sess.units.some(u => u.t === 'v') ? '. 틀린 단어는 내일 다시 나와요' : ''}</div></div>
+  <div class="res"><div class="big">${r.ok}<small> / ${r.tot}</small></div><div class="cap">${esc(sess.label)}</div><div class="sub">${pct}% 맞혔어요${r.sk ? `. 건너뛴 ${r.sk}문항은 기록에 안 넣었어요` : ''}${r.w.length && sess.units.some(u => u.t === 'v' || u.t === 'c') ? '. 틀린 단어는 내일 다시 나와요' : ''}</div></div>
   ${r.tot ? `<div class="split2" aria-hidden="true"><i style="flex:${r.ok || 0.001}"></i><em style="flex:${r.w.length || 0.001}"></em></div><div class="legend"><span>맞음 ${r.ok}</span><span>틀림 ${r.w.length}</span></div>` : ''}
   ${r.w.length ? `<div class="sec-t">틀린 문제 ${r.w.length}개</div>${wrongs}` : r.tot ? '<p class="muted" style="text-align:center;margin-top:20px">전부 맞았어요.</p>' : ''}
   <div class="stack">${r.w.length && !sess.cards ? '<button class="btn sec" data-q="reviewAll">해설 다시 보기</button>' : ''}${sess.units.every(selfGraded) && !sess.review ? '<button class="btn sec" data-q="backLast">마지막 단어 다시 고르기</button>' : ''}${words ? '<button class="btn sec" data-q="wordsHome">단어 목록으로</button>' : ''}</div></div>
