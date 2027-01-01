@@ -317,7 +317,7 @@ function hash(s) { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s
 /* ---------------- derived stats ---------------- */
 let S = null;
 function derive() {
-  const s = { item: {}, srs: {}, rounds: {}, todayM: {}, todayQ: new Set(), cat: {}, allRounds: [] };
+  const s = { item: {}, srs: {}, rounds: {}, todayM: {}, todayQ: new Set(), cat: {}, allRounds: [], retired: new Set(), kToday: 0 };
   const evs = liveEv().sort((a, b) => a.t - b.t);
   const td = today();
   for (const e of evs) {
@@ -326,9 +326,18 @@ function derive() {
       it.n++; if (e.ok) it.c++; it.last = e.t; it.lok = e.ok ? 1 : 0;
       const d = dayOf(e.t);
       if (e.q.startsWith('v:')) {
+        // wrong words: 1, 3, 7 days (tr 'w'). Right words: 7 (+0~6), 21, 60 days (tr 'k'), then done.
+        // A wrong word that gets through its 7-day check joins the right-word line at 21 days.
         const r = s.srs[e.q];
-        if (!e.ok) s.srs[e.q] = { step: 0, due: addDays(d, 1) };
-        else if (r && r.due <= d) { r.step++; if (r.step >= 3) delete s.srs[e.q]; else r.due = addDays(d, [1, 3, 7][r.step]); }
+        if (r && r.tr === 'k' && r.due <= d && d === td) s.kToday++;
+        if (!e.ok) { s.srs[e.q] = { tr: 'w', step: 0, due: addDays(d, 1) }; s.retired.delete(e.q); }
+        else if (!r) { if (!s.retired.has(e.q)) s.srs[e.q] = { tr: 'k', step: 0, due: addDays(d, RIGHT_GAPS[0] + spreadDays(e.q)) }; }
+        else if (r.due <= d) {
+          r.step++;
+          if (r.tr === 'w') { if (r.step >= 3) s.srs[e.q] = { tr: 'k', step: 1, due: addDays(d, RIGHT_GAPS[1]) }; else r.due = addDays(d, [1, 3, 7][r.step]); }
+          else if (r.step >= RIGHT_GAPS.length) { delete s.srs[e.q]; s.retired.add(e.q); }
+          else r.due = addDays(d, RIGHT_GAPS[r.step]);
+        }
       }
       if (d === td) { s.todayM[e.m] = (s.todayM[e.m] || 0) + 1; s.todayQ.add(e.q); }
       const q = Q[e.q];
@@ -342,7 +351,17 @@ function derive() {
 }
 const seen = id => S.item[id] && S.item[id].n > 0;
 const wrongNow = id => S.item[id] && S.item[id].n > 0 && !S.item[id].lok;
-function dueVocab() { const td = today(); return Object.entries(S.srs).filter(([k, v]) => v.due <= td && byId[k]).map(([k]) => k); }
+// Right words come back after 7, 21 and 60 days. The first check is spread over a week (by the word) so a
+// Day learned in one go does not all return on one morning, and at most RIGHT_PER_DAY of them are due a day,
+// oldest first, so words seen before this came in return a little at a time. Wrong words are never held back.
+const RIGHT_GAPS = [7, 21, 60], RIGHT_PER_DAY = 20;
+function spreadDays(id) { let h = 0; for (const ch of id) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h % 7; }
+function dueVocab() {
+  const td = today(), all = Object.entries(S.srs).filter(([k, v]) => v.due <= td && byId[k]);
+  const wrong = all.filter(([, v]) => v.tr !== 'k').map(([k]) => k);
+  const right = all.filter(([, v]) => v.tr === 'k').sort((a, b) => a[1].due < b[1].due ? -1 : a[1].due > b[1].due ? 1 : a[0] < b[0] ? -1 : 1);
+  return [...wrong, ...right.slice(0, Math.max(0, RIGHT_PER_DAY - S.kToday)).map(([k]) => k)];
+}
 // Retries of wrong words used to be saved under the Day or set itself; those rounds are skipped so the full score stays.
 const isRetry = r => /· 틀린 것만$/.test(r.l || '');
 const mainRounds = m => (S.rounds[m] || []).filter(r => !isRetry(r));
@@ -495,7 +514,7 @@ function plan() {
     }
   }
   const due = dueVocab().length;
-  if (due) tasks.push({ id: 'rev', label: '다시 볼 단어', sub: `${due}개 · 틀린 지 1·3·7일 된 단어`, done: false, act: () => startReview() });
+  if (due) tasks.push({ id: 'rev', label: '다시 볼 단어', sub: `${due}개 · 틀린 단어와 전에 맞은 단어`, done: false, act: () => startReview() });
   else if ((S.todayM.rev || 0) > 0) tasks.push({ id: 'rev', label: '다시 볼 단어', sub: '오늘 몫 끝', done: true, act: () => startReview() });
   // part 5
   const p5left = D.p5.filter(u => !seen(u.id)).length;
@@ -579,7 +598,9 @@ function syncBadge() {
     else if (!n && navigator.clearAppBadge) navigator.clearAppBadge().catch(() => { });
   } catch (e) { }
   // the morning reminder has no data, so the service worker counts from these review dates
-  try { if (window.caches) caches.open('toeic-meta').then(c => c.put('badge', new Response(JSON.stringify(Object.values(S.srs).map(r => r.due))))).catch(() => { }); } catch (e) { }
+  // right words are capped per day, so the count for a later day starts again from the cap
+  const v = Object.values(S.srs), badge = { w: v.filter(r => r.tr !== 'k').map(r => r.due), k: v.filter(r => r.tr === 'k').map(r => r.due), cap: RIGHT_PER_DAY, day: today(), left: Math.max(0, RIGHT_PER_DAY - S.kToday) };
+  try { if (window.caches) caches.open('toeic-meta').then(c => c.put('badge', new Response(JSON.stringify(badge)))).catch(() => { }); } catch (e) { }
 }
 // Opening the morning reminder goes straight to today's study, unless a question is on screen.
 function openToday() {
@@ -672,7 +693,7 @@ const SCREENS = {
     }
     const WS = { c: '카드로 외우기', l: '듣고 떠올리기', r: '뜻 보고 쓰기' };
     return `${hdBack('today', '오늘')}<h1 class="ttl">단어만 공부하기</h1>
-    <p class="muted" style="margin-bottom:16px">단어 1,000개를 50개씩 묶었어요. ${sub === 'c' ? '카드를 뒤집어 뜻을 확인하고, 맞았는지 체크해요.' : sub === 'l' ? '발음을 듣고 뜻을 떠올린 뒤 체크해요.' : '뜻을 보고 영어 단어를 직접 써요.'} 틀린 단어는 1·3·7일 뒤에 다시 나와요.</p>
+    <p class="muted" style="margin-bottom:16px">단어 1,000개를 50개씩 묶었어요. ${sub === 'c' ? '카드를 뒤집어 뜻을 확인하고, 맞았는지 체크해요.' : sub === 'l' ? '발음을 듣고 뜻을 떠올린 뒤 체크해요.' : '뜻을 보고 영어 단어를 직접 써요.'} 틀린 단어는 1·3·7일 뒤에, 맞은 단어는 7·21·60일 뒤쯤 다시 나와요. 맞은 단어는 하루 ${RIGHT_PER_DAY}개까지만 나와요.</p>
     <div class="chips">${Object.entries(WS).map(([k, n]) => `<button class="chip ${sub === k ? 'on' : ''}" data-wsub="${k}">${n}</button>`).join('')}</div>
     <div class="setgrid">${sets.join('')}</div>
     <div class="list" style="margin-top:18px">

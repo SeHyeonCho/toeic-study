@@ -21,7 +21,9 @@ async function setBadge() {
   try {
     if (!self.navigator || !self.navigator.setAppBadge) return;
     const r = await (await caches.open('toeic-meta')).match('badge'); if (!r) return;
-    const td = ymd(new Date()), n = (await r.json()).filter(d => d && d <= td).length;
+    const td = ymd(new Date()), b = await r.json(), due = l => (l || []).filter(d => d && d <= td).length;
+    // 1.2.0+: wrong words all count, right words up to the day's cap; older versions saved a plain list
+    const n = Array.isArray(b) ? due(b) : due(b.w) + Math.min(b.day === td ? b.left : b.cap, due(b.k));
     if (n) await self.navigator.setAppBadge(n); else if (self.navigator.clearAppBadge) await self.navigator.clearAppBadge();
   } catch (e) { }
 }
