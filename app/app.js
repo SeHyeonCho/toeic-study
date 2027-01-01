@@ -963,6 +963,8 @@ function resumeOr(rkey, fresh) {
 const isDone2 = r => u => unitQids(u).every(q => r.ans[q] != null);
 function startSession(o) {
   TTS.stop();
+  // a session with nothing to answer can't be shown; never open or save one
+  if (!Array.isArray(o.units) || !o.units.length) { toast('풀 문제가 없어요.'); return; }
   if (o.rkey) dropRunKey(o.rkey);
   sess = Object.assign({ i: 0, ans: {}, t0: Date.now(), ut: Date.now(), mock: false, sec: {} }, o);
   DB.run = sess; saveRun();
@@ -1064,21 +1066,24 @@ function startWeakNew() {
   if (!wl.length) return toast('문제를 조금 더 풀면 약한 유형이 보여요.');
   const cats = (wl.filter(w => w.acc < .8).length ? wl.filter(w => w.acc < .8) : wl).slice(0, 3).map(w => w.cat);
   const units = new Set();
-  const pools = [...D.p5, ...D.p6, ...D.p7, ...D.lc.p1, ...D.lc.p2, ...D.lc.p3, ...D.lc.p4];
+  // every kind that weakList can name: Part 1~7, dictation and confusable words (which are cf units)
+  const pools = [...D.p5, ...D.p6, ...D.p7, ...D.lc.p1, ...D.lc.p2, ...D.lc.p3, ...D.lc.p4, ...DICT, ...D.cf.flatMap(p => [byId[p.id + '#1'], byId[p.id + '#2']])];
   const byCat = {};
-  pools.forEach(u => qidsOf(u).forEach(q => { const c = Q[q].cat; if (cats.includes(c)) (byCat[c] = byCat[c] || []).push(u); }));
+  pools.forEach(u => { const qs = u.kind === 'cf' || u.kind === 'dict' ? [u.id] : qidsOf(u); qs.forEach(q => { const c = Q[q] && Q[q].cat; if (cats.includes(c) && !(byCat[c] || []).includes(u)) (byCat[c] = byCat[c] || []).push(u); }); });
+  const uq = u => u.kind === 'cf' || u.kind === 'dict' ? [u.id] : qidsOf(u);
   let guard = 0;
   while (units.size < 15 && guard++ < 200) {
     for (const c of cats) {
       const l = byCat[c] || []; if (!l.length) continue;
-      const pref = l.filter(u => !units.has(u.id) && (qidsOf(u).some(wrongNow) || !qidsOf(u).some(seen)));
+      const pref = l.filter(u => !units.has(u.id) && (uq(u).some(wrongNow) || !uq(u).some(seen)));
       const cand = pref.length ? pref : l.filter(u => !units.has(u.id));
       if (cand.length) units.add(cand[Math.random() * cand.length | 0].id);
       if (units.size >= 15) break;
     }
     if (cats.every(c => (byCat[c] || []).every(u => units.has(u.id)))) break;
   }
-  startSession({ m: 'weak', rkey: 'weak', label: '약한 유형 · ' + cats.join(', '), units: shuffle([...units]).map(id => ({ t: 'u', q: id })) });
+  if (!units.size) return toast('약한 유형에서 풀 문제를 찾지 못했어요.');
+  startSession({ m: 'weak', rkey: 'weak', label: '약한 유형 · ' + cats.join(', '), units: shuffle([...units]).map(id => ({ t: byId[id].kind === 'cf' ? 'cf' : 'u', q: id })) });
 }
 function startWrongIds(qids, label, m, rkey) {
   const units = [], seenU = new Set();
