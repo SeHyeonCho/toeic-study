@@ -345,7 +345,10 @@ function derive() {
       }
       if (d === td) { s.todayM[e.m] = (s.todayM[e.m] || 0) + 1; s.todayQ.add(e.q); (s.todayQM[e.m] = s.todayQM[e.m] || new Set()).add(e.q); }
       const q = Q[e.q];
-      if (q && q.cat !== '단어') { const c = s.cat[q.cat] || (s.cat[q.cat] = { n: 0, c: 0 }); c.n++; if (e.ok) c.c++; }
+      if (q && q.cat !== '단어') {
+        const c = s.cat[q.cat] || (s.cat[q.cat] = { n: 0, c: 0 }); c.n++; if (e.ok) c.c++;
+        const r = s.catRecent[q.cat] || (s.catRecent[q.cat] = []); r.push(e.ok ? 1 : 0); if (r.length > WEAK_RECENT) r.shift();
+      }
     } else if (e.k === 'r') {
       (s.rounds[e.m] = s.rounds[e.m] || []).push(e); s.allRounds.push(e);
       if (dayOf(e.t) === td) s.todayM['r:' + e.m] = (s.todayM['r:' + e.m] || 0) + 1;
@@ -820,7 +823,7 @@ const SCREENS = {
     <div class="chart" role="img" aria-label="최근 7일 하루별 푼 문제 수">${last7.map((d, k) => `<div class="${k === 6 ? 'on' : ''}"><b>${per[k] || ''}</b><i style="height:${Math.max(3, per[k] / mx * 80)}%"></i>${wk(d)}</div>`).join('')}</div>
     <div class="sec-t">전체 진도</div>
     ${prog('단어', `Day ${vd} / 40`, vd / 40)}${prog('Part 5', `${p5s} / ${D.p5.length}`, p5s / D.p5.length)}${prog('듣기 연습', `${lcs} / ${lcAll.length}`, lcs / lcAll.length)}
-    <div class="sec-t">약한 유형 <small>5문항 넘게 푼 유형</small></div>
+    <div class="sec-t">약한 유형 <small>5문항 넘게 푼 유형, 최근 ${WEAK_RECENT}문항으로 봐요</small></div>
     ${wl.length ? wl.slice(0, 8).map(w => `<div class="wkrow"><span>${esc(w.cat)}</span><div class="bar"><div class="${w.acc < .6 ? 'low' : ''}" style="width:${Math.round(w.acc * 100)}%"></div></div><b>${Math.round(w.acc * 100)}% <small>${w.n}</small></b></div>`).join('') + '<button class="btn" data-a="weak" style="margin-top:12px">약한 유형만 15문항 풀기</button>' : '<p class="muted">문제를 더 풀면 여기에 모여요.</p>'}
     <div class="sec-t">최근 회차</div>
     ${rs.length ? rs.map(r => `<div class="li"><span class="tx"><b>${esc(r.l)}</b><small>${fmtDate(dayOf(r.t))}, ${r.ok}/${r.tot}${r.sk ? `, 건너뜀 ${r.sk}` : ''}</small></span>${r.w && r.w.length && !/^m\d/.test(r.m) ? `<button class="spk" data-rwrong="${r.i}">틀린 ${r.w.length}개</button>` : ''}</div>`).join('') : '<p class="muted">아직 기록이 없어요.</p>'}
@@ -911,8 +914,11 @@ function syncCard() {
     <div id="codeEnter" class="hide" style="margin-top:6px"><input class="inp" id="codeIn" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX-XXXX" autocapitalize="characters" autocomplete="off" spellcheck="false" aria-label="동기화 코드"><button class="btn" data-a="codeSave" style="margin-top:10px">연결하기</button></div>`}
   </div>`;
 }
+// Weak types go by each type's last WEAK_RECENT answers, so old mistakes stop counting once the type is learned.
+// 20 is about two sessions of one type: enough that one slip moves it by 5%, recent enough to show progress.
+const WEAK_RECENT = 20;
 function weakList() {
-  return Object.entries(S.cat).filter(([k, v]) => v.n >= 5).map(([cat, v]) => ({ cat, n: v.n, acc: v.c / v.n })).sort((a, b) => a.acc - b.acc);
+  return Object.entries(S.catRecent).filter(([k, r]) => r.length >= 5).map(([cat, r]) => ({ cat, n: r.length, acc: r.reduce((a, b) => a + b, 0) / r.length })).sort((a, b) => a.acc - b.acc);
 }
 function wrongPool(k) {
   const list = { p5: D.p5, p6: D.p6, p7: D.p7, l1: D.lc.p1, l2: D.lc.p2, l3: D.lc.p3, l4: D.lc.p4 }[k] || [];
