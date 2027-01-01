@@ -742,7 +742,7 @@ const SCREENS = {
     ${[1, 2].map(k => {
       const r = (S.rounds['m' + k] || []).slice(-1)[0], run = mockRun(k);
       if (run) return `<section class="hero" style="margin-top:16px"><div class="lbl">푸는 중</div><h2>모의고사 ${k}회</h2><div class="meta">${mockWhere(run)}</div><button class="btn" data-a="mockResume" data-k="${k}">이어서 풀기</button><button class="btn sec" style="margin-top:8px" data-mock="${k}">처음부터 새로 풀기</button></section>`;
-      return `<section class="hero" style="margin-top:16px"><div class="lbl">${r ? `${fmtDate(dayOf(r.t))}에 ${r.ok}/200 (듣기 ${r.lc}, 읽기 ${r.rc})` : '아직 안 풀었어요'}</div><h2>모의고사 ${k}회</h2><div class="meta">듣기 100문항, 읽기 100문항</div><button class="btn ${r ? 'sec' : ''}" data-mock="${k}">${r ? '다시 풀기' : '시작하기'}</button>${r ? `<button class="btn sec" style="margin-top:8px" data-mreview="${r.i}">채점 다시 보기</button>` : ''}</section>`;
+      return `<section class="hero" style="margin-top:16px"><div class="lbl">${r ? `${fmtDate(dayOf(r.t))}에 ${r.ok}/200 (듣기 ${r.lc}, 읽기 ${r.rc}), 예상 ${estScore(r).lo}~${estScore(r).hi}점` : '아직 안 풀었어요'}</div><h2>모의고사 ${k}회</h2><div class="meta">듣기 100문항, 읽기 100문항</div><button class="btn ${r ? 'sec' : ''}" data-mock="${k}">${r ? '다시 풀기' : '시작하기'}</button>${r ? `<button class="btn sec" style="margin-top:8px" data-mreview="${r.i}">채점 다시 보기</button>` : ''}</section>`;
     }).join('')}
     <div class="note">이어폰을 끼고, 2시간을 비워 둔 때에 시작하세요. 중간에 나가도 푼 답과 남은 시간은 저장돼서 이어서 풀 수 있어요.</div>`;
   },
@@ -1497,6 +1497,23 @@ function mockSubmit(timeUp) {
 // Leaving a mock test (나가기, back, closing or hiding the app) keeps its answers and place.
 // Listening starts the stopped question's audio again; reading keeps the time that was left.
 const MOCK_PAUSE_Q = '모의고사를 멈출까요? 푼 답과 남은 시간은 저장돼서 나중에 이어서 풀 수 있어요.';
+// Estimated TOEIC score. ETS publishes no conversion table (each test form is equated on its own) and gives the
+// measurement error as about 25 points per section, so this is a range: the middle follows a widely shared
+// unofficial table (number right -> section score, the same for listening and reading), widened by 25 each way.
+const EST_PTS = [[0, 5], [20, 65], [30, 110], [40, 155], [50, 205], [60, 255], [70, 310], [75, 340], [80, 370], [85, 400], [90, 430], [95, 465], [100, 495]];
+function estSection(n) {
+  n = Math.max(0, Math.min(100, n || 0));
+  let c = 495; for (let j = 1; j < EST_PTS.length; j++) { const [x0, y0] = EST_PTS[j - 1], [x1, y1] = EST_PTS[j]; if (n <= x1) { c = y0 + (y1 - y0) * (n - x0) / (x1 - x0); break; } }
+  const r5 = x => Math.round(Math.max(5, Math.min(495, x)) / 5) * 5;
+  return { lo: r5(c - 25), hi: r5(c + 25) };
+}
+function estScore(r) { const l = estSection(r.lc), q = estSection(r.rc); return { l, r: q, lo: l.lo + q.lo, hi: l.hi + q.hi }; }
+function goalLine(e) {
+  if (e.hi < 600) return `필요한 600점보다 아래예요. 600점이 되려면 약 ${600 - e.hi}~${600 - e.lo}점 더 필요해요.`;
+  if (e.lo >= 700) return '필요한 600점도, 여유 있게 잡은 650~700점도 넘는 범위예요.';
+  if (e.lo >= 600) return `필요한 600점은 넘는 범위예요. 여유 있게 잡은 650~700점과 비교해 보세요.`;
+  return '필요한 600점에 걸쳐 있어요. 조금만 더 맞히면 600점을 넘는 범위가 돼요.';
+}
 function mockRun(k) { const r = DB.runs['m' + k]; return r && r.mock && Array.isArray(r.units) && r.units.length && !r.result ? r : null; }
 function mockWhere(r) {
   const n = Object.keys(r.ans || {}).length;
@@ -1532,8 +1549,9 @@ SCREENS.mockResult = function () {
   return `${hdBack('mock', '모의고사')}
   ${view.opts.timeUp ? '<div class="note warn">75분이 지나서 자동으로 제출했어요.</div>' : ''}
   <div class="res"><div class="big">${r.ok}<small> / 200</small></div><div class="cap">${esc(r.l)}</div><div class="sub">듣기 ${r.lc}/100, 읽기 ${r.rc}/100</div></div>
+  ${(() => { const e = estScore(r); return `<div class="sec-t">예상 점수</div><div class="li"><span class="tx"><b>${e.lo}~${e.hi}점</b><small>듣기 ${e.l.lo}~${e.l.hi}, 읽기 ${e.r.lo}~${e.r.hi}</small></span></div><p class="muted" style="margin:10px 0 4px">${goalLine(e)}</p><p class="muted" style="margin-bottom:6px">공식 환산표는 공개되지 않아서, 여러 곳에 도는 비공식 환산표와 ETS가 밝힌 오차(영역마다 약 25점)로 잡은 추정이에요. 이 앱 문제는 새로 만든 연습 문제라 실제 점수와 다를 수 있어요.</p>`; })()}
   <div class="sec-t">파트별</div>${order.filter(p => r.parts[p]).map(p => { const x = r.parts[p]; return `<div class="wkrow"><span>${p}</span><div class="bar"><div class="${x.ok / x.n < .6 ? 'low' : ''}" style="width:${x.ok / x.n * 100}%"></div></div><b>${x.ok}/${x.n}</b></div>`; }).join('')}
-  <p class="muted" style="margin:14px 0 20px">새로 만든 연습 문제라 실제 점수와는 다를 수 있어요. 파트별로 약한 곳을 찾는 데 쓰세요.</p>
+  <p class="muted" style="margin:14px 0 20px">파트별로 약한 곳을 찾는 데 쓰세요.</p>
   <div class="stack"><button class="btn" data-mreview="${r.i}">채점과 해설 보기</button>${r.w.length ? `<button class="btn sec" data-rwrong="${r.i}">틀린 ${r.w.length}문항 연습으로 풀기</button>` : ''}</div>`;
 };
 function mockReview(rid) {
