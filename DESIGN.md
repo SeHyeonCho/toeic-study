@@ -63,7 +63,15 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 - The place is saved on every answer and again whenever the app goes to the background (`visibilitychange`), since iOS may close a home-screen app without `pagehide`. The app also asks for persistent storage where the browser supports it.
 - A mock test is kept too. Leaving it (나가기 and back ask first) pauses it: listening starts the stopped question's audio again, and reading keeps the time that was left, so the clock does not run while the app is away or in the background. The mock screen offers 이어서 풀기 or 처음부터 새로 풀기; starting over asks before throwing away the answers.
 - Retries of wrong words are saved as their own kind (`v:d3:re`, `v:s3:re`) so the Day's or set's score stays the full one. Older retries that were saved under the Day itself are skipped when showing the score (their label ends in `· 틀린 것만`); the records are left as they are.
+- Places travel with the sync code (1.2.0 server): each place (`r:<kind>` run, `s:<set>` word-set position) keeps the newer copy, and a finished or dropped place is kept as a dated empty entry for 90 days so an older copy on the other device can't bring it back. The same mock sitting (same start time) answered on two devices keeps both devices' answers. A server from before 1.2.0 ignores places, so each device keeps its own and records still merge.
 - Word sessions come in a new order each time they are opened: words already checked keep their order at the front, so going back still matches, and only the rest are shuffled. 틀린 것만 다시 is shuffled too.
+
+### Words: progress and review
+- 50-word set K holds exactly Day 2K-1 and Day 2K, so a finished set counts for both Days (the newer of the Day's own round and the set's round is shown). 오늘 offers the next unfinished set, in the 단어만 공부하기 mode last used, when a set was the last thing used for words; otherwise it offers Days.
+- Wrong words come back after 1, 3 and 7 days. Right words come back after 7 (plus 0 to 6 days, spread by the word so one day's words don't all return together), 21 and 60 days, then they are done; a wrong word that passes its 7-day check joins at 21 days. At most 20 right words are due a day, oldest first, so words seen before this came in return a little at a time; wrong words are never held back. The icon number follows the same cap.
+
+### Mock test estimate
+- ETS publishes no conversion table: each test form is equated, and its score user guide gives the measurement error as about 25 points per section. So the result shows a range: the middle follows a widely shared unofficial table (the same for listening and reading), and each section is widened by 25 points. It is labelled as an estimate and compared with 600 (needed) and 650 to 700 (comfortable). Old results show it too, since it is worked out from the numbers right.
 
 ### Phone features
 Each one is used only where the browser has it, and does nothing otherwise (the Claude preview, older phones).
