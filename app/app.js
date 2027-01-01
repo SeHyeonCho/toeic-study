@@ -1190,6 +1190,8 @@ function quizBar(un, it, reveal) {
 }
 function bandBody(un, it) {
   if (un.t === 'cf') return exCF(byId[un.q]);
+  // 뜻 보고 쓰기 marked wrong: the learner can count it as right (for a spelling variant or a fitting word)
+  if (un.t === 'v' && un.sub === 'r') { const a = sess.ans[un.q]; return a && !a.ok && a.v && !sess.review ? `<p class="muted">쓴 단어도 이 뜻으로 맞다면 맞은 걸로 바꿀 수 있어요.</p><button class="spk" data-q="vfix">맞은 걸로 바꾸기</button>` : ''; }
   if (!it) return '';
   if (it.kind === 'p5') return exP5(it);
   if (it.kind === 'l1' || it.kind === 'l2') return exL12(it);
@@ -1233,7 +1235,8 @@ function rVocab(un, reveal) {
   const memo = (sess.memo || {})[un.q] || '';
   if (un.sub === 'r') {
     const top = `<div class="wordhead"><span class="tag">뜻 보고 쓰기</span></div><div class="mean big">${meanHTML(it.m)}</div>`;
-    if (!reveal) return top + `<p class="hint">이 뜻의 영어 단어를 써 보세요.</p><input class="inp en" id="vin" ${NOAUTO} enterkeyhint="done" placeholder="영어로 쓰기" aria-label="영어 단어">`;
+    const syn = sess.syn && sess.syn.i === sess.i ? sess.syn.v : '';
+    if (!reveal) return top + (syn ? `<div class="note" style="margin:12px 0"><b>${esc(syn)}</b>도 이 뜻이 맞아요. 여기서 외울 단어는 다른 단어예요. 한 번 더 써 보세요.</div>` : `<p class="hint">이 뜻의 영어 단어를 써 보세요.</p>`) + `<input class="inp en" id="vin" ${NOAUTO} enterkeyhint="done" placeholder="영어로 쓰기" aria-label="영어 단어">`;
     const typed = a && a.v != null ? a.v : '';
     return top + `${typed ? `<p class="hint">내가 쓴 답: <span class="en ${a.ok ? '' : 'strike'}">${esc(typed)}</span></p>` : ''}<div class="reveal" style="margin-top:10px">${vocabDetail(it)}</div>`;
   }
@@ -1251,14 +1254,24 @@ function vocabCorrect(it, typed) {
   const forms = String(it.w).split(/[\/,]/).map(vnorm).filter(Boolean);
   return forms.some(f => f === t || f.replace(/^be /, '') === t || f.replace(/ sb| sth| someone| something/g, '') === t);
 }
+// Another word from the list whose meaning shares a sense with this one (submit / hand in, approve / authorize).
+const senses = m => String(m || '').replace(/\(.*?\)|\[.*?\]/g, '').split(/[,;·\/]/).map(x => x.trim()).filter(Boolean);
+function sameMeaningWord(it, typed) {
+  const mine = senses(it.m);
+  return D.vocab.find(o => o !== it && vocabCorrect(o, typed) && senses(o.m).some(x => mine.includes(x))) || null;
+}
 function vocabCheck(giveup) {
   const un = sess.units[sess.i], it = byId[un.q];
   if (sess.ans[un.q] != null) return;
   const v = giveup ? '' : ($('#vin') ? $('#vin').value.trim() : '');
   if (!giveup && !v) return toast('영어 단어를 써 주세요. 모르면 "모르겠어요"를 눌러요.');
   const ok = !giveup && vocabCorrect(it, v);
+  // a word with the same meaning is right too, but it's not the one being learned: ask once more, record nothing
+  if (!giveup && !ok && sameMeaningWord(it, v)) { sess.syn = { i: sess.i, v }; return render(); }
+  sess.syn = null;
   sess.ans[un.q] = { v, ok };
-  addEv({ k: 'a', q: un.q, m: sess.m, ok: ok ? 1 : 0, s: Math.round((Date.now() - sess.ut) / 1000) });
+  const e = { k: 'a', q: un.q, m: sess.m, ok: ok ? 1 : 0, s: Math.round((Date.now() - sess.ut) / 1000) };
+  addEv(e); (sess.evOf = sess.evOf || {})[un.q] = e.i;
   DB.run = sess; saveRun();
   if (ok && !sess.review) { toast('맞았어요'); sess.lock = Date.now() + MARK_LOCK; return sess.i >= sess.units.length - 1 ? finish() : moveTo(sess.i + 1); }
   render();
@@ -1733,6 +1746,13 @@ function quizAct(a) {
   if (a === 'peek') { if (Date.now() < (sess.lock || 0)) return; const m = $('#vmemo'); sess.memo = sess.memo || {}; if (m) sess.memo[sess.units[sess.i].q] = m.value.trim(); sess.peek = sess.i; return render(); }
   if (a === 'vcheck') return vocabCheck(false);
   if (a === 'vgiveup') return vocabCheck(true);
+  if (a === 'vfix') {
+    const un = sess.units[sess.i], an = sess.ans[un.q];
+    if (!an || an.ok || un.t !== 'v') return;
+    const e = { k: 'a', q: un.q, m: sess.m, ok: 1, s: 0 }; if ((sess.evOf || {})[un.q]) e.fix = sess.evOf[un.q];
+    addEv(e); (sess.evOf = sess.evOf || {})[un.q] = e.i; an.ok = true; an.fixed = 1;
+    DB.run = sess; saveRun(); return render();
+  }
   if (a === 'toggleHide') { DB.local.hideOpts = !DB.local.hideOpts; persist(); return render(); }
   if (a === 'openOpts') { sess.open = sess.open || {}; sess.open[sess.units[sess.i].q] = 1; return render(); }
   if (a === 'retryWrong') {
