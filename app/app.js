@@ -346,7 +346,21 @@ function dueVocab() { const td = today(); return Object.entries(S.srs).filter(([
 // Retries of wrong words used to be saved under the Day or set itself; those rounds are skipped so the full score stays.
 const isRetry = r => /· 틀린 것만$/.test(r.l || '');
 const mainRounds = m => (S.rounds[m] || []).filter(r => !isRetry(r));
-function dayScore(d) { const r = mainRounds('v:d' + d); return r.length ? r[r.length - 1] : null; }
+// 50-word set K holds exactly Day 2K-1 and Day 2K, so a finished set counts for both Days (the newer of the
+// Day's own round and the set's round wins). The set's score is split by which wrong words belong to the Day.
+function dayScore(d) {
+  const own = mainRounds('v:d' + d), a = own.length ? own[own.length - 1] : null;
+  const sr = mainRounds('v:s' + Math.ceil(d / 2)), s = sr.length ? sr[sr.length - 1] : null;
+  if (!s || (a && a.t >= s.t)) return a;
+  const ids = new Set((VD[d] || []).map(v => v.id)), n = ids.size;
+  const tot = s.sk ? Math.round(n * s.tot / (s.tot + s.sk)) : n;
+  return { k: 'r', m: 'v:d' + d, l: s.l, t: s.t, tot, ok: Math.max(0, tot - (s.w || []).filter(q => ids.has(q)).length), fromSet: 1 };
+}
+const setDone = k => !!dayScore(2 * k - 1) && !!dayScore(2 * k);
+// Words come as 50-word sets on 오늘 once a set was the last thing used for words (세현 studies them that way).
+function vocabBySet() { const last = S.allRounds.filter(r => /^v:[sd]\d+$/.test(r.m) && !isRetry(r)).slice(-1)[0]; return !!last && last.m.startsWith('v:s'); }
+const WSN = { c: '카드로 외우기', l: '듣고 떠올리기', r: '뜻 보고 쓰기' };
+function openSet(k) { view.tab = 'words'; const sub = DB.local.wsub || 'c'; return sub === 'c' ? startCardSet(k) : startVocabSet(k, sub); }
 function daysDone() { let n = 0; for (let d = 1; d <= 40; d++) if (dayScore(d)) n++; return n; }
 function nextDay() { for (let d = 1; d <= 40; d++) if (!dayScore(d)) return d; return null; }
 function seenCount(list) { return list.filter(u => qidsOf(u).some(seen)).length; }
@@ -465,10 +479,20 @@ function plan() {
   const doneDays = [...new Set(S.allRounds.filter(r => dayOf(r.t) === td && /^v:d\d+$/.test(r.m) && !isRetry(r)).map(r => +r.m.slice(3)))];
   const remain = 40 - daysDone() + doneDays.length;
   const per = Math.max(doneDays.length ? 1 : 0, studyDays ? Math.min(3, Math.max(1, Math.ceil(remain / studyDays))) : 1);
-  doneDays.slice(0, Math.max(per, 1)).forEach(d => tasks.push({ id: 'vd' + d, day: d, label: `단어 Day ${d}`, sub: '25개 · 끝', done: true, act: () => startVocab(d) }));
-  for (let d = 1, k = doneDays.length; d <= 40 && k < per; d++) {
-    if (dayScore(d) || doneDays.includes(d)) continue;
-    const dd = d; tasks.push({ id: 'vd' + d, day: d, label: `단어 Day ${d}`, sub: '25개 · 뜻 떠올리기', done: false, act: () => startVocab(dd) }); k++;
+  if (vocabBySet()) {
+    const doneSets = [...new Set(S.allRounds.filter(r => dayOf(r.t) === td && /^v:s\d+$/.test(r.m) && !isRetry(r)).map(r => +r.m.slice(3)))];
+    const perSet = Math.max(1, Math.ceil(per / 2)), sub = WSN[DB.local.wsub || 'c'];
+    doneSets.slice(0, perSet).forEach(k => tasks.push({ id: 'vs' + k, set: k, label: `단어 ${setName(k)}`, sub: '50개 · 끝', done: true, act: () => openSet(k) }));
+    for (let k = 1, n = doneSets.length; k <= vocabSets() && n < perSet; k++) {
+      if (setDone(k) || doneSets.includes(k)) continue;
+      const kk = k; tasks.push({ id: 'vs' + k, set: k, label: `단어 ${setName(k)}`, sub: `50개 · ${sub}`, done: false, act: () => openSet(kk) }); n++;
+    }
+  } else {
+    doneDays.slice(0, Math.max(per, 1)).forEach(d => tasks.push({ id: 'vd' + d, day: d, label: `단어 Day ${d}`, sub: '25개 · 끝', done: true, act: () => startVocab(d) }));
+    for (let d = 1, k = doneDays.length; d <= 40 && k < per; d++) {
+      if (dayScore(d) || doneDays.includes(d)) continue;
+      const dd = d; tasks.push({ id: 'vd' + d, day: d, label: `단어 Day ${d}`, sub: '25개 · 뜻 떠올리기', done: false, act: () => startVocab(dd) }); k++;
+    }
   }
   const due = dueVocab().length;
   if (due) tasks.push({ id: 'rev', label: '다시 볼 단어', sub: `${due}개 · 틀린 지 1·3·7일 된 단어`, done: false, act: () => startReview() });
@@ -614,7 +638,8 @@ const SCREENS = {
     const cont = runs.length ? `<section class="cont" aria-label="하던 것">${runs.map(([k, run]) => `<div class="li"><button class="tx" data-a="resume" data-rk="${esc(k)}"><small>하던 것</small><b>${esc(run.label)}</b><small>${run.mock ? `${Object.keys(run.ans || {}).length} / 200 답함` : `${run.units.filter(isDone2(run)).length} / ${run.units.length} 했어요`}</small></button><button class="spk" data-a="resume" data-rk="${esc(k)}">이어서</button><button class="iconbtn" data-a="dropRun" data-rk="${esc(k)}" aria-label="${esc(run.label)} 지우기">${IC.x}</button></div>`).join('')}</section>` : '';
     if (nxt) {
       const i = tasks.indexOf(nxt);
-      const words = nxt.day ? (VD[nxt.day] || []).slice(0, 3).map(v => `<span>${esc(v.w)}</span>`).join('') + '<span>…</span>' : '';
+      const pv = nxt.day ? VD[nxt.day] || [] : nxt.set ? setWords(nxt.set) : [];
+      const words = pv.length ? pv.slice(0, 3).map(v => `<span>${esc(v.w)}</span>`).join('') + '<span>…</span>' : '';
       hero = `<section class="hero" aria-label="지금 할 것"><div class="lbl">지금 할 것</div><h2>${esc(nxt.label)}</h2><div class="meta">${esc(nxt.sub)}</div>${words ? `<div class="preview en">${words}</div>` : ''}<button class="btn" data-task="${i}">시작하기</button></section>`;
     } else hero = `<section class="hero"><div class="lbl">오늘 할 것</div><h2>오늘 몫을 다 했어요</h2><div class="meta">더 하고 싶으면 연습 탭에서 골라요.</div><button class="btn sec" data-go="practice">연습하러 가기</button></section>`;
     const wkS = weekStrip();
@@ -638,7 +663,9 @@ const SCREENS = {
     const due = dueVocab().length, wrong = D.vocab.filter(v => wrongNow(v.id)).length;
     const sets = [];
     for (let k = 1; k <= vocabSets(); k++) {
-      const r = mainRounds('v:s' + k).slice(-1)[0], p = st[key(k)], n = setWords(k).length;
+      // a set done as its two Days shows their combined score
+      const a = dayScore(2 * k - 1), b = dayScore(2 * k), byDay = a && b && !a.fromSet && !b.fromSet ? { ok: a.ok + b.ok, tot: a.tot + b.tot, t: Math.max(a.t, b.t) } : null;
+      const own = mainRounds('v:s' + k).slice(-1)[0], r = own && (!byDay || own.t >= byDay.t) ? own : byDay || own, p = st[key(k)], n = setWords(k).length;
       const done = p ? Object.keys(p.ans || {}).length : 0;
       const info = p && done ? `${done}/${n} 하는 중` : r ? `${r.ok}/${r.tot} 맞음` : '';
       sets.push(`<button class="set ${r ? 'done' : ''} ${p && done ? 'part' : ''}" data-wset="${k}" aria-label="${setName(k)}번 단어${info ? ', ' + info : ''}"><b>${setName(k)}</b><small>${info || '&nbsp;'}</small></button>`);
