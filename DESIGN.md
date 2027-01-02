@@ -72,6 +72,11 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 
 - 뜻 보고 쓰기: if the written word is another word from the list whose meaning shares a sense with this one (submit / hand in, approve / authorize), it isn't graded: the note says that word fits too but a different word is being learned, and asks once more, without showing the answer. A wrong mark can be changed with 맞은 걸로 바꾸기, recorded as a fix of the wrong answer.
 
+### Mock tests and the last two weeks
+- 오늘 offers mock 1 on the first weekend day, exam date or not, so the learner sees where they stand early. Mock 2 comes on a weekend in the last three weeks before the exam (two weeks after mock 1 without an exam date), at least a week after mock 1. One mock a day: a mock finished today shows as done and the other waits. No mock on the exam day or the day before. A mock already started is offered any day except those two.
+- New Part 5 questions are spread over every day up to the exam; words still finish two weeks before it. In the last two weeks 오늘 adds a 15-question round of the weakest types.
+- The mock result compares the estimate with 700: the goal counts as met only when the low end of the range reaches 700.
+
 ### Practice choices
 - 오늘's Part tasks count finished units of that kind today: a Part 5 or Part 1~2 question, or a passage/talk once all its questions are answered. So two short Part 7 passages finish 'two passages' however many questions they have.
 - Weak types go by each type's last 20 answers (at least 5 to show). 20 is about two sessions of one type: one slip moves it by 5%, and old mistakes stop counting once the type is learned. Weak-type practice draws from Part 1~7, dictation and confusable words; a session with no questions never opens, from any path.
