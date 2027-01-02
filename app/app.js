@@ -1635,13 +1635,19 @@ const MOCK_PAUSE_Q = '모의고사를 멈출까요? 푼 답과 남은 시간은 
 // measurement error as about 25 points per section, so this is a range: the middle follows a widely shared
 // unofficial table (number right -> section score, the same for listening and reading), widened by 25 each way.
 const EST_PTS = [[0, 5], [20, 65], [30, 110], [40, 155], [50, 205], [60, 255], [70, 310], [75, 340], [80, 370], [85, 400], [90, 430], [95, 465], [100, 495]];
-function estSection(n) {
+// Two reviewers judged this app's mock tests easier than the real test (listening by about 30~60 points, reading
+// by about 30~80), so from 1.3.0 the middle is moved down by 45 for listening (the middle) and 60 for
+// reading, and the low end of the range decides the 700 goal. Stored results keep their counts; only this
+// reading of them changed.
+const EST_SHIFT = { lc: 45, rc: 60 };
+function estSection(n, shift = 0) {
   n = Math.max(0, Math.min(100, n || 0));
   let c = 495; for (let j = 1; j < EST_PTS.length; j++) { const [x0, y0] = EST_PTS[j - 1], [x1, y1] = EST_PTS[j]; if (n <= x1) { c = y0 + (y1 - y0) * (n - x0) / (x1 - x0); break; } }
+  c -= shift;
   const r5 = x => Math.round(Math.max(5, Math.min(495, x)) / 5) * 5;
   return { lo: r5(c - 25), hi: r5(c + 25) };
 }
-function estScore(r) { const l = estSection(r.lc), q = estSection(r.rc); return { l, r: q, lo: l.lo + q.lo, hi: l.hi + q.hi }; }
+function estScore(r) { const l = estSection(r.lc, EST_SHIFT.lc), q = estSection(r.rc, EST_SHIFT.rc); return { l, r: q, lo: l.lo + q.lo, hi: l.hi + q.hi }; }
 // The goal counts as met only when the low end of the range reaches 700, so a good day doesn't read as safe.
 const GOAL = 700;
 function goalLine(e) {
@@ -1685,7 +1691,7 @@ SCREENS.mockResult = function () {
   return `${hdBack('mock', '모의고사')}
   ${view.opts.timeUp ? '<div class="note warn">75분이 지나서 자동으로 제출했어요.</div>' : ''}
   <div class="res"><div class="big">${r.ok}<small> / 200</small></div><div class="cap">${esc(r.l)}</div><div class="sub">듣기 ${r.lc}/100, 읽기 ${r.rc}/100</div></div>
-  ${(() => { const e = estScore(r); return `<div class="sec-t">예상 점수</div><div class="li"><span class="tx"><b>${e.lo}~${e.hi}점</b><small>듣기 ${e.l.lo}~${e.l.hi}, 읽기 ${e.r.lo}~${e.r.hi}</small></span></div><p class="muted" style="margin:10px 0 4px">${goalLine(e)}</p><p class="muted" style="margin-bottom:6px">공식 환산표는 공개되지 않아서, 여러 곳에 도는 비공식 환산표와 ETS가 밝힌 오차(영역마다 약 25점)로 잡은 추정이에요. 이 앱 문제는 새로 만든 연습 문제라 실제 점수와 다를 수 있어요.</p>`; })()}
+  ${(() => { const e = estScore(r); return `<div class="sec-t">예상 점수</div><div class="li"><span class="tx"><b>${e.lo}~${e.hi}점</b><small>듣기 ${e.l.lo}~${e.l.hi}, 읽기 ${e.r.lo}~${e.r.hi}</small></span></div><p class="muted" style="margin:10px 0 4px">${goalLine(e)}</p><p class="muted" style="margin-bottom:6px">공식 환산표는 공개되지 않아서, 여러 곳에 도는 비공식 환산표와 ETS가 밝힌 오차(영역마다 약 25점)로 잡은 추정이에요. 이 앱 모의고사는 실제 시험보다 쉬운 편이라 듣기는 45점, 읽기는 60점 낮춰 잡았어요. 새로 만든 연습 문제라 실제 점수와 다를 수 있어요.</p>`; })()}
   <div class="sec-t">파트별</div>${order.filter(p => r.parts[p]).map(p => { const x = r.parts[p]; return `<div class="wkrow"><span>${p}</span><div class="bar"><div class="${x.ok / x.n < .6 ? 'low' : ''}" style="width:${x.ok / x.n * 100}%"></div></div><b>${x.ok}/${x.n}</b></div>`; }).join('')}
   <p class="muted" style="margin:14px 0 20px">파트별로 약한 곳을 찾는 데 쓰세요.</p>
   <div class="stack"><button class="btn" data-mreview="${r.i}">채점과 해설 보기</button>${r.w.length ? `<button class="btn sec" data-rwrong="${r.i}">틀린 ${r.w.length}문항 연습으로 풀기</button>` : ''}</div>`;
