@@ -1,6 +1,6 @@
 'use strict';
 /* 토익 앱 — 단어 1,000 · Part 1~7 · 모의고사 · 기록(폰·맥 동기화) */
-const VERSION = '1.2.1';
+const VERSION = '1.2.2';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/([\u2190-\u21FF\u2600-\u27BF])(?!\uFE0E)/g, '$1\uFE0E');
 const LET = 'ABCD';
@@ -1602,11 +1602,13 @@ function estSection(n) {
   return { lo: r5(c - 25), hi: r5(c + 25) };
 }
 function estScore(r) { const l = estSection(r.lc), q = estSection(r.rc); return { l, r: q, lo: l.lo + q.lo, hi: l.hi + q.hi }; }
+// The goal counts as met only when the low end of the range reaches 700, so a good day doesn't read as safe.
+const GOAL = 700;
 function goalLine(e) {
-  if (e.hi < 600) return `필요한 600점보다 아래예요. 600점이 되려면 약 ${600 - e.hi}~${600 - e.lo}점 더 필요해요.`;
-  if (e.lo >= 700) return '필요한 600점도, 여유 있게 잡은 650~700점도 넘는 범위예요.';
-  if (e.lo >= 600) return `필요한 600점은 넘는 범위예요. 여유 있게 잡은 650~700점과 비교해 보세요.`;
-  return '필요한 600점에 걸쳐 있어요. 조금만 더 맞히면 600점을 넘는 범위가 돼요.';
+  if (e.lo >= GOAL) return `범위의 낮은 쪽도 ${GOAL}점을 넘어서 목표를 채운 걸로 봐요.`;
+  const more = `낮은 쪽이 ${GOAL}점이 되려면 약 ${GOAL - e.lo}점 더 필요해요.`;
+  if (e.hi >= GOAL) return `${GOAL}점에 걸쳐 있어요. ${more}`;
+  return `${GOAL}점보다 아래예요. ${more}${e.lo >= 600 ? ' 필요한 600점은 넘는 범위예요.' : ''}`;
 }
 function mockRun(k) { const r = DB.runs['m' + k]; return r && r.mock && Array.isArray(r.units) && r.units.length && !r.result ? r : null; }
 function mockWhere(r) {
