@@ -577,11 +577,28 @@ function plan() {
   tasks.push({ id: 'lc', label: '듣기 ' + lrot[2], sub: lrot[3], done: doneUnitsToday(lrot[0]) >= lrot[1], act: () => startPart(lrot[0], { n: lrot[1] }) });
   const rrot = dn % 2 ? ['p6', 2, 'Part 6', '지문 2개'] : ['p7', 2, 'Part 7', '지문 2개'];
   tasks.push({ id: 'rc', label: '읽기 ' + rrot[2], sub: rrot[3], done: doneUnitsToday(rrot[0]) >= rrot[1], act: () => startPart(rrot[0], { n: rrot[1] }) });
-  if (left != null && left <= 21 && left >= 0) {
-    const md = [1, 2].filter(k => !(S.rounds['m' + k] || []).length);
-    if (md.length && [0, 6].includes(new Date(td + 'T00:00:00').getDay())) tasks.push({ id: 'mock', label: `모의고사 ${md[0]}회`, sub: '2시간 · 실전처럼', done: false, act: () => go('mock', 'mockIntro', { k: md[0] }) });
-  }
+  const mk = mockTask(td, left);
+  if (mk) tasks.push(mk);
   return { tasks, left };
+}
+// Mock tests on 오늘: the first on the first weekend day (to see where things stand now), the second in the last
+// three weeks before the exam (or two weeks after the first when no exam date is set), at least a week apart.
+// One a day, and none on the exam day or the day before it. A started one is offered again any day.
+function mockTask(td, left) {
+  const doneOn = k => (S.rounds['m' + k] || []).map(r => dayOf(r.t));
+  const today1 = [1, 2].find(k => doneOn(k).includes(td));
+  if (today1) return { id: 'mock', label: `모의고사 ${today1}회`, sub: '2시간 · 끝', done: true, act: () => go('mock') };
+  if (left != null && left >= 0 && left <= 1) return null;
+  const going = [1, 2].find(k => mockRun(k));
+  if (going) return { id: 'mock', label: `모의고사 ${going}회`, sub: '이어서 풀기', done: false, act: () => go('mock', 'mockIntro', { k: going }) };
+  const k = [1, 2].find(x => !doneOn(x).length);
+  if (!k || ![0, 6].includes(new Date(td + 'T00:00:00').getDay())) return null;
+  if (k === 2) {
+    const first = doneOn(1).sort()[0], since = first ? diffDays(first, td) : 0;
+    if (first && since < 7) return null;
+    if (left != null ? left > 21 : since < 14) return null;
+  }
+  return { id: 'mock', label: `모의고사 ${k}회`, sub: '2시간 · 실전처럼', done: false, act: () => go('mock', 'mockIntro', { k }) };
 }
 
 
