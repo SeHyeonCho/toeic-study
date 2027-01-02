@@ -290,8 +290,8 @@ function qidsOf(u) {
 }
 async function loadData() {
   const get = async f => { const r = await fetch('data/' + f); if (!r.ok) throw new Error(f); return r.json(); };
-  const [vocab, p5, p6, p7, lc, cf, m1, m2] = await Promise.all(['vocab.json', 'p5.json', 'p6.json', 'p7.json', 'lc.json', 'cf.json', 'mock1.json', 'mock2.json'].map(get));
-  Object.assign(D, { vocab, p5, p6, p7, lc, cf, m1, m2 });
+  const [vocab, p5, p6, p7, lc, cf, m1, m2, gr] = await Promise.all(['vocab.json', 'p5.json', 'p6.json', 'p7.json', 'lc.json', 'cf.json', 'mock1.json', 'mock2.json', 'grammar.json'].map(get));
+  Object.assign(D, { vocab, p5, p6, p7, lc, cf, m1, m2, gr });
   vocab.forEach(v => { byId[v.id] = v; v.kind = 'v'; (VD[v.day] = VD[v.day] || []).push(v); reg(v.id, '단어', '단어', v.id); });
   p5.forEach(u => indexUnit(u, 'p5')); p6.forEach(u => indexUnit(u, 'p6')); p7.forEach(u => indexUnit(u, 'p7'));
   ['p1', 'p2', 'p3', 'p4'].forEach((p, k) => lc[p].forEach(u => indexUnit(u, 'l' + (k + 1))));
@@ -800,6 +800,8 @@ const SCREENS = {
     </div>
     <div class="sec-t">듣기</div>
     <div>${li('l1', 'Part 1 사진 묘사', `장면 설명을 보고 들어요, ${cnt(D.lc.p1)}`)}${li('l2', 'Part 2 질문과 응답', cnt(D.lc.p2))}${li('l3', 'Part 3 대화', `대화 ${cnt(D.lc.p3)}`)}${li('l4', 'Part 4 담화', `담화 ${cnt(D.lc.p4)}`)}${li('dict', '받아쓰기', `듣고 빈칸 채우기, ${DICT.filter(x => seen(x.id)).length}/${DICT.length}`)}</div>
+    <div class="sec-t">문법</div>
+    <div><button class="li" data-scr="grammar"><span class="tx"><b>문법 공식</b><small>${D.gr.length}개 유형, 공식과 문장을 넣어 푸는 순서</small></span><span class="go">${IC.r}</span></button></div>
     <div class="sec-t">읽기</div>
     <div>${li('p5', 'Part 5 문법·어휘', cnt(D.p5))}${li('p6', 'Part 6 장문 빈칸', `지문 ${cnt(D.p6)}`)}${li('p7', 'Part 7 독해', `지문 ${cnt(D.p7)}`)}</div>
     <div class="sec-t">틀린 문제 다시</div>
@@ -1661,6 +1663,34 @@ SCREENS.mockResult = function () {
   <p class="muted" style="margin:14px 0 20px">파트별로 약한 곳을 찾는 데 쓰세요.</p>
   <div class="stack"><button class="btn" data-mreview="${r.i}">채점과 해설 보기</button>${r.w.length ? `<button class="btn sec" data-rwrong="${r.i}">틀린 ${r.w.length}문항 연습으로 풀기</button>` : ''}</div>`;
 };
+// Grammar: one page per type. Formula first, then worked sentences put into the formula (opened after trying),
+// then the usual mistakes. Brackets in the data mark the slot the formula fills.
+const GCATS = ['품사', '동사', '연결어', '대명사·관계사', '준동사·비교', '어휘'];
+const gmark = t => esc(t).replace(/\[([^\]]+)\]/g, '<b class="gk">$1</b>');
+const gblank = t => esc(t).replace(/-{4,}/, '<span class="blank">&nbsp;</span>');
+SCREENS.grammar = function () {
+  const groups = GCATS.map(c => [c, D.gr.filter(t => t.cat === c)]).filter(([, l]) => l.length);
+  return `${hdBack('practice', '연습')}<h1 class="ttl">문법 공식</h1>
+  <p class="muted" style="margin-bottom:6px">Part 5·6에 나오는 문법을 유형마다 한 장씩 정리했어요. 공식, 실제 문장을 공식에 넣어 푸는 순서, 자주 틀리는 것 순서예요.</p>
+  ${groups.map(([c, l]) => `<div class="sec-t">${esc(c)}</div><div>${l.map(t => `<button class="li" data-scr="gtopic" data-gid="${t.id}"><span class="tx"><b>${esc(t.title)}</b><small>공식 ${t.rules.length}개, 풀어 보기 ${t.steps.length}문장</small></span><span class="go">${IC.r}</span></button>`).join('')}</div>`).join('')}`;
+};
+SCREENS.gtopic = function () {
+  const t = D.gr.find(x => x.id === view.opts.id); if (!t) return SCREENS.grammar();
+  const nx = D.gr[D.gr.indexOf(t) + 1];
+  return `<div class="hd"><button class="pill" data-scr="grammar">${IC.l}문법 공식</button></div>
+  <span class="tag">${esc(t.cat)}</span>
+  <h1 class="ttl" style="margin-top:10px">${esc(t.title)}</h1>
+  <p class="muted">${esc(t.lead)}</p>
+  <div class="sec-t">공식</div>
+  ${t.rules.map(r => `<div class="gr"><b>${esc(r.name)}</b><div class="gf">${gmark(r.formula)}</div><p class="en gex">${gmark(r.ex)}</p>${r.note ? `<p class="muted">${gmark(r.note)}</p>` : ''}</div>`).join('')}
+  <div class="sec-t">공식에 넣어 풀기 <small>먼저 풀어 보고 열어요</small></div>
+  ${t.steps.map(st => { const opt = /^보기/.test(st.s[0] || '') ? st.s[0] : '', rest = opt ? st.s.slice(1) : st.s;
+    return `<div class="gq"><p class="en">${gblank(st.q)}</p>${opt ? `<p class="muted gopt">${esc(opt)}</p>` : ''}<details class="more"><summary>${IC.r}풀이 보기</summary><ol class="gsl">${rest.map(x => `<li>${gmark(x)}</li>`).join('')}</ol><p class="gans"><b>답</b> <span class="en">${esc(st.a)}</span></p><p class="muted">${esc(st.k)}</p></details></div>`; }).join('')}
+  <div class="sec-t">자주 틀리는 것</div>
+  <ul class="gtrap">${t.traps.map(x => `<li>${gmark(x)}</li>`).join('')}</ul>
+  <button class="btn" style="margin-top:20px" data-gcat="${esc(t.cat)}">Part 5 ${esc(t.cat)} 문제 풀기</button>
+  ${nx ? `<div style="margin-top:8px"><button class="li" data-scr="gtopic" data-gid="${nx.id}"><span class="tx"><small>다음 유형</small><b>${esc(nx.title)}</b></span><span class="go">${IC.r}</span></button></div>` : ''}`;
+};
 function mockReview(rid) {
   const r = DB.ev.find(e => e.i === rid); if (!r) return;
   const k = +r.m.slice(1), m = D['m' + k];
@@ -1728,6 +1758,8 @@ document.addEventListener('click', e => {
   if (d.task != null) { const t = window._tasks[+d.task]; return t && t.act(); }
   if (d.go) return go(d.go);
   if (d.setup) return go('practice', 'setup', { k: d.setup });
+  if (d.scr) return go('practice', d.scr, d.gid ? { id: d.gid } : {});
+  if (d.gcat) return go('practice', 'setup', { k: 'p5', cat: d.gcat });
   if (d.cat) { view.opts.cat = d.cat; return render(); }
   if (d.n) { view.opts.n = +d.n; return render(); }
   if (d.vsub) { DB.local.vsub = d.vsub; persist(); view.opts.vsub = d.vsub; return render(); }
