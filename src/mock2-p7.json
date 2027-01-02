@@ -350,10 +350,10 @@
       "It will be returned one day early.",
       "It was added to the order on April 18.",
       "It will arrive before the rest of the order.",
-      "It costs more than the goal sets."
+      "It was rented for three days."
      ],
      "a": 2,
-     "why": "참고란에 음향 시스템을 다른 품목보다 한 시간 먼저 배송해 달라는 요청이 있어요. 금액도 150달러로 골대(320달러)보다 싸요.",
+     "why": "참고란에 음향 시스템을 다른 품목보다 한 시간 먼저 배송해 달라는 요청이 있어요. 대여 일수는 다른 품목과 같은 2일이라 3일이 아니에요.",
      "ev": "Customer requested that the sound system be delivered one hour before the other items."
     }
    ]

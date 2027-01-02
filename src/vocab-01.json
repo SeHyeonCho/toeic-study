@@ -621,7 +621,7 @@
   "exk": "이 상은 맡은 일 이상을 해내는 헌신적인 직원에게 주는 상이에요.",
   "col": "dedicated staff 헌신적인 직원 · be dedicated to ~ing ~에 헌신하다",
   "der": "dedicate 동 바치다 · dedication 명 헌신",
-  "tip": "be dedicated to 뒤에는 동명사(-ing)가 와요. 여기서 to는 전치사예요."
+  "tip": "be dedicated to의 to는 전치사라서 뒤에 명사(be dedicated to quality)나 동명사(-ing)가 와요. 동사원형은 쓰지 않아요."
  },
  {
   "id": "morale",
@@ -1180,7 +1180,7 @@
   "day": 6,
   "w": "presentation",
   "p": "명",
-  "m": "발표; 제출",
+  "m": "발표; 제시, 제출",
   "ex": "Ms. Nakamura's presentation on the new product line lasted about forty minutes.",
   "exk": "나카무라 씨의 신제품 라인 발표는 40분쯤 걸렸어요.",
   "col": "give a presentation 발표하다 · presentation slides 발표 자료",

@@ -712,25 +712,42 @@
   {
    "id": "m1:p6:2",
    "type": "공지",
-   "title": "Elevator maintenance",
-   "text": "Notice to All Tenants of the Corwin Building\n\nPlease be advised that the east elevator will be out of service from Monday, June 9, to Wednesday, June 11. During this time, technicians from Lift-Pro Services will replace the motor and {{1}} the control panel. The work is part of the building's regular safety program.\n\nThe west elevator will remain in operation as usual. {{2}}, because it will be the only elevator available, it may be crowded during the morning rush hour. Tenants who are expecting large deliveries during these three days are asked to schedule {{3}} for later in the week. {{4}}\n\nWe apologize for any inconvenience and thank you for your patience.\n\nCorwin Building Management",
-   "k": "코윈 빌딩 전 입주자께 알립니다\n\n6월 9일 월요일부터 6월 11일 수요일까지 동쪽 엘리베이터 운행이 중단됨을 알려 드립니다. 이 기간에 리프트프로 서비스 기술자들이 모터를 교체하고 제어판을 업그레이드할 예정입니다. 이 작업은 건물 정기 안전 프로그램의 일부입니다.\n\n서쪽 엘리베이터는 평소대로 운행합니다. 그러나 유일하게 이용할 수 있는 엘리베이터이므로 아침 출근 시간에는 붐빌 수 있습니다. 이 사흘 동안 대형 배송을 받을 예정인 입주자께서는 배송 일정을 그 주 후반으로 잡아 주시기 바랍니다. 그러면 서쪽 엘리베이터를 다른 입주자들도 이용할 수 있게 됩니다.\n\n불편을 드려 죄송하며 양해해 주셔서 감사합니다.\n\n코윈 빌딩 관리사무소",
+   "title": "Cafeteria renovation",
+   "text": "Notice to All Employees\n\nThe employee cafeteria on the third floor will be closed from Monday, November 10, to Friday, November 21, while new kitchen equipment is installed. During this period, the vending machines on that floor will {{1}} as well, since the area will be used for storage.\n\nStaff are welcome to use the café at the Lanford Hotel, {{2}} is located directly across the street. The café usually charges $12 for its lunch special. {{3}}, employees who show their company ID will pay only $7. {{4}}\n\nWe expect the renovated cafeteria to offer a wider selection of hot meals when it reopens. Thank you for your patience.\n\nFacilities Department",
+   "k": "전 직원께 알립니다\n\n3층 직원 식당은 새 주방 설비를 설치하는 동안 11월 10일 월요일부터 11월 21일 금요일까지 문을 닫습니다. 이 기간에는 그 공간을 창고로 쓰기 때문에 3층 자판기도 함께 치워집니다.\n\n길 바로 건너편에 있는 랜퍼드 호텔 카페를 이용하셔도 됩니다. 이 카페는 보통 점심 특선에 12달러를 받습니다. 하지만 사원증을 보여 주는 직원은 7달러만 내면 됩니다. 호텔 측은 저희 식당이 다시 문을 열 때까지 이 할인을 제공하기로 했습니다.\n\n새로 단장한 식당은 다시 문을 열면 더 다양한 따뜻한 식사를 제공할 예정입니다. 양해해 주셔서 감사합니다.\n\n시설관리부",
    "qs": [
     {
      "c": "동사",
      "o": [
-      "upgraded",
-      "upgrading",
-      "upgrade",
-      "upgrades"
+      "remove",
+      "be removed",
+      "removing",
+      "have removed"
+     ],
+     "a": 1,
+     "why": "자판기는 '치워지는' 쪽이라 수동태가 필요하고, will 뒤라 동사원형 be가 와요. will be removed가 맞아요.",
+     "no": [
+      "will remove는 능동이라 자판기가 무언가를 치운다는 뜻이 되고, 뒤에 목적어도 없어요.",
+      "",
+      "will 뒤에는 -ing형이 올 수 없어요.",
+      "will have removed는 능동(미래완료)이라 뒤에 목적어가 필요하고 자판기가 치우는 쪽도 아니에요."
+     ]
+    },
+    {
+     "c": "대명사·관계사",
+     "o": [
+      "where",
+      "it",
+      "which",
+      "what"
      ],
      "a": 2,
-     "why": "will replace the motor and ___ the control panel 구조예요. and가 will 뒤의 동사 두 개를 잇기 때문에 동사원형 upgrade가 와요.",
+     "why": "콤마 뒤에서 선행사 the café at the Lanford Hotel을 설명하고, 빈칸 뒤에 주어 없이 is located가 와요. 주격 관계대명사 which가 맞아요.",
      "no": [
-      "and로 will replace와 나란히 이어지므로 will 뒤 동사원형이 와야 해요.",
-      "will 뒤에 이어지는 동사라 -ing형은 맞지 않아요.",
+      "where는 관계부사라 뒤에 주어와 동사를 갖춘 완전한 절이 와야 해요. 여기는 주어가 빠져 있어요.",
+      "it을 넣으면 접속사 없이 두 문장이 콤마로만 이어져 문장이 깨져요.",
       "",
-      "will 뒤에는 3인칭 단수형을 쓰지 않아요."
+      "what은 선행사를 포함하므로 앞에 선행사(the café)가 있으면 쓸 수 없어요."
      ]
     },
     {
@@ -739,49 +756,32 @@
       "However",
       "Therefore",
       "Similarly",
-      "Instead"
+      "Otherwise"
      ],
      "a": 0,
-     "why": "앞 문장은 '서쪽은 평소대로 운행한다'는 좋은 소식이고, 뒤는 '하지만 붐빌 수 있다'는 단서예요. 대조를 나타내는 However가 맞아요.",
+     "why": "앞 문장은 '보통 12달러', 뒤 문장은 '직원은 7달러만'이라 서로 대조돼요. However(하지만)가 맞아요.",
      "no": [
       "",
-      "'평소대로 운행한다 → 그러므로 붐빈다'는 원인과 결과가 맞지 않아요.",
-      "Similarly는 비슷한 내용을 이을 때 써요.",
-      "Instead는 앞의 것을 대신할 때 써요."
-     ]
-    },
-    {
-     "c": "대명사·관계사",
-     "o": [
-      "it",
-      "theirs",
-      "themselves",
-      "them"
-     ],
-     "a": 3,
-     "why": "일정을 잡는 대상은 앞에 나온 large deliveries(복수)라 목적격 복수 them이 맞아요.",
-     "no": [
-      "it은 단수라 복수 deliveries를 가리킬 수 없어요.",
-      "theirs는 '그들의 것'이라 배송 일정 대상이 아니에요.",
-      "재귀대명사는 주어(Tenants)와 같은 대상일 때 쓰는데, 입주자 자신을 일정에 잡는 게 아니에요.",
-      ""
+      "'보통 12달러를 받는다 → 그러므로 7달러'는 원인과 결과가 맞지 않아요.",
+      "Similarly는 비슷한 내용을 이을 때 써요. 앞뒤가 대조예요.",
+      "Otherwise는 '그렇지 않으면'이라 뜻이 맞지 않아요."
      ]
     },
     {
      "c": "문장 넣기",
      "o": [
-      "The new motor was installed in the east elevator last month.",
-      "This will help keep the west elevator available for other tenants.",
-      "The east elevator was recently repainted.",
-      "Rent payments are due at the end of each month."
+      "The hotel café will also be closed for renovations during this period.",
+      "The cafeteria reopened with a new menu last week.",
+      "Lunch at the employee cafeteria will be free during the renovation.",
+      "The hotel has agreed to offer this discount until our cafeteria reopens."
      ],
-     "a": 1,
-     "why": "바로 앞에서 대형 배송을 뒤로 미뤄 달라고 했어요. '그러면 서쪽 엘리베이터를 다른 입주자도 쓸 수 있다'는 이유가 이어지는 게 자연스러워요.",
+     "a": 3,
+     "why": "바로 앞에서 사원증을 보여 주면 7달러만 낸다고 했어요. 그 할인(this discount)이 언제까지인지 덧붙이는 문장이 자연스럽게 이어져요.",
      "no": [
-      "모터 교체는 6월 9~11일에 할 예정이라 내용이 맞지 않아요.",
-      "",
-      "배송 일정 이야기 뒤에 오기에는 관계가 없어요.",
-      "엘리베이터 공지와 관계없는 내용이에요."
+      "바로 앞에서 호텔 카페를 이용하라고 했으니 그 카페도 닫는다는 건 모순이에요.",
+      "식당은 11월 10일부터 닫을 예정이고 마지막 단락에서도 '다시 열면'이라고 해서 모순돼요.",
+      "식당이 문을 닫는 기간이라 그곳 점심이 무료라는 건 모순이에요.",
+      ""
      ]
     }
    ]
@@ -866,24 +866,24 @@
   {
    "id": "m1:p6:4",
    "type": "메모",
-   "title": "New expense reporting system",
-   "text": "MEMO\n\nTo: All Sales Staff\nFrom: Priya Raman, Finance Director\nDate: April 2\nSubject: New expense reporting system\n\nStarting May 1, all travel expenses must be submitted through ExpensePoint, our new online reporting system. Paper forms will no longer be accepted after that date.\n\nThe new system will make the process faster and more {{1}}. Instead of mailing receipts to the finance office, you will simply take a photo of each receipt with your phone and upload it. {{2}}, reimbursements will be processed within five business days rather than three weeks.\n\nTo help everyone get used to the system, the finance team {{3}} training sessions on April 15 and April 22. Each session lasts about one hour. {{4}}\n\nPlease contact me if you have any questions.",
-   "k": "메모\n\n수신: 영업부 전 직원\n발신: 프리야 라만, 재무 이사\n날짜: 4월 2일\n제목: 새 경비 보고 시스템\n\n5월 1일부터 모든 출장 경비는 새 온라인 보고 시스템인 익스펜스포인트로 제출해야 합니다. 그날 이후에는 종이 양식을 더 이상 받지 않습니다.\n\n새 시스템은 처리 과정을 더 빠르고 정확하게 해 줄 것입니다. 영수증을 재무팀에 우편으로 보내는 대신 휴대전화로 영수증을 하나씩 찍어 올리기만 하면 됩니다. 그 결과 경비 환급이 3주가 아니라 영업일 기준 5일 안에 처리됩니다.\n\n모두가 시스템에 익숙해지도록 재무팀은 4월 15일과 4월 22일에 교육을 진행할 예정입니다. 교육은 각각 약 1시간입니다. 자리를 예약하려면 4월 10일까지 사내 인트라넷에서 신청해 주세요.\n\n궁금한 점이 있으면 저에게 연락해 주세요.",
+   "title": "New visitor check-in procedure",
+   "text": "MEMO\n\nTo: All Staff\nFrom: Marisol Vega, Office Manager\nDate: October 8\nSubject: New visitor check-in procedure\n\nBeginning October 20, all visitors to our offices must check in at the new self-service kiosk in the lobby. The kiosk prints a temporary badge and sends an automatic message to the employee being visited. The new system is expected to {{1}} reduce waiting times at the front entrance.\n\nTo use the kiosk, visitors will need a reference code. {{2}}, please register your guests on the company intranet at least one day before they arrive. Each guest will then receive a code by e-mail.\n\nThe reception desk {{3}} open as usual during the first two weeks to help anyone who has trouble with the kiosk. {{4}}\n\nThank you for your cooperation.",
+   "k": "메모\n\n수신: 전 직원\n발신: 마리솔 베가, 사무실 관리자\n날짜: 10월 8일\n제목: 새 방문객 접수 절차\n\n10월 20일부터 모든 방문객은 로비에 새로 설치한 무인 키오스크에서 접수해야 합니다. 키오스크는 임시 출입증을 출력하고 방문 대상 직원에게 자동으로 메시지를 보냅니다. 새 시스템으로 정문 대기 시간이 크게 줄어들 것으로 예상됩니다.\n\n키오스크를 이용하려면 방문객에게 참조 코드가 필요합니다. 그러니 손님이 오기 최소 하루 전에 사내 인트라넷에서 손님을 등록해 주세요. 그러면 손님은 이메일로 코드를 받게 됩니다.\n\n처음 2주 동안은 키오스크 사용이 어려운 분을 돕기 위해 안내 데스크가 평소처럼 운영됩니다. 11월 3일 이후에는 방문객이 스스로 키오스크를 이용해야 합니다.\n\n협조해 주셔서 감사합니다.",
    "qs": [
     {
      "c": "품사",
      "o": [
-      "accurately",
-      "accuracy",
-      "accurateness",
-      "accurate"
+      "significant",
+      "significance",
+      "signify",
+      "significantly"
      ],
      "a": 3,
-     "why": "make the process faster and more ___ 구조로, faster(형용사)와 and로 나란히 이어지는 목적격 보어 자리예요. 형용사 accurate가 맞아요.",
+     "why": "to와 동사원형 reduce 사이에서 동사를 꾸미는 자리라 부사 significantly(크게, 상당히)가 맞아요.",
      "no": [
-      "accurately는 부사라 make A ___ 구조의 보어가 될 수 없어요.",
-      "accuracy는 명사라 more와 함께 형용사 faster와 나란히 놓일 수 없어요.",
-      "accurateness도 명사라 보어인 형용사 자리에 맞지 않아요.",
+      "significant는 형용사라 동사 reduce를 꾸밀 수 없어요.",
+      "significance는 명사(중요성)라 to와 동사 사이에 올 수 없어요.",
+      "signify는 동사라 동사 reduce 앞에 또 올 수 없어요.",
       ""
      ]
     },
@@ -891,51 +891,51 @@
      "c": "연결어",
      "o": [
       "Nevertheless",
-      "As a result",
+      "For this reason",
       "In contrast",
-      "Even so"
+      "Otherwise"
      ],
      "a": 1,
-     "why": "앞 문장은 '사진으로 바로 올린다'는 원인, 뒤 문장은 '환급이 5일 안에 처리된다'는 결과예요. As a result(그 결과)가 맞아요.",
+     "why": "앞 문장은 '방문객에게 코드가 필요하다'는 이유, 뒤 문장은 '그러니 미리 등록해 달라'는 요청이에요. For this reason(이런 이유로)이 맞아요.",
      "no": [
       "Nevertheless는 '그럼에도 불구하고'라 앞뒤가 반대일 때 써요.",
       "",
       "In contrast는 대조할 때 써요.",
-      "Even so도 '그렇다 해도'라 양보·대조예요."
+      "Otherwise는 '그렇지 않으면'이라 앞 문장과 이어지지 않아요."
      ]
     },
     {
      "c": "동사",
      "o": [
-      "held",
-      "has held",
-      "will hold",
-      "was holding"
+      "remained",
+      "has remained",
+      "will remain",
+      "was remaining"
      ],
      "a": 2,
-     "why": "메모 날짜(Date: April 2)보다 뒤인 4월 15일과 22일의 일이라 미래 will hold가 맞아요.",
+     "why": "메모 날짜는 10월 8일이고, '처음 2주'는 10월 20일에 시작하는 새 시스템의 처음 2주예요. 아직 오지 않은 일이라 미래 will remain이 맞아요.",
      "no": [
-      "메모 날짜가 4월 2일이라 4월 15·22일 교육은 아직 오지 않은 일이에요.",
-      "현재완료는 이미 한 일에 써서 앞으로 있을 교육과 맞지 않아요.",
+      "과거형이라 10월 20일 이후의 일과 맞지 않아요.",
+      "현재완료는 지금까지 이어진 일에 써서 앞으로의 2주와 맞지 않아요.",
       "",
-      "과거진행형이라 미래 일정과 맞지 않아요."
+      "과거진행형이라 앞으로의 일과 맞지 않아요."
      ]
     },
     {
      "c": "문장 넣기",
      "o": [
-      "To reserve a spot, please sign up on the company intranet by April 10.",
-      "The sessions were well attended by the sales team.",
-      "Paper forms will continue to be accepted until the end of the year.",
-      "Receipts should be mailed to the finance office within a week."
+      "After November 3, visitors will be expected to use the kiosk on their own.",
+      "The kiosk was removed from the lobby last week.",
+      "Visitors will no longer need to wear badges in the building.",
+      "The reception desk has been closed since September."
      ],
      "a": 0,
-     "why": "앞에서 교육 날짜와 시간을 알렸으니, 교육 신청 방법이 이어지는 게 자연스러워요.",
+     "why": "바로 앞에서 처음 2주 동안만 안내 데스크가 도와준다고 했어요. 10월 20일부터 2주가 지난 11월 3일 이후에는 방문객이 스스로 이용해야 한다는 문장이 자연스럽게 이어져요.",
      "no": [
       "",
-      "교육은 아직 열리지 않았으니 과거형 내용과 맞지 않아요.",
-      "5월 1일 이후 종이 양식을 받지 않는다는 내용과 모순돼요.",
-      "영수증을 우편 대신 사진으로 올린다는 내용과 모순돼요."
+      "10월 20일부터 키오스크를 쓴다고 했으니 지난주에 치웠다는 건 모순이에요.",
+      "키오스크가 임시 출입증을 출력한다고 했으니 출입증이 필요 없다는 건 모순이에요.",
+      "바로 앞에서 안내 데스크가 평소처럼 운영된다고 해서 모순돼요."
      ]
     }
    ]

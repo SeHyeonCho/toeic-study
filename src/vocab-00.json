@@ -31,7 +31,7 @@
   "m": "참석하다",
   "ex": "All team leaders are expected to attend the budget meeting.",
   "exk": "모든 팀장은 예산 회의에 참석해야 합니다.",
-  "col": "attend a meeting (전치사 없이 바로 목적어)",
+  "col": "attend a meeting 회의에 참석하다 (전치사 없이 바로 목적어)",
   "der": "attendance 명 참석(률) · attendee 명 참석자",
   "tip": "attend to ~는 '~을 처리하다'"
  },
@@ -259,7 +259,7 @@
   "m": "확인하다, 확정하다",
   "ex": "Please call us to confirm your appointment.",
   "exk": "예약을 확정하시려면 전화해 주세요.",
-  "col": "confirm a reservation/appointment",
+  "col": "confirm a reservation 예약을 확정하다 · confirm an appointment 약속(예약)을 확인하다",
   "der": "confirmation 명 확인(서)",
   "tip": ""
  },
@@ -331,7 +331,7 @@
   "m": "다가오는, 곧 있을",
   "ex": "Details about the upcoming workshop are posted on the website.",
   "exk": "다가오는 워크숍 안내는 웹사이트에 올라와 있습니다.",
-  "col": "the upcoming event/conference",
+  "col": "the upcoming event 다가오는 행사 · the upcoming conference 곧 있을 회의",
   "der": "",
   "tip": ""
  },

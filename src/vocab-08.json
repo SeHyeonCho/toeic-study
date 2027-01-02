@@ -52,12 +52,12 @@
   "day": 37,
   "w": "catch up on",
   "p": "구",
-  "m": "(밀린 일을) 따라잡다, 처리하다",
+  "m": "(밀린 일을) 따라잡다, 처리하다; (최근 소식을) 알아 두다",
   "ex": "Mr. Novak stayed late to catch up on his paperwork.",
   "exk": "노박 씨는 밀린 서류 작업을 처리하려고 늦게까지 남았어요.",
-  "col": "catch up on work 밀린 일을 하다 · catch up with ~을 따라잡다",
+  "col": "catch up on work 밀린 일을 하다 · catch up on the news 최근 소식을 알아 두다",
   "der": "",
-  "tip": ""
+  "tip": "catch up with는 '(사람·수준을) 따라잡다'라서 다른 표현이에요. catch up with the leader 선두를 따라잡다."
  },
  {
   "id": "check-out",
@@ -415,7 +415,7 @@
   "m": "갑작스럽게, 촉박하게 (미리 알리지 않고)",
   "ex": "Thank you for covering my shift on such short notice.",
   "exk": "이렇게 갑작스럽게 제 근무를 대신해 주셔서 감사해요.",
-  "col": "on short notice 촉박하게 · until further notice 추후 공지가 있을 때까지",
+  "col": "on such short notice 이렇게 촉박하게 · at short notice (영국식) 촉박하게",
   "der": "",
   "tip": ""
  },
@@ -489,7 +489,7 @@
   "exk": "무역 박람회 준비가 이미 진행 중이에요.",
   "col": "be under way 진행 중이다 · get under way 시작되다",
   "der": "",
-  "tip": ""
+  "tip": "한 단어로 underway라고도 많이 써요. (Construction is underway.)"
  },
  {
   "id": "in-the-meantime",
@@ -1145,8 +1145,8 @@
   "w": "make an effort",
   "p": "구",
   "m": "노력하다",
-  "ex": "We make every effort to respond to e-mails within one business day.",
-  "exk": "저희는 영업일 기준 하루 안에 이메일에 답하려고 최선을 다해요.",
+  "ex": "Ms. Rivera made an effort to greet every guest personally at the reception.",
+  "exk": "리베라 씨는 환영회에서 모든 손님에게 직접 인사하려고 노력했어요.",
   "col": "make an effort to do ~하려고 노력하다 · make every effort 최선을 다하다",
   "der": "effortless 형 힘들지 않은",
   "tip": "do an effort는 틀린 표현이에요. 동사는 make를 써요."

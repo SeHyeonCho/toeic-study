@@ -465,7 +465,7 @@
   "exk": "손님은 본관 옆 주차장에 주차할 수 있어요.",
   "col": "adjacent to ~에 인접한",
   "der": "",
-  "tip": "adjacent 뒤에는 to가 와요 (= next to)."
+  "tip": "'~에 인접한'이라고 명사 뒤에서 꾸미거나 be동사 뒤에 쓸 때는 adjacent to ~예요 (= next to). 명사 앞에서는 the adjacent room처럼 to 없이 써요."
  },
  {
   "id": "vicinity",
@@ -858,7 +858,7 @@
   "p": "명",
   "m": "보행자",
   "ex": "The bridge has a separate lane for pedestrians and cyclists.",
-  "exk": "그 다리에는 보행자와 자전거 이용자를 위한 별도 차로가 있어요.",
+  "exk": "그 다리에는 보행자와 자전거 이용자를 위한 별도 통로가 있어요.",
   "col": "pedestrian crossing 횡단보도 · pedestrian zone 보행자 전용 구역",
   "der": "",
   "tip": ""
