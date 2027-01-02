@@ -313,20 +313,20 @@
    "q": "Why don't we offer a discount on ski rentals this month?",
    "r": [
     "That might bring in more customers.",
-    "They were rented out last weekend.",
+    "I rented a cabin last weekend.",
     "I don't ski very well."
    ],
    "a": 0,
    "k": "이번 달에 스키 대여 할인을 해 보는 게 어때요?",
    "rk": [
     "그러면 손님이 더 올 수도 있겠네요.",
-    "지난 주말에 다 대여됐어요.",
+    "저는 지난 주말에 오두막을 빌렸어요.",
     "저는 스키를 잘 못 타요."
    ],
    "why": "Why don't we ~?는 이유가 아니라 제안이에요. 제안에 긍정적으로 반응한 보기가 맞아요.",
    "no": [
     "",
-    "rentals와 비슷한 rented로 유도한 함정이에요.",
+    "rentals와 비슷한 rented로 유도했지만, 제안과 관계없는 자기 얘기예요.",
     "ski를 반복했지만 제안에 대한 반응이 아니에요."
    ]
   },
@@ -576,20 +576,20 @@
    "id": "m1:l2:22",
    "q": "Why is the museum's east wing closed?",
    "r": [
-    "It usually closes at six.",
+    "I already closed the windows.",
     "Through the east entrance.",
     "They're restoring the ceiling murals."
    ],
    "a": 2,
    "k": "박물관 동관은 왜 닫혀 있나요?",
    "rk": [
-    "보통 6시에 닫아요.",
+    "창문은 제가 이미 닫았어요.",
     "동쪽 입구를 통해서요.",
     "천장 벽화를 복원하고 있어서요."
    ],
    "why": "Why(왜)로 물었으니 이유(벽화 복원)를 말한 보기가 맞아요.",
    "no": [
-    "closed를 closes로 반복했고, 시각이라 When에 맞는 답이에요.",
+    "closed를 반복했지만 동관이 닫힌 이유와 관계없는 말이에요.",
     "east를 반복했고, 경로라 How/Where에 맞는 답이에요.",
     ""
    ]

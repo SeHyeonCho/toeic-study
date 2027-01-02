@@ -791,7 +791,7 @@
    "type": "광고",
    "title": "Greenleaf Fitness opening",
    "text": "Greenleaf Fitness Is Coming to Downtown Riverton!\n\nGreenleaf Fitness is excited to announce the opening of its newest location at 220 Harbor Avenue on September 1. The 2,000-square-meter facility {{1}} modern exercise equipment, a heated indoor pool, and three studios for group classes.\n\nTo celebrate, we are offering a special rate to anyone who signs up during the month of September. New members will pay just $25 per month for their first year, a {{2}} of 40 percent off our regular price. {{3}}\n\nIn addition, all new members receive two free sessions with a personal trainer. Our trainers will design a program that fits your schedule and goals, {{4}} you are a beginner or an experienced athlete.\n\nVisit www.greenleaffitness.com to book a tour today!",
-   "k": "그린리프 피트니스가 리버턴 시내에 옵니다!\n\n그린리프 피트니스가 9월 1일 하버 애비뉴 220번지에 최신 지점을 연다는 소식을 기쁘게 알려 드립니다. 2,000제곱미터 규모의 시설에는 최신 운동 기구, 실내 온수 수영장, 그룹 수업용 스튜디오 3곳이 갖춰질 예정입니다.\n\n이를 기념해 9월 한 달 동안 가입하는 모든 분께 특별 요금을 제공합니다. 신규 회원은 첫해 동안 월 25달러만 내시면 되는데, 정상가에서 40퍼센트 할인된 가격입니다. 이 혜택은 9월 30일 전에 가입하는 분만 받으실 수 있습니다.\n\n또한 모든 신규 회원은 개인 트레이너와의 무료 수업 2회를 받습니다. 초보자든 숙련된 운동선수든 트레이너가 일정과 목표에 맞는 프로그램을 짜 드립니다.\n\n오늘 www.greenleaffitness.com에서 시설 둘러보기를 예약하세요!",
+   "k": "그린리프 피트니스가 리버턴 시내에 옵니다!\n\n그린리프 피트니스가 9월 1일 하버 애비뉴 220번지에 최신 지점을 연다는 소식을 기쁘게 알려 드립니다. 2,000제곱미터 규모의 시설에는 최신 운동 기구, 실내 온수 수영장, 그룹 수업용 스튜디오 3곳이 갖춰질 예정입니다.\n\n이를 기념해 9월 한 달 동안 가입하는 모든 분께 특별 요금을 제공합니다. 신규 회원은 첫해 동안 월 25달러만 내시면 되는데, 정상가에서 40퍼센트 할인된 가격입니다. 이 혜택은 9월 30일까지 가입하는 분만 받으실 수 있습니다.\n\n또한 모든 신규 회원은 개인 트레이너와의 무료 수업 2회를 받습니다. 초보자든 숙련된 운동선수든 트레이너가 일정과 목표에 맞는 프로그램을 짜 드립니다.\n\n오늘 www.greenleaffitness.com에서 시설 둘러보기를 예약하세요!",
    "qs": [
     {
      "c": "동사",
@@ -831,7 +831,7 @@
      "c": "문장 넣기",
      "o": [
       "The pool will be closed for repairs throughout September.",
-      "This offer is available only to those who join before September 30.",
+      "This offer is available only to those who join by September 30.",
       "Our downtown location has been open for ten years.",
       "Personal training sessions are not offered at this location."
      ],

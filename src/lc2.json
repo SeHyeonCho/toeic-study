@@ -379,20 +379,20 @@
   "r": [
    "The meeting went too long.",
    "Yes, Room 302 from ten to noon.",
-   "Tomorrow is my day off."
+   "Tomorrow's weather looks nice."
   ],
   "a": 1,
   "k": "내일 쓸 회의실 예약했어요?",
   "rk": [
    "회의가 너무 길어졌어요.",
    "네, 302호를 10시부터 정오까지요.",
-   "내일은 제 쉬는 날이에요."
+   "내일 날씨가 좋아 보여요."
   ],
   "why": "예약했는지 묻는 일반 의문문에 Yes와 함께 예약 내용을 말한 답이 맞아요.",
   "no": [
    "meeting을 반복한 함정이고 지난 회의 이야기예요.",
    "",
-   "tomorrow를 반복했지만 예약 여부에 대한 답이 아니에요."
+   "tomorrow를 반복했지만 예약 여부와 상관없는 말이에요."
   ]
  },
  {
@@ -423,20 +423,20 @@
   "r": [
    "I'll e-mail it to you right away.",
    "The bus schedule changed last week.",
-   "Yes, it's sending well."
+   "Yes, the updates are free."
   ],
   "a": 0,
   "k": "수정된 일정표 좀 보내 줄래요?",
   "rk": [
    "지금 바로 이메일로 보낼게요.",
    "지난주에 버스 시간표가 바뀌었어요.",
-   "네, 잘 보내지고 있어요."
+   "네, 업데이트는 무료예요."
   ],
   "why": "보내 달라는 요청에 '바로 이메일로 보내겠다'고 수락한 답이 맞아요.",
   "no": [
    "",
    "schedule을 반복했지만 다른 시간표 이야기예요.",
-   "Yes로 시작하지만 send를 반복했을 뿐 말이 안 되는 답이에요."
+   "updated와 비슷한 updates를 쓴 함정이고, 보내 달라는 요청과 상관없는 말이에요."
   ]
  },
  {
@@ -817,20 +817,20 @@
   "id": "l2:38",
   "q": "Would you prefer a window seat or an aisle seat?",
   "r": [
-   "The view is beautiful.",
+   "The window was left open.",
    "I don't mind either.",
    "Yes, I'd like one."
   ],
   "a": 1,
   "k": "창가 자리와 통로 자리 중 어느 쪽이 좋으세요?",
   "rk": [
-   "경치가 아름다워요.",
+   "창문이 열려 있었어요.",
    "어느 쪽이든 상관없어요.",
    "네, 하나 주세요."
   ],
   "why": "둘 중 고르라는 질문에 '아무거나 괜찮다'고 한 답도 자연스러운 정답이에요.",
   "no": [
-   "window와 연관된 view로 헷갈리게 한 함정이에요.",
+   "window를 반복했지만 좌석을 고르는 질문과 상관없는 말이에요.",
    "",
    "A or B 선택 의문문에는 Yes/No로 답하지 않아요."
   ]
