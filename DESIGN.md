@@ -68,18 +68,23 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 
 ### Words: progress and review
 - 50-word set K holds exactly Day 2K-1 and Day 2K, so a finished set counts for both Days (the newer of the Day's own round and the set's round is shown). 오늘 offers the next unfinished set, in the 단어만 공부하기 mode last used, when a set was the last thing used for words; otherwise it offers Days.
+- 1.3.0 added Days 41~46 (1,150 words, 23 sets). Words sort by Day, so sets 1~20 keep their words. The number of Days is read from the data. Days 41~43 (connectors, prepositions, adverbs) come before the other unfinished Days, and the sets holding them before the other sets, because Part 5 asks about them in nearly every set; finished Days stay finished.
 - Wrong words come back after 1, 3 and 7 days. Right words come back after 7 (plus 0 to 6 days, spread by the word so one day's words don't all return together), 21 and 60 days, then they are done; a wrong word that passes its 7-day check joins at 21 days. At most 20 right words are due a day, oldest first, so words seen before this came in return a little at a time; wrong words are never held back. The icon number follows the same cap.
 
 - 뜻 보고 쓰기: if the written word is another word from the list whose meaning shares a sense with this one (submit / hand in, approve / authorize), it isn't graded: the note says that word fits too but a different word is being learned, and asks once more, without showing the answer. A wrong mark can be changed with 맞은 걸로 바꾸기, recorded as a fix of the wrong answer.
 
 ### Mock tests and the last two weeks
 - 오늘 offers mock 1 on the first weekend day, exam date or not, so the learner sees where they stand early. Mock 2 comes on a weekend in the last three weeks before the exam (two weeks after mock 1 without an exam date), at least a week after mock 1. One mock a day: a mock finished today shows as done and the other waits. No mock on the exam day or the day before. A mock already started is offered any day except those two.
-- New Part 5 questions are spread over every day up to the exam; words still finish two weeks before it. In the last two weeks 오늘 adds a 15-question round of the weakest types.
+- New Part 5 questions are spread over every day up to the exam; words still finish two weeks before it. Listening (every 4 days) and Part 6·7 (every 2 days) use their usual amount, or less when the unseen ones would run out before the exam, never under two thirds of it. In the last two weeks 오늘 adds a 15-question round of the weakest types.
 - The mock result compares the estimate with 700: the goal counts as met only when the low end of the range reaches 700.
 
 ### Content checks
+- Every item that ships has a check record on its current content (src/verify/records.json); build.py stops when one is missing, stale, or its blind answers differ from the key. Old items need one independent check and a dictionary check for words; new items two checkers who don't see each other. After the second review found only translation, tip and explanation misses, those fields were swept once more in every item.
 - 2027-01-02 second full review (src/verify/v2): all 1,000 words and 40 confusable pairs field by field, 245 of them against Merriam-Webster / Oxford Learner's / Cambridge pages; every Part 1~7 and mock question solved blind again by a separate checker. Fixes are applied from the reports' patches; new content is checked the same way before it goes in.
 - 14 confusable pairs had both answers swapped before 1.2.3. Answers saved without the `cf2` mark (any older version, any device) are read the other way round, and those words drop out of old wrong lists; the saved events themselves are left as they are.
+
+### Grammar
+- 연습 → 문법 공식: one page per Part 5 type. Formulas are written with words (관사 + (부사) + [형용사] + 명사), brackets mark the slot and show in the accent colour. Worked sentences show the sentence and its options; the steps that put the words into the formula, and the answer, open with 풀이 보기. Then the usual mistakes and a button to that type's Part 5 questions.
 
 ### Practice choices
 - 오늘's Part tasks count finished units of that kind today: a Part 5 or Part 1~2 question, or a passage/talk once all its questions are answered. So two short Part 7 passages finish 'two passages' however many questions they have.
@@ -87,7 +92,7 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 - Part 2's voices are picked from the question's id, so replaying it keeps the same speakers.
 
 ### Mock test estimate
-- ETS publishes no conversion table: each test form is equated, and its score user guide gives the measurement error as about 25 points per section. So the result shows a range: the middle follows a widely shared unofficial table (the same for listening and reading), and each section is widened by 25 points. It is labelled as an estimate and compared with 600 (needed) and 650 to 700 (comfortable). Old results show it too, since it is worked out from the numbers right.
+- ETS publishes no conversion table: each test form is equated, and its score user guide gives the measurement error as about 25 points per section. So the result shows a range: the middle follows a widely shared unofficial table (the same for listening and reading), and each section is widened by 25 points. It is labelled as an estimate and compared with 700: met only when the low end reaches it. From 1.3.0 the middle is 45 lower for listening and 60 lower for reading, because reviewers judged these mocks easier than the real test (by about 30~60 and 30~80). Old results show it too, since it is worked out from the numbers right.
 
 ### Phone features
 Each one is used only where the browser has it, and does nothing otherwise (the Claude preview, older phones).
