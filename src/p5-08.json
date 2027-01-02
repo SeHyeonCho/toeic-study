@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "p5:401",
+  "c": "품사",
+  "q": "All in-flight meals are ------- prepared at the airline's kitchen facility near the airport.",
+  "o": [
+   "freshen",
+   "fresh",
+   "freshly",
+   "freshness"
+  ],
+  "a": 2,
+  "k": "모든 기내식은 공항 근처에 있는 항공사 주방 시설에서 신선하게 조리된다.",
+  "clue": "are ___ prepared (be와 p.p. 사이)",
+  "why": "be동사 are와 과거분사 prepared 사이는 동사를 꾸미는 부사 자리라 freshly(신선하게)가 맞아요.",
+  "no": [
+   "freshen은 동사(새롭게 하다)라 이 자리에 올 수 없어요.",
+   "fresh는 형용사라 과거분사 prepared를 꾸밀 수 없어요.",
+   "",
+   "freshness는 명사(신선함)라 be와 p.p. 사이에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:402",
+  "c": "품사",
+  "q": "Many attendees found the chef's cooking demonstration at the client dinner highly -------.",
+  "o": [
+   "interest",
+   "interesting",
+   "interested",
+   "interestingly"
+  ],
+  "a": 1,
+  "k": "많은 참석자들이 고객 만찬에서 있었던 셰프의 요리 시연이 매우 흥미롭다고 생각했다.",
+  "clue": "found + 목적어(demonstration) + ___ / 감정 분사",
+  "why": "find + 목적어 + 형용사(목적격 보어) 구조예요. 시연이 흥미를 '일으키는' 쪽이라 능동의 interesting이 맞아요.",
+  "no": [
+   "interest는 명사·동사라 보어로 '흥미로운'이라는 뜻을 만들 수 없고 highly의 꾸밈도 받을 수 없어요.",
+   "",
+   "interested는 사람이 흥미를 '느끼는' 상태라 시연(사물)을 설명할 수 없어요.",
+   "interestingly는 부사라 목적격 보어 자리에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:403",
+  "c": "품사",
+  "q": "The new self-service kiosks check in passengers as ------- as the staff at the counter do.",
+  "o": [
+   "efficient",
+   "efficiency",
+   "more efficient",
+   "efficiently"
+  ],
+  "a": 3,
+  "k": "새 셀프 서비스 키오스크는 카운터 직원들만큼 효율적으로 승객의 탑승 수속을 처리한다.",
+  "clue": "동사 check in을 꾸밈, as ___ as (원급)",
+  "why": "as ~ as 사이에는 원급이 오고, 여기서는 동사 check in을 꾸미므로 부사 efficiently가 맞아요. as ~ as를 빼고 'check in passengers efficiently'로 보면 쉬워요.",
+  "no": [
+   "efficient는 형용사라 동사 check in을 꾸밀 수 없어요.",
+   "efficiency는 명사(효율)라 as ~ as 사이에서 동사를 꾸밀 수 없어요.",
+   "more efficient는 비교급이라 as ~ as 사이에 올 수 없고, 형용사라 동사를 꾸밀 수도 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:404",
+  "c": "품사",
+  "q": "Verano Kitchen is known for its careful ------- of seasonal ingredients from local farms.",
+  "o": [
+   "selective",
+   "selection",
+   "select",
+   "selectively"
+  ],
+  "a": 1,
+  "k": "베라노 키친은 지역 농장에서 나는 제철 재료를 꼼꼼하게 고르는 것으로 유명하다.",
+  "clue": "전치사 for + its + 형용사 careful + ___ + of",
+  "why": "소유격 its와 형용사 careful 뒤, 전치사 of 앞은 명사 자리라 selection(선택, 고르기)이 맞아요.",
+  "no": [
+   "selective는 형용사라 형용사 careful 뒤 명사 자리에 올 수 없어요.",
+   "",
+   "select는 동사(고르다)라 형용사 뒤 명사 자리에 올 수 없어요.",
+   "selectively는 부사라 명사 자리에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:405",
+  "c": "품사",
+  "q": "Airfares to Singapore are expected to remain ------- throughout the holiday season.",
+  "o": [
+   "stably",
+   "stability",
+   "stable",
+   "stabilize"
+  ],
+  "a": 2,
+  "k": "싱가포르행 항공료는 연휴 기간 내내 안정적으로 유지될 것으로 예상된다.",
+  "clue": "remain + ___ (2형식 보어)",
+  "why": "remain은 '~한 상태로 남다'라는 2형식 동사라 보어로 형용사가 와요. 그래서 stable(안정적인)이 맞아요.",
+  "no": [
+   "stably는 부사라 remain의 보어가 될 수 없어요.",
+   "stability는 명사(안정)라 '항공료 = 안정'이 되어 뜻이 맞지 않아요.",
+   "",
+   "stabilize는 동사(안정시키다)라 remain 뒤 보어 자리에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:406",
+  "c": "품사",
+  "q": "Skyvale Airlines' ------- to on-time performance has earned it several industry awards.",
+  "o": [
+   "committed",
+   "commitment",
+   "commit",
+   "commits"
+  ],
+  "a": 1,
+  "k": "스카이베일 항공의 정시 운항에 대한 헌신은 여러 업계 상을 받게 해 주었다.",
+  "clue": "소유격 Airlines' + ___ + to ~ + has earned (주어 자리)",
+  "why": "소유격 뒤이면서 동사 has earned의 주어 자리라 명사 commitment(헌신, 전념)가 맞아요. commitment to ~(~에 대한 헌신)로 자주 쓰여요.",
+  "no": [
+   "committed는 형용사·과거분사라 소유격 뒤 주어 자리에 올 수 없어요.",
+   "",
+   "commit은 동사원형이라 주어 자리에 올 수 없어요.",
+   "commits는 동사(3인칭 단수)라 주어가 될 수 없고, 이미 동사 has earned가 있어요."
+  ]
+ },
+ {
+  "id": "p5:407",
+  "c": "품사",
+  "q": "The quarterly sales dinner was held at a ------- priced restaurant near the office.",
+  "o": [
+   "reasonably",
+   "reasonable",
+   "reason",
+   "reasoning"
+  ],
+  "a": 0,
+  "k": "분기 영업 만찬은 사무실 근처의 가격이 적당한 식당에서 열렸다.",
+  "clue": "a ___ priced restaurant (분사 priced 앞)",
+  "why": "명사 restaurant를 꾸미는 분사 priced(가격이 매겨진)를 다시 꾸미는 자리라 부사 reasonably(적당하게)가 맞아요. reasonably priced(가격이 적당한)는 자주 나오는 표현이에요.",
+  "no": [
+   "",
+   "reasonable은 형용사라 분사 priced를 꾸밀 수 없어요.",
+   "reason은 명사·동사라 분사 앞에서 꾸밈 역할을 할 수 없어요.",
+   "reasoning은 명사(추론)라 '추론 가격의 식당'처럼 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:408",
+  "c": "품사",
+  "q": "After the menu was translated into three languages, ordering became far more ------- for international guests.",
+  "o": [
+   "convenient",
+   "conveniently",
+   "convenience",
+   "conveniences"
+  ],
+  "a": 0,
+  "k": "메뉴가 3개 국어로 번역된 뒤 외국인 손님들에게 주문이 훨씬 더 편리해졌다.",
+  "clue": "became + far more ___ (2형식 보어)",
+  "why": "become은 2형식 동사라 보어로 형용사가 와요. far more는 비교급 강조이고, 그래서 형용사 convenient(편리한)가 맞아요.",
+  "no": [
+   "",
+   "conveniently는 부사라 become의 보어가 될 수 없어요.",
+   "convenience는 명사(편리)라 '주문 = 편리함'이 되어 어색하고, far more의 꾸밈을 받는 보어로 맞지 않아요.",
+   "conveniences는 명사 복수형(편의 시설)이라 보어 자리에 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:409",
+  "c": "품사",
+  "q": "Please notify the flight attendant if you have any dietary -------.",
+  "o": [
+   "restrictively",
+   "restrictive",
+   "restrict",
+   "restrictions"
+  ],
+  "a": 3,
+  "k": "식이 제한이 있으시면 승무원에게 알려 주세요.",
+  "clue": "have + any + 형용사 dietary + ___ (목적어)",
+  "why": "동사 have의 목적어이면서 형용사 dietary 뒤라 명사 restrictions(제한)가 맞아요. dietary restrictions(식이 제한)는 자주 쓰는 표현이에요.",
+  "no": [
+   "restrictively는 부사라 명사 자리에 올 수 없어요.",
+   "restrictive는 형용사라 형용사 dietary 뒤 명사 자리에 올 수 없어요.",
+   "restrict는 동사(제한하다)라 목적어 자리에 올 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:410",
+  "c": "품사",
+  "q": "Marlow Catering is looking for an experienced event ------- to manage its wedding bookings.",
+  "o": [
+   "coordinator",
+   "coordinate",
+   "coordinated",
+   "coordination"
+  ],
+  "a": 0,
+  "k": "말로 케이터링은 결혼식 예약을 관리할 경력 있는 행사 코디네이터를 찾고 있다.",
+  "clue": "an experienced event ___ to manage (사람 명사)",
+  "why": "an experienced 뒤 명사 자리이고, 경력이 있고 예약을 '관리할' 주체는 사람이므로 사람 명사 coordinator(진행 담당자)가 맞아요.",
+  "no": [
+   "",
+   "coordinate는 동사라 관사 an 뒤 명사 자리에 올 수 없어요.",
+   "coordinated는 형용사·과거분사라 명사 자리에 올 수 없어요.",
+   "coordination은 명사지만 '조정, 조율'이라는 일(사물)이라 경력이 있거나 예약을 관리하는 주체가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:411",
+  "c": "품사",
+  "q": "The new expense software will ------- the reimbursement process for employees who travel frequently.",
+  "o": [
+   "simply",
+   "simplicity",
+   "simple",
+   "simplify"
+  ],
+  "a": 3,
+  "k": "새 경비 소프트웨어는 출장을 자주 가는 직원들의 비용 환급 절차를 간소화할 것이다.",
+  "clue": "조동사 will + ___ + 목적어 the process",
+  "why": "조동사 will 뒤, 목적어 the reimbursement process 앞은 동사원형 자리라 simplify(간소화하다)가 맞아요.",
+  "no": [
+   "simply는 부사라 동사 없이 목적어를 가질 수 없어요.",
+   "simplicity는 명사(단순함)라 동사 자리에 올 수 없어요.",
+   "simple은 형용사라 조동사 뒤 동사 자리에 올 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:412",
+  "c": "동사",
+  "q": "If the caterer had received the final guest count earlier, it ------- enough vegetarian meals for everyone.",
+  "o": [
+   "will prepare",
+   "would prepare",
+   "would have prepared",
+   "had prepared"
+  ],
+  "a": 2,
+  "k": "출장요리 업체가 최종 인원수를 더 일찍 받았더라면 모든 사람에게 충분한 채식 식사를 준비했을 것이다.",
+  "clue": "If + had p.p. (가정법 과거완료)",
+  "why": "If절이 had received(had p.p.)인 가정법 과거완료라 주절은 would have p.p.가 와요. 과거 사실과 반대되는 일을 말해요.",
+  "no": [
+   "will prepare는 단순 미래라 가정법 과거완료의 주절이 될 수 없어요.",
+   "would prepare는 가정법 과거(현재 사실 반대)의 주절 형태라 If절 had received와 맞지 않아요.",
+   "",
+   "had prepared는 과거완료라 주절에 조동사(would)가 빠져 있어요."
+  ]
+ },
+ {
+  "id": "p5:413",
+  "c": "동사",
+  "q": "------- you require a special meal on your flight, please notify the airline at least 48 hours before departure.",
+  "o": [
+   "Did",
+   "Should",
+   "Were",
+   "Had"
+  ],
+  "a": 1,
+  "k": "기내에서 특별식이 필요하시면 출발 최소 48시간 전에 항공사에 알려 주세요.",
+  "clue": "___ + 주어 you + 동사원형 require (If 생략 도치)",
+  "why": "If you should require ~에서 If를 빼고 Should를 앞으로 보낸 도치 구문이에요. 뒤에 동사원형 require가 오므로 Should가 맞아요.",
+  "no": [
+   "Did는 이렇게 If 없는 조건절을 만들 수 없어요.",
+   "",
+   "Were 도치(Were you ~) 뒤에는 형용사·분사·to부정사 등이 와야 해서 동사원형 require와 맞지 않아요.",
+   "Had 도치(Had you ~) 뒤에는 과거분사가 와야 해서 require와 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:414",
+  "c": "동사",
+  "q": "Rarely ------- the restaurant received such enthusiastic reviews from food critics.",
+  "o": [
+   "have",
+   "does",
+   "has",
+   "is"
+  ],
+  "a": 2,
+  "k": "그 식당이 음식 평론가들로부터 이렇게 열광적인 평을 받은 적은 거의 없다.",
+  "clue": "Rarely(부정어) 문두 → 도치, 주어 the restaurant, received(p.p.)",
+  "why": "부정어 Rarely가 문장 앞에 오면 조동사가 주어 앞으로 나와요. 뒤에 과거분사 received가 있고 주어 the restaurant가 단수라 현재완료 조동사 has가 맞아요.",
+  "no": [
+   "have는 복수 주어에 쓰는데 주어 the restaurant는 단수예요.",
+   "does 도치라면 뒤에 동사원형(receive)이 와야 하는데 received가 있어요.",
+   "",
+   "is + received는 수동태가 되는데, 뒤에 목적어 reviews가 있어 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:415",
+  "c": "동사",
+  "q": "Corbin Pharmaceuticals' travel policy requires that employees ------- economy class for flights shorter than five hours.",
+  "o": [
+   "books",
+   "book",
+   "are booking",
+   "booked"
+  ],
+  "a": 1,
+  "k": "코빈 제약의 출장 규정은 5시간 미만 비행에서는 직원들이 이코노미석을 예약하도록 요구한다.",
+  "clue": "requires that + 주어 + ___ (요구 동사 + that절)",
+  "why": "require, request, insist, suggest처럼 요구·주장·제안하는 동사 뒤 that절에는 (should) + 동사원형이 와요. 그래서 book이 맞아요.",
+  "no": [
+   "books는 3인칭 단수 현재형이라 요구 동사 뒤 that절의 동사원형 자리에 맞지 않아요(주어도 복수예요).",
+   "",
+   "are booking은 진행형이라 요구 동사 뒤 that절에 쓰지 않아요.",
+   "booked는 과거형이라 that절의 동사원형 자리에 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:416",
+  "c": "동사",
+  "q": "By the end of this year, Aeroval Airlines ------- all of its older aircraft with fuel-efficient models.",
+  "o": [
+   "has replaced",
+   "will be replaced",
+   "had replaced",
+   "will have replaced"
+  ],
+  "a": 3,
+  "k": "올해 말까지 에어로발 항공은 오래된 항공기를 모두 연료 효율이 좋은 기종으로 교체했을 것이다.",
+  "clue": "By the end of this year (미래 시점까지 완료)",
+  "why": "'By + 미래 시점'은 그때까지 끝나 있을 일을 나타내므로 미래완료 will have p.p.가 맞아요.",
+  "no": [
+   "has replaced는 현재완료라 미래 시점 by the end of this year와 맞지 않아요.",
+   "will be replaced는 수동태인데 뒤에 목적어 all of its older aircraft가 있어 맞지 않아요.",
+   "had replaced는 과거완료라 과거 기준 시점이 있어야 해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:417",
+  "c": "동사",
+  "q": "The number of employees using the company's online travel booking tool ------- doubled since last spring.",
+  "o": [
+   "having",
+   "has",
+   "were",
+   "have"
+  ],
+  "a": 1,
+  "k": "회사의 온라인 출장 예약 도구를 쓰는 직원 수가 지난봄 이후 두 배로 늘었다.",
+  "clue": "The number of + 복수명사 → 단수 취급, since last spring",
+  "why": "'The number of ~(~의 수)'는 수 자체가 주어라 단수 취급해요. since last spring이 있어 현재완료가 필요하므로 has가 맞아요.",
+  "no": [
+   "having은 준동사라 문장의 동사가 될 수 없어요.",
+   "",
+   "were는 복수 과거형이고, since(~이후로)와 함께 쓰는 현재완료가 아니에요.",
+   "have는 복수 동사인데 The number of는 단수 취급해요(a number of와 헷갈리기 쉬워요)."
+  ]
+ },
+ {
+  "id": "p5:418",
+  "c": "동사",
+  "q": "If Café Orsolo ------- a larger kitchen, it would be able to accept catering orders for more than 200 guests.",
+  "o": [
+   "has",
+   "will have",
+   "having",
+   "had"
+  ],
+  "a": 3,
+  "k": "카페 오르솔로에 더 큰 주방이 있다면 200명이 넘는 손님의 출장요리 주문도 받을 수 있을 것이다.",
+  "clue": "주절 would be able to (가정법 과거)",
+  "why": "주절이 would + 동사원형인 가정법 과거(현재 사실과 반대)라 If절에는 과거형 had가 와요.",
+  "no": [
+   "has는 현재형이라 주절 would be able to와 짝이 맞지 않아요.",
+   "will have는 If 조건절에 쓰지 않는 미래형이에요.",
+   "having은 준동사라 If절의 동사가 될 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:419",
+  "c": "연결어",
+  "q": "------- a three-hour flight delay, the sales team arrived in time for the client dinner in Boston.",
+  "o": [
+   "Whereas",
+   "Although",
+   "Despite",
+   "Nevertheless"
+  ],
+  "a": 2,
+  "k": "3시간의 항공편 지연에도 불구하고 영업팀은 보스턴에서 열린 고객 만찬에 제시간에 도착했다.",
+  "clue": "___ + 명사구(a three-hour flight delay), 양보",
+  "why": "빈칸 뒤가 절이 아니라 명사구(a three-hour flight delay)이고 '~에도 불구하고'라는 뜻이 필요하므로 전치사 Despite가 맞아요.",
+  "no": [
+   "Whereas는 접속사(반면에)라 절이 와야 하고 뜻도 맞지 않아요.",
+   "Although는 접속사라 뒤에 주어+동사가 있는 절이 와야 해요.",
+   "",
+   "Nevertheless는 접속부사라 명사구를 이끌 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:420",
+  "c": "연결어",
+  "q": "The awards banquet was moved to a smaller room ------- only 40 guests had confirmed their attendance.",
+  "o": [
+   "despite",
+   "because",
+   "in case of",
+   "due to"
+  ],
+  "a": 1,
+  "k": "40명의 손님만 참석을 확정해서 시상식 연회는 더 작은 방으로 옮겨졌다.",
+  "clue": "___ + 절(only 40 guests had confirmed), 이유",
+  "why": "빈칸 뒤가 주어(guests)+동사(had confirmed)가 있는 절이고 이유를 나타내므로 접속사 because가 맞아요.",
+  "no": [
+   "despite는 전치사이고 뜻(~에도 불구하고)도 맞지 않아요.",
+   "",
+   "in case of는 전치사(~의 경우에)라 절을 이끌 수 없어요.",
+   "due to는 전치사라 뒤에 명사(구)가 와야 해요."
+  ]
+ },
+ {
+  "id": "p5:421",
+  "c": "연결어",
+  "q": "The airline's new lounge has become ------- popular that members are now asked to reserve a time slot in advance.",
+  "o": [
+   "very",
+   "too",
+   "such",
+   "so"
+  ],
+  "a": 3,
+  "k": "그 항공사의 새 라운지는 너무 인기가 많아져서 이제 회원들은 미리 시간대를 예약해야 한다.",
+  "clue": "___ + 형용사 popular + that절 (so ~ that)",
+  "why": "'너무 ~해서 …하다'는 so + 형용사 + that이에요. 빈칸 뒤가 형용사 popular만 있으므로 so가 맞아요.",
+  "no": [
+   "very는 that절과 짝을 이루어 결과를 나타낼 수 없어요.",
+   "too는 too ~ to부정사 형태로 쓰고 that절과 짝을 이루지 않아요.",
+   "such는 such (a) + 형용사 + 명사 + that 형태로 써서 명사가 있어야 해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:422",
+  "c": "어휘",
+  "q": "The hotel restaurant's breakfast buffet remains open ------- 10:30 A.M. on weekends.",
+  "o": [
+   "within",
+   "until",
+   "by",
+   "since"
+  ],
+  "a": 1,
+  "k": "호텔 레스토랑의 조식 뷔페는 주말에 오전 10시 30분까지 계속 열려 있다.",
+  "clue": "remains open (계속되는 상태) + ___ + 시점",
+  "why": "remain open처럼 어떤 상태가 그 시점까지 '계속'되면 until을 써요.",
+  "no": [
+   "within은 '~ 이내에'라는 기간(within two hours)과 쓰고 시각과 쓰지 않아요.",
+   "",
+   "by는 그 시점까지 한 번 '완료'되는 일(submit by Friday)에 써서 계속되는 상태와 맞지 않아요.",
+   "since는 현재완료와 함께 '~ 이후로'를 나타내서 현재형 remains와 맞지 않고 뜻도 반대예요."
+  ]
+ },
+ {
+  "id": "p5:423",
+  "c": "연결어",
+  "q": "Aeroval Airlines announced ------- passengers on international routes will be able to use onboard Wi-Fi free of charge starting in June.",
+  "o": [
+   "which",
+   "that",
+   "about",
+   "what"
+  ],
+  "a": 1,
+  "k": "에어로발 항공은 6월부터 국제선 승객들이 기내 와이파이를 무료로 이용할 수 있게 된다고 발표했다.",
+  "clue": "announced + ___ + 완전한 절 (명사절 목적어)",
+  "why": "빈칸 뒤가 주어(passengers)와 동사(will be able to use), 목적어까지 갖춘 완전한 절이고 announced의 목적어가 되므로 명사절 접속사 that이 맞아요.",
+  "no": [
+   "which는 관계대명사로 앞에 꾸밀 명사가 필요하고 뒤에 불완전한 절이 와요.",
+   "",
+   "about은 전치사라 뒤에 절이 올 수 없어요.",
+   "what은 뒤에 주어나 목적어가 빠진 불완전한 절이 와야 해요."
+  ]
+ },
+ {
+  "id": "p5:424",
+  "c": "연결어",
+  "q": "------- the catering contract was signed did the event planner send out the invitations.",
+  "o": [
+   "Only after",
+   "Unless",
+   "As soon as",
+   "Although"
+  ],
+  "a": 0,
+  "k": "출장요리 계약이 체결된 후에야 행사 기획자는 초대장을 발송했다.",
+  "clue": "주절이 did the event planner send (도치)",
+  "why": "주절이 did + 주어 + 동사원형으로 도치되어 있어요. 'Only + 부사절'이 문장 앞에 올 때 이런 도치가 일어나므로 Only after(~한 후에야)가 맞아요.",
+  "no": [
+   "",
+   "Unless는 '~하지 않으면'이라 뜻이 맞지 않고 도치도 일으키지 않아요.",
+   "As soon as도 주절 도치를 일으키지 않아요.",
+   "Although 뒤의 주절은 도치되지 않아요(the event planner sent가 되어야 해요)."
+  ]
+ },
+ {
+  "id": "p5:425",
+  "c": "대명사·관계사",
+  "q": "Please avoid scheduling client lunches on Fridays, ------- the restaurant near our office is usually fully booked.",
+  "o": [
+   "when",
+   "where",
+   "which",
+   "what"
+  ],
+  "a": 0,
+  "k": "사무실 근처 식당이 보통 예약으로 꽉 차는 금요일에는 고객 점심 약속을 잡지 마세요.",
+  "clue": "선행사 Fridays(시간) + ___ + 완전한 절",
+  "why": "선행사 Fridays가 시간이고 뒤에 빠진 것 없는 완전한 절이 오므로 시간의 관계부사 when이 맞아요.",
+  "no": [
+   "",
+   "where는 장소 선행사에 써요. Fridays는 시간이에요.",
+   "which는 관계대명사라 뒤에 주어나 목적어가 빠진 불완전한 절이 와야 해요.",
+   "what은 선행사를 포함하므로 앞에 Fridays 같은 선행사가 있으면 쓸 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:426",
+  "c": "대명사·관계사",
+  "q": "------- orders the most meals from our catering menu this month will receive a free dessert platter.",
+  "o": [
+   "Whatever",
+   "Anyone",
+   "Whoever",
+   "Who"
+  ],
+  "a": 2,
+  "k": "이번 달 저희 출장요리 메뉴에서 가장 많은 식사를 주문하는 분은 누구든 무료 디저트 플래터를 받게 됩니다.",
+  "clue": "___ orders ~ (주어절) + will receive (동사)",
+  "why": "'~하는 사람은 누구든'이라는 뜻으로 명사절을 이끌며 그 절의 주어가 되는 복합관계대명사 Whoever가 맞아요. 이 절 전체가 will receive의 주어예요.",
+  "no": [
+   "Whatever는 사물(~하는 것은 무엇이든)에 써서 식사를 주문하는 주체가 될 수 없어요.",
+   "Anyone은 대명사라 뒤에 관계대명사 who 없이 동사 orders와 will receive를 함께 가질 수 없어요(Anyone who orders ~가 되어야 해요).",
+   "",
+   "Who는 의문사·관계대명사로 선행사 없이 '~하는 사람은 누구든'이라는 주어절을 만들지 않아요."
+  ]
+ },
+ {
+  "id": "p5:427",
+  "c": "대명사·관계사",
+  "q": "Of the two caterers we interviewed, one specializes in Asian cuisine, and ------- focuses on Mediterranean dishes.",
+  "o": [
+   "another",
+   "the other",
+   "others",
+   "other"
+  ],
+  "a": 1,
+  "k": "우리가 면접한 출장요리 업체 두 곳 중 한 곳은 아시아 요리를 전문으로 하고, 나머지 한 곳은 지중해 요리에 집중한다.",
+  "clue": "Of the two ~, one ... and ___ (둘 중 나머지 하나)",
+  "why": "둘 중 하나를 one으로 말하고 남은 하나를 가리킬 때는 the other를 써요.",
+  "no": [
+   "another는 셋 이상 중 '또 다른 하나'에 써서 둘 중 나머지 하나를 가리킬 수 없어요.",
+   "",
+   "others는 복수라 단수 동사 focuses와 맞지 않아요.",
+   "other는 형용사로 주로 쓰여 혼자 주어가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:428",
+  "c": "대명사·관계사",
+  "q": "Ms. Alvarez, the head chef, ------- selects the seafood at the fish market every morning.",
+  "o": [
+   "herself",
+   "hers",
+   "she",
+   "her"
+  ],
+  "a": 0,
+  "k": "수석 셰프인 알바레즈 씨는 매일 아침 수산 시장에서 해산물을 직접 고른다.",
+  "clue": "주어 Ms. Alvarez + ___ + 동사 selects (강조)",
+  "why": "주어와 동사 사이에서 '직접, 스스로'라는 뜻으로 주어를 강조하는 재귀대명사 herself가 맞아요. 빼도 문장이 완전해요.",
+  "no": [
+   "",
+   "hers는 소유대명사(그녀의 것)라 뜻이 맞지 않아요.",
+   "she는 주격이라 이미 있는 주어 Ms. Alvarez와 겹쳐요.",
+   "her는 목적격·소유격이라 주어와 동사 사이에 혼자 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:429",
+  "c": "준동사·비교",
+  "q": "------- by the finance department, the revised travel policy will take effect on March 1.",
+  "o": [
+   "Once approved",
+   "Once approving",
+   "Having approved",
+   "To approve"
+  ],
+  "a": 0,
+  "k": "재무팀의 승인을 받으면 개정된 출장 규정은 3월 1일부터 시행된다.",
+  "clue": "___ by the finance department, 주어 the revised travel policy (분사구문)",
+  "why": "주어 the revised travel policy는 '승인되는' 대상이고 뒤에 by가 있으므로 수동의 과거분사가 필요해요. 접속사를 남긴 분사구문 Once approved(승인되면)가 맞아요.",
+  "no": [
+   "",
+   "Once approving은 능동이라 규정이 무언가를 승인한다는 뜻이 되고 by와도 맞지 않아요.",
+   "Having approved도 능동이라 규정이 승인하는 주체가 되어 맞지 않아요.",
+   "To approve는 '승인하기 위해'라는 뜻이라 뒤의 by와 주절이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:430",
+  "c": "준동사·비교",
+  "q": "The restaurant owner had the dining room ------- before the grand reopening.",
+  "o": [
+   "to repaint",
+   "repainted",
+   "repainting",
+   "repaint"
+  ],
+  "a": 1,
+  "k": "식당 주인은 재개장 전에 식당 홀을 다시 칠하게 했다.",
+  "clue": "had + 목적어(the dining room) + ___ (사역동사 have)",
+  "why": "have + 목적어 + 목적격 보어에서 목적어 the dining room이 '칠해지는' 대상이라 과거분사 repainted가 맞아요.",
+  "no": [
+   "to repaint는 사역동사 have의 목적격 보어로 쓰지 않아요.",
+   "",
+   "repainting도 능동 의미라 홀이 칠하는 주체가 되어 맞지 않아요.",
+   "repaint(동사원형)는 목적어가 직접 하는 능동일 때 써요. 홀이 스스로 칠할 수는 없어요."
+  ]
+ },
+ {
+  "id": "p5:431",
+  "c": "준동사·비교",
+  "q": "The new airport express train is ------- faster than the shuttle bus, cutting travel time in half.",
+  "o": [
+   "more",
+   "very",
+   "so",
+   "much"
+  ],
+  "a": 3,
+  "k": "새 공항 급행열차는 셔틀버스보다 훨씬 빨라서 이동 시간을 절반으로 줄여 준다.",
+  "clue": "___ + 비교급 faster than (비교급 강조)",
+  "why": "비교급 faster를 강조할 때는 much, even, far, still, a lot을 써요. 그래서 much(훨씬)가 맞아요.",
+  "no": [
+   "more는 이미 비교급인 faster 앞에 또 쓸 수 없어요.",
+   "very는 원급(very fast)을 꾸밀 때 쓰고 비교급은 꾸미지 못해요.",
+   "so는 원급을 꾸미고 비교급을 강조하지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:432",
+  "c": "준동사·비교",
+  "q": "The more guests who confirm their attendance early, the ------- it will be for the caterer to plan the menu.",
+  "o": [
+   "easily",
+   "easiest",
+   "easier",
+   "easy"
+  ],
+  "a": 2,
+  "k": "참석을 일찍 확정하는 손님이 많을수록 출장요리 업체가 메뉴를 계획하기가 더 쉬워진다.",
+  "clue": "The more ~, the ___ (the 비교급, the 비교급)",
+  "why": "'~할수록 더 …하다'는 'The 비교급 ~, the 비교급 …' 구조예요. it will be의 보어이므로 형용사 비교급 easier가 맞아요.",
+  "no": [
+   "easily는 부사라 be동사의 보어가 될 수 없고 비교급도 아니에요.",
+   "easiest는 최상급이라 the 비교급 구조에 맞지 않아요.",
+   "",
+   "easy는 원급이라 The more와 짝을 이루는 비교급 자리에 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:433",
+  "c": "준동사·비교",
+  "q": "The sales team has postponed ------- the client in Osaka until the new product samples arrive.",
+  "o": [
+   "visit",
+   "to visit",
+   "visiting",
+   "visited"
+  ],
+  "a": 2,
+  "k": "영업팀은 새 제품 샘플이 도착할 때까지 오사카에 있는 고객 방문을 미뤘다.",
+  "clue": "postpone + ___ (동명사 목적어)",
+  "why": "postpone(미루다)은 동명사를 목적어로 취하는 동사라 visiting이 맞아요. avoid, consider, delay, finish도 같아요.",
+  "no": [
+   "visit는 동사원형이라 has postponed 뒤 목적어 자리에 바로 올 수 없어요.",
+   "to visit는 to부정사인데 postpone은 to부정사를 목적어로 쓰지 않아요.",
+   "",
+   "visited는 과거형·과거분사라 목적어 자리에 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:434",
+  "c": "어휘",
+  "q": "Passengers must submit claims for damaged luggage ------- 21 days of their arrival.",
+  "o": [
+   "during",
+   "among",
+   "within",
+   "until"
+  ],
+  "a": 2,
+  "k": "승객은 도착 후 21일 이내에 파손된 수하물에 대한 청구를 제출해야 한다.",
+  "clue": "___ + 21 days of ~ (기한)",
+  "why": "'~로부터 21일 이내에'라는 기한은 within + 기간 + of ~로 나타내요.",
+  "no": [
+   "during은 '~하는 동안'이라 특정 기간 중에 일어나는 일에 쓰고 'during 21 days of arrival'처럼 기한을 말하지 않아요.",
+   "among은 '(셋 이상) ~ 사이에'라 기간과 쓰지 않아요.",
+   "",
+   "until은 시점과 쓰며 '21 days of their arrival' 같은 기한 표현과 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:435",
+  "c": "어휘",
+  "q": "Hot beverages are available ------- the flight, except during takeoff and landing.",
+  "o": [
+   "throughout",
+   "between",
+   "beside",
+   "among"
+  ],
+  "a": 0,
+  "k": "이착륙 시간을 제외하고 비행 내내 뜨거운 음료를 이용할 수 있다.",
+  "clue": "___ the flight (기간 내내)",
+  "why": "throughout + 기간은 '~ 내내'라는 뜻이라 '비행 내내'가 돼요.",
+  "no": [
+   "",
+   "between은 둘 사이(between A and B)를 말할 때 써서 the flight 하나와 맞지 않아요.",
+   "beside는 '~ 옆에'라는 장소 전치사예요.",
+   "among은 셋 이상의 사람·사물 사이를 말할 때 써요."
+  ]
+ },
+ {
+  "id": "p5:436",
+  "c": "어휘",
+  "q": "Employees must have their travel itineraries approved ------- departure.",
+  "o": [
+   "in front of",
+   "prior to",
+   "next to",
+   "apart from"
+  ],
+  "a": 1,
+  "k": "직원들은 출발 전에 출장 일정표를 승인받아야 한다.",
+  "clue": "approved ___ departure (시간 순서)",
+  "why": "prior to는 before와 같은 뜻(~ 전에)이라 '출발 전에'가 돼요.",
+  "no": [
+   "in front of는 장소(~ 앞에)를 나타내요.",
+   "",
+   "next to는 장소(~ 옆에)를 나타내요.",
+   "apart from은 '~을 제외하고, ~ 외에'라 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:437",
+  "c": "어휘",
+  "q": "A confirmation e-mail will be sent to you ------- receipt of your catering deposit.",
+  "o": [
+   "upon",
+   "onto",
+   "about",
+   "beyond"
+  ],
+  "a": 0,
+  "k": "출장요리 예약금이 접수되는 대로 확인 이메일을 보내 드립니다.",
+  "clue": "___ receipt of (~하자마자)",
+  "why": "upon(on) + 명사는 '~하자마자, ~하는 즉시'라는 뜻이에요. upon receipt of(~을 받는 즉시)는 자주 나오는 표현이에요.",
+  "no": [
+   "",
+   "onto는 '~ 위로'라는 이동 방향을 나타내요.",
+   "about은 '~에 관해'라 뜻이 맞지 않아요.",
+   "beyond는 '~ 너머, ~을 넘어서'라 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:438",
+  "c": "어휘",
+  "q": "Please contact our events team with any questions ------- the banquet menu.",
+  "o": [
+   "except",
+   "besides",
+   "toward",
+   "regarding"
+  ],
+  "a": 3,
+  "k": "연회 메뉴에 관한 질문이 있으시면 저희 행사팀에 연락해 주세요.",
+  "clue": "questions ___ the banquet menu (~에 관한)",
+  "why": "regarding은 about과 같은 뜻(~에 관하여)이라 '연회 메뉴에 관한 질문'이 돼요.",
+  "no": [
+   "except는 '~을 제외하고'라 뜻이 맞지 않아요.",
+   "besides는 '~ 외에도'라 '메뉴 외에도 질문'이 되어 뜻이 맞지 않아요.",
+   "toward는 '~ 쪽으로, ~을 향해'라 질문의 주제를 나타내지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:439",
+  "c": "어휘",
+  "q": "The team took the train to Lyon ------- flying, which saved both time and money.",
+  "o": [
+   "rather",
+   "in spite of",
+   "instead of",
+   "because of"
+  ],
+  "a": 2,
+  "k": "팀은 비행기 대신 리옹까지 기차를 탔고, 그 덕분에 시간과 돈을 모두 아꼈다.",
+  "clue": "took the train ___ flying (대체)",
+  "why": "기차를 탄 것과 비행기를 타는 것이 서로 대신하는 관계라 instead of(~ 대신에)가 맞아요.",
+  "no": [
+   "rather는 부사라 혼자서 동명사 flying을 목적어로 가질 수 없어요(rather than이 되어야 해요).",
+   "in spite of는 '~에도 불구하고'라 뜻이 맞지 않아요.",
+   "",
+   "because of는 '~ 때문에'라 '비행 때문에 기차를 탔다'가 되어 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:440",
+  "c": "어휘",
+  "q": "Because ------- seats remain on the morning flight, travelers who need to arrive early should book soon.",
+  "o": [
+   "every",
+   "much",
+   "little",
+   "few"
+  ],
+  "a": 3,
+  "k": "아침 항공편에 남은 좌석이 거의 없으므로 일찍 도착해야 하는 여행객은 빨리 예약해야 한다.",
+  "clue": "___ + 복수 가산명사 seats",
+  "why": "seats는 셀 수 있는 명사의 복수형이에요. '거의 없는'이라는 뜻으로 복수 가산명사를 꾸미는 few가 맞아요.",
+  "no": [
+   "every는 단수 명사(every seat)와 써요.",
+   "much도 셀 수 없는 명사를 꾸미고 '많은'이라 뜻도 맞지 않아요.",
+   "little은 셀 수 없는 명사(little time)를 꾸며요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:441",
+  "c": "어휘",
+  "q": "Passengers who miss their connecting flights will be ------- on the next available flight at no extra cost.",
+  "o": [
+   "reversed",
+   "refunded",
+   "renewed",
+   "rebooked"
+  ],
+  "a": 3,
+  "k": "연결 항공편을 놓친 승객은 추가 비용 없이 다음 이용 가능한 항공편으로 다시 예약된다.",
+  "clue": "___ on the next available flight",
+  "why": "다음 항공편에 '다시 예약되는' 것이므로 rebooked가 맞아요.",
+  "no": [
+   "reversed는 '뒤집히는, 취소되는'이라 뜻이 맞지 않아요.",
+   "refunded는 '환불받는'이라 on the next flight와 맞지 않아요.",
+   "renewed는 '갱신되는'이라 계약·회원권 등에 쓰고 승객에 쓰지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:442",
+  "c": "어휘",
+  "q": "The caterer was able to ------- our last-minute request for 30 additional meals.",
+  "o": [
+   "accommodate",
+   "inhabit",
+   "attend",
+   "occupy"
+  ],
+  "a": 0,
+  "k": "출장요리 업체는 식사 30인분을 추가해 달라는 우리의 막판 요청을 들어줄 수 있었다.",
+  "clue": "___ our request (요청을 들어주다)",
+  "why": "accommodate a request는 '요청을 수용하다, 들어주다'라는 자주 쓰는 연어예요.",
+  "no": [
+   "",
+   "inhabit은 '~에 살다, 거주하다'라 뜻이 맞지 않아요.",
+   "attend는 '참석하다'라 request와 쓰지 않아요.",
+   "occupy는 '(공간·시간을) 차지하다'라 request와 어울리지 않아요."
+  ]
+ },
+ {
+  "id": "p5:443",
+  "c": "어휘",
+  "q": "Passengers are asked to ------- from using electronic devices during takeoff.",
+  "o": [
+   "stop",
+   "prevent",
+   "refrain",
+   "avoid"
+  ],
+  "a": 2,
+  "k": "승객들은 이륙 중에는 전자 기기 사용을 삼가 달라는 요청을 받는다.",
+  "clue": "___ from + -ing",
+  "why": "'~을 삼가다'는 refrain from -ing예요. 빈칸 뒤에 from이 있어서 refrain만 맞아요.",
+  "no": [
+   "stop도 stop + -ing나 stop + 목적어 + from -ing로 써서 from이 바로 올 수 없어요.",
+   "prevent는 prevent + 목적어 + from -ing라 목적어가 빠져 있어요.",
+   "",
+   "avoid는 바로 동명사를 목적어로 써서(avoid using) from과 함께 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:444",
+  "c": "어휘",
+  "q": "The restaurant's private dining room is ------- for groups of up to 20 people.",
+  "o": [
+   "probable",
+   "eligible",
+   "capable",
+   "suitable"
+  ],
+  "a": 3,
+  "k": "그 식당의 별실은 최대 20명까지의 단체에 알맞다.",
+  "clue": "be ___ for groups (방이 단체에 적합하다)",
+  "why": "be suitable for는 '~에 적합하다'라 '별실이 20명 단체에 알맞다'가 돼요.",
+  "no": [
+   "probable은 '있을 법한'이라 뜻이 맞지 않아요.",
+   "eligible for는 '(규정상) ~할 자격이 있는'이라 사람이나 eligible expenses(환급 대상 경비)처럼 규정에 맞는 대상에 써요. 방이 20명 단체에 '알맞다'는 뜻은 없어요.",
+   "capable은 be capable of ~로 써서 for와 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:445",
+  "c": "어휘",
+  "q": "Bistro Laurent received a favorable ------- in the city's leading newspaper.",
+  "o": [
+   "review",
+   "reservation",
+   "receipt",
+   "recipe"
+  ],
+  "a": 0,
+  "k": "비스트로 로랑은 그 도시의 대표 신문에서 호평을 받았다.",
+  "clue": "a favorable ___ in the newspaper",
+  "why": "신문에 실린 '호의적인 평가'이므로 review(평, 리뷰)가 맞아요.",
+  "no": [
+   "",
+   "reservation은 '예약'이라 신문에 실리는 것이 아니에요.",
+   "receipt는 '영수증, 수령'이라 뜻이 맞지 않아요.",
+   "recipe는 '조리법'이라 favorable(호의적인)과 어울리지 않아요."
+  ]
+ },
+ {
+  "id": "p5:446",
+  "c": "어휘",
+  "q": "Flight 208 to Madrid is ------- scheduled to depart at 4:15 P.M., but delays are possible.",
+  "o": [
+   "currently",
+   "lately",
+   "formerly",
+   "recently"
+  ],
+  "a": 0,
+  "k": "마드리드행 208편은 현재 오후 4시 15분에 출발할 예정이지만 지연될 수 있다.",
+  "clue": "is ___ scheduled (현재 시제), but delays are possible",
+  "why": "현재 시제 is와 함께 '지금 시점에서는'을 뜻하는 currently가 맞아요. 뒤의 '지연될 수 있다'와도 자연스럽게 이어져요.",
+  "no": [
+   "",
+   "lately도 '최근에'라 주로 현재완료와 써요.",
+   "formerly는 '이전에'라 지금 예정된 출발 시각과 맞지 않아요.",
+   "recently는 '최근에'라 주로 과거나 현재완료와 써요."
+  ]
+ },
+ {
+  "id": "p5:447",
+  "c": "어휘",
+  "q": "The airline offers a ------- menu of vegetarian and gluten-free meals on long-haul flights.",
+  "o": [
+   "frequent",
+   "numerous",
+   "diverse",
+   "eager"
+  ],
+  "a": 2,
+  "k": "그 항공사는 장거리 노선에서 채식과 글루텐 프리 식사로 이루어진 다양한 메뉴를 제공한다.",
+  "clue": "a ___ menu (단수 명사)",
+  "why": "a diverse menu는 '다양한 메뉴'라는 자연스러운 표현이에요.",
+  "no": [
+   "frequent는 '잦은'이라 메뉴를 꾸미지 않아요.",
+   "numerous는 '수많은'이라 복수 명사(numerous meals)를 꾸며요. a menu(단수)와 맞지 않아요.",
+   "",
+   "eager는 '열렬히 바라는'이라 사람에게 써요."
+  ]
+ },
+ {
+  "id": "p5:448",
+  "c": "어휘",
+  "q": "Employees must obtain their manager's ------- before booking any international flight.",
+  "o": [
+   "approach",
+   "approval",
+   "appraisal",
+   "appliance"
+  ],
+  "a": 1,
+  "k": "직원들은 국제선 항공편을 예약하기 전에 관리자의 승인을 받아야 한다.",
+  "clue": "obtain one's ___ before booking",
+  "why": "예약 전에 관리자에게 받는 것은 '승인'이라 approval이 맞아요. obtain approval(승인을 얻다)은 자주 쓰는 연어예요.",
+  "no": [
+   "approach는 '접근법'이라 얻는 대상으로 맞지 않아요.",
+   "",
+   "appraisal은 '평가, 감정'이라 예약 전에 받는 허가와 뜻이 달라요.",
+   "appliance는 '가전제품'이라 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:449",
+  "c": "어휘",
+  "q": "Due to a sharp increase in ingredient costs, the restaurant had to ------- its menu prices.",
+  "o": [
+   "raise",
+   "rise",
+   "grow",
+   "arise"
+  ],
+  "a": 0,
+  "k": "재료비가 급격히 올라서 그 식당은 메뉴 가격을 올려야 했다.",
+  "clue": "___ + 목적어 its menu prices (타동사)",
+  "why": "빈칸 뒤에 목적어 its menu prices가 있으므로 타동사 raise(올리다)가 맞아요.",
+  "no": [
+   "",
+   "rise는 자동사(오르다)라 목적어를 가질 수 없어요(prices rise).",
+   "grow는 '가격을 올리다'라는 뜻으로 prices를 목적어로 쓰지 않아요.",
+   "arise는 자동사(생기다, 발생하다)라 목적어를 가질 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:450",
+  "c": "어휘",
+  "q": "Frequent flyers can ------- their points for seat upgrades or free tickets.",
+  "o": [
+   "refund",
+   "retrieve",
+   "retain",
+   "redeem"
+  ],
+  "a": 3,
+  "k": "항공사를 자주 이용하는 승객은 포인트를 좌석 업그레이드나 무료 항공권으로 교환할 수 있다.",
+  "clue": "___ points for ~ (포인트를 ~로 교환하다)",
+  "why": "redeem points for ~는 '포인트를 ~로 바꾸다(사용하다)'라는 자주 쓰는 연어예요.",
+  "no": [
+   "refund는 '돈을 환불하다'라 포인트를 상품으로 바꾸는 뜻이 아니에요.",
+   "retrieve는 '되찾아 오다'라 for ~와 함께 교환의 뜻을 만들지 않아요.",
+   "retain은 '보유하다'라 업그레이드로 바꾼다는 뜻과 맞지 않아요.",
+   ""
+  ]
+ }
+]

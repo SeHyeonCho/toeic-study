@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "p5:351",
+  "c": "품사",
+  "q": "The laptop's outer casing is ------- made from recycled aluminum.",
+  "o": [
+   "entire",
+   "entirety",
+   "entirely",
+   "entireness"
+  ],
+  "a": 2,
+  "k": "그 노트북의 외부 케이스는 전부 재활용 알루미늄으로 만들어졌다.",
+  "clue": "be동사 is와 과거분사 made 사이",
+  "why": "be동사와 과거분사(made) 사이에서 동사를 꾸미는 자리라 부사 entirely(전적으로, 완전히)가 맞아요.",
+  "no": [
+   "entire는 형용사(전체의)라 명사 앞이나 보어 자리에 와요. is와 made 사이에는 못 와요.",
+   "entirety는 명사(전체)라 이 자리에 못 와요. in its entirety처럼 써요.",
+   "",
+   "entireness도 명사라 동사를 꾸밀 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:352",
+  "c": "품사",
+  "q": "Brenton Labs developed the new sensor in close ------- with two local universities.",
+  "o": [
+   "collaborate",
+   "collaborative",
+   "collaboratively",
+   "collaboration"
+  ],
+  "a": 3,
+  "k": "브렌턴 랩스는 지역 대학 두 곳과 긴밀히 협력하여 새 센서를 개발했다.",
+  "clue": "전치사 in + 형용사 close + ___ + with",
+  "why": "전치사 in 뒤, 형용사 close의 꾸밈을 받는 자리라 명사 collaboration(협력)이 맞아요. in close collaboration with = ~와 긴밀히 협력하여.",
+  "no": [
+   "collaborate는 동사(협력하다)라 전치사 + 형용사 뒤 명사 자리에 못 와요.",
+   "collaborative는 형용사라 뒤에 꾸밀 명사가 없으면 못 써요.",
+   "collaboratively는 부사라 형용사 close의 꾸밈을 받을 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:353",
+  "c": "품사",
+  "q": "Most of the testers found the redesigned interface ------- to use.",
+  "o": [
+   "intuition",
+   "intuitively",
+   "intuitive",
+   "intuit"
+  ],
+  "a": 2,
+  "k": "테스트 참가자 대부분은 새로 디자인된 인터페이스가 직관적이라 쓰기 쉽다고 느꼈다.",
+  "clue": "find + 목적어(the interface) + ___",
+  "why": "find + 목적어 + 형용사는 '~가 …하다고 느끼다'라는 뜻이에요. 목적어(인터페이스)의 상태를 설명하는 보어 자리라 형용사 intuitive(직관적인)가 맞아요.",
+  "no": [
+   "intuition은 명사(직관)라 '인터페이스 = 직관'이 되어 뜻이 안 맞아요.",
+   "intuitively는 부사라 목적격 보어 자리에 못 와요.",
+   "",
+   "intuit는 동사(직감으로 알다)라 이 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:354",
+  "c": "품사",
+  "q": "The price of the Nexa tablet will remain ------- despite rising component costs.",
+  "o": [
+   "competition",
+   "compete",
+   "competitively",
+   "competitive"
+  ],
+  "a": 3,
+  "k": "부품 비용이 오르고 있지만 넥사 태블릿의 가격은 경쟁력 있는 수준을 유지할 것이다.",
+  "clue": "remain + ___ (보어)",
+  "why": "remain(계속 ~이다) 뒤에는 주어의 상태를 나타내는 형용사 보어가 와요. competitive(경쟁력 있는)가 맞아요.",
+  "no": [
+   "competition은 명사(경쟁)라 '가격 = 경쟁'이 되어 뜻이 안 맞아요.",
+   "compete는 동사라 remain 뒤에 못 와요.",
+   "competitively는 부사라 remain의 보어가 될 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:355",
+  "c": "품사",
+  "q": "Please describe the error as ------- as possible when you submit a support ticket.",
+  "o": [
+   "precise",
+   "precisely",
+   "precision",
+   "more precise"
+  ],
+  "a": 1,
+  "k": "지원 요청을 제출할 때 오류를 가능한 한 정확하게 설명해 주세요.",
+  "clue": "동사 describe + 목적어 ~ as ___ as possible",
+  "why": "as ~ as 사이에는 원급이 오고, 품사는 as를 지우고 판단해요. 동사 describe(설명하다)를 꾸미는 자리라 부사 precisely(정확하게)가 맞아요.",
+  "no": [
+   "precise는 형용사라 동사 describe를 꾸밀 수 없어요.",
+   "",
+   "precision은 명사(정확성)라 as ~ as 사이에 못 와요.",
+   "more precise는 비교급이라 as ~ as 사이에 못 오고, 형용사라 동사도 못 꾸며요."
+  ]
+ },
+ {
+  "id": "p5:356",
+  "c": "품사",
+  "q": "------- to the server room is limited to authorized IT staff.",
+  "o": [
+   "Accessible",
+   "Access",
+   "Accessibly",
+   "Accessed"
+  ],
+  "a": 1,
+  "k": "서버실 출입은 허가받은 IT 직원에게만 허용된다.",
+  "clue": "문장 맨 앞 주어 자리 + to the server room + is",
+  "why": "동사 is 앞의 주어 자리라 명사 Access(접근, 출입)가 맞아요. access to ~ = ~에의 접근.",
+  "no": [
+   "Accessible은 형용사(접근 가능한)라 주어가 될 수 없어요.",
+   "",
+   "Accessibly는 부사라 주어가 될 수 없어요.",
+   "Accessed는 과거형·과거분사라 주어 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:357",
+  "c": "품사",
+  "q": "Kinmont Instruments provides ------- training to all newly hired laboratory technicians.",
+  "o": [
+   "extend",
+   "extension",
+   "extensive",
+   "extensively"
+  ],
+  "a": 2,
+  "k": "킨몬트 인스트루먼츠는 새로 채용된 모든 실험실 기술자에게 폭넓은 교육을 제공한다.",
+  "clue": "동사 provides + ___ + 명사 training",
+  "why": "명사 training을 앞에서 꾸미는 자리라 형용사 extensive(폭넓은, 광범위한)가 맞아요.",
+  "no": [
+   "extend는 동사(연장하다)라 명사를 꾸밀 수 없어요.",
+   "extension은 명사(연장)예요. extension training이라는 말은 쓰지 않아요.",
+   "",
+   "extensively는 부사라 명사를 꾸밀 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:358",
+  "c": "품사",
+  "q": "The results of the stress tests were ------- consistent across all three devices.",
+  "o": [
+   "remarkable",
+   "remark",
+   "remarked",
+   "remarkably"
+  ],
+  "a": 3,
+  "k": "내구성 테스트 결과는 세 기기 모두에서 놀라울 정도로 일관적이었다.",
+  "clue": "be동사 were + ___ + 형용사 consistent",
+  "why": "형용사 consistent(일관된)를 앞에서 꾸미는 자리라 부사 remarkably(놀라울 정도로)가 맞아요.",
+  "no": [
+   "remarkable은 형용사라 다른 형용사를 꾸밀 수 없어요.",
+   "remark는 명사·동사(발언, 말하다)라 이 자리에 못 와요.",
+   "remarked는 동사 과거형·과거분사라 형용사 앞에서 꾸밀 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:359",
+  "c": "품사",
+  "q": "The team leader praised Mr. Lindqvist's careful ------- of the test data.",
+  "o": [
+   "analyze",
+   "analysis",
+   "analytical",
+   "analytically"
+  ],
+  "a": 1,
+  "k": "팀장은 린드크비스트 씨의 꼼꼼한 테스트 데이터 분석을 칭찬했다.",
+  "clue": "소유격 + 형용사 careful + ___ + of",
+  "why": "소유격(Mr. Lindqvist's)과 형용사(careful) 뒤에는 명사가 와요. analysis(분석)가 맞아요.",
+  "no": [
+   "analyze는 동사라 소유격 + 형용사 뒤에 못 와요.",
+   "",
+   "analytical은 형용사라 careful 뒤에 또 오면 꾸밀 명사가 없어요.",
+   "analytically는 부사라 형용사의 꾸밈을 받을 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:360",
+  "c": "품사",
+  "q": "Each ------- on the mobile app team is assigned a senior mentor during the first month.",
+  "o": [
+   "developer",
+   "development",
+   "develop",
+   "developmental"
+  ],
+  "a": 0,
+  "k": "모바일 앱 팀의 각 개발자에게는 첫 달 동안 선임 멘토가 배정된다.",
+  "clue": "Each + 단수명사 + on the team + is assigned a mentor",
+  "why": "Each 뒤에는 단수 명사가 오고, 팀에 속해 멘토를 배정받는 것은 사람이에요. 그래서 사람 명사 developer(개발자)가 맞아요.",
+  "no": [
+   "",
+   "development도 명사지만 '개발'이라는 일이라 팀원으로 멘토를 배정받을 수 없어요.",
+   "develop은 동사라 Each 뒤 명사 자리에 못 와요.",
+   "developmental은 형용사라 뒤에 명사가 필요해요."
+  ]
+ },
+ {
+  "id": "p5:361",
+  "c": "품사",
+  "q": "The new backup servers have proven highly ------- during periods of heavy traffic.",
+  "o": [
+   "reliably",
+   "reliance",
+   "reliable",
+   "rely"
+  ],
+  "a": 2,
+  "k": "새 백업 서버는 트래픽이 몰리는 기간에 매우 안정적인 것으로 드러났다.",
+  "clue": "prove(~로 드러나다) + highly + ___",
+  "why": "여기서 prove는 '~임이 드러나다'라는 뜻으로 뒤에 형용사 보어가 와요. 부사 highly가 꾸미는 형용사 reliable(믿을 만한, 안정적인)이 맞아요.",
+  "no": [
+   "reliably는 부사라 prove의 보어가 될 수 없고 highly의 꾸밈도 안 어울려요.",
+   "reliance는 명사(의존)라 highly의 꾸밈을 받을 수 없고 뜻도 안 맞아요.",
+   "",
+   "rely는 동사라 have proven 뒤에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:362",
+  "c": "동사",
+  "q": "If the design team ------- the prototype more thoroughly, the overheating problem would have been detected earlier.",
+  "o": [
+   "has tested",
+   "tests",
+   "would test",
+   "had tested"
+  ],
+  "a": 3,
+  "k": "설계팀이 시제품을 더 철저히 테스트했더라면 과열 문제를 더 일찍 발견했을 것이다.",
+  "clue": "주절 would have been detected (가정법 과거완료)",
+  "why": "주절이 would have p.p.이니 과거 사실을 반대로 가정하는 가정법 과거완료예요. if절에는 had p.p.가 와서 had tested가 맞아요.",
+  "no": [
+   "has tested는 현재완료라 가정법 과거완료의 if절에 못 와요.",
+   "tests는 현재형이라 주절 would have been과 안 맞아요.",
+   "would test는 주절에 쓰는 형태라 if절에 오지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:363",
+  "c": "동사",
+  "q": "------- we known about the compatibility issue, we would have postponed the system update.",
+  "o": [
+   "If",
+   "Should",
+   "Were",
+   "Had"
+  ],
+  "a": 3,
+  "k": "호환성 문제를 알았더라면 우리는 시스템 업데이트를 미뤘을 것이다.",
+  "clue": "___ we known ~, we would have p.p. (If 생략 도치)",
+  "why": "If we had known에서 If를 빼면 Had we known으로 주어와 had의 자리가 바뀌어요. 주절이 would have postponed라 가정법 과거완료 도치 Had가 맞아요.",
+  "no": [
+   "If를 쓰려면 If we had known이 되어야 해요. If we known은 동사가 없어 틀려요.",
+   "Should 도치는 Should we know처럼 뒤에 동사원형이 와요. known(과거분사)과 안 맞아요.",
+   "Were 도치는 Were we to know나 Were we aware처럼 써요. Were we known은 '우리가 알려졌다면'이 되어 틀려요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:364",
+  "c": "동사",
+  "q": "The security policy requires that every company laptop ------- with encryption software before it is issued to an employee.",
+  "o": [
+   "equip",
+   "equipping",
+   "be equipped",
+   "to be equipped"
+  ],
+  "a": 2,
+  "k": "보안 정책에 따라 모든 회사 노트북은 직원에게 지급되기 전에 암호화 소프트웨어를 갖추어야 한다.",
+  "clue": "requires that + 주어 + (should) 동사원형, laptop은 '갖춰지는' 대상",
+  "why": "require(요구하다) 뒤 that절에는 (should) + 동사원형이 와요. 노트북은 소프트웨어를 '갖추게 되는' 대상이라 수동태 동사원형 be equipped가 맞아요.",
+  "no": [
+   "equip은 동사원형이지만 능동태라 '노트북이 (무엇을) 장착시킨다'가 되어 뜻이 안 맞아요. 뒤에 목적어도 없어요.",
+   "equipping은 동명사·현재분사라 that절의 동사 자리에 못 와요.",
+   "",
+   "to be equipped는 to부정사라 that절의 동사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:365",
+  "c": "동사",
+  "q": "By the time the delivery drone goes on sale in June, it ------- for more than 2,000 hours.",
+  "o": [
+   "has been tested",
+   "was tested",
+   "will test",
+   "will have been tested"
+  ],
+  "a": 3,
+  "k": "배송 드론이 6월에 출시될 무렵이면 그 드론은 2,000시간 넘게 테스트를 받은 상태일 것이다.",
+  "clue": "By the time + 현재형(미래 의미), 드론은 '테스트받는' 대상",
+  "why": "By the time + 현재형(goes)은 미래의 한 시점을 말해요. 그때까지 완료될 일은 미래완료, 드론은 테스트를 받는 쪽이라 수동 will have been tested가 맞아요.",
+  "no": [
+   "has been tested는 현재완료라 미래 시점(6월)까지의 완료를 나타내지 못해요.",
+   "was tested는 과거형이라 미래 시점과 안 맞아요.",
+   "will test는 능동이라 '드론이 (무엇을) 테스트한다'가 되고 목적어도 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:366",
+  "c": "동사",
+  "q": "The number of support tickets submitted through the new online portal ------- steadily since January.",
+  "o": [
+   "has increased",
+   "have increased",
+   "increasing",
+   "to increase"
+  ],
+  "a": 0,
+  "k": "새 온라인 포털을 통해 제출된 지원 요청 건수가 1월 이후 꾸준히 늘었다.",
+  "clue": "주어 The number (of ~) + since January",
+  "why": "The number of ~는 '~의 수'라 단수 취급해요(주어는 number). since January가 있으니 현재완료 단수형 has increased가 맞아요.",
+  "no": [
+   "",
+   "have increased는 복수 동사예요. tickets에 속지 마세요. A number of ~(많은 ~)일 때 복수예요.",
+   "increasing은 동사가 아니라서 문장에 동사가 없어져요.",
+   "to increase는 to부정사라 문장의 동사가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:367",
+  "c": "동사",
+  "q": "The department head ------- the interns back up all project files every Friday.",
+  "o": [
+   "asks",
+   "wants",
+   "has",
+   "requires"
+  ],
+  "a": 2,
+  "k": "부서장은 인턴들에게 매주 금요일마다 모든 프로젝트 파일을 백업하게 한다.",
+  "clue": "___ + 목적어(the interns) + 동사원형(back up)",
+  "why": "목적어 뒤에 동사원형(back up)이 바로 왔어요. 이 구조를 쓰는 것은 사역동사 have(시키다)라 has가 맞아요.",
+  "no": [
+   "ask는 ask + 목적어 + to부정사라 to back up이어야 해요.",
+   "want는 want + 목적어 + to부정사라 to back up이어야 해요.",
+   "",
+   "require는 require + 목적어 + to부정사라 to back up이어야 해요."
+  ]
+ },
+ {
+  "id": "p5:368",
+  "c": "동사",
+  "q": "The updated version of the inventory software ------- to all branch offices last week.",
+  "o": [
+   "distributed",
+   "has distributed",
+   "was distributed",
+   "is distributing"
+  ],
+  "a": 2,
+  "k": "재고 관리 소프트웨어 최신 버전이 지난주 모든 지점에 배포되었다.",
+  "clue": "주어 software = 배포되는 대상, 뒤에 목적어 없음 + last week",
+  "why": "소프트웨어는 '배포되는' 대상이고 뒤에 목적어가 없으니 수동태예요. last week가 있으니 과거 수동 was distributed가 맞아요.",
+  "no": [
+   "distributed(능동 과거)는 뒤에 배포할 목적어가 필요하고, 소프트웨어가 배포하는 주체가 되어 뜻이 안 맞아요.",
+   "has distributed는 능동이고, 현재완료는 last week 같은 과거 시점과 같이 못 써요.",
+   "",
+   "is distributing은 능동 현재진행이라 last week와 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:369",
+  "c": "연결어",
+  "q": "------- you experience any difficulties installing the update, please contact the IT help desk at extension 204.",
+  "o": [
+   "Should",
+   "Had",
+   "Were",
+   "Unless"
+  ],
+  "a": 0,
+  "k": "업데이트 설치에 어려움이 있으시면 내선 204번 IT 헬프데스크로 연락해 주세요.",
+  "clue": "___ you + 동사원형(experience), please ~",
+  "why": "If you should experience에서 If를 빼고 Should를 앞으로 보낸 도치예요. 뒤에 동사원형 experience가 오고 '혹시 ~하면'이라는 뜻이라 Should가 맞아요.",
+  "no": [
+   "",
+   "Had 도치는 Had you experienced처럼 뒤에 과거분사가 와요.",
+   "Were 도치는 Were you to experience처럼 써요. Were you experience는 틀려요.",
+   "Unless(~하지 않으면)는 '어려움이 없으면 연락하라'가 되어 뜻이 반대예요."
+  ]
+ },
+ {
+  "id": "p5:370",
+  "c": "연결어",
+  "q": "------- the prototype performed well in the laboratory, it failed several field tests.",
+  "o": [
+   "Although",
+   "Despite",
+   "However",
+   "Because of"
+  ],
+  "a": 0,
+  "k": "시제품은 실험실에서는 잘 작동했지만 여러 현장 테스트에서 실패했다.",
+  "clue": "___ + 주어 + 동사(절), 주절 / 잘 작동했다 ↔ 실패했다",
+  "why": "뒤에 주어(the prototype)와 동사(performed)가 있는 절이라 접속사가 필요하고, 앞뒤 내용이 반대라서 양보 접속사 Although(비록 ~지만)가 맞아요.",
+  "no": [
+   "",
+   "Despite는 전치사라 뒤에 명사가 와요. 절을 이끌 수 없어요.",
+   "However는 부사라 두 절을 연결할 수 없어요.",
+   "Because of는 전치사라 절 앞에 못 오고 뜻도 반대예요."
+  ]
+ },
+ {
+  "id": "p5:371",
+  "c": "연결어",
+  "q": "The launch of the smartwatch was delayed ------- a shortage of display panels.",
+  "o": [
+   "because",
+   "due to",
+   "although",
+   "so that"
+  ],
+  "a": 1,
+  "k": "디스플레이 패널 부족 때문에 스마트워치 출시가 연기되었다.",
+  "clue": "___ + 명사구(a shortage of display panels)",
+  "why": "뒤에 동사 없이 명사구(a shortage ...)만 있으니 전치사가 필요하고, 연기된 이유라서 due to(~ 때문에)가 맞아요.",
+  "no": [
+   "because는 접속사라 뒤에 주어 + 동사가 와야 해요. because of라면 가능해요.",
+   "",
+   "although는 접속사(비록 ~지만)라 명사구 앞에 못 오고 뜻도 안 맞아요.",
+   "so that(~하도록)은 접속사라 뒤에 절이 와야 해요."
+  ]
+ },
+ {
+  "id": "p5:372",
+  "c": "연결어",
+  "q": "The new scheduling software was ------- easy to use that most employees needed no training.",
+  "o": [
+   "such",
+   "very",
+   "too",
+   "so"
+  ],
+  "a": 3,
+  "k": "새 일정 관리 소프트웨어는 사용하기가 아주 쉬워서 대부분의 직원은 교육이 필요 없었다.",
+  "clue": "___ + 형용사(easy) ~ that + 절",
+  "why": "so + 형용사 + that은 '너무 ~해서 …하다'예요. 뒤에 형용사 easy와 that절이 있으니 so가 맞아요.",
+  "no": [
+   "such는 such + (a) + 형용사 + 명사 + that으로 써서 뒤에 명사가 있어야 해요.",
+   "very는 that절과 짝을 이루지 못해요.",
+   "too는 too ~ to 구조로 '너무 ~해서 못 한다'라는 뜻이고 that절과 같이 안 써요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:373",
+  "c": "연결어",
+  "q": "Tests conducted by the research team confirmed ------- the new coating reduces screen glare by 40 percent.",
+  "o": [
+   "what",
+   "that",
+   "which",
+   "about"
+  ],
+  "a": 1,
+  "k": "연구팀이 진행한 테스트로 새 코팅이 화면 눈부심을 40퍼센트 줄인다는 것이 확인되었다.",
+  "clue": "confirmed + ___ + 완전한 절(the coating reduces glare)",
+  "why": "동사 confirmed의 목적어가 되는 명사절 자리이고, 뒤의 절이 주어·동사·목적어를 다 갖춘 완전한 절이라 that이 맞아요.",
+  "no": [
+   "what은 뒤에 주어나 목적어가 빠진 불완전한 절이 와야 해요. 여기는 완전한 절이에요.",
+   "",
+   "which는 앞에 꾸밀 명사(선행사)가 필요하고 뒤의 절이 불완전해야 해요.",
+   "about은 전치사라 뒤에 주어 + 동사의 절이 바로 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:374",
+  "c": "연결어",
+  "q": "The online survey asks customers ------- they would recommend the app to a colleague.",
+  "o": [
+   "whether",
+   "that",
+   "what",
+   "because"
+  ],
+  "a": 0,
+  "k": "그 온라인 설문은 고객들에게 그 앱을 동료에게 추천할 것인지를 묻는다.",
+  "clue": "ask + 사람 + ___ + 절 (묻는 내용)",
+  "why": "ask + 사람 뒤에는 묻는 내용을 나타내는 명사절이 와요. '추천할지 안 할지'를 묻는 것이라 whether(~인지 아닌지)가 맞아요.",
+  "no": [
+   "",
+   "that절은 확정된 사실을 전할 때 써서 ask(묻다)의 내용이 될 수 없어요.",
+   "what은 뒤에 빠진 성분이 있는 불완전한 절이 와야 하는데 여기는 완전한 절이에요.",
+   "because(~ 때문에)는 묻는 내용이 아니라 이유를 나타내서 뜻이 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:375",
+  "c": "대명사·관계사",
+  "q": "The company plans to launch the laptop in November, ------- demand for electronics usually rises ahead of the holidays.",
+  "o": [
+   "where",
+   "which",
+   "when",
+   "what"
+  ],
+  "a": 2,
+  "k": "회사는 연휴를 앞두고 전자제품 수요가 보통 늘어나는 11월에 그 노트북을 출시할 계획이다.",
+  "clue": "시간 선행사 November, + ___ + 완전한 절",
+  "why": "선행사 November가 시간이고 뒤의 절(demand ... rises)이 빠진 것 없는 완전한 절이라 관계부사 when이 맞아요.",
+  "no": [
+   "where는 장소 선행사 뒤에 써요. November는 시간이에요.",
+   "which는 관계대명사라 뒤에 주어나 목적어가 빠진 불완전한 절이 와야 해요.",
+   "",
+   "what은 선행사를 포함하므로 앞에 November 같은 선행사가 있으면 못 써요."
+  ]
+ },
+ {
+  "id": "p5:376",
+  "c": "대명사·관계사",
+  "q": "------- needs access to the test server must submit a request to Mr. Osei in advance.",
+  "o": [
+   "Whoever",
+   "Anyone",
+   "Those",
+   "Whomever"
+  ],
+  "a": 0,
+  "k": "테스트 서버 접근이 필요한 사람은 누구든 오세이 씨에게 미리 요청서를 제출해야 한다.",
+  "clue": "___ + needs(동사) ~ + must submit(동사) → 동사가 2개",
+  "why": "동사가 needs와 must submit 두 개라 앞부분을 명사절로 묶어 줄 말이 필요해요. Whoever(~하는 사람은 누구든)가 주어 역할까지 해서 맞아요.",
+  "no": [
+   "",
+   "Anyone은 대명사일 뿐이라 Anyone who needs처럼 관계사가 있어야 해요.",
+   "Those는 복수라 needs와 수가 안 맞고, Those who처럼 관계사도 필요해요.",
+   "Whomever는 목적격이라 needs의 주어 역할을 할 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:377",
+  "c": "대명사·관계사",
+  "q": "Of the two prototypes, one runs on a rechargeable battery, and ------- uses solar power.",
+  "o": [
+   "another",
+   "others",
+   "the others",
+   "the other"
+  ],
+  "a": 3,
+  "k": "두 시제품 중 하나는 충전식 배터리로 작동하고 나머지 하나는 태양광을 쓴다.",
+  "clue": "Of the two ~, one ... and ___ + uses(단수 동사)",
+  "why": "둘 중 하나를 one으로 말하고 남은 하나를 가리킬 때는 the other예요. 동사 uses도 단수라 맞아요.",
+  "no": [
+   "another는 '또 다른 하나'로 셋 이상 중에서 써요. 둘 중 나머지 하나는 정해져 있어서 the other예요.",
+   "others는 복수라 uses와 안 맞고, 정해진 나머지가 아닌 '다른 것들'이에요.",
+   "the others는 나머지 여러 개라 복수여서 uses와 안 맞아요. 둘 중 나머지는 하나뿐이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:378",
+  "c": "대명사·관계사",
+  "q": "Ms. Moreau reviewed every line of the code -------, rather than relying on the automated checker.",
+  "o": [
+   "herself",
+   "her",
+   "hers",
+   "she"
+  ],
+  "a": 0,
+  "k": "모로 씨는 자동 검사기에 의존하지 않고 코드의 모든 줄을 직접 검토했다.",
+  "clue": "완전한 문장 뒤 ___ (직접, 스스로)",
+  "why": "문장이 이미 완전하고 '직접 했다'는 뜻을 더하는 자리라 강조 용법의 재귀대명사 herself가 맞아요. 빼도 문장이 성립해요.",
+  "no": [
+   "",
+   "her는 목적격·소유격이라 완전한 문장 끝에 혼자 올 수 없어요.",
+   "hers는 소유대명사(그녀의 것)라 뜻이 안 맞아요.",
+   "she는 주격이라 문장 끝에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:379",
+  "c": "준동사·비교",
+  "q": "Once -------, the final design will be sent to the factory for production.",
+  "o": [
+   "approved",
+   "approving",
+   "approve",
+   "approval"
+  ],
+  "a": 0,
+  "k": "일단 승인되면 최종 디자인은 생산을 위해 공장으로 보내진다.",
+  "clue": "Once + ___, 주어(the final design) = 승인되는 대상",
+  "why": "Once it is approved에서 주어와 be동사를 줄인 분사구문이에요. 디자인은 '승인되는' 대상이라 과거분사 approved가 맞아요.",
+  "no": [
+   "",
+   "approving은 능동이라 '디자인이 (무엇을) 승인하면'이 되어 뜻이 안 맞아요.",
+   "approve는 동사원형이라 Once 뒤에 주어 없이 못 와요.",
+   "approval은 명사예요. Once는 접속사라 명사만 단독으로 받지 않아요."
+  ]
+ },
+ {
+  "id": "p5:380",
+  "c": "준동사·비교",
+  "q": "The results of the battery tests were very ------- to the research team.",
+  "o": [
+   "encouraged",
+   "encouraging",
+   "encourage",
+   "encouragement"
+  ],
+  "a": 1,
+  "k": "배터리 테스트 결과는 연구팀에게 매우 고무적이었다.",
+  "clue": "주어 The results(사물, 감정을 주는 쪽) + were very ___",
+  "why": "결과가 연구팀에게 희망을 '주는' 쪽이라 현재분사 encouraging(고무적인)이 맞아요. 감정을 느끼는 사람이 주어면 encouraged를 써요.",
+  "no": [
+   "encouraged는 '고무된'이라 감정을 느끼는 사람이 주어일 때 써요. 결과가 고무된 것은 아니에요.",
+   "",
+   "encourage는 동사원형이라 were very 뒤에 못 와요.",
+   "encouragement는 명사라 very의 꾸밈을 받을 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:381",
+  "c": "준동사·비교",
+  "q": "Lumora Electronics has decided to postpone ------- its new tablet until the battery issue is resolved.",
+  "o": [
+   "to release",
+   "released",
+   "release",
+   "releasing"
+  ],
+  "a": 3,
+  "k": "루모라 일렉트로닉스는 배터리 문제가 해결될 때까지 새 태블릿 출시를 미루기로 했다.",
+  "clue": "postpone + ___ (목적어)",
+  "why": "postpone(미루다)은 동명사를 목적어로 취해요. 그래서 releasing이 맞아요. avoid, consider, delay도 같아요.",
+  "no": [
+   "postpone은 to부정사를 목적어로 쓰지 않아요. decide, plan, agree가 to부정사를 써요.",
+   "released는 과거형·과거분사라 목적어 자리에 못 와요.",
+   "release를 명사로 쓰면 the release of its new tablet처럼 of가 필요해요. 동사원형으로는 목적어가 될 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:382",
+  "c": "준동사·비교",
+  "q": "The ------- the software is tested, the fewer problems users will experience after launch.",
+  "o": [
+   "more thoroughly",
+   "more thorough",
+   "most thoroughly",
+   "thoroughness"
+  ],
+  "a": 0,
+  "k": "소프트웨어를 철저하게 테스트할수록 출시 후 사용자가 겪는 문제는 줄어든다.",
+  "clue": "The 비교급 ~, the 비교급(the fewer) / is tested를 꾸밈",
+  "why": "뒤에 the fewer가 있으니 'The 비교급, the 비교급(~할수록 더 …하다)' 구조예요. 원래 문장 the software is tested (more thoroughly)에서 동사를 꾸미니 부사 비교급 more thoroughly가 맞아요.",
+  "no": [
+   "",
+   "more thorough는 형용사라 동사 is tested를 꾸밀 수 없어요.",
+   "most thoroughly는 최상급이라 the 비교급, the 비교급 구조에 못 와요.",
+   "thoroughness는 명사(철저함)라 비교급 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:383",
+  "c": "준동사·비교",
+  "q": "The new processor runs ------- faster than the chip used in last year's model.",
+  "o": [
+   "very",
+   "more",
+   "so",
+   "much"
+  ],
+  "a": 3,
+  "k": "새 프로세서는 작년 모델에 쓰인 칩보다 훨씬 더 빠르게 작동한다.",
+  "clue": "___ + 비교급(faster) + than",
+  "why": "비교급 faster를 강조할 때는 much, even, far, still을 써요. '훨씬 더 빠른'이라 much가 맞아요.",
+  "no": [
+   "very는 원급을 꾸며요(very fast). 비교급 앞에는 못 와요.",
+   "more는 이미 비교급인 faster 앞에 또 쓸 수 없어요.",
+   "so는 원급을 꾸며요(so fast). 비교급은 강조하지 못해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:384",
+  "c": "어휘",
+  "q": "The help desk aims to respond to every support request ------- four business hours.",
+  "o": [
+   "during",
+   "within",
+   "since",
+   "among"
+  ],
+  "a": 1,
+  "k": "헬프데스크는 모든 지원 요청에 업무 시간 기준 4시간 이내에 답하는 것을 목표로 한다.",
+  "clue": "___ + 기간(four business hours), 응답 기한",
+  "why": "within + 기간은 '~ 이내에'라는 뜻이라 응답 기한을 말할 때 맞아요.",
+  "no": [
+   "during은 '~ 동안'이라 the meeting, the summer처럼 특정 기간·행사 앞에 와요. '4시간 안에'라는 기한은 못 나타내요.",
+   "",
+   "since는 '~ 이후로'라 과거 시점과 함께 현재완료에 써요.",
+   "among은 '(셋 이상) 사이에'라 기간 앞에 안 와요."
+  ]
+ },
+ {
+  "id": "p5:385",
+  "c": "어휘",
+  "q": "The beta version of the design app will remain free to download ------- the end of March.",
+  "o": [
+   "by",
+   "until",
+   "within",
+   "since"
+  ],
+  "a": 1,
+  "k": "그 디자인 앱의 베타 버전은 3월 말까지 계속 무료로 내려받을 수 있다.",
+  "clue": "remain(계속 ~이다) + ___ + 시점(the end of March)",
+  "why": "remain처럼 상태가 계속되는 동사와 함께 '~까지 (계속)'을 말할 때는 until이 맞아요.",
+  "no": [
+   "by는 '~까지 (완료)'라 submit, finish처럼 한 번에 끝나는 동작과 써요. 계속되는 상태에는 until을 써요.",
+   "",
+   "within 뒤에는 기간(two weeks 등)이 와요. the end of March는 시점이에요.",
+   "since는 '~ 이후로'라 과거 시점과 현재완료에 써요. will remain과 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:386",
+  "c": "어휘",
+  "q": "All visitors must sign a confidentiality agreement ------- entering the research laboratory.",
+  "o": [
+   "in front of",
+   "as of",
+   "prior to",
+   "owing to"
+  ],
+  "a": 2,
+  "k": "모든 방문객은 연구실에 들어가기 전에 비밀 유지 서약서에 서명해야 한다.",
+  "clue": "서명하는 시점: ___ + entering (들어가기 전)",
+  "why": "prior to는 '~ 전에'(= before)라 연구실에 들어가기 전에 서명한다는 뜻이 돼요. 뒤에 동명사 entering이 온 것도 맞아요.",
+  "no": [
+   "in front of는 '~ 앞에'라는 장소 표현이라 시간 순서를 나타낼 수 없어요.",
+   "as of는 '~부로, ~ 현재'라 as of May 1처럼 날짜 앞에 써요.",
+   "",
+   "owing to는 '~ 때문에'라 들어가기 때문에 서명한다는 뜻이 되어 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:387",
+  "c": "어휘",
+  "q": "Questions ------- the new software license should be sent to Ms. Varga in the legal department.",
+  "o": [
+   "including",
+   "regarding",
+   "throughout",
+   "toward"
+  ],
+  "a": 1,
+  "k": "새 소프트웨어 라이선스에 관한 질문은 법무팀 바르가 씨에게 보내야 한다.",
+  "clue": "Questions + ___ + 주제(the new software license)",
+  "why": "regarding은 '~에 관한'(= about, concerning)이라 질문의 주제를 나타내요.",
+  "no": [
+   "including은 '~을 포함하여'라 '라이선스를 포함한 질문'이 되어 뜻이 안 맞아요.",
+   "",
+   "throughout은 '~ 내내, ~ 전체에 걸쳐'라 시간·장소와 써요.",
+   "toward는 '~ 쪽으로, ~을 향해'라 질문의 주제를 나타내지 못해요."
+  ]
+ },
+ {
+  "id": "p5:388",
+  "c": "어휘",
+  "q": "To reduce upfront costs, Corvale Research decided to lease its testing equipment ------- buying it.",
+  "o": [
+   "in spite of",
+   "instead of",
+   "on behalf of",
+   "in case of"
+  ],
+  "a": 1,
+  "k": "초기 비용을 줄이기 위해 코베일 리서치는 시험 장비를 구매하는 대신 임대하기로 했다.",
+  "clue": "lease (임대) ↔ buying (구매), 비용 절감",
+  "why": "임대와 구매 중 하나를 고른 것이라 instead of(~ 대신에)가 맞아요.",
+  "no": [
+   "in spite of는 '~에도 불구하고'라 '구매했는데도 임대했다'가 되어 뜻이 안 맞아요.",
+   "",
+   "on behalf of는 '~을 대신(대표)하여'라 사람·단체 앞에 써요.",
+   "in case of는 '~의 경우에 대비하여'라 뜻이 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:389",
+  "c": "어휘",
+  "q": "Since the latest patch was installed, very ------- users have reported login problems.",
+  "o": [
+   "few",
+   "little",
+   "much",
+   "less"
+  ],
+  "a": 0,
+  "k": "최신 패치가 설치된 뒤로 로그인 문제를 신고한 사용자는 거의 없다.",
+  "clue": "very ___ + 복수 가산명사(users)",
+  "why": "users는 셀 수 있는 명사의 복수형이라 few(거의 없는)가 맞아요.",
+  "no": [
+   "",
+   "little은 셀 수 없는 명사(little time) 앞에 써요.",
+   "much도 셀 수 없는 명사 앞에 써요.",
+   "less는 비교급이고 원칙적으로 셀 수 없는 명사 앞에 써요. very less라고도 하지 않아요."
+  ]
+ },
+ {
+  "id": "p5:390",
+  "c": "어휘",
+  "q": "The prototype failed to ------- the safety standards required for mass production.",
+  "o": [
+   "attend",
+   "meet",
+   "arrive",
+   "join"
+  ],
+  "a": 1,
+  "k": "그 시제품은 대량 생산에 필요한 안전 기준을 충족하지 못했다.",
+  "clue": "___ + the safety standards (기준을 충족하다)",
+  "why": "meet the standards(기준을 충족하다)는 자주 쓰는 짝이에요. meet a deadline, meet requirements도 같아요.",
+  "no": [
+   "attend는 '참석하다'(attend a meeting)라 기준과 어울리지 않아요.",
+   "",
+   "arrive는 자동사라 목적어를 바로 못 받고 at, in이 필요해요.",
+   "join은 '가입하다, 합류하다'(join a team)라 기준과 어울리지 않아요."
+  ]
+ },
+ {
+  "id": "p5:391",
+  "c": "어휘",
+  "q": "Employees should not ------- any unauthorized programs on their company laptops.",
+  "o": [
+   "establish",
+   "assemble",
+   "construct",
+   "install"
+  ],
+  "a": 3,
+  "k": "직원들은 회사 노트북에 허가받지 않은 프로그램을 설치하면 안 된다.",
+  "clue": "___ + programs + on laptops",
+  "why": "프로그램을 컴퓨터에 '설치하다'는 install이에요.",
+  "no": [
+   "establish는 회사·관계·규칙을 '설립하다, 세우다'라 프로그램과 안 맞아요.",
+   "assemble은 부품을 '조립하다'라 프로그램과 안 맞아요.",
+   "construct는 건물 등을 '건설하다'라 안 맞아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:392",
+  "c": "어휘",
+  "q": "Technicians at the help desk can ------- most network problems remotely.",
+  "o": [
+   "respond",
+   "react",
+   "resolve",
+   "reply"
+  ],
+  "a": 2,
+  "k": "헬프데스크 기술자들은 대부분의 네트워크 문제를 원격으로 해결할 수 있다.",
+  "clue": "___ + 목적어(most network problems)",
+  "why": "뒤에 목적어 problems가 바로 왔으니 타동사가 필요해요. resolve problems(문제를 해결하다)가 맞아요.",
+  "no": [
+   "respond는 자동사라 respond to처럼 to가 필요하고 뜻도 '응답하다'예요.",
+   "react는 자동사라 react to가 필요하고 '반응하다'라는 뜻이에요.",
+   "",
+   "reply는 자동사라 reply to가 필요하고 '답장하다'라는 뜻이에요."
+  ]
+ },
+ {
+  "id": "p5:393",
+  "c": "어휘",
+  "q": "------- results from the user study suggest that the new menu layout reduces errors.",
+  "o": [
+   "Preliminary",
+   "Temporary",
+   "Eventual",
+   "Former"
+  ],
+  "a": 0,
+  "k": "사용자 연구의 예비 결과는 새 메뉴 배치가 오류를 줄여 준다는 것을 시사한다.",
+  "clue": "___ results (연구의 초기 결과) + suggest(현재)",
+  "why": "preliminary는 '예비의, 초기의'라 연구가 끝나기 전에 먼저 나온 결과를 말해요. preliminary results는 자주 쓰는 짝이에요.",
+  "no": [
+   "",
+   "temporary는 '임시의'라 temporary staff, temporary closure처럼 써요. results와 어울리지 않아요.",
+   "eventual은 '최종적인, 결국 ~하게 될'이라 아직 나오지 않은 결과가 지금 무언가를 보여 줄 수는 없어요.",
+   "former는 '이전의, 전직'이라 former employee처럼 사람·직위에 주로 써요."
+  ]
+ },
+ {
+  "id": "p5:394",
+  "c": "어휘",
+  "q": "Many of the office's fax machines have become ------- and will be replaced with multifunction printers.",
+  "o": [
+   "expired",
+   "obsolete",
+   "overdue",
+   "exhausted"
+  ],
+  "a": 1,
+  "k": "사무실의 팩스기 중 다수가 구식이 되어 복합기로 교체될 것이다.",
+  "clue": "machines + have become ___ + will be replaced",
+  "why": "obsolete는 '더 이상 쓰이지 않는, 구식의'라 교체될 기계를 설명하기에 맞아요.",
+  "no": [
+   "expired는 '기한이 만료된'이라 license, coupon처럼 기한이 있는 것에 써요.",
+   "",
+   "overdue는 '기한이 지난, 연체된'이라 payment, book에 써요.",
+   "exhausted는 '지친, 다 써 버린'이라 기계가 낡은 것을 나타내지 못해요."
+  ]
+ },
+ {
+  "id": "p5:395",
+  "c": "어휘",
+  "q": "Lindholm Technologies has applied for a ------- on its new cooling system.",
+  "o": [
+   "permit",
+   "warranty",
+   "patent",
+   "receipt"
+  ],
+  "a": 2,
+  "k": "린드홈 테크놀로지스는 새 냉각 시스템에 대한 특허를 출원했다.",
+  "clue": "apply for a ___ on + 발명품(cooling system)",
+  "why": "자기 회사가 개발한 기술을 보호받으려고 신청하는 것은 patent(특허)예요. apply for a patent on ~(~에 대한 특허를 출원하다)으로 써요.",
+  "no": [
+   "permit은 공사·주차 같은 행위에 대한 '허가증'이라 발명품과 안 맞아요.",
+   "warranty는 판매자가 제품에 주는 '품질 보증'이라 회사가 자기 기술에 대해 신청하는 것이 아니에요.",
+   "",
+   "receipt는 '영수증'이라 신청할 대상이 아니에요."
+  ]
+ },
+ {
+  "id": "p5:396",
+  "c": "어휘",
+  "q": "The engineers carried out a ------- study to determine whether the design could be mass-produced at a reasonable cost.",
+  "o": [
+   "possibility",
+   "feasibility",
+   "capability",
+   "probability"
+  ],
+  "a": 1,
+  "k": "엔지니어들은 그 설계가 적정한 비용으로 대량 생산될 수 있는지 판단하기 위해 타당성 조사를 실시했다.",
+  "clue": "a ___ study + to determine whether ~ could be",
+  "why": "feasibility study(타당성 조사)는 어떤 계획이 실제로 가능한지 따져 보는 조사를 뜻하는 고정 표현이에요.",
+  "no": [
+   "possibility는 '가능성'이지만 possibility study라는 표현은 쓰지 않아요.",
+   "",
+   "capability는 '능력'이에요. capability study는 공정이 규격대로 만들 수 있는지 재는 품질 용어라, 비용까지 따져 계획이 실현 가능한지 보는 조사는 feasibility study라고 해요.",
+   "probability는 '확률'이라 뜻이 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:397",
+  "c": "준동사·비교",
+  "q": "The new collaboration software ------- team members to edit the same document at the same time.",
+  "o": [
+   "lets",
+   "makes",
+   "has",
+   "enables"
+  ],
+  "a": 3,
+  "k": "새 협업 소프트웨어 덕분에 팀원들은 같은 문서를 동시에 편집할 수 있다.",
+  "clue": "___ + 목적어(team members) + to부정사(to edit)",
+  "why": "목적어 뒤에 to edit(to부정사)이 왔어요. enable + 목적어 + to부정사(~가 …할 수 있게 하다)라 enables가 맞아요.",
+  "no": [
+   "let은 let + 목적어 + 동사원형이라 to edit이 아니라 edit이어야 해요.",
+   "make는 사역동사라 make + 목적어 + 동사원형이에요. to가 붙으면 틀려요.",
+   "have도 사역동사라 have + 목적어 + 동사원형이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:398",
+  "c": "어휘",
+  "q": "Details of the upcoming smartphone are strictly ------- and must not be shared outside the development team.",
+  "o": [
+   "confidential",
+   "accessible",
+   "apparent",
+   "optional"
+  ],
+  "a": 0,
+  "k": "곧 나올 스마트폰의 세부 사항은 엄격히 기밀이므로 개발팀 밖으로 공유해서는 안 된다.",
+  "clue": "strictly ___ + must not be shared",
+  "why": "공유하면 안 된다는 내용이니 confidential(기밀의)이 맞아요. strictly confidential은 자주 쓰는 짝이에요.",
+  "no": [
+   "",
+   "accessible은 '접근할 수 있는'이라 공유하면 안 된다는 내용과 반대예요.",
+   "apparent는 '분명한, 명백한'이라 공유 금지의 이유가 안 돼요.",
+   "optional은 '선택적인'이라 뜻이 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:399",
+  "c": "어휘",
+  "q": "The color printer on the third floor is ------- out of service, so please use the one in the lobby.",
+  "o": [
+   "previously",
+   "eventually",
+   "temporarily",
+   "recently"
+  ],
+  "a": 2,
+  "k": "3층의 컬러 프린터는 일시적으로 사용할 수 없으니 로비에 있는 프린터를 이용해 주세요.",
+  "clue": "is ___ out of service (지금 상태) + so please use ~",
+  "why": "지금 잠시 고장 난 상태라 다른 프린터를 쓰라는 뜻이에요. temporarily(일시적으로)가 맞아요.",
+  "no": [
+   "previously는 '이전에'라 현재형 is와 안 맞아요.",
+   "eventually는 '결국, 마침내'라 현재 상태를 설명하지 못해요.",
+   "",
+   "recently는 '최근에'라 보통 과거형·현재완료와 써요. 현재 상태 is out of service와 안 어울려요."
+  ]
+ },
+ {
+  "id": "p5:400",
+  "c": "어휘",
+  "q": "Sales of the Aurix wireless earbuds have ------- the company's expectations for the first quarter.",
+  "o": [
+   "exceeded",
+   "excelled",
+   "succeeded",
+   "overcome"
+  ],
+  "a": 0,
+  "k": "오릭스 무선 이어폰의 판매량이 1분기 회사의 기대치를 넘어섰다.",
+  "clue": "have ___ + expectations (기대를 넘다)",
+  "why": "exceed expectations(기대를 넘어서다)는 자주 쓰는 짝이라 exceeded가 맞아요.",
+  "no": [
+   "",
+   "excel은 주로 자동사로 excel in/at ~(~에 뛰어나다)처럼 써요. '기대를 넘어서다'는 exceed expectations로 쓰고 excel expectations라고 하지 않아요.",
+   "succeed는 '성공하다'(succeed in) 또는 '뒤를 잇다'라 expectations와 안 맞아요.",
+   "overcome은 '극복하다'라 어려움·장애물에 써요. 기대를 극복한다고 하지 않아요."
+  ]
+ }
+]

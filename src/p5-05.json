@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "p5:251",
+  "c": "품사",
+  "q": "Assembly line workers must wear ------- gloves when handling sharp metal parts.",
+  "o": [
+   "protect",
+   "protective",
+   "protects",
+   "protectively"
+  ],
+  "a": 1,
+  "k": "조립 라인 작업자들은 날카로운 금속 부품을 다룰 때 보호 장갑을 껴야 해요.",
+  "clue": "동사 wear 뒤, 명사 gloves 앞",
+  "why": "명사 gloves를 꾸미는 형용사 자리라 protective(보호용의)가 맞아요.",
+  "no": [
+   "protect는 동사(보호하다)라 명사 gloves를 꾸밀 수 없어요.",
+   "",
+   "protects는 동사 3인칭 단수형이에요.",
+   "protectively는 부사라 명사를 꾸밀 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:252",
+  "c": "품사",
+  "q": "All fragile items are ------- wrapped in two layers of bubble wrap before they are boxed.",
+  "o": [
+   "individually",
+   "individual",
+   "individuality",
+   "individualize"
+  ],
+  "a": 0,
+  "k": "깨지기 쉬운 물품은 모두 상자에 담기 전에 하나씩 에어캡 두 겹으로 포장돼요.",
+  "clue": "are ___ wrapped (be + ___ + p.p.)",
+  "why": "be동사와 과거분사 wrapped 사이는 동사를 꾸미는 부사 자리라 individually(하나씩, 개별적으로)가 맞아요.",
+  "no": [
+   "",
+   "individual은 형용사라 be와 과거분사 사이에서 동사를 꾸밀 수 없어요.",
+   "individuality는 명사(개성)예요.",
+   "individualize는 동사원형이라 are 뒤 이 자리에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:253",
+  "c": "품사",
+  "q": "The new stamping machines produce metal parts with remarkable -------, so fewer units fail inspection.",
+  "o": [
+   "consistency",
+   "consistent",
+   "consistently",
+   "consist"
+  ],
+  "a": 0,
+  "k": "새 프레스 기계는 매우 고른 품질로 금속 부품을 만들어서 검사에서 불합격하는 제품이 더 적어요.",
+  "clue": "전치사 with + 형용사 remarkable + ___",
+  "why": "전치사 with 뒤에 형용사 remarkable이 있으니 그 뒤는 명사 자리예요. consistency(일관성, 고른 품질)가 명사예요.",
+  "no": [
+   "",
+   "consistent는 형용사라 뒤에 꾸밀 명사가 없어요.",
+   "consistently는 부사라 형용사 remarkable 뒤 명사 자리에 못 와요.",
+   "consist는 동사(구성되다)예요."
+  ]
+ },
+ {
+  "id": "p5:254",
+  "c": "품사",
+  "q": "After six months of testing, the engineers found the new temperature sensors highly -------.",
+  "o": [
+   "rely",
+   "reliably",
+   "reliability",
+   "reliable"
+  ],
+  "a": 3,
+  "k": "6개월간 시험한 뒤 엔지니어들은 새 온도 센서가 매우 믿을 만하다는 것을 알게 됐어요.",
+  "clue": "find + 목적어 + (highly) ___",
+  "why": "find + 목적어 + 형용사는 '~가 …하다는 것을 알게 되다'예요. 목적어 sensors를 설명하는 보어 자리라 형용사 reliable이 맞고, highly는 그 형용사를 꾸며요.",
+  "no": [
+   "rely는 동사(의지하다)라 목적격 보어 자리에 못 와요.",
+   "reliably는 부사라 목적어를 설명하는 보어가 될 수 없어요.",
+   "reliability는 명사(신뢰성)라 부사 highly의 꾸밈을 받을 수 없고, 센서=신뢰성 관계도 안 돼요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:255",
+  "c": "품사",
+  "q": "Despite the port strike, delivery times have remained ------- stable.",
+  "o": [
+   "remarkable",
+   "remarkably",
+   "remark",
+   "remarked"
+  ],
+  "a": 1,
+  "k": "항만 파업에도 불구하고 배송 시간은 놀라울 정도로 안정적으로 유지됐어요.",
+  "clue": "remain + ___ + 형용사 stable",
+  "why": "remain 뒤의 보어는 형용사 stable이고, 빈칸은 그 형용사를 꾸미는 부사 자리라 remarkably(놀라울 정도로)가 맞아요.",
+  "no": [
+   "remarkable은 형용사라 형용사 stable을 꾸밀 수 없어요.",
+   "",
+   "remark는 명사·동사(언급, 언급하다)예요.",
+   "remarked는 과거분사라 형용사 stable 앞에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:256",
+  "c": "품사",
+  "q": "Damaged goods should be reported as ------- as possible so that replacements can be shipped right away.",
+  "o": [
+   "prompt",
+   "promptly",
+   "promptness",
+   "prompting"
+  ],
+  "a": 1,
+  "k": "교체품을 바로 보낼 수 있도록 손상된 물품은 가능한 한 빨리 신고해야 해요.",
+  "clue": "be reported + as ___ as possible",
+  "why": "as ~ as possible의 as들을 빼고 보면 'should be reported ___'가 남아요. 동사 should be reported를 꾸미는 자리라 부사 promptly가 맞아요.",
+  "no": [
+   "prompt는 형용사(신속한)라 동사 reported를 꾸밀 수 없어요.",
+   "",
+   "promptness는 명사(신속함)라 as ~ as 사이에 못 와요.",
+   "prompting은 동명사·현재분사라 이 자리에 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:257",
+  "c": "품사",
+  "q": "The plant manager announced a temporary ------- of the night shift while the equipment is being upgraded.",
+  "o": [
+   "suspend",
+   "suspended",
+   "suspension",
+   "suspends"
+  ],
+  "a": 2,
+  "k": "공장장은 장비를 업그레이드하는 동안 야간 근무를 일시 중단한다고 발표했어요.",
+  "clue": "관사 a + 형용사 temporary + ___ + of",
+  "why": "관사 a와 형용사 temporary 뒤, 전치사 of 앞은 명사 자리라 suspension(중단)이 맞아요.",
+  "no": [
+   "suspend는 동사(중단하다)예요.",
+   "suspended는 과거분사라 관사+형용사 뒤 명사 자리에 못 와요.",
+   "",
+   "suspends는 동사 3인칭 단수형이에요."
+  ]
+ },
+ {
+  "id": "p5:258",
+  "c": "품사",
+  "q": "Strict ------- to safety procedures has reduced accidents at the Dunmore plant by 40 percent.",
+  "o": [
+   "adhere",
+   "adheres",
+   "adherence",
+   "adhered"
+  ],
+  "a": 2,
+  "k": "안전 절차를 엄격하게 준수한 덕분에 던모어 공장의 사고가 40퍼센트 줄었어요.",
+  "clue": "형용사 Strict + ___ + to, 동사 has reduced",
+  "why": "문장의 주어 자리이고 형용사 strict의 꾸밈을 받으니 명사가 와야 해요. adherence(준수)가 명사이고, 단수라 has와도 맞아요.",
+  "no": [
+   "adhere는 동사(준수하다)라 주어 자리에 못 와요.",
+   "adheres는 동사 3인칭 단수형이라 주어가 될 수 없어요.",
+   "",
+   "adhered는 과거·과거분사라 형용사 strict 뒤 명사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:259",
+  "c": "품사",
+  "q": "The inventory software ------- updates stock levels whenever an item is scanned at the loading dock.",
+  "o": [
+   "automatically",
+   "automatic",
+   "automation",
+   "automate"
+  ],
+  "a": 0,
+  "k": "재고 소프트웨어는 하역장에서 물품이 스캔될 때마다 재고 수준을 자동으로 갱신해요.",
+  "clue": "주어 + ___ + 동사 updates",
+  "why": "주어와 동사 updates 사이에서 동사를 꾸미는 부사 자리라 automatically(자동으로)가 맞아요.",
+  "no": [
+   "",
+   "automatic은 형용사라 동사 updates를 꾸밀 수 없어요.",
+   "automation은 명사(자동화)예요.",
+   "automate는 동사라 동사 updates 앞에 또 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:260",
+  "c": "품사",
+  "q": "Orders placed after 3 P.M. will be processed on the ------- business day.",
+  "o": [
+   "following",
+   "follow",
+   "follows",
+   "followed"
+  ],
+  "a": 0,
+  "k": "오후 3시 이후에 들어온 주문은 다음 영업일에 처리돼요.",
+  "clue": "the ___ business day",
+  "why": "'다음의'라는 뜻으로 명사를 꾸미는 형용사는 following이에요. the following day(그다음 날)는 자주 나오는 표현이에요.",
+  "no": [
+   "",
+   "follow는 동사원형이라 명사 앞 수식어 자리에 못 와요.",
+   "follows는 동사 3인칭 단수형이에요.",
+   "followed는 '따라진'이라는 수동 의미라 '다음 날'이라는 뜻이 안 돼요."
+  ]
+ },
+ {
+  "id": "p5:261",
+  "c": "품사",
+  "q": "Only certified ------- are allowed to drive forklifts inside the warehouse.",
+  "o": [
+   "operate",
+   "operators",
+   "operations",
+   "operational"
+  ],
+  "a": 1,
+  "k": "자격증이 있는 운전자만 창고 안에서 지게차를 운전할 수 있어요.",
+  "clue": "certified ___ are allowed to drive",
+  "why": "형용사 certified 뒤 주어 자리라 명사가 필요해요. 지게차를 운전하는 것은 사람이니 사람 명사 operators(운전자)가 맞아요.",
+  "no": [
+   "operate는 동사(운전하다)예요.",
+   "",
+   "operations도 명사지만 '작업, 운영'이라는 뜻이라 지게차를 운전할 수 없어요.",
+   "operational은 형용사(가동 중인)예요."
+  ]
+ },
+ {
+  "id": "p5:262",
+  "c": "동사",
+  "q": "If the carrier had notified us of the delay earlier, we ------- the customer in time.",
+  "o": [
+   "would inform",
+   "had informed",
+   "would have informed",
+   "will inform"
+  ],
+  "a": 2,
+  "k": "운송업체가 지연 사실을 더 일찍 알려 줬다면 우리는 고객에게 제때 알렸을 거예요.",
+  "clue": "If + 주어 + had p.p., 주어 + ___",
+  "why": "If절이 had p.p.(가정법 과거완료)라 주절은 would have p.p.예요. 과거 사실의 반대를 말해요.",
+  "no": [
+   "would inform은 가정법 과거라 If절의 had notified(과거완료)와 맞지 않아요.",
+   "had informed는 If절 동사 형태라 주절에 올 수 없어요.",
+   "",
+   "will inform은 실제 미래를 말할 때 써요."
+  ]
+ },
+ {
+  "id": "p5:263",
+  "c": "동사",
+  "q": "If the warehouse ------- more loading docks, trucks would not have to wait so long to unload.",
+  "o": [
+   "has",
+   "will have",
+   "had",
+   "had had"
+  ],
+  "a": 2,
+  "k": "창고에 하역장이 더 많다면 트럭들이 짐을 내리려고 그렇게 오래 기다리지 않아도 될 거예요.",
+  "clue": "주절 would not have to → If절 ___",
+  "why": "주절이 would + 동사원형(가정법 과거)이라 If절은 과거형 had예요. 현재 사실의 반대를 말해요.",
+  "no": [
+   "has는 직설법이라 주절 would not have to(가정법 과거)와 맞지 않아요.",
+   "will have는 If 조건절에 쓰지 않고, 가정법과도 맞지 않아요.",
+   "",
+   "had had는 과거 사실의 반대(가정법 과거완료)를 말해요. 하역장이 부족한 것은 지금의 상황이고 주절도 would + 동사원형(would not have to)이라 현재 사실의 반대인 had가 맞아요."
+  ]
+ },
+ {
+  "id": "p5:264",
+  "c": "동사",
+  "q": "Rarely ------- the Calloway plant failed a safety inspection in its 20-year history.",
+  "o": [
+   "has",
+   "have",
+   "does",
+   "is"
+  ],
+  "a": 0,
+  "k": "캘러웨이 공장은 20년 역사 동안 안전 점검에 떨어진 적이 거의 없어요.",
+  "clue": "Rarely(부정어) 문장 맨 앞 → 도치, 뒤에 failed",
+  "why": "부정어 Rarely가 앞에 오면 조동사가 주어 앞으로 나와요. 뒤에 과거분사 failed가 있으니 현재완료의 has가 필요하고, 주어가 단수라 has예요.",
+  "no": [
+   "",
+   "have는 주어 the Calloway plant(단수)와 수가 맞지 않아요.",
+   "does 뒤에는 동사원형이 와야 하는데 failed(과거분사)가 있어요.",
+   "is + failed는 수동태인데 뒤에 목적어 a safety inspection이 있고, 시험에 '떨어뜨려지다'라는 뜻도 안 돼요."
+  ]
+ },
+ {
+  "id": "p5:265",
+  "c": "동사",
+  "q": "The client has requested that every crate ------- weighed before it is loaded onto the truck.",
+  "o": [
+   "being",
+   "been",
+   "to be",
+   "be"
+  ],
+  "a": 3,
+  "k": "고객은 모든 상자를 트럭에 싣기 전에 무게를 재 달라고 요청했어요.",
+  "clue": "requested that + 주어 + ___",
+  "why": "request(요청하다) 같은 요구 동사 뒤 that절에는 (should) + 동사원형을 써요. 상자는 무게를 '재는' 게 아니라 '재어지는' 것이라 be weighed예요.",
+  "no": [
+   "being은 동명사·현재분사라 that절의 동사가 될 수 없어요.",
+   "been은 have 없이 혼자 동사가 될 수 없어요.",
+   "to be는 to부정사라 that절의 동사가 될 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:266",
+  "c": "동사",
+  "q": "By the time the holiday season begins, Perrault Logistics ------- 200 additional drivers.",
+  "o": [
+   "hires",
+   "had hired",
+   "has been hired",
+   "will have hired"
+  ],
+  "a": 3,
+  "k": "연휴 시즌이 시작될 무렵이면 페로 로지스틱스는 운전기사 200명을 추가로 채용해 놓았을 거예요.",
+  "clue": "By the time + 현재 시제(begins)",
+  "why": "By the time + 현재 시제는 미래의 어느 때를 말해요. 그때까지 끝나 있을 일은 미래완료 will have p.p.로 써요.",
+  "no": [
+   "hires는 현재 시제라 '그때까지 ~해 놓았을 것'이라는 뜻이 안 돼요.",
+   "had hired는 과거 어느 때보다 더 전을 말할 때 써요. begins는 미래를 나타내요.",
+   "has been hired는 수동태라 뒤의 목적어 drivers와 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:267",
+  "c": "동사",
+  "q": "Every forklift in the Leland warehouse ------- inspected last week.",
+  "o": [
+   "was",
+   "were",
+   "are",
+   "been"
+  ],
+  "a": 0,
+  "k": "릴런드 창고의 모든 지게차가 지난주에 점검받았어요.",
+  "clue": "Every + 단수 명사, last week",
+  "why": "Every forklift는 단수 취급이고 last week라 과거 시제예요. 지게차는 점검'받는' 것이라 was inspected(과거 수동태)예요. in the Leland warehouse는 수식어라 빼고 봐요.",
+  "no": [
+   "",
+   "Every + 단수 명사는 단수 취급이라 were는 수가 맞지 않아요.",
+   "are는 수도 맞지 않고, last week(지난주)와 시제도 안 맞아요.",
+   "been은 have 없이 혼자 동사가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:268",
+  "c": "동사",
+  "q": "The shipment of replacement parts ------- at customs since Monday, so the repair has been postponed.",
+  "o": [
+   "held",
+   "is holding",
+   "will be held",
+   "has been held"
+  ],
+  "a": 3,
+  "k": "교체 부품 화물이 월요일부터 세관에 묶여 있어서 수리가 연기됐어요.",
+  "clue": "since Monday, 주어 shipment(사물)",
+  "why": "since + 과거 시점은 현재완료와 써요. 화물은 세관에 '붙잡혀 있는' 것이라 수동태 has been held예요. 주어는 shipment(단수)라 has예요.",
+  "no": [
+   "held만 쓰면 '월요일부터 지금까지'를 나타내지 못하고, 능동이라면 뒤에 목적어도 없어요.",
+   "is holding은 능동이라 화물이 '붙잡는' 뜻이 되고, since와도 맞지 않아요.",
+   "will be held는 미래라 since Monday(월요일부터 지금까지)와 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:269",
+  "c": "연결어",
+  "q": "------- the delivery truck arrive after 6 P.M., the night supervisor will sign for the goods.",
+  "o": [
+   "If",
+   "Unless",
+   "Should",
+   "Although"
+  ],
+  "a": 2,
+  "k": "혹시 배송 트럭이 오후 6시 이후에 도착하면 야간 관리자가 물품을 받고 서명할 거예요.",
+  "clue": "___ + 주어 + 동사원형(arrive), 주절",
+  "why": "If the truck should arrive에서 If를 빼고 Should를 앞으로 보낸 도치예요. 주어가 단수인데 동사가 원형 arrive라서 Should만 맞아요.",
+  "no": [
+   "If라면 주어가 단수라 arrives가 되어야 해요.",
+   "Unless도 접속사라 arrives가 되어야 하고, 뜻도 '도착하지 않으면'이 돼요.",
+   "",
+   "Although도 접속사라 arrives가 되어야 하고, '~이지만'이라는 뜻도 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:270",
+  "c": "연결어",
+  "q": "The quality team is still testing samples to determine ------- the new coating meets industry standards.",
+  "o": [
+   "whether",
+   "either",
+   "unless",
+   "although"
+  ],
+  "a": 0,
+  "k": "품질팀은 새 코팅이 업계 기준을 충족하는지 판단하려고 아직 샘플을 시험하고 있어요.",
+  "clue": "determine(판단하다) + ___ + 주어 + 동사",
+  "why": "determine의 목적어가 되는 명사절이 필요하고, '~인지 아닌지'라는 뜻이라 whether가 맞아요.",
+  "no": [
+   "",
+   "either는 or와 짝을 이루는 말이라 명사절을 이끌 수 없어요.",
+   "unless는 부사절 접속사라 determine의 목적어가 될 수 없어요.",
+   "although도 부사절 접속사라 목적어 자리에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:271",
+  "c": "연결어",
+  "q": "The inspector confirmed ------- all pallets had been properly secured before the truck left.",
+  "o": [
+   "what",
+   "that",
+   "which",
+   "about"
+  ],
+  "a": 1,
+  "k": "검사관은 트럭이 떠나기 전에 모든 팔레트가 제대로 고정됐다는 것을 확인했어요.",
+  "clue": "confirmed + ___ + 완전한 절",
+  "why": "confirm의 목적어 자리이고 뒤 절(all pallets had been secured)이 완전하니 명사절 접속사 that이 맞아요.",
+  "no": [
+   "what 뒤에는 주어나 목적어가 빠진 절이 와야 하는데, 뒤 절은 빠진 것이 없어요.",
+   "",
+   "which는 관계대명사라 앞에 꾸밀 명사가 있어야 하고 뒤 절도 불완전해야 해요.",
+   "about은 전치사라 뒤에 주어+동사가 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:272",
+  "c": "연결어",
+  "q": "Demand for the new cooling fans was ------- high that the factory added a weekend shift.",
+  "o": [
+   "such",
+   "so",
+   "too",
+   "very"
+  ],
+  "a": 1,
+  "k": "새 냉각 팬 수요가 너무 많아서 공장은 주말 근무조를 추가했어요.",
+  "clue": "___ + 형용사 high + that",
+  "why": "'너무 ~해서 …하다'는 so + 형용사/부사 + that이에요. 뒤에 명사 없이 형용사 high만 있으니 so가 맞아요.",
+  "no": [
+   "such 뒤에는 (a) + 형용사 + 명사가 와야 해요. 여기는 형용사 high만 있어요.",
+   "",
+   "too ~ to는 '너무 ~해서 할 수 없다'라서 뒤에 that절이 오지 않아요.",
+   "very는 that절과 짝을 이루지 않아요."
+  ]
+ },
+ {
+  "id": "p5:273",
+  "c": "연결어",
+  "q": "------- rising fuel costs, Tavira Freight has kept its shipping rates unchanged for three years.",
+  "o": [
+   "Although",
+   "Even if",
+   "In spite of",
+   "Nevertheless"
+  ],
+  "a": 2,
+  "k": "연료비 상승에도 불구하고 타비라 프레이트는 3년 동안 배송 요금을 그대로 유지했어요.",
+  "clue": "___ + 명사구(rising fuel costs), 주절",
+  "why": "뒤에 동사 없는 명사구가 오니 전치사가 필요해요. '~에도 불구하고'라는 뜻의 전치사 In spite of가 맞아요(= Despite).",
+  "no": [
+   "Although는 접속사라 뒤에 주어+동사가 와야 해요. rising fuel costs는 명사구예요.",
+   "Even if도 접속사라 명사구 앞에 올 수 없어요.",
+   "",
+   "Nevertheless는 접속부사라 명사구를 이끌 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:274",
+  "c": "연결어",
+  "q": "The delivery to Lisbon was rescheduled ------- a mechanical problem with the truck.",
+  "o": [
+   "because",
+   "due to",
+   "since",
+   "so that"
+  ],
+  "a": 1,
+  "k": "리스본행 배송은 트럭의 기계 고장 때문에 일정이 변경됐어요.",
+  "clue": "___ + 명사구(a mechanical problem)",
+  "why": "뒤에 명사구만 있으니 전치사가 필요해요. '~때문에'라는 뜻의 전치사 due to가 맞아요.",
+  "no": [
+   "because는 접속사라 뒤에 주어+동사가 와야 해요. because of라면 가능해요.",
+   "",
+   "since가 전치사일 때는 '~이래로'라는 시간 뜻이라 맞지 않고, '~때문에'일 때는 접속사라 절이 와야 해요.",
+   "so that은 '~하도록'이라는 접속사라 뒤에 절이 와야 해요."
+  ]
+ },
+ {
+  "id": "p5:275",
+  "c": "대명사·관계사",
+  "q": "Inventory is counted on the last Friday of each month, ------- the warehouse is closed to deliveries.",
+  "o": [
+   "where",
+   "which",
+   "what",
+   "when"
+  ],
+  "a": 3,
+  "k": "재고 조사는 매달 마지막 금요일에 하는데, 그날은 창고가 배송을 받지 않아요.",
+  "clue": "시간 명사 Friday, + ___ + 완전한 절",
+  "why": "앞의 명사가 시간(the last Friday)이고 뒤 절이 완전하니 관계부사 when이 맞아요. 콤마 뒤에서 '그리고 그때'라는 뜻으로 덧붙여요.",
+  "no": [
+   "where는 장소 명사 뒤에 써요. 앞의 명사는 시간(Friday)이에요.",
+   "which 뒤에는 주어나 목적어가 빠진 절이 와야 하는데 뒤 절은 완전해요.",
+   "what은 앞에 꾸밀 명사가 없을 때 써요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:276",
+  "c": "대명사·관계사",
+  "q": "------- arrives at the loading dock first each morning is responsible for unlocking the gates.",
+  "o": [
+   "Whomever",
+   "Anyone",
+   "Those",
+   "Whoever"
+  ],
+  "a": 3,
+  "k": "매일 아침 하역장에 가장 먼저 도착하는 사람은 누구든 문을 열 책임이 있어요.",
+  "clue": "___ arrives ... is responsible (동사 두 개)",
+  "why": "동사가 arrives와 is 두 개라 '~하는 사람은 누구든'이라는 명사절이 주어가 되어야 해요. 주격 복합관계대명사 Whoever(= Anyone who)가 맞아요.",
+  "no": [
+   "Whomever는 목적격이라 동사 arrives의 주어가 될 수 없어요.",
+   "Anyone 뒤에 who가 있어야 해요. Anyone arrives ... is라면 동사가 두 개예요.",
+   "Those는 복수라 arrives와 맞지 않고, 뒤에 who도 필요해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:277",
+  "c": "대명사·관계사",
+  "q": "Of the two packaging suppliers we met with, one offered lower prices, and ------- promised faster delivery.",
+  "o": [
+   "another",
+   "the other",
+   "other",
+   "others"
+  ],
+  "a": 1,
+  "k": "우리가 만난 포장 공급업체 두 곳 중 한 곳은 더 낮은 가격을, 나머지 한 곳은 더 빠른 배송을 약속했어요.",
+  "clue": "Of the two ..., one ~, and ___",
+  "why": "둘 중 하나는 one, 나머지 하나는 the other예요.",
+  "no": [
+   "another는 셋 이상 중 '또 다른 하나'예요. 둘 중 나머지는 the other예요.",
+   "",
+   "other는 혼자 주어로 쓰지 않고 뒤에 명사가 와야 해요.",
+   "others는 '(막연한) 다른 것들'이라 복수이고, 둘 중 나머지 하나가 아니에요."
+  ]
+ },
+ {
+  "id": "p5:278",
+  "c": "대명사·관계사",
+  "q": "The plant director ------- examined the damaged conveyor belt before calling a repair company.",
+  "o": [
+   "he",
+   "his",
+   "himself",
+   "him"
+  ],
+  "a": 2,
+  "k": "공장장은 수리 업체를 부르기 전에 손상된 컨베이어 벨트를 직접 살펴봤어요.",
+  "clue": "주어 + ___ + 동사 (빼도 문장이 완전함)",
+  "why": "빼도 문장이 완전한 자리에서 '직접, 스스로'라고 주어를 강조할 때 재귀대명사를 써요. 주어가 The plant director라 himself예요.",
+  "no": [
+   "주어 The plant director가 이미 있어서 he를 또 쓸 수 없어요.",
+   "his는 소유격이라 뒤에 명사가 와야 해요.",
+   "",
+   "him은 목적격이라 주어 뒤 이 자리에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:279",
+  "c": "준동사·비교",
+  "q": "Once -------, the revised assembly instructions will be posted at every workstation.",
+  "o": [
+   "approve",
+   "approved",
+   "approving",
+   "approval"
+  ],
+  "a": 1,
+  "k": "수정된 조립 설명서는 승인되는 대로 모든 작업대에 게시될 거예요.",
+  "clue": "Once ___, 주어(instructions) + 동사",
+  "why": "Once they are approved에서 주어와 be동사를 뺀 분사구문이에요. 설명서는 '승인되는' 것이라 과거분사 approved가 맞아요.",
+  "no": [
+   "approve는 동사원형이라 Once 뒤 분사구문 자리에 못 와요.",
+   "",
+   "approving은 능동이라 '설명서가 승인하다'가 돼요. 설명서는 승인을 받는 쪽이에요.",
+   "approval은 명사라 접속사 Once 뒤에 명사 하나만 와서는 절이 되지 않아요."
+  ]
+ },
+ {
+  "id": "p5:280",
+  "c": "준동사·비교",
+  "q": "Before the audit, Ms. Varga had all of the storage racks ------- for signs of wear.",
+  "o": [
+   "inspected",
+   "inspect",
+   "inspecting",
+   "to inspect"
+  ],
+  "a": 0,
+  "k": "감사 전에 바르가 씨는 모든 보관 선반이 마모된 곳이 없는지 점검받게 했어요.",
+  "clue": "had + 목적어(racks) + ___",
+  "why": "사역동사 have + 목적어 + p.p.는 '목적어가 ~되게 하다'예요. 선반은 점검'받는' 것이라 과거분사 inspected가 맞아요.",
+  "no": [
+   "",
+   "have + 목적어 + 동사원형은 목적어가 직접 하는 것이에요. 선반이 점검을 '하는' 게 아니에요.",
+   "inspecting은 능동 진행이라 선반이 점검하는 뜻이 돼요.",
+   "have는 목적어 뒤에 to부정사를 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:281",
+  "c": "준동사·비교",
+  "q": "The warehouse staff are ------- with the new scheduling system because it has reduced overtime.",
+  "o": [
+   "pleased",
+   "please",
+   "pleasing",
+   "pleasure"
+  ],
+  "a": 0,
+  "k": "새 근무표 시스템이 초과 근무를 줄여 줘서 창고 직원들은 만족하고 있어요.",
+  "clue": "사람 주어 staff + are ___ + with",
+  "why": "사람이 감정을 '느낄' 때는 과거분사를 써요. be pleased with(~에 만족하다)가 맞아요.",
+  "no": [
+   "",
+   "please는 동사원형이라 are 뒤에 올 수 없어요.",
+   "pleasing은 '기쁘게 하는'이라 사람 주어가 감정을 느낄 때는 맞지 않아요.",
+   "pleasure는 명사(기쁨)라 직원=기쁨이 안 되고, be pleased with가 정해진 표현이에요."
+  ]
+ },
+ {
+  "id": "p5:282",
+  "c": "준동사·비교",
+  "q": "The more accurately stock levels are tracked, the ------- money the company loses on excess inventory.",
+  "o": [
+   "least",
+   "less",
+   "lesser",
+   "little"
+  ],
+  "a": 1,
+  "k": "재고 수준을 정확하게 추적할수록 회사가 과잉 재고로 잃는 돈이 줄어들어요.",
+  "clue": "The more ~, the ___ + 명사",
+  "why": "'~할수록 더 …하다'는 the 비교급, the 비교급이에요. money는 셀 수 없는 명사라 little의 비교급 less가 맞아요.",
+  "no": [
+   "least는 최상급이라 the 비교급, the 비교급 구문에 맞지 않아요.",
+   "",
+   "lesser는 '덜 중요한'이라는 뜻의 형용사라 양을 나타낼 때 쓰지 않아요.",
+   "little은 원급이라 앞의 The more와 짝이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:283",
+  "c": "준동사·비교",
+  "q": "Because of the parts shortage, Norvik Motors has postponed ------- its new line of electric scooters.",
+  "o": [
+   "launching",
+   "launch",
+   "to launch",
+   "launched"
+  ],
+  "a": 0,
+  "k": "부품 부족 때문에 노빅 모터스는 새 전동 스쿠터 제품군 출시를 연기했어요.",
+  "clue": "postpone + ___",
+  "why": "postpone(연기하다)은 동명사를 목적어로 써요(avoid, consider, delay도 같아요).",
+  "no": [
+   "",
+   "launch는 동사원형이라 동사 postponed 바로 뒤 목적어 자리에 못 와요.",
+   "postpone은 to부정사가 아니라 동명사를 목적어로 써요.",
+   "launched는 과거·과거분사라 목적어 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:284",
+  "c": "어휘",
+  "q": "Customers must report missing items ------- seven days of receiving their order.",
+  "o": [
+   "during",
+   "among",
+   "within",
+   "between"
+  ],
+  "a": 2,
+  "k": "고객은 주문품을 받은 지 7일 이내에 빠진 물품을 신고해야 해요.",
+  "clue": "___ seven days of ~ (기한)",
+  "why": "'~ 이내에'라는 기한은 within이에요. within 7 days of receipt(받은 지 7일 이내)는 자주 나오는 표현이에요.",
+  "no": [
+   "during 뒤에는 기간 명사가 오지만 during seven days of ~(~의 7일 동안)는 기한을 나타내지 못해요.",
+   "among은 '(셋 이상) 사이에'라서 맞지 않아요.",
+   "",
+   "between은 A and B 같은 두 대상과 써요."
+  ]
+ },
+ {
+  "id": "p5:285",
+  "c": "어휘",
+  "q": "All outgoing containers must be sealed and labeled ------- departure.",
+  "o": [
+   "according to",
+   "in case of",
+   "on behalf of",
+   "prior to"
+  ],
+  "a": 3,
+  "k": "나가는 컨테이너는 모두 출발 전에 봉인하고 라벨을 붙여야 해요.",
+  "clue": "sealed and labeled ___ departure",
+  "why": "'~ 전에'라는 뜻의 전치사 prior to(= before)가 맞아요.",
+  "no": [
+   "according to는 '~에 따르면, ~에 따라'라서 뜻이 맞지 않아요.",
+   "in case of는 '(사고 등이) 일어날 경우에'라서 출발에는 맞지 않아요.",
+   "on behalf of는 '~을 대신해서'라서 뜻이 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:286",
+  "c": "어휘",
+  "q": "Temperature sensors monitor the vaccines ------- the entire shipping process.",
+  "o": [
+   "throughout",
+   "among",
+   "beside",
+   "toward"
+  ],
+  "a": 0,
+  "k": "온도 센서는 배송 과정 내내 백신을 감시해요.",
+  "clue": "___ the entire shipping process",
+  "why": "'~ 내내, 처음부터 끝까지'는 throughout이에요. entire(전체의)가 힌트예요.",
+  "no": [
+   "",
+   "among은 '(여럿) 사이에'라서 과정과 맞지 않아요.",
+   "beside는 '~ 옆에'라는 위치예요.",
+   "toward는 '~ 쪽으로'라는 방향이에요."
+  ]
+ },
+ {
+  "id": "p5:287",
+  "c": "어휘",
+  "q": "------- receipt of your payment, we will ship your order from our Rotterdam warehouse.",
+  "o": [
+   "Along",
+   "Besides",
+   "Upon",
+   "Throughout"
+  ],
+  "a": 2,
+  "k": "결제 금액을 받는 즉시 로테르담 창고에서 주문품을 보내 드릴게요.",
+  "clue": "___ receipt of ~ (받는 즉시)",
+  "why": "upon(= on) + 명사는 '~하자마자, ~하는 즉시'예요. upon receipt of(~을 받는 즉시)는 자주 나오는 표현이에요.",
+  "no": [
+   "Along은 '~을 따라'라는 길·방향이에요.",
+   "Besides는 '~ 외에도'라서 '결제를 받으면'이라는 뜻이 안 돼요.",
+   "",
+   "Throughout은 '~ 내내'라서 한 시점인 receipt와 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:288",
+  "c": "어휘",
+  "q": "The discounted shipping rate remains available ------- March 31.",
+  "o": [
+   "by",
+   "within",
+   "until",
+   "since"
+  ],
+  "a": 2,
+  "k": "할인된 배송 요금은 3월 31일까지 계속 적용돼요.",
+  "clue": "remains(계속) + ___ + 날짜",
+  "why": "상태가 어느 때까지 '계속'되면 until, 어느 때까지 한 번 '끝내면' by예요. remain은 계속되는 상태라 until이 맞아요.",
+  "no": [
+   "by는 '~까지 (완료)'라서 remain(계속 ~이다) 같은 계속되는 상태와 쓰지 않아요.",
+   "within 뒤에는 기간(within a week)이 오고 날짜는 오지 않아요.",
+   "",
+   "since는 '~ 이래로'라서 현재 시제 remains와 맞지 않고 현재완료와 써요."
+  ]
+ },
+ {
+  "id": "p5:289",
+  "c": "어휘",
+  "q": "Please return the defective unit ------- its original packaging and all accessories.",
+  "o": [
+   "as well",
+   "along with",
+   "together",
+   "as for"
+  ],
+  "a": 1,
+  "k": "불량 제품을 원래 포장재와 모든 부속품과 함께 반품해 주세요.",
+  "clue": "return A ___ B",
+  "why": "'~와 함께'라는 뜻으로 뒤에 명사를 이끄는 전치사는 along with예요.",
+  "no": [
+   "as well은 부사라 뒤에 명사를 이끌 수 없어요(as well as라면 가능해요).",
+   "",
+   "together는 부사라 with 없이 명사 앞에 올 수 없어요.",
+   "as for는 '~에 대해 말하자면'이라 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:290",
+  "c": "준동사·비교",
+  "q": "The new robotic arms are ------- more precise than the machines they replaced.",
+  "o": [
+   "very",
+   "so",
+   "too",
+   "far"
+  ],
+  "a": 3,
+  "k": "새 로봇 팔은 그것이 대신한 기계보다 훨씬 더 정밀해요.",
+  "clue": "___ + 비교급 more precise + than",
+  "why": "비교급을 강조하는 말은 much, even, far, still, a lot이에요. very, so, too는 비교급을 꾸밀 수 없어요.",
+  "no": [
+   "very는 원급을 꾸며요. 비교급 more precise 앞에는 쓰지 않아요.",
+   "so는 원급을 꾸며요. 비교급 앞에는 쓰지 않아요.",
+   "too는 원급을 꾸미고 '너무 ~한'이라는 뜻이라 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:291",
+  "c": "어휘",
+  "q": "Bellwood Packaging hired 30 temporary workers to ------- all of its holiday orders on time.",
+  "o": [
+   "fulfill",
+   "achieve",
+   "arrive",
+   "attend"
+  ],
+  "a": 0,
+  "k": "벨우드 패키징은 연휴 주문을 모두 제때 처리하려고 임시 직원 30명을 고용했어요.",
+  "clue": "___ + orders (주문을 처리하다)",
+  "why": "fulfill an order는 '주문을 이행하다(처리해서 보내다)'라는 짝 표현이에요.",
+  "no": [
+   "",
+   "achieve는 목표·결과를 이루는 것이라 orders와 어울리지 않아요.",
+   "arrive는 자동사라 목적어를 가질 수 없어요.",
+   "attend는 '참석하다'예요. '처리하다'라면 attend to처럼 to가 필요해요."
+  ]
+ },
+ {
+  "id": "p5:292",
+  "c": "어휘",
+  "q": "Staff noticed a ------- between the number of boxes on the invoice and the number actually delivered.",
+  "o": [
+   "deficiency",
+   "dispute",
+   "disposal",
+   "discrepancy"
+  ],
+  "a": 3,
+  "k": "직원들은 송장에 적힌 상자 수와 실제로 배송된 상자 수가 다르다는 것을 알아챘어요.",
+  "clue": "a ___ between A and B (두 숫자)",
+  "why": "두 기록이나 숫자가 서로 맞지 않는 것을 discrepancy(불일치)라고 해요. a discrepancy between A and B로 써요.",
+  "no": [
+   "deficiency는 '부족, 결함'이라 between A and B와 쓰지 않아요.",
+   "dispute는 사람 사이의 '분쟁'이라 숫자 사이에는 맞지 않아요.",
+   "disposal은 '처분, 폐기'라 뜻이 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:293",
+  "c": "어휘",
+  "q": "For an additional fee, customers can ------- the delivery of urgent orders.",
+  "o": [
+   "expand",
+   "expedite",
+   "exceed",
+   "exempt"
+  ],
+  "a": 1,
+  "k": "추가 요금을 내면 고객은 급한 주문의 배송을 앞당길 수 있어요.",
+  "clue": "additional fee, urgent orders → 배송을 ___",
+  "why": "expedite는 '(일 처리를) 더 빨리 진행시키다'예요. expedite delivery(배송을 앞당기다)가 자주 나와요.",
+  "no": [
+   "expand는 '확장하다'라 배송과 맞지 않아요.",
+   "",
+   "exceed는 '초과하다'라 뜻이 맞지 않아요.",
+   "exempt는 '면제하다'라 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:294",
+  "c": "어휘",
+  "q": "Any ------- units found during the final inspection are removed from the production line.",
+  "o": [
+   "mandatory",
+   "tentative",
+   "accurate",
+   "defective"
+  ],
+  "a": 3,
+  "k": "최종 검사에서 발견된 불량 제품은 모두 생산 라인에서 빼내요.",
+  "clue": "final inspection에서 발견 → removed",
+  "why": "검사에서 걸러 라인에서 빼내는 제품은 defective(결함 있는, 불량의) 제품이에요.",
+  "no": [
+   "mandatory는 '의무적인'이라 제품을 꾸미기에 맞지 않아요.",
+   "tentative는 '잠정적인'이라 일정·계획과 써요.",
+   "accurate는 '정확한'이라 그런 제품을 빼낼 이유가 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:295",
+  "c": "어휘",
+  "q": "Suppliers must ------- to the packaging guidelines outlined in Section 4 of the contract.",
+  "o": [
+   "comply",
+   "adhere",
+   "follow",
+   "observe"
+  ],
+  "a": 1,
+  "k": "공급업체는 계약서 4항에 나온 포장 지침을 지켜야 해요.",
+  "clue": "___ to + 규정",
+  "why": "뒤에 to가 있어요. '~을 지키다'라는 뜻으로 to와 함께 쓰는 동사는 adhere(adhere to)예요.",
+  "no": [
+   "comply는 뜻은 비슷하지만 to가 아니라 with와 써요(comply with).",
+   "",
+   "follow는 타동사라 to 없이 바로 목적어를 써요.",
+   "observe(준수하다)도 타동사라 to 없이 목적어를 써요."
+  ]
+ },
+ {
+  "id": "p5:296",
+  "c": "어휘",
+  "q": "The storage crates are made of ------- plastic that can withstand years of heavy use.",
+  "o": [
+   "fragile",
+   "disposable",
+   "delicate",
+   "durable"
+  ],
+  "a": 3,
+  "k": "보관 상자는 수년간 험하게 써도 견딜 수 있는 튼튼한 플라스틱으로 만들어요.",
+  "clue": "can withstand years of heavy use",
+  "why": "수년간 험하게 써도 견디는 재질이니 durable(내구성 있는, 튼튼한)이 맞아요.",
+  "no": [
+   "fragile은 '깨지기 쉬운'이라 오래 견딘다는 내용과 반대예요.",
+   "disposable은 '일회용의'라 수년간 쓴다는 내용과 반대예요.",
+   "delicate는 '연약한, 섬세한'이라 내용과 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:297",
+  "c": "어휘",
+  "q": "The store's automated system places an order to ------- its stock whenever supplies fall below 50 units.",
+  "o": [
+   "retain",
+   "resume",
+   "replenish",
+   "recall"
+  ],
+  "a": 2,
+  "k": "그 매장의 자동 시스템은 물품이 50개 아래로 떨어질 때마다 재고를 다시 채우려고 주문을 넣어요.",
+  "clue": "supplies fall below 50 → order to ___ stock",
+  "why": "줄어든 재고를 다시 채우는 것은 replenish(보충하다)예요. replenish stock/inventory로 자주 써요.",
+  "no": [
+   "retain은 '유지하다, 보유하다'라서 주문을 넣는 이유가 되지 않아요.",
+   "resume은 중단된 일을 '재개하다'예요.",
+   "",
+   "recall은 불량품을 '회수하다'라서 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:298",
+  "c": "어휘",
+  "q": "The factory added a second shift to clear the ------- of unfilled orders.",
+  "o": [
+   "backlog",
+   "feedback",
+   "setback",
+   "drawback"
+  ],
+  "a": 0,
+  "k": "공장은 밀린 미처리 주문을 해소하려고 두 번째 근무조를 추가했어요.",
+  "clue": "clear the ___ of unfilled orders",
+  "why": "처리하지 못하고 쌓인 일을 backlog(밀린 일)라고 해요. clear the backlog(밀린 일을 해소하다)로 써요.",
+  "no": [
+   "",
+   "feedback은 '의견, 반응'이라 뜻이 맞지 않아요.",
+   "setback은 '차질'이라 clear the setback of orders라고 하지 않아요.",
+   "drawback은 '단점'이라 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:299",
+  "c": "어휘",
+  "q": "The operations manager ------- additional storage space to the electronics division during the busy season.",
+  "o": [
+   "applied",
+   "attributed",
+   "appointed",
+   "allocated"
+  ],
+  "a": 3,
+  "k": "운영 관리자는 성수기 동안 전자 제품 부서에 보관 공간을 추가로 배정했어요.",
+  "clue": "___ + 자원(space) + to + 부서",
+  "why": "allocate A to B는 'A(돈·공간·시간)를 B에 배정하다'예요.",
+  "no": [
+   "apply A to B는 'A를 B에 적용하다'라 공간을 나눠 주는 뜻이 안 돼요.",
+   "attribute A to B는 'A를 B의 덕분·탓으로 돌리다'예요.",
+   "appoint는 사람을 '임명하다'라 공간과 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:300",
+  "c": "어휘",
+  "q": "The new distribution center is ------- located near the highway, which shortens delivery times.",
+  "o": [
+   "considerably",
+   "consequently",
+   "conveniently",
+   "cautiously"
+  ],
+  "a": 2,
+  "k": "새 물류 센터는 고속도로 근처 편리한 곳에 있어서 배송 시간이 줄어요.",
+  "clue": "is ___ located near ~",
+  "why": "be conveniently located(편리한 곳에 있다)는 자주 나오는 짝 표현이에요.",
+  "no": [
+   "considerably는 '상당히'라 정도를 나타내서 located와 어울리지 않아요.",
+   "consequently는 '그 결과'라 문장을 잇는 말이에요.",
+   "",
+   "cautiously는 '조심스럽게'라 뜻이 맞지 않아요."
+  ]
+ }
+]

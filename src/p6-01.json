@@ -1,0 +1,1234 @@
+[
+ {
+  "id": "p6:11",
+  "type": "광고",
+  "title": "Technical support technicians wanted",
+  "text": "Veston Data Services is looking for motivated individuals to join our growing technical support team in Port Halley. Technicians answer calls and online requests from business clients and help them {{1}} problems with software, printers, and network connections.\n\nApplicants should have at least one year of experience in customer service or technical support. A degree in computer science is preferred but not {{2}}. {{3}} All new hires complete a paid four-week training program before they begin taking calls on their own.\n\nVeston offers competitive salaries, health insurance, and tuition assistance for employees who wish to earn professional certifications. {{4}}, technicians who perform well are often promoted to team leader within two years.\n\nTo apply, submit a résumé and a short cover letter through the Careers page of our Web site by March 20. Those selected for an interview will be contacted within ten business days of the deadline.",
+  "k": "베스턴 데이터 서비스에서 포트 핼리에 있는 성장 중인 기술 지원팀에 합류할 의욕 있는 분들을 찾고 있어요. 기술 지원 담당자는 기업 고객의 전화와 온라인 요청에 응대하고, 고객이 소프트웨어, 프린터, 네트워크 연결 문제를 해결하도록 도와요.\n\n지원자는 고객 서비스나 기술 지원 경력이 최소 1년 있어야 해요. 컴퓨터 공학 학위는 우대하지만 필수는 아니에요. 기술 관련 배경이 없는 분도 지원을 환영해요. 모든 신입 직원은 혼자 전화를 받기 시작하기 전에 4주간의 유급 교육 과정을 마쳐요.\n\n베스턴은 경쟁력 있는 급여, 건강 보험, 그리고 전문 자격증을 따고 싶은 직원을 위한 학비 지원을 제공해요. 게다가 성과가 좋은 기술 지원 담당자는 2년 안에 팀장으로 승진하는 경우가 많아요.\n\n지원하려면 3월 20일까지 웹사이트의 채용 페이지를 통해 이력서와 짧은 자기소개서를 제출해 주세요. 면접 대상자로 선정된 분께는 마감일로부터 영업일 기준 10일 이내에 연락드려요.",
+  "qs": [
+   {
+    "c": "어휘",
+    "o": [
+     "respond",
+     "accomplish",
+     "inform",
+     "resolve"
+    ],
+    "a": 3,
+    "why": "'help + 목적어(them) + 동사원형' 구조에서 목적어 problems(문제)와 어울리는 동사는 resolve(해결하다)예요. resolve problems는 '문제를 해결하다'라는 표현이에요.",
+    "no": [
+     "respond는 자동사라 '~에 응답하다'는 respond to처럼 to가 필요하고, 문제를 '응답한다'는 뜻도 안 맞아요.",
+     "accomplish는 '(목표·일을) 이루다'라서 problems와 함께 쓰지 않아요.",
+     "inform은 '(사람에게) 알리다'라서 목적어로 사람이 와야 해요.",
+     ""
+    ]
+   },
+   {
+    "c": "품사",
+    "o": [
+     "require",
+     "required",
+     "requiring",
+     "requirement"
+    ],
+    "a": 1,
+    "why": "'is preferred but not ___'에서 but이 preferred(과거분사)와 나란히 이어 주므로 같은 형태인 과거분사 required가 와서 '우대되지만 필수는 아니다(요구되지 않는다)'가 돼요.",
+    "no": [
+     "require는 동사원형이라 is 뒤 보어 자리에 올 수 없어요.",
+     "",
+     "requiring은 능동 의미(요구하는)라 '학위가 무언가를 요구한다'는 이상한 뜻이 돼요.",
+     "requirement는 명사(요건)인데, 관사 없이 단수 명사만 쓸 수 없고 preferred와 나란히 놓이지도 않아요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "For this reason, only applicants with a degree will be considered.",
+     "The training program was discontinued last year because of low demand.",
+     "Team leaders receive an additional week of paid vacation each year.",
+     "Candidates without a technical background are also welcome to apply."
+    ],
+    "a": 3,
+    "why": "앞 문장에서 '학위는 필수가 아니다'라고 했고, 뒤 문장에서 '모든 신입이 4주 교육을 받는다'고 해요. 그 사이에 '기술 배경이 없어도 지원 환영'이 들어가야 교육 이야기로 자연스럽게 이어져요.",
+    "no": [
+     "바로 앞에서 학위가 필수가 아니라고 했으니 '학위 소지자만 고려한다'는 앞뒤가 맞지 않아요.",
+     "바로 뒤에서 신입이 모두 교육 과정을 마친다고 하니 '교육이 작년에 없어졌다'는 모순이에요.",
+     "팀장 이야기는 셋째 단락에 처음 나오고, 이 자리의 학위·교육 흐름과 연결되지 않아요.",
+     ""
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "Nevertheless",
+     "Otherwise",
+     "Moreover",
+     "Instead"
+    ],
+    "a": 2,
+    "why": "앞 문장은 급여·보험·학비 지원이라는 혜택을, 뒤 문장은 '빠른 승진'이라는 혜택을 하나 더 말해요. 그래서 추가를 나타내는 Moreover(게다가)가 맞아요.",
+    "no": [
+     "'그럼에도 불구하고'라서 앞과 반대되는 내용이 와야 하는데, 두 문장 모두 장점이에요.",
+     "'그렇지 않으면'이라는 뜻이라 혜택을 나열하는 흐름과 맞지 않아요.",
+     "",
+     "'대신에'라서 앞의 혜택을 다른 것으로 바꾼다는 뜻이 되는데, 승진은 혜택을 대신하는 게 아니에요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:12",
+  "type": "메모",
+  "title": "Mentoring program for new staff",
+  "text": "MEMO\nTo: All Department Managers\nFrom: Helen Brasch, Human Resources Director\nDate: February 3\nSubject: Mentoring program for new staff\n\nAs discussed at last week's managers' meeting, every employee who joins Oakridge Mutual after March 1 {{1}} with an experienced colleague for the first 90 days. The program is designed to help new staff settle in more quickly and to reduce turnover during the first year.\n\nWe are now looking for volunteers to serve as mentors. Ideal candidates have worked here for at least two years and have a thorough {{2}} of our internal procedures. {{3}} In return, mentors will receive an extra day of paid leave for each new employee they support.\n\nPlease share this information with your teams and send me the names of interested employees by February 14. HR will hold a brief orientation for all mentors on February 21, {{4}} which they will receive a guide with suggested meeting topics.",
+  "k": "메모\n수신: 전 부서장\n발신: 헬렌 브라슈, 인사부장\n날짜: 2월 3일\n제목: 신입 직원 멘토링 프로그램\n\n지난주 부서장 회의에서 논의한 대로, 3월 1일 이후 오크리지 뮤추얼에 입사하는 모든 직원은 처음 90일 동안 경험 많은 동료와 짝을 이루게 될 거예요. 이 프로그램은 신입 직원이 더 빨리 적응하도록 돕고, 입사 첫해의 이직을 줄이기 위해 마련됐어요.\n\n지금 멘토로 활동할 지원자를 찾고 있어요. 적합한 후보는 이곳에서 최소 2년 이상 일했고 사내 절차를 깊이 이해하고 있는 분이에요. 멘토는 새 동료와 일주일에 약 두 시간을 함께 보내게 될 거예요. 그 대가로 멘토는 지원하는 신입 직원 한 명당 하루의 유급 휴가를 추가로 받아요.\n\n이 내용을 팀원들과 공유하시고, 관심 있는 직원의 이름을 2월 14일까지 저에게 보내 주세요. 인사부는 2월 21일에 멘토 전원을 위한 짧은 오리엔테이션을 열 예정이며, 그 자리에서 멘토들은 추천 만남 주제가 담긴 안내서를 받게 돼요.",
+  "qs": [
+   {
+    "c": "동사",
+    "o": [
+     "will be paired",
+     "was paired",
+     "has paired",
+     "pairing"
+    ],
+    "a": 0,
+    "why": "메모 날짜는 2월 3일이고 '3월 1일 이후 입사하는 직원'의 일이니 미래예요. 직원은 동료와 '짝지어지는' 대상이라 미래 수동태 will be paired가 맞아요.",
+    "no": [
+     "",
+     "과거 시제라 아직 오지 않은 3월 1일 이후의 일과 맞지 않아요.",
+     "능동태 현재완료라 '직원이 (무언가를) 짝지었다'는 뜻이 되고 시제도 맞지 않아요.",
+     "-ing 형태만으로는 문장의 동사 자리를 채울 수 없어요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "agreement",
+     "attention",
+     "understanding",
+     "permission"
+    ],
+    "a": 2,
+    "why": "'a thorough understanding of ~'는 '~에 대한 깊은 이해'라는 자주 쓰는 표현이에요. 사내 절차를 잘 아는 사람이 멘토로 적합하다는 문맥에도 맞아요.",
+    "no": [
+     "agreement(합의, 동의)는 '절차에 대한 철저한 합의'라는 어색한 뜻이 돼요.",
+     "attention은 보통 attention to(~에 대한 주의)로 쓰고, '절차를 잘 안다'는 뜻이 되지 않아요.",
+     "",
+     "permission(허가)은 절차를 '가지고 있다'는 뜻과 맞지 않아요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "New employees will choose their own mentors after the program ends.",
+     "As a result, mentors will not be compensated for their time.",
+     "Managers have already selected all of the mentors for this year.",
+     "Mentors will be expected to spend about two hours a week with their new colleagues."
+    ],
+    "a": 3,
+    "why": "바로 뒤 문장이 'In return(그 대가로) 유급 휴가를 준다'예요. 그 앞에는 멘토가 들이는 수고, 즉 '일주일에 두 시간 정도를 써야 한다'가 와야 '그 대가로'가 자연스러워요.",
+    "no": [
+     "멘토를 고르는 일은 프로그램이 '끝난 뒤'가 아니라 시작할 때 필요하고, 뒤의 '그 대가로'와도 이어지지 않아요.",
+     "바로 뒤에서 대가로 유급 휴가를 준다고 하니 '보상하지 않는다'는 모순이에요.",
+     "앞 문장에서 지금 멘토 지원자를 찾는다고 했으니 '이미 다 뽑았다'는 맞지 않아요.",
+     ""
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "between",
+     "during",
+     "whereas",
+     "until"
+    ],
+    "a": 1,
+    "why": "'오리엔테이션을 여는데, 그 (오리엔테이션) 동안 안내서를 받는다'는 뜻이라 '전치사 + which'에서 during이 맞아요. during which = during the orientation이에요.",
+    "no": [
+     "between은 둘 사이를 말할 때 쓰는데, which가 가리키는 것은 오리엔테이션 하나예요.",
+     "",
+     "whereas는 접속사라 바로 뒤에 관계대명사 which를 붙일 수 없어요.",
+     "until which는 '그때까지'라는 뜻인데, 안내서는 오리엔테이션 '중에' 받는 것이라 뜻이 맞지 않아요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:13",
+  "type": "편지",
+  "title": "Your application for the assistant accountant position",
+  "text": "Dear Ms. Adeyemi,\n\nThank you for your interest in the assistant accountant position at Fairholt Engineering and for taking the time to meet with our hiring panel last Tuesday. We received more than 120 applications for the role, and the {{1}} was unusually strong.\n\nAfter careful {{2}}, we have decided to offer the position to another candidate whose experience more closely matches our current needs. {{3}}\n\nHowever, the panel was impressed by your knowledge of tax regulations, and we would like to keep your résumé on file. Fairholt plans to add two more positions to its finance team later this year. With your permission, we will contact you as soon as {{4}} are advertised.\n\nIf you would prefer that we not keep your information, please call me at 555-0137.\n\nSincerely,\nGregor Lindahl\nRecruitment Manager",
+  "k": "아데예미 님께,\n\n페어홀트 엔지니어링의 보조 회계사 직무에 관심을 가져 주시고, 지난 화요일에 시간을 내어 채용 위원회와 만나 주셔서 감사합니다. 이 직무에 120건이 넘는 지원서를 받았고, 경쟁이 유난히 치열했어요.\n\n신중히 검토한 끝에, 경력이 현재 저희에게 필요한 바와 더 잘 맞는 다른 후보자에게 이 자리를 제안하기로 결정했어요. 이 소식이 실망스러울 수 있다는 것을 잘 알고 있어요.\n\n하지만 위원회는 세법에 관한 지원자님의 지식에 깊은 인상을 받았고, 지원자님의 이력서를 보관해 두고 싶어요. 페어홀트는 올해 안에 재무팀에 두 자리를 더 늘릴 계획이에요. 허락해 주신다면, 그 자리들의 채용 공고가 나는 대로 연락드릴게요.\n\n정보를 보관하지 않기를 원하시면 555-0137번으로 저에게 전화해 주세요.\n\n그레고르 린달 드림\n채용 담당 매니저",
+  "qs": [
+   {
+    "c": "어휘",
+    "o": [
+     "proposal",
+     "competition",
+     "schedule",
+     "attendance"
+    ],
+    "a": 1,
+    "why": "120건이 넘는 지원서가 들어왔다는 앞 내용과 이어지려면 '경쟁(competition)이 유난히 치열했다'가 맞아요. 'The competition was strong'은 '경쟁이 치열했다'는 표현이에요.",
+    "no": [
+     "proposal(제안서)은 지원서가 많았다는 내용과 연결되지 않아요.",
+     "",
+     "schedule(일정)이 strong하다는 것은 말이 되지 않아요.",
+     "attendance(참석)는 행사에 온 사람 수를 말할 때 쓰고, 지원서 수와는 관계없어요."
+    ]
+   },
+   {
+    "c": "품사",
+    "o": [
+     "considerate",
+     "considerable",
+     "consideration",
+     "considerably"
+    ],
+    "a": 2,
+    "why": "형용사 careful 뒤, 전치사 After의 목적어 자리라 명사가 와야 해요. 'After careful consideration(신중히 검토한 끝에)'은 고정 표현이에요.",
+    "no": [
+     "considerate는 형용사(사려 깊은)라 명사 자리에 올 수 없어요.",
+     "considerable도 형용사(상당한)라 명사 자리에 올 수 없어요.",
+     "",
+     "considerably는 부사(상당히)라 형용사 careful 뒤 명사 자리에 올 수 없어요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "Your first day of work will be Monday, April 7.",
+     "Please sign and return the enclosed employment contract.",
+     "Your interview will be held in our main conference room.",
+     "We realize that this news may be disappointing."
+    ],
+    "a": 3,
+    "why": "앞 문장에서 다른 후보에게 자리를 주기로 했다는 불합격 소식을 전했고, 다음 단락은 However(하지만)로 좋은 점을 말해요. 그 사이에는 '실망스러울 수 있다는 것을 안다'가 와야 흐름이 맞아요.",
+    "no": [
+     "불합격을 알리는 편지라 첫 출근일 안내는 맞지 않아요.",
+     "다른 후보자를 뽑았으니 근로 계약서에 서명해 달라는 말은 모순이에요.",
+     "면접은 이미 지난 화요일에 봤으니 앞으로 면접 장소를 안내하는 것은 맞지 않아요.",
+     ""
+    ]
+   },
+   {
+    "c": "대명사·관계사",
+    "o": [
+     "it",
+     "its",
+     "them",
+     "they"
+    ],
+    "a": 3,
+    "why": "앞 문장의 two more positions(두 자리)를 가리키고, as soon as절의 주어 자리예요. 복수 명사를 받는 주격 대명사 they가 맞아요.",
+    "no": [
+     "it은 단수라 두 자리(positions)를 가리킬 수 없어요.",
+     "its는 소유격이라 뒤에 명사가 필요하고 주어 자리에 혼자 올 수 없어요.",
+     "them은 목적격이라 주어 자리에 올 수 없어요.",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:14",
+  "type": "기사",
+  "title": "Kessler Medical Supply to test four-day week",
+  "text": "BRANTFORD (September 9) — Kessler Medical Supply will allow its office employees to work four ten-hour days a week under a trial program {{1}} next month. The company's 180 office staff will be able to choose whether to take Mondays or Fridays off.\n\nChief executive Ines Moravec said the idea came from an employee survey conducted in the spring. \"More than 70 percent of our staff told us that a longer weekend would {{2}} their work-life balance,\" she said. \"{{3}}\"\n\nThe program will not apply to the company's warehouse workers, whose shifts already follow a different schedule. {{4}}, the company says it may offer them similar options next year.\n\nKessler will evaluate the trial in March by comparing productivity, sick days, and customer satisfaction scores with those from the same period last year. If the results are positive, the new schedule will become permanent.",
+  "k": "브랜트퍼드 (9월 9일) — 케슬러 메디컬 서플라이가 다음 달부터 시작하는 시범 프로그램에 따라 사무직 직원들이 주 4일, 하루 10시간씩 일할 수 있도록 할 예정이다. 이 회사의 사무직 직원 180명은 월요일과 금요일 중 어느 날을 쉴지 고를 수 있다.\n\n이네스 모라벡 최고경영자는 이 아이디어가 봄에 실시한 직원 설문 조사에서 나왔다고 말했다. \"직원의 70퍼센트 이상이 주말이 길어지면 일과 삶의 균형이 좋아질 것이라고 답했어요.\" 그녀는 이렇게 말했다. \"저희는 그것이 업무 성과 향상으로도 이어지는지 알아보고 싶어요.\"\n\n이 프로그램은 이미 다른 근무 일정을 따르는 창고 직원들에게는 적용되지 않는다. 그럼에도 불구하고 회사는 내년에 창고 직원들에게도 비슷한 선택지를 제공할 수 있다고 밝혔다.\n\n케슬러는 3월에 생산성, 병가 일수, 고객 만족도 점수를 작년 같은 기간과 비교해 시범 운영을 평가할 예정이다. 결과가 긍정적이면 새 근무 일정은 정식으로 자리 잡게 된다.",
+  "qs": [
+   {
+    "c": "준동사·비교",
+    "o": [
+     "begun",
+     "beginning",
+     "began",
+     "begins"
+    ],
+    "a": 1,
+    "why": "문장에는 이미 동사 will allow가 있어요. 빈칸은 앞의 명사 a trial program을 꾸미는 자리라 '다음 달에 시작하는'이라는 능동의 현재분사 beginning이 맞아요(= which begins next month).",
+    "no": [
+     "begun은 과거분사로 수동·완료 의미인데, begin은 여기서 '시작되다'라는 자동사라 '시작된 프로그램'으로 쓰면 next month와 맞지 않아요.",
+     "",
+     "began은 과거 동사라 이미 동사가 있는 문장에 또 들어갈 수 없고, next month와도 맞지 않아요.",
+     "begins는 동사라 접속사나 관계사 없이 두 번째 동사로 올 수 없어요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "improve",
+     "proceed",
+     "arise",
+     "occur"
+    ],
+    "a": 0,
+    "why": "빈칸 뒤에 목적어 their work-life balance가 있으니 타동사가 필요해요. '일과 삶의 균형을 개선하다(improve)'가 뜻도 맞아요.",
+    "no": [
+     "",
+     "proceed(진행하다)는 자동사라 바로 목적어를 가질 수 없어요.",
+     "arise(생기다)는 자동사라 목적어를 가질 수 없어요.",
+     "occur(일어나다)도 자동사라 목적어를 가질 수 없어요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "That is why warehouse workers will be the first to try the new schedule.",
+     "Unfortunately, very few employees took part in the survey.",
+     "As a result, the trial program has been canceled.",
+     "We want to find out whether it also leads to better results at work."
+    ],
+    "a": 3,
+    "why": "앞 문장은 '주말이 길면 일과 삶의 균형이 좋아진다'는 직원 의견이고, 마지막 단락은 생산성 등을 비교해 평가한다고 해요. '그것이 업무 성과로도 이어지는지 알고 싶다'가 들어가야 시범 운영의 목적이 자연스럽게 설명돼요.",
+    "no": [
+     "다음 단락에서 창고 직원에게는 적용되지 않는다고 하니 모순이에요.",
+     "직원의 70퍼센트 이상이 답했다는 앞 문장과 '참여자가 거의 없었다'는 맞지 않아요.",
+     "기사는 다음 달 시작될 시범 프로그램을 소개하고 있으니 '취소됐다'는 모순이에요.",
+     ""
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "Nevertheless",
+     "In other words",
+     "For example",
+     "Likewise"
+    ],
+    "a": 0,
+    "why": "앞 문장은 '창고 직원에게는 적용되지 않는다', 뒤 문장은 '그래도 내년에 비슷한 선택지를 줄 수 있다'는 반대 방향의 내용이에요. 그래서 Nevertheless(그럼에도 불구하고)가 맞아요.",
+    "no": [
+     "",
+     "'다시 말해'는 앞 내용을 바꿔 말할 때 쓰는데, 뒤 문장은 앞 문장과 반대되는 새 내용이에요.",
+     "뒤 문장은 앞 내용의 예시가 아니에요.",
+     "'마찬가지로'는 비슷한 내용을 이을 때 쓰는데, 두 문장은 서로 반대되는 내용이에요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:15",
+  "type": "이메일",
+  "title": "Invoice #7741",
+  "text": "To: Accounts Payable, Lorimer Hotels\nFrom: Nadia Strand, Cobalt Linen Services\nDate: May 19\nSubject: Invoice #7741\n\nDear Accounts Payable Team,\n\nAccording to our records, payment for invoice #7741, dated April 10, has not yet been received. Under the terms of our service agreement, it {{1}} by May 10. The invoice covers laundry services for your Lakeside property during March, and the amount {{2}} is $3,860.\n\nWe understand that payments can occasionally be delayed by changes in staff or internal approval procedures. {{3}} If the payment has already been sent, please disregard this message.\n\n{{4}}, we kindly ask that the balance be paid by May 31. You can pay by bank transfer or through our online billing portal. If you have any questions about the charges, please contact me directly at extension 212.\n\nSincerely,\nNadia Strand\nBilling Department",
+  "k": "수신: 로리머 호텔 지급팀\n발신: 나디아 스트랜드, 코발트 리넨 서비스\n날짜: 5월 19일\n제목: 청구서 7741번\n\n지급팀 여러분께,\n\n저희 기록에 따르면 4월 10일 자 청구서 7741번의 대금이 아직 들어오지 않았어요. 저희 서비스 계약 조건에 따르면 이 대금은 5월 10일까지 지급되었어야 했어요. 이 청구서는 3월 한 달간 귀사 레이크사이드 지점의 세탁 서비스에 대한 것이며, 지급해야 할 금액은 3,860달러예요.\n\n담당 직원이 바뀌거나 내부 승인 절차 때문에 가끔 지급이 늦어질 수 있다는 점은 이해하고 있어요. 그래서 원래 청구서 사본을 첨부했어요. 이미 대금을 보내셨다면 이 메시지는 무시해 주세요.\n\n그렇지 않다면 5월 31일까지 잔액을 지급해 주시기를 부탁드려요. 계좌 이체나 온라인 결제 포털로 지급하실 수 있어요. 요금에 관해 궁금한 점이 있으면 내선 212번으로 저에게 직접 연락해 주세요.\n\n나디아 스트랜드 드림\n청구 부서",
+  "qs": [
+   {
+    "c": "동사",
+    "o": [
+     "will be made",
+     "is making",
+     "should have been made",
+     "has been making"
+    ],
+    "a": 2,
+    "why": "이메일 날짜가 5월 19일이니 기한인 5월 10일은 이미 지났고, 대금은 아직 안 들어왔어요. '~했어야 했는데 안 했다'는 should have p.p.이고, 대금은 '지급되는' 대상이라 수동 should have been made가 맞아요.",
+    "no": [
+     "미래 시제라 이미 지난 5월 10일과 맞지 않아요.",
+     "능동 진행형이라 '대금이 무언가를 만들고 있다'는 뜻이 되고, 지난 기한과도 맞지 않아요.",
+     "",
+     "능동 현재완료 진행형이라 대금(it)이 주어로 어색하고, 기한이 지난 일을 나타내지 못해요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "ready",
+     "aware",
+     "due",
+     "able"
+    ],
+    "a": 2,
+    "why": "'the amount due'는 '지급해야 할 금액'이라는 청구서 표현이에요. due가 명사 amount 뒤에서 꾸며 줘요.",
+    "no": [
+     "ready(준비된)는 금액 뒤에 와서 '지급할 금액'이라는 뜻이 되지 않아요.",
+     "aware(알고 있는)는 사람의 상태를 말할 때 쓰는 형용사예요.",
+     "",
+     "able(할 수 있는)은 to부정사와 함께 사람·주체의 능력을 말할 때 써요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "Thank you for paying this invoice so promptly.",
+     "For this reason, a copy of the original invoice is attached.",
+     "As a result, your laundry service will be canceled immediately.",
+     "Your payment for this invoice was received on April 28."
+    ],
+    "a": 1,
+    "why": "앞 문장은 '직원 교체나 승인 절차 때문에 지급이 늦어질 수 있다'예요. 그래서(For this reason) 원래 청구서를 다시 첨부했다는 말이 이어지는 게 자연스러워요. 담당자가 바뀌어 청구서를 못 봤을 수도 있기 때문이에요.",
+    "no": [
+     "대금이 아직 안 들어왔다고 했으니 '빨리 내 주셔서 감사하다'는 모순이에요.",
+     "",
+     "앞에서 늦어지는 사정을 이해한다고 하고 5월 31일까지 기한을 주는데, '즉시 서비스를 끊는다'는 맞지 않아요.",
+     "대금이 아직 안 들어왔다는 첫 문장과 모순이에요."
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "Otherwise",
+     "Similarly",
+     "As a result",
+     "For instance"
+    ],
+    "a": 0,
+    "why": "앞 문장은 '이미 보냈다면 무시해 달라'예요. 빈칸 뒤는 '(아직 안 보냈다면) 5월 31일까지 내 달라'라서 '그렇지 않다면'이라는 Otherwise가 맞아요.",
+    "no": [
+     "",
+     "'마찬가지로'는 비슷한 내용을 이을 때 쓰는데, 두 문장은 서로 다른 경우를 말해요.",
+     "'무시해 달라'의 결과로 지급을 요청하는 것은 논리가 맞지 않아요.",
+     "지급 요청은 앞 문장의 예시가 아니에요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:16",
+  "type": "공지",
+  "title": "Fiscal year-end deadlines",
+  "text": "NOTICE TO ALL DEPARTMENTS\n\nAs the fiscal year comes to a close on June 30, the Accounting Office would like to remind all departments of the following deadlines.\n\nAll purchase requests for the current year must be submitted {{1}} June 6. Requests received after that date will be charged to next year's budget. {{2}}, any unused funds in departmental budgets cannot be carried over into the new year.\n\nInvoices from suppliers should be forwarded to Accounting as soon as they arrive. {{3}} Late invoices create extra work for our staff and may delay the closing of the books.\n\nEmployees who have made business purchases with a company credit card must submit all receipts no later than June 20. Anyone who cannot find a receipt will be asked to complete a lost-receipt form, which must be {{4}} by a department head.\n\nThank you for your cooperation.\n\nAccounting Office",
+  "k": "전 부서에 알립니다\n\n6월 30일로 회계 연도가 마무리됨에 따라, 회계팀에서 모든 부서에 다음 마감일을 다시 알려 드려요.\n\n올해의 모든 구매 요청은 6월 6일까지 제출해야 해요. 그날 이후에 접수된 요청은 내년 예산으로 처리돼요. 게다가 부서 예산 중 쓰지 않은 금액은 새 회계 연도로 이월할 수 없어요.\n\n공급업체의 청구서는 도착하는 대로 회계팀에 전달해 주세요. 월말까지 가지고 계시지 마세요. 늦게 들어온 청구서는 저희 직원들에게 추가 업무를 만들고 결산을 늦출 수 있어요.\n\n법인 카드로 업무용 구매를 한 직원은 늦어도 6월 20일까지 모든 영수증을 제출해야 해요. 영수증을 찾지 못한 사람은 영수증 분실 양식을 작성해야 하며, 이 양식에는 부서장의 서명을 받아야 해요.\n\n협조해 주셔서 감사합니다.\n\n회계팀",
+  "qs": [
+   {
+    "c": "어휘",
+    "o": [
+     "until",
+     "by",
+     "within",
+     "since"
+    ],
+    "a": 1,
+    "why": "'6월 6일까지 제출해야 한다'는 마감 기한이에요. 한 번 끝내면 되는 동작(submit)의 기한에는 by를 써요.",
+    "no": [
+     "until은 '그때까지 계속'이라 계속되는 상태에 써요. 제출은 한 번 하는 동작이라 until과 맞지 않아요.",
+     "",
+     "within은 within two weeks처럼 기간 앞에 쓰고, 특정 날짜 앞에는 쓰지 않아요.",
+     "since는 '~이후로'라서 완료 시제와 쓰고, 앞으로의 마감 기한을 나타내지 못해요."
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "Instead",
+     "Otherwise",
+     "For example",
+     "Furthermore"
+    ],
+    "a": 3,
+    "why": "앞 문장은 '마감 후 요청은 내년 예산으로 처리된다', 뒤 문장은 '남은 예산은 이월할 수 없다'는 또 하나의 연말 규칙이에요. 그래서 추가를 나타내는 Furthermore(게다가)가 맞아요.",
+    "no": [
+     "'대신에'라서 앞의 규칙을 다른 것으로 바꾼다는 뜻이 되는데, 두 규칙은 둘 다 적용돼요.",
+     "'그렇지 않으면'이라는 뜻이라 두 규칙을 나열하는 흐름과 맞지 않아요.",
+     "이월 금지는 앞 규칙의 예시가 아니라 별개의 규칙이에요.",
+     ""
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "Please do not hold them until the end of the month.",
+     "There is therefore no need to hurry.",
+     "Accounting will not process any invoices until July.",
+     "All company credit cards will be replaced in July."
+    ],
+    "a": 0,
+    "why": "앞 문장은 '청구서는 도착하는 대로 보내라', 뒤 문장은 '늦은 청구서는 추가 업무를 만든다'예요. 그 사이에 '월말까지 갖고 있지 말라'가 들어가야 같은 요청을 강조하며 자연스럽게 이어져요.",
+    "no": [
+     "",
+     "도착하는 대로 보내라고 했고 바로 뒤에서 늦으면 문제라고 하니 '서두를 필요 없다'는 모순이에요.",
+     "결산을 위해 청구서를 바로 보내라고 하는 내용이라 '7월이 되어서야 청구서를 처리한다'는 맞지 않아요.",
+     "법인 카드 이야기는 마지막 단락의 주제이고, 청구서를 빨리 보내라는 흐름과 연결되지 않아요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "signed",
+     "assigned",
+     "designed",
+     "resigned"
+    ],
+    "a": 0,
+    "why": "분실 양식은 부서장이 확인하고 '서명하는(sign)' 서류예요. 'must be signed by a department head'는 '부서장의 서명을 받아야 한다'라는 뜻이에요.",
+    "no": [
+     "",
+     "assign은 '(일을) 맡기다, 배정하다'라서 양식이 부서장에 의해 배정된다는 어색한 뜻이 돼요.",
+     "design은 '설계하다'라서 직원이 작성한 양식과 맞지 않아요.",
+     "resign은 '사임하다'라서 양식과 함께 쓸 수 없어요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:17",
+  "type": "기사",
+  "title": "Pellham Outdoor Gear reports strong third quarter",
+  "text": "HOLLIS BAY (October 24) — Pellham Outdoor Gear reported on Thursday that its revenue for the third quarter rose 18 percent compared with the same period last year. The company {{1}} the increase to strong online sales of camping equipment and the success of its new line of waterproof jackets.\n\nProfits, {{2}}, grew at a much slower pace. Chief financial officer Tomasz Brenner explained that the cost of opening a new warehouse in August had reduced the company's margins. \"These were one-time expenses,\" he said. \"{{3}}\"\n\nPellham also announced plans to open six retail stores next year, mainly in cities {{4}} the company currently relies on third-party sellers. Analysts responded positively to the report, and the company's shares closed 4 percent higher on Thursday.",
+  "k": "홀리스 베이 (10월 24일) — 펠럼 아웃도어 기어는 3분기 매출이 작년 같은 기간보다 18퍼센트 늘었다고 목요일에 발표했다. 회사는 매출 증가의 원인을 캠핑 장비의 온라인 판매 호조와 새로 내놓은 방수 재킷 제품군의 성공으로 돌렸다.\n\n하지만 이익은 훨씬 느린 속도로 늘었다. 토마시 브레너 최고재무책임자는 8월에 새 창고를 연 비용이 회사의 이익률을 낮췄다고 설명했다. \"이것은 일회성 비용이었습니다.\" 그는 이렇게 말했다. \"이익률은 내년 초까지 정상 수준으로 돌아올 것으로 예상합니다.\"\n\n펠럼은 또한 내년에 소매점 6곳을 열 계획이라고 밝혔는데, 주로 현재 외부 판매업체에 의존하고 있는 도시들이다. 분석가들은 이 보고서에 긍정적으로 반응했고, 회사 주가는 목요일에 4퍼센트 오른 채 마감했다.",
+  "qs": [
+   {
+    "c": "어휘",
+    "o": [
+     "contributed",
+     "distributed",
+     "resulted",
+     "attributed"
+    ],
+    "a": 3,
+    "why": "'attribute A to B'는 'A를 B의 덕분(탓)으로 돌리다'라는 뜻이에요. 매출 증가(the increase)를 온라인 판매 호조 덕분으로 돌렸다는 문맥에 맞아요.",
+    "no": [
+     "contribute는 'contribute to A(A에 기여하다)' 형태로 써서, '증가를 판매에 기여했다'는 뜻이 맞지 않아요.",
+     "distribute는 '나누어 주다, 유통하다'라서 '증가를 판매에 나누어 주었다'는 이상한 뜻이 돼요.",
+     "result는 자동사라 목적어(the increase)를 바로 가질 수 없고, result from/in 형태로 써요.",
+     ""
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "therefore",
+     "however",
+     "for example",
+     "likewise"
+    ],
+    "a": 1,
+    "why": "앞 문장은 '매출이 18퍼센트나 늘었다', 이 문장은 '이익은 훨씬 느리게 늘었다'로 서로 대조돼요. 문장 중간에 콤마와 함께 들어가는 however(하지만)가 맞아요.",
+    "no": [
+     "'그러므로'는 앞이 원인일 때 쓰는데, 매출 증가가 이익이 느리게 는 이유가 아니에요.",
+     "",
+     "이익이 느리게 늘었다는 것은 매출 증가의 예시가 아니에요.",
+     "'마찬가지로'는 비슷한 내용을 이을 때 쓰는데, 두 문장은 대조를 이뤄요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "We plan to open several more warehouses each quarter.",
+     "We expect our margins to return to normal by early next year.",
+     "That is why we have decided to close the new warehouse.",
+     "Sales of our waterproof jackets were disappointing."
+    ],
+    "a": 1,
+    "why": "바로 앞에서 '일회성 비용이었다'고 했어요. 일회성이니 '이익률이 내년 초에 정상으로 돌아올 것'이라는 전망이 자연스럽게 이어져요.",
+    "no": [
+     "매 분기 창고를 더 연다면 비용이 계속 생기니 '일회성 비용'이라는 말과 맞지 않아요.",
+     "",
+     "일회성 비용이라고 설명하는 흐름에서 갑자기 '새 창고를 닫기로 했다'는 맞지 않아요.",
+     "첫 단락에서 방수 재킷이 성공했다고 했으니 모순이에요."
+    ]
+   },
+   {
+    "c": "대명사·관계사",
+    "o": [
+     "which",
+     "what",
+     "whose",
+     "where"
+    ],
+    "a": 3,
+    "why": "선행사 cities(도시)가 장소이고, 뒤 문장(the company currently relies on third-party sellers)이 주어·동사·목적어를 다 갖춘 완전한 문장이에요. 그래서 관계부사 where(= in which)가 맞아요.",
+    "no": [
+     "which는 관계대명사라 뒤에 주어나 목적어가 빠진 문장이 와야 해요. 여기는 빠진 성분이 없어요(in which라면 가능해요).",
+     "what은 선행사를 포함하므로 앞에 cities 같은 명사가 있으면 쓸 수 없어요.",
+     "whose 뒤에는 명사가 바로 와야 하는데, 뒤에 the company가 와서 '도시의 회사'라는 뜻이 되지 않아요.",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:18",
+  "type": "편지",
+  "title": "Change to your checking account",
+  "text": "Dear Mr. Castellano,\n\nWe are writing to inform you of a change to your Everyday Checking account at Norvale Credit Union. Beginning July 1, a monthly fee of $3 will be charged to accounts that receive paper statements by mail. {{1}}, members who choose electronic statements will not pay this fee. This change reflects the rising cost of printing and postage.\n\nElectronic statements are {{2}} in our mobile app and on our online banking site, and they can be downloaded at any time. To make the switch, simply log in, select \"Statement Preferences,\" and choose \"Paperless.\"\n\nMembers aged 65 and older are exempt from the new fee and will continue to receive paper statements free of charge. {{3}}\n\n{{4}} you have any questions about this change, please visit one of our branches or call Member Services at 555-0163. Thank you for banking with Norvale.\n\nSincerely,\nOdile Fenn\nMember Services Manager",
+  "k": "카스텔라노 님께,\n\n노베일 신용조합의 에브리데이 입출금 계좌에 관한 변경 사항을 알려 드리려고 편지를 드려요. 7월 1일부터 우편으로 종이 명세서를 받는 계좌에는 매월 3달러의 수수료가 부과돼요. 이와 달리 전자 명세서를 선택한 회원은 이 수수료를 내지 않아요. 이번 변경은 인쇄비와 우편 요금 상승을 반영한 것이에요.\n\n전자 명세서는 저희 모바일 앱과 온라인 뱅킹 사이트에서 이용할 수 있고, 언제든지 내려받을 수 있어요. 전환하시려면 로그인한 뒤 '명세서 설정'을 선택하고 '종이 없음'을 고르기만 하면 돼요.\n\n65세 이상 회원은 새 수수료가 면제되며, 앞으로도 종이 명세서를 무료로 받게 돼요. 이 회원분들은 따로 하실 일이 없어요.\n\n이번 변경에 관해 궁금한 점이 있으시면 지점을 방문하시거나 회원 서비스(555-0163)로 전화해 주세요. 노베일을 이용해 주셔서 감사합니다.\n\n오딜 펜 드림\n회원 서비스 매니저",
+  "qs": [
+   {
+    "c": "연결어",
+    "o": [
+     "In contrast",
+     "Similarly",
+     "As a result",
+     "For example"
+    ],
+    "a": 0,
+    "why": "앞 문장은 '종이 명세서 계좌에는 수수료가 붙는다', 뒤 문장은 '전자 명세서 회원은 수수료를 내지 않는다'로 서로 반대예요. 그래서 In contrast(이와 대조적으로)가 맞아요.",
+    "no": [
+     "",
+     "'마찬가지로'는 같은 방향의 내용을 이을 때 쓰는데, 수수료를 내는 경우와 안 내는 경우는 반대예요.",
+     "종이 명세서에 수수료가 붙는 것의 결과로 전자 명세서 회원이 수수료를 안 내는 것은 아니에요.",
+     "전자 명세서 회원의 면제는 앞 문장의 예시가 아니라 반대 경우예요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "eligible",
+     "capable",
+     "available",
+     "responsible"
+    ],
+    "a": 2,
+    "why": "'전자 명세서는 앱과 사이트에서 이용할 수 있다'는 뜻이라 available(이용할 수 있는)이 맞아요. 'be available in/on ~'은 '~에서 이용 가능하다'예요.",
+    "no": [
+     "eligible은 사람이 '자격이 있는'이라는 뜻으로 eligible for처럼 써요. 명세서가 자격이 있다는 것은 말이 안 돼요.",
+     "capable은 'capable of -ing(~할 수 있는)'처럼 능력을 말할 때 써서, 앱 안에 있다는 뜻이 되지 않아요.",
+     "",
+     "responsible은 '책임이 있는'이라서 명세서와 맞지 않아요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "These members will be charged $5 per month instead.",
+     "No action is required from these members.",
+     "Paper statements will no longer be offered to anyone after July 1.",
+     "They must therefore switch to electronic statements by July 1."
+    ],
+    "a": 1,
+    "why": "앞 문장에서 65세 이상 회원은 수수료가 면제되고 종이 명세서를 계속 무료로 받는다고 했어요. 그러니 '이 회원들은 따로 할 일이 없다'가 자연스럽게 이어져요. these members가 앞의 65세 이상 회원을 가리켜요.",
+    "no": [
+     "수수료가 면제된다고 했으니 '대신 5달러를 낸다'는 모순이에요.",
+     "",
+     "65세 이상 회원은 종이 명세서를 계속 받는다고 했으니 '누구에게도 제공하지 않는다'는 모순이에요.",
+     "종이 명세서를 계속 무료로 받는다고 했으니 '전자 명세서로 바꿔야 한다'는 맞지 않아요."
+    ]
+   },
+   {
+    "c": "동사",
+    "o": [
+     "Had",
+     "Should",
+     "Were",
+     "Unless"
+    ],
+    "a": 1,
+    "why": "원래 문장은 'If you should have any questions'예요. If를 빼고 Should를 앞으로 보낸 도치 구문이라 Should you have any questions(궁금한 점이 있으시면)가 맞아요. 편지 끝에 자주 나오는 표현이에요.",
+    "no": [
+     "Had로 시작하는 도치는 'Had you had ~(과거완료 가정)'처럼 뒤에 과거분사가 와야 해서, 동사원형 have와 맞지 않아요.",
+     "",
+     "Were로 시작하는 도치는 'Were you to have ~'처럼 to부정사나 보어가 와야 해요.",
+     "Unless(~하지 않는다면)를 넣으면 '궁금한 점이 없으면 전화하라'는 반대 뜻이 돼요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:19",
+  "type": "이메일",
+  "title": "Two-step verification",
+  "text": "To: All Employees\nFrom: Min-jae Kwak, IT Security Manager\nDate: January 8\nSubject: Two-step verification\n\nDear colleagues,\n\nTo better protect company data, we will introduce two-step verification for all employee accounts on Wednesday, January 20. After that date, signing in to e-mail or the shared drive {{1}} both your password and a six-digit code sent to your mobile phone.\n\nTo prepare, please install the Keystone Authenticator app on your phone before the 20th. Step-by-step instructions are attached to this e-mail. {{2}} Employees who do not have a smartphone may request a small security key from the IT Help Desk at no {{3}}.\n\nWe recognize that this adds an extra step to your daily routine. {{4}}, this method has been shown to block the vast majority of unauthorized sign-in attempts.\n\nThank you for helping us keep our systems secure.\n\nMin-jae Kwak",
+  "k": "수신: 전 직원\n발신: 곽민재, IT 보안 매니저\n날짜: 1월 8일\n제목: 2단계 인증\n\n동료 여러분께,\n\n회사 데이터를 더 잘 보호하기 위해 1월 20일 수요일부터 모든 직원 계정에 2단계 인증을 도입할 예정이에요. 그날 이후로는 이메일이나 공유 드라이브에 로그인할 때 비밀번호와 휴대폰으로 전송되는 6자리 코드가 모두 필요해요.\n\n준비를 위해 20일이 되기 전에 휴대폰에 키스톤 오센티케이터 앱을 설치해 주세요. 단계별 설명서를 이 이메일에 첨부했어요. 이 앱은 어떤 종류의 스마트폰에서도 쓸 수 있어요. 스마트폰이 없는 직원은 IT 헬프데스크에 소형 보안 키를 무료로 요청할 수 있어요.\n\n이 조치로 매일 하는 일에 단계가 하나 늘어난다는 것은 알고 있어요. 하지만 이 방법은 허가받지 않은 로그인 시도를 대부분 막는 것으로 입증되었어요.\n\n시스템 보안 유지에 협조해 주셔서 감사합니다.\n\n곽민재",
+  "qs": [
+   {
+    "c": "동사",
+    "o": [
+     "required",
+     "have required",
+     "requiring",
+     "will require"
+    ],
+    "a": 3,
+    "why": "앞 문장에서 1월 20일에 도입한다고 했고, 'After that date(그날 이후)'의 일이라 미래예요. 주어 signing in(동명사)은 단수라 will require가 맞아요.",
+    "no": [
+     "과거 시제라 아직 오지 않은 1월 20일 이후의 일과 맞지 않아요.",
+     "동명사 주어는 단수라 have가 아니라 has를 써야 하고, 시제도 미래가 맞아요.",
+     "-ing 형태만으로는 문장의 동사 자리를 채울 수 없어요.",
+     ""
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "The new system will be introduced next year instead.",
+     "You will no longer need a password after the change.",
+     "The app can be used on any type of smartphone.",
+     "If you are away, you may share your code with a coworker."
+    ],
+    "a": 2,
+    "why": "앞에서 휴대폰에 앱을 설치하라고 했고, 뒤 문장은 '스마트폰이 없는 직원은 보안 키를 요청하라'예요. 그 사이에 '앱은 모든 스마트폰에서 쓸 수 있다'가 와야 '스마트폰이 있으면 앱, 없으면 보안 키'로 흐름이 이어져요.",
+    "no": [
+     "첫 단락에서 1월 20일에 도입한다고 했으니 '내년으로 미룬다'는 모순이에요.",
+     "첫 단락에서 비밀번호와 코드가 '모두' 필요하다고 했으니 모순이에요.",
+     "",
+     "보안을 강화하려는 이메일인데 코드를 동료와 공유해도 된다는 것은 목적과 정반대예요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "price",
+     "fare",
+     "rate",
+     "cost"
+    ],
+    "a": 3,
+    "why": "'at no cost'는 '무료로'라는 고정 표현이에요(= free of charge, at no charge).",
+    "no": [
+     "price는 '가격'이지만 at no price라는 표현은 쓰지 않아요.",
+     "fare는 버스·비행기 등 교통 요금이라 보안 키와 맞지 않아요.",
+     "rate는 '요금, 비율'이지만 at no rate는 '무료로'라는 뜻으로 쓰지 않아요.",
+     ""
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "However",
+     "Consequently",
+     "Likewise",
+     "Otherwise"
+    ],
+    "a": 0,
+    "why": "앞 문장은 '번거로운 단계가 하나 늘어난다'는 단점, 뒤 문장은 '무단 로그인을 대부분 막는다'는 장점이라 서로 대조돼요. 그래서 However(하지만)가 맞아요.",
+    "no": [
+     "",
+     "'결과적으로'인데, 단계가 늘어난 결과로 로그인 시도를 막는다는 연결은 어색하고, 단점과 장점을 맞세우는 흐름과 맞지 않아요.",
+     "'마찬가지로'는 비슷한 내용을 이을 때 쓰는데, 단점과 장점은 반대 방향이에요.",
+     "'그렇지 않으면'이라는 뜻이라 흐름과 맞지 않아요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:20",
+  "type": "메모",
+  "title": "Customer database upgrade",
+  "text": "MEMO\nTo: All Staff\nFrom: Technology Services\nDate: November 12\nSubject: Customer database upgrade\n\nOur customer database will be upgraded this weekend to improve its speed and security. The system will be unavailable from 8 P.M. on Friday, November 15, until 6 A.M. on Monday, November 18. {{1}} this period, staff will not be able to look up policy information or process claims online.\n\nIf you expect to need customer records over the weekend, please download or print them in {{2}}. Urgent claims can still be handled by phone through the after-hours service line. {{3}}\n\nOnce the upgrade is complete, you will notice a redesigned search screen and faster loading times. Detailed instructions for the new features {{4}} to all staff by e-mail.\n\nWe appreciate your patience while this important work is carried out.",
+  "k": "메모\n수신: 전 직원\n발신: 기술 서비스팀\n날짜: 11월 12일\n제목: 고객 데이터베이스 업그레이드\n\n속도와 보안을 개선하기 위해 이번 주말에 고객 데이터베이스를 업그레이드할 예정이에요. 시스템은 11월 15일 금요일 오후 8시부터 11월 18일 월요일 오전 6시까지 사용할 수 없어요. 이 기간 동안 직원들은 온라인으로 보험 정보를 조회하거나 청구를 처리할 수 없어요.\n\n주말 동안 고객 기록이 필요할 것 같으면 미리 내려받거나 인쇄해 두세요. 긴급한 청구 건은 업무 시간 외 서비스 전화로 계속 처리할 수 있어요. 이 전화번호는 사원증 뒷면에 인쇄되어 있어요.\n\n업그레이드가 끝나면 새로 디자인된 검색 화면과 더 빨라진 로딩 속도를 보게 될 거예요. 새 기능에 대한 자세한 설명은 전 직원에게 이메일로 보내 드릴 예정이에요.\n\n이 중요한 작업이 진행되는 동안 기다려 주셔서 감사합니다.",
+  "qs": [
+   {
+    "c": "연결어",
+    "o": [
+     "While",
+     "During",
+     "Since",
+     "Among"
+    ],
+    "a": 1,
+    "why": "빈칸 뒤에 this period라는 명사구만 있으니 전치사가 필요해요. this period는 앞 문장의 '금요일 밤부터 월요일 아침까지'를 가리키고, '그 기간 동안'이라는 During이 맞아요.",
+    "no": [
+     "While은 접속사라 뒤에 '주어 + 동사'가 와야 해요. 명사구 this period만으로는 쓸 수 없어요.",
+     "",
+     "Since는 '~이후로'라서 완료 시제와 어울리고, '그 기간 동안 사용할 수 없다'는 뜻이 되지 않아요.",
+     "Among은 '(셋 이상) ~ 사이에'라서 기간 앞에 쓰지 않아요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "progress",
+     "charge",
+     "advance",
+     "fact"
+    ],
+    "a": 2,
+    "why": "'in advance'는 '미리'라는 뜻이에요. 시스템이 멈추기 전에 기록을 미리 내려받거나 인쇄해 두라는 문맥에 맞아요.",
+    "no": [
+     "in progress는 '진행 중인'이라서 '기록을 진행 중에 인쇄하라'는 어색한 뜻이 돼요.",
+     "in charge는 '책임지고 있는'이라서 인쇄하는 방법과 관계없어요.",
+     "",
+     "in fact는 '사실은'이라는 연결 표현이라 문장 끝에서 '미리'라는 뜻이 되지 않아요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "All claims must therefore wait until the system is back online.",
+     "The online claims system will remain available throughout the weekend.",
+     "The number for this line is printed on the back of your employee ID card.",
+     "The upgrade was completed ahead of schedule last Friday."
+    ],
+    "a": 2,
+    "why": "앞 문장에서 긴급 청구는 '업무 시간 외 서비스 전화'로 처리할 수 있다고 했어요. '이 전화(this line)의 번호는 사원증 뒷면에 있다'가 그 전화를 이어서 설명해 줘요.",
+    "no": [
+     "바로 앞에서 긴급 청구는 전화로 처리할 수 있다고 했으니 '모든 청구는 기다려야 한다'는 모순이에요.",
+     "첫 단락에서 이 기간에 온라인으로 청구를 처리할 수 없다고 했으니 모순이에요.",
+     "",
+     "메모 날짜는 11월 12일이고 업그레이드는 이번 주말(15일~18일)에 한다고 했으니 '지난 금요일에 끝났다'는 맞지 않아요."
+    ]
+   },
+   {
+    "c": "동사",
+    "o": [
+     "will be sent",
+     "were sent",
+     "have sent",
+     "had been sent"
+    ],
+    "a": 0,
+    "why": "메모는 업그레이드 전(11월 12일)에 쓴 것이고, 새 기능은 업그레이드가 끝나야 생기니 설명서는 앞으로 보낼 거예요. 설명서는 '보내지는' 대상이라 미래 수동태 will be sent가 맞아요.",
+    "no": [
+     "",
+     "과거 시제라 '이미 보냈다'는 뜻인데, 새 기능은 업그레이드가 끝난 뒤에야 생겨요.",
+     "능동태라 '설명서가 무언가를 보냈다'는 뜻이 되고 시제도 맞지 않아요.",
+     "과거완료는 과거의 어느 시점보다 앞선 일을 말하는데, 이 일은 앞으로의 일이에요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:21",
+  "type": "광고",
+  "title": "Tidewell Cloud Backup",
+  "text": "Is Your Business Data Safe?\n\nEvery year, thousands of small businesses lose important files because of hardware failures, accidental deletions, or computer viruses. With Tidewell Cloud Backup, you will never have to worry about {{1}} your records again.\n\nTidewell automatically copies your files to secure servers every hour, so your most recent work is always protected. If something goes wrong, you can {{2}} any file in just a few clicks, even from a different computer. {{3}}\n\nOur standard plans start at just $15 per month for up to five users. Our team also works with larger organizations. We can design a custom plan that fits {{4}} specific needs and budget.\n\nSign up before April 30 and get your first three months free. Visit www.tidewellbackup.com to start your trial today.",
+  "k": "귀사의 데이터는 안전한가요?\n\n매년 수많은 소규모 기업이 하드웨어 고장, 실수로 인한 삭제, 컴퓨터 바이러스 때문에 중요한 파일을 잃어요. 타이드웰 클라우드 백업과 함께라면 다시는 기록을 잃을까 걱정할 필요가 없어요.\n\n타이드웰은 매시간 파일을 보안 서버에 자동으로 복사하기 때문에 가장 최근 작업도 늘 보호돼요. 문제가 생기면 다른 컴퓨터에서도 몇 번의 클릭만으로 어떤 파일이든 복원할 수 있어요. 모든 파일은 암호화되어 있어서 고객님과 직원만 열어 볼 수 있어요.\n\n기본 요금제는 사용자 5명까지 월 15달러부터 시작해요. 저희 팀은 규모가 더 큰 기관과도 함께 일해요. 그런 기관의 구체적인 요구와 예산에 맞는 맞춤 요금제를 설계해 드릴 수 있어요.\n\n4월 30일 전에 가입하시면 처음 3개월은 무료예요. 오늘 www.tidewellbackup.com을 방문해 체험을 시작해 보세요.",
+  "qs": [
+   {
+    "c": "준동사·비교",
+    "o": [
+     "lose",
+     "losing",
+     "lost",
+     "to lose"
+    ],
+    "a": 1,
+    "why": "빈칸은 전치사 about의 목적어 자리라 동명사가 와야 해요. worry about losing은 '잃을까 걱정하다'라는 뜻이고, 뒤의 your records가 losing의 목적어예요.",
+    "no": [
+     "동사원형은 전치사 뒤에 올 수 없어요.",
+     "",
+     "과거형·과거분사 lost는 전치사의 목적어가 될 수 없어요.",
+     "to부정사는 전치사 about 뒤에 올 수 없어요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "resume",
+     "restore",
+     "refund",
+     "reserve"
+    ],
+    "a": 1,
+    "why": "백업 서비스라서 문제가 생겼을 때 파일을 '복원하다(restore)'가 맞아요. restore a file은 '파일을 복원하다'라는 표현이에요.",
+    "no": [
+     "resume은 '(중단된 일을) 다시 시작하다'라서 파일과 어울리지 않아요.",
+     "",
+     "refund는 '환불하다'라서 돈과 함께 써요.",
+     "reserve는 '예약하다'라서 파일을 되살린다는 뜻이 없어요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "Every file is also encrypted, so only you and your staff can open it.",
+     "Unfortunately, deleted files cannot be recovered.",
+     "Backups are made once a month to save storage space.",
+     "Prices for our plans will be announced later this year."
+    ],
+    "a": 0,
+    "why": "둘째 단락은 파일을 보호하고 복원하는 기능을 소개해요. '모든 파일이 또한(also) 암호화된다'가 보호 기능을 하나 더 보태며 자연스럽게 이어져요.",
+    "no": [
+     "",
+     "바로 앞에서 어떤 파일이든 몇 번의 클릭으로 복원할 수 있다고 했으니 모순이에요.",
+     "앞에서 매시간 복사한다고 했으니 '한 달에 한 번'은 모순이에요.",
+     "바로 다음 단락에서 요금이 월 15달러부터라고 밝히니 '나중에 발표한다'는 맞지 않아요."
+    ]
+   },
+   {
+    "c": "대명사·관계사",
+    "o": [
+     "its",
+     "his",
+     "their",
+     "whose"
+    ],
+    "a": 2,
+    "why": "앞 문장의 larger organizations(더 큰 기관들)를 가리키고, 뒤의 명사 specific needs를 꾸미는 소유격 자리예요. 복수 명사를 받는 소유격 their가 맞아요.",
+    "no": [
+     "its는 단수를 받는 소유격이라 복수인 organizations를 가리킬 수 없어요.",
+     "his는 남자 한 사람을 가리키는 말이라 기관들과 맞지 않아요.",
+     "",
+     "whose는 관계사라 새 절을 이끌어야 하는데, 여기는 동사 fits의 목적어 앞 소유격 자리라 관계사가 들어갈 수 없어요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:22",
+  "type": "기사",
+  "title": "Calvert County moves building permits online",
+  "text": "RIDGEMONT (March 2) — Starting next month, residents of Calvert County will be able to apply for building permits online instead of visiting the county office in person. The new Web portal, which was developed by a local software firm, will go live on April 1.\n\nApplicants will be able to upload drawings, pay fees, and track the status of their requests from home. County officials say the system should {{1}} average processing times from three weeks to about ten days. {{2}}\n\n\"Many contractors have told us that waiting in line at our office costs them a full day of work,\" said county administrator Beatrice Olander. \"This change will save them a great deal of time.\"\n\nPaper applications will still be accepted {{3}} the end of September. After that, the county will stop processing them entirely. Free training sessions on the new portal {{4}} at the county library throughout March.",
+  "k": "리지몬트 (3월 2일) — 다음 달부터 캘버트 카운티 주민들은 카운티 사무소를 직접 찾아가지 않고 온라인으로 건축 허가를 신청할 수 있게 된다. 지역 소프트웨어 회사가 개발한 새 웹 포털은 4월 1일에 운영을 시작한다.\n\n신청자는 집에서 도면을 올리고, 수수료를 내고, 신청 진행 상황을 확인할 수 있다. 카운티 관계자들은 이 시스템으로 평균 처리 기간이 3주에서 약 열흘로 줄어들 것이라고 말한다. 많은 정보가 자동으로 확인되기 때문이다.\n\n\"많은 시공업자들이 저희 사무소에서 줄을 서느라 하루 일을 통째로 날린다고 말해 왔어요.\" 베아트리스 올랜더 카운티 행정관은 이렇게 말했다. \"이번 변화로 그분들의 시간을 크게 아낄 수 있을 거예요.\"\n\n종이 신청서는 9월 말까지 계속 접수된다. 그 이후에는 카운티가 종이 신청서 처리를 완전히 중단한다. 새 포털에 관한 무료 교육은 3월 내내 카운티 도서관에서 열린다.",
+  "qs": [
+   {
+    "c": "어휘",
+    "o": [
+     "decline",
+     "subtract",
+     "reduce",
+     "descend"
+    ],
+    "a": 2,
+    "why": "빈칸 뒤에 목적어 average processing times가 있고 'from 3주 to 열흘'로 줄어든다는 내용이라 '줄이다'라는 타동사 reduce가 맞아요.",
+    "no": [
+     "decline은 '줄어들다'라는 자동사(또는 '거절하다')라 '처리 기간을 줄이다'라는 뜻으로 목적어를 가질 수 없어요.",
+     "subtract는 '(수를) 빼다'라는 계산 용어라 기간을 줄인다는 뜻으로 쓰지 않아요.",
+     "",
+     "descend는 '내려가다'라는 자동사라 목적어를 가질 수 없어요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "This is because much of the information will be checked automatically.",
+     "As a result, applicants should expect longer waits than before.",
+     "Residents will still need to bring their drawings to the office in person.",
+     "Processing times have risen steadily since the portal opened last year."
+    ],
+    "a": 0,
+    "why": "앞 문장에서 처리 기간이 3주에서 열흘로 줄어든다고 했어요. '정보가 자동으로 확인되기 때문'이라는 이유가 이어져야 자연스러워요.",
+    "no": [
+     "",
+     "바로 앞에서 처리 기간이 줄어든다고 했으니 '더 오래 기다린다'는 모순이에요.",
+     "앞 문장에서 집에서 도면을 올릴 수 있다고 했으니 모순이에요.",
+     "포털은 4월 1일에 처음 열린다고 했으니 '작년에 열렸다'는 모순이에요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "by",
+     "within",
+     "until",
+     "since"
+    ],
+    "a": 2,
+    "why": "'9월 말까지 계속 접수된다'는 상태가 그때까지 이어진다는 뜻이라 until이 맞아요. 뒤 문장 'After that, 처리를 완전히 중단한다'와도 맞아요.",
+    "no": [
+     "by는 '그때까지 (한 번) 끝내다'라는 마감 기한이라 '계속(still) 접수된다'는 지속의 뜻과 맞지 않아요.",
+     "within은 within six months처럼 기간 앞에 써요. the end of September는 기간이 아니라 시점이에요.",
+     "",
+     "since는 '~이후로'라서 앞으로 9월 말까지라는 뜻이 되지 않아요."
+    ]
+   },
+   {
+    "c": "동사",
+    "o": [
+     "were held",
+     "have held",
+     "holding",
+     "will be held"
+    ],
+    "a": 3,
+    "why": "기사 날짜가 3월 2일이고 교육은 '3월 내내' 열리니 앞으로의 일이에요. 교육은 '열리는' 대상이라 미래 수동태 will be held가 맞아요.",
+    "no": [
+     "과거 시제라 3월 2일 기사에서 '3월 내내' 열릴 교육을 나타낼 수 없어요.",
+     "능동태라 '교육이 무언가를 열었다'는 뜻이 되고 시제도 맞지 않아요.",
+     "-ing 형태만으로는 문장의 동사 자리를 채울 수 없어요.",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:23",
+  "type": "공지",
+  "title": "Parking garage resurfacing",
+  "text": "ATTENTION: ALL EMPLOYEES AND VISITORS\n\nThe parking garage beneath Westmere Office Park will be resurfaced in two stages next month. Levels P1 and P2 will be closed from Saturday, August 2, to Sunday, August 10, and Levels P3 and P4 will be closed from August 11 to August 17. During each stage, drivers should park on the levels that remain {{1}}.\n\nBecause the number of available spaces will be limited, we {{2}} encourage staff to carpool or use public transportation during this period.\n\n{{3}} Vehicles left on a closed level after 7 P.M. on the day before work begins there will be towed at the owner's expense.\n\nEmployees with reserved spaces will receive temporary passes for the Fulton Street lot, {{4}} is a five-minute walk from the office park. These passes can be picked up at the security desk starting July 28.\n\nThank you for your understanding.\n\nWestmere Property Management",
+  "k": "모든 직원과 방문객 여러분께 알립니다\n\n웨스트미어 오피스 파크 지하 주차장이 다음 달에 두 단계로 나뉘어 바닥 재포장 공사를 해요. P1층과 P2층은 8월 2일 토요일부터 8월 10일 일요일까지, P3층과 P4층은 8월 11일부터 8월 17일까지 폐쇄돼요. 각 단계 동안 운전자는 열려 있는 층에 주차해야 해요.\n\n이용할 수 있는 주차 공간이 제한되므로, 이 기간에는 카풀을 하거나 대중교통을 이용하시기를 강력히 권해요.\n\n평소 이용하는 층이 폐쇄되기 전에 차량을 옮겨 주세요. 공사가 시작되기 전날 오후 7시 이후에도 폐쇄된 층에 남아 있는 차량은 차주 부담으로 견인돼요.\n\n지정 주차 공간이 있는 직원은 풀턴 스트리트 주차장 임시 출입증을 받게 되는데, 이 주차장은 오피스 파크에서 걸어서 5분 거리예요. 출입증은 7월 28일부터 보안 데스크에서 받을 수 있어요.\n\n양해해 주셔서 감사합니다.\n\n웨스트미어 부동산 관리팀",
+  "qs": [
+   {
+    "c": "어휘",
+    "o": [
+     "closed",
+     "open",
+     "reserved",
+     "crowded"
+    ],
+    "a": 1,
+    "why": "앞 문장에서 단계마다 두 층씩 폐쇄된다고 했어요. 그러니 각 단계 동안에는 '계속 열려 있는(remain open)' 층에 주차해야 해요.",
+    "no": [
+     "폐쇄된 층에는 주차할 수 없고, 셋째 단락에서 폐쇄된 층의 차량은 견인된다고 해요.",
+     "",
+     "reserved(지정된)라면 지정 주차 공간이 있는 사람만 쓸 수 있다는 뜻이 되어, 모든 운전자에게 하는 안내와 맞지 않아요.",
+     "crowded(붐비는) 층에 주차하라는 것은 안내 내용으로 말이 안 돼요."
+    ]
+   },
+   {
+    "c": "품사",
+    "o": [
+     "strong",
+     "strength",
+     "strengthen",
+     "strongly"
+    ],
+    "a": 3,
+    "why": "주어 we와 동사 encourage 사이에서 동사를 꾸미는 자리라 부사 strongly가 맞아요. 'strongly encourage'는 '강력히 권하다'예요.",
+    "no": [
+     "strong은 형용사라 동사를 꾸밀 수 없어요.",
+     "strength는 명사(힘)라 주어와 동사 사이에 들어갈 수 없어요.",
+     "strengthen은 동사라 이미 동사 encourage가 있는 자리에 또 올 수 없어요.",
+     ""
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "Overnight parking will be permitted on all levels throughout August.",
+     "The garage will remain fully open while the work is being done.",
+     "Please move your vehicle before the level you usually use is closed.",
+     "Temporary passes may be used on any level of the garage."
+    ],
+    "a": 2,
+    "why": "바로 뒤 문장이 '공사 전날 오후 7시 이후에 폐쇄된 층에 남은 차량은 견인된다'예요. 그 앞에 '층이 폐쇄되기 전에 차를 옮겨 달라'는 요청이 와야 경고와 자연스럽게 이어져요.",
+    "no": [
+     "폐쇄된 층에 남은 차량은 견인된다고 했으니 '8월 내내 모든 층에 밤샘 주차 가능'은 모순이에요.",
+     "첫 단락에서 단계마다 두 층씩 폐쇄된다고 했으니 모순이에요.",
+     "",
+     "임시 출입증은 풀턴 스트리트 주차장용이라고 했으니 모순이고, 견인 경고와도 이어지지 않아요."
+    ]
+   },
+   {
+    "c": "대명사·관계사",
+    "o": [
+     "which",
+     "where",
+     "who",
+     "what"
+    ],
+    "a": 0,
+    "why": "선행사 the Fulton Street lot(주차장, 사물)을 받고, 빈칸 뒤에 주어가 빠진 채 is가 바로 와요. 콤마 뒤에서 사물을 받는 주격 관계대명사 which가 맞아요.",
+    "no": [
+     "",
+     "where는 관계부사라 뒤에 주어와 동사가 다 갖춰진 문장이 와야 하는데, 여기는 주어가 없어요.",
+     "who는 사람을 받는 관계대명사라 주차장을 가리킬 수 없어요.",
+     "what은 선행사를 포함하므로 앞에 명사(lot)가 있으면 쓸 수 없고, 콤마 뒤 계속적 용법으로도 쓰지 않아요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:24",
+  "type": "이메일",
+  "title": "Heating system inspection",
+  "text": "To: All Tenants, Corbel Tower\nFrom: Lydia Haverford, Facilities Coordinator\nDate: October 14\nSubject: Heating system inspection\n\nDear Tenants,\n\nBefore the cold weather arrives, technicians from Northfield Mechanical will inspect the heating unit in every office in Corbel Tower. The inspections will take place from October 27 to October 31, beginning on the top floor and moving {{1}}.\n\nEach inspection takes about twenty minutes. The technicians will need to {{2}} the wall units in your office, so please make sure that the area in front of them is clear of furniture and boxes. {{3}}\n\nIf no one will be in your office on the scheduled day, a member of building security can let the technicians in. {{4}}, please notify me by October 22 so that I can make the necessary arrangements. A schedule showing the inspection date for each floor is attached.\n\nThank you for your cooperation.\n\nLydia Haverford",
+  "k": "수신: 코벨 타워 전 입주사\n발신: 리디아 해버퍼드, 시설 관리 담당\n날짜: 10월 14일\n제목: 난방 시스템 점검\n\n입주사 여러분께,\n\n추운 날씨가 오기 전에 노스필드 메커니컬의 기술자들이 코벨 타워의 모든 사무실 난방기를 점검할 예정이에요. 점검은 10월 27일부터 10월 31일까지 진행되며, 꼭대기 층에서 시작해 아래층으로 내려가요.\n\n점검은 한 곳당 약 20분이 걸려요. 기술자들이 사무실의 벽걸이 난방기에 접근해야 하니, 난방기 앞 공간에 가구나 상자가 없도록 해 주세요. 그래야 기술자들이 최대한 빨리 작업을 끝낼 수 있어요.\n\n점검 예정일에 사무실에 아무도 없을 경우에는 건물 보안 직원이 기술자들을 들여보내 드릴 수 있어요. 그런 경우에는 제가 필요한 준비를 할 수 있도록 10월 22일까지 알려 주세요. 층별 점검 날짜가 나온 일정표를 첨부했어요.\n\n협조해 주셔서 감사합니다.\n\n리디아 해버퍼드",
+  "qs": [
+   {
+    "c": "어휘",
+    "o": [
+     "upward",
+     "downward",
+     "outward",
+     "inward"
+    ],
+    "a": 1,
+    "why": "꼭대기 층(the top floor)에서 시작하니 그다음에는 아래층으로 '내려가며(moving downward)' 점검해요.",
+    "no": [
+     "꼭대기 층에서 시작했으니 더 올라갈(upward) 층이 없어요.",
+     "",
+     "outward(바깥쪽으로)는 층을 옮겨 가는 방향을 나타내지 못해요.",
+     "inward(안쪽으로)도 층을 옮겨 가는 방향이 아니에요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "access",
+     "admit",
+     "enter",
+     "attend"
+    ],
+    "a": 0,
+    "why": "뒤에서 난방기 앞을 비워 달라고 하니, 기술자가 난방기에 '접근해야(access)' 한다는 뜻이에요. access는 타동사로 바로 목적어를 가져요.",
+    "no": [
+     "",
+     "admit은 '(사람을) 들여보내다, 인정하다'라서 난방기를 목적어로 쓰기 어색해요.",
+     "enter는 '(장소에) 들어가다'라서 벽걸이 난방기 안으로 들어간다는 이상한 뜻이 돼요.",
+     "attend는 '(회의·행사에) 참석하다'라서 난방기와 맞지 않아요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "Because of this, each inspection will take at least two hours.",
+     "The technicians will not need to enter individual offices.",
+     "The inspections have therefore been postponed until next spring.",
+     "This will allow the technicians to finish their work as quickly as possible."
+    ],
+    "a": 3,
+    "why": "앞 문장에서 난방기 앞 공간을 비워 달라고 했어요. '이렇게 하면(This) 기술자들이 최대한 빨리 작업을 끝낼 수 있다'가 그 요청의 이유라서 자연스럽게 이어져요.",
+    "no": [
+     "같은 단락 첫 문장에서 점검은 약 20분 걸린다고 했으니 모순이에요.",
+     "바로 앞에서 사무실 안 벽걸이 난방기에 접근해야 한다고 했으니 모순이에요.",
+     "첫 단락에서 10월 27일~31일에 점검한다고 했으니 '내년 봄으로 미뤘다'는 모순이에요.",
+     ""
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "In contrast",
+     "For example",
+     "In that case",
+     "Otherwise"
+    ],
+    "a": 2,
+    "why": "앞 문장은 '점검일에 사무실에 아무도 없을 경우 보안 직원이 들여보낸다'예요. 뒤 문장은 바로 그 경우에 할 일(10월 22일까지 알리기)이라 In that case(그런 경우에는)가 맞아요.",
+    "no": [
+     "'이와 대조적으로'인데, 두 문장은 반대되는 내용이 아니라 같은 상황에 대한 안내예요.",
+     "알려 달라는 요청은 앞 문장의 예시가 아니에요.",
+     "",
+     "'그렇지 않으면(사무실에 사람이 있으면)' 알려 달라는 뜻이 되어 논리가 맞지 않아요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:25",
+  "type": "메모",
+  "title": "Lighting upgrade",
+  "text": "MEMO\nTo: All Staff\nFrom: Gavin Achterberg, Facilities Manager\nDate: April 4\nSubject: Lighting upgrade\n\nOver the next three weekends, electricians will replace the lighting on all five floors of our building with energy-efficient LED fixtures. Work on the first floor {{1}} on Saturday, April 12, and the entire project should be finished by April 27.\n\nThe new lights are equipped with motion sensors that turn them off automatically when a room is empty. {{2}}, the system is expected to cut our electricity use for lighting by nearly half.\n\nBecause the work will take place on weekends, normal business operations should not be {{3}}. However, employees who plan to work on a Saturday or Sunday during this period should check with me first. {{4}}\n\nPlease direct any questions to me at extension 305.",
+  "k": "메모\n수신: 전 직원\n발신: 개빈 악터버그, 시설 관리 매니저\n날짜: 4월 4일\n제목: 조명 교체\n\n앞으로 세 번의 주말 동안 전기 기사들이 우리 건물 다섯 개 층의 조명을 모두 에너지 효율이 높은 LED 조명으로 교체할 예정이에요. 1층 작업은 4월 12일 토요일에 시작하고, 전체 작업은 4월 27일까지 끝날 예정이에요.\n\n새 조명에는 방이 비면 자동으로 불을 끄는 동작 감지 센서가 달려 있어요. 그 결과 조명에 쓰는 전기 사용량이 거의 절반으로 줄어들 것으로 예상돼요.\n\n작업은 주말에 진행되므로 평소 업무에는 지장이 없을 거예요. 하지만 이 기간에 토요일이나 일요일에 근무할 계획인 직원은 먼저 저에게 확인해 주세요. 전기 기사들이 작업하는 동안 건물 일부 구역이 폐쇄될 수 있어요.\n\n궁금한 점은 내선 305번으로 저에게 문의해 주세요.",
+  "qs": [
+   {
+    "c": "동사",
+    "o": [
+     "will begin",
+     "began",
+     "has begun",
+     "had begun"
+    ],
+    "a": 0,
+    "why": "메모 날짜가 4월 4일이고 작업은 4월 12일 토요일이라 앞으로의 일이에요. 그래서 미래 시제 will begin이 맞아요.",
+    "no": [
+     "",
+     "과거 시제라 메모 날짜(4월 4일)보다 뒤인 4월 12일의 일과 맞지 않아요.",
+     "현재완료는 이미 시작된 일을 말하는데, 작업은 아직 시작 전이에요.",
+     "과거완료는 과거의 어느 시점보다 앞선 일을 말하므로 앞으로의 일과 맞지 않아요."
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "Instead",
+     "In contrast",
+     "As a result",
+     "Even so"
+    ],
+    "a": 2,
+    "why": "앞 문장은 '빈방에서 자동으로 꺼지는 센서'라는 원인, 뒤 문장은 '전기 사용량이 절반 가까이 준다'는 결과예요. 그래서 As a result(그 결과)가 맞아요.",
+    "no": [
+     "'대신에'라서 앞의 내용을 다른 것으로 바꾼다는 뜻인데, 전기 절약은 센서를 대신하는 것이 아니에요.",
+     "'이와 대조적으로'는 반대 내용을 이을 때 쓰는데, 두 문장은 원인과 결과예요.",
+     "",
+     "'그렇더라도'는 예상과 반대되는 결과에 쓰는데, 전기 절약은 센서에서 당연히 예상되는 결과예요."
+    ]
+   },
+   {
+    "c": "어휘",
+    "o": [
+     "disrupted",
+     "distributed",
+     "dismissed",
+     "disclosed"
+    ],
+    "a": 0,
+    "why": "작업이 주말에 진행되니 평일 업무가 '방해받지(disrupted)' 않는다는 뜻이 맞아요. 'business operations are disrupted'는 '업무에 지장이 생기다'예요.",
+    "no": [
+     "",
+     "distribute는 '나누어 주다, 배포하다'라서 업무가 배포된다는 어색한 뜻이 돼요.",
+     "dismiss는 '해고하다, 묵살하다'라서 업무와 맞지 않아요.",
+     "disclose는 '공개하다'라서 업무가 공개되지 않는다는 엉뚱한 뜻이 돼요."
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "All staff will therefore be required to work on Saturday, April 12.",
+     "The building will be closed to everyone for the entire month of April.",
+     "Some areas of the building may be closed while the electricians are working.",
+     "The motion sensors will be installed next year instead."
+    ],
+    "a": 2,
+    "why": "앞 문장은 '주말에 일할 계획이 있으면 먼저 확인하라'예요. 그 이유로 '작업 중에는 일부 구역이 폐쇄될 수 있다'가 이어져야 자연스러워요.",
+    "no": [
+     "주말 근무는 '계획이 있는 직원'의 일이라고 했으니 '전 직원이 토요일에 근무해야 한다'는 맞지 않아요.",
+     "평소 업무에 지장이 없다고 했으니 '4월 내내 건물을 폐쇄한다'는 모순이에요.",
+     "",
+     "둘째 단락에서 새 조명에 센서가 달려 있다고 했으니 '센서는 내년에 설치한다'는 모순이에요."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6:26",
+  "type": "광고",
+  "title": "Office space at Harwick Commons",
+  "text": "Office Space Available at Harwick Commons\n\nLooking for a new home for your business? Harwick Commons, a newly renovated four-story building in the heart of the Dalton business district, now has several suites available for lease. Suites range in size from 80 to 400 square meters and can be {{1}} to suit the needs of your team.\n\nAll tenants enjoy access to a shared rooftop terrace, two fully equipped conference rooms, and a staffed reception desk. {{2}} The building is also just a three-minute walk from Dalton Station, {{3}} it easy for employees and clients to reach.\n\n{{4}}, businesses that sign a lease of three years or longer before June 30 will receive their first month rent-free. To arrange a tour, call our leasing office at 555-0129.",
+  "k": "하윅 커먼스 사무실 임대 안내\n\n회사의 새 보금자리를 찾고 계신가요? 돌턴 업무 지구 중심부에 있는 최근 리모델링을 마친 4층 건물 하윅 커먼스에 지금 임대 가능한 사무실이 여러 곳 있어요. 사무실 크기는 80제곱미터부터 400제곱미터까지 다양하며, 팀의 필요에 맞게 맞춤 구성할 수 있어요.\n\n모든 입주사는 공용 옥상 테라스, 장비를 완비한 회의실 두 곳, 직원이 상주하는 안내 데스크를 이용할 수 있어요. 최대 120대를 세울 수 있는 안전한 지하 주차장도 있어요. 건물은 돌턴 역에서 걸어서 3분 거리라서 직원과 고객이 오기에도 편해요.\n\n게다가 6월 30일 전에 3년 이상 임대 계약을 맺는 기업은 첫 달 임대료가 무료예요. 둘러보기를 예약하시려면 임대 사무소(555-0129)로 전화해 주세요.",
+  "qs": [
+   {
+    "c": "어휘",
+    "o": [
+     "accustomed",
+     "consumed",
+     "assumed",
+     "customized"
+    ],
+    "a": 3,
+    "why": "사무실을 '팀의 필요에 맞게 맞춤 구성할 수 있다'는 뜻이라 customize(맞춤 제작하다)의 과거분사 customized가 맞아요.",
+    "no": [
+     "accustomed는 'be accustomed to(~에 익숙하다)'로 사람에게 쓰고, 사무실이 익숙해진다는 뜻은 말이 안 돼요.",
+     "consume은 '소비하다'라서 사무실이 소비된다는 엉뚱한 뜻이 돼요.",
+     "assume은 '추정하다, (책임을) 맡다'라서 사무실과 맞지 않아요.",
+     ""
+    ]
+   },
+   {
+    "c": "문장 넣기",
+    "o": [
+     "Unfortunately, all of the suites have already been leased.",
+     "Secure underground parking is available for up to 120 vehicles.",
+     "Tenants must rent meeting space at a nearby hotel.",
+     "The building is scheduled to be torn down next year."
+    ],
+    "a": 1,
+    "why": "앞 문장은 입주사가 쓸 수 있는 시설을 나열하고, 뒤 문장은 '건물은 또한(also) 역에서 가깝다'예요. 그 사이에 '지하 주차장도 있다'가 와야 차로 오는 경우에 이어 기차로 오는 경우까지 편리함을 차례로 말하게 돼요.",
+    "no": [
+     "첫 단락에서 지금 임대 가능한 사무실이 여러 곳 있다고 했으니 모순이에요.",
+     "",
+     "바로 앞에서 장비를 갖춘 회의실 두 곳이 있다고 했으니 모순이에요.",
+     "최근 리모델링한 건물을 임대하는 광고라서 '내년에 철거된다'는 맞지 않아요."
+    ]
+   },
+   {
+    "c": "준동사·비교",
+    "o": [
+     "makes",
+     "made",
+     "to make",
+     "making"
+    ],
+    "a": 3,
+    "why": "앞 문장은 이미 동사 is를 갖춘 완전한 문장이고, 콤마 뒤는 그 결과를 덧붙이는 분사구문이에요. '그래서 ~을 쉽게 만든다'는 능동의 뜻이라 현재분사 making이 맞아요(make + it + easy + to부정사).",
+    "no": [
+     "makes는 동사라 접속사 없이 콤마 뒤에 두 번째 동사로 올 수 없어요.",
+     "made는 과거분사라면 수동 의미가 되어 뒤의 목적어 it과 맞지 않고, 과거 동사라면 접속사가 없어 쓸 수 없어요.",
+     "to make는 '~하기 위해'라는 목적이 되어, 건물이 역에서 가까운 '목적'이 직원이 오기 쉽게 하는 것이라는 어색한 뜻이 돼요.",
+     ""
+    ]
+   },
+   {
+    "c": "연결어",
+    "o": [
+     "In addition",
+     "As a result",
+     "Instead",
+     "For example"
+    ],
+    "a": 0,
+    "why": "앞 단락은 시설과 교통 같은 장점을 말하고, 이 문장은 '첫 달 임대료 무료'라는 혜택을 하나 더 보태요. 그래서 In addition(게다가)이 맞아요.",
+    "no": [
+     "",
+     "임대료 할인은 역에서 가깝다는 사실의 결과가 아니에요.",
+     "'대신에'라서 앞의 장점을 다른 것으로 바꾼다는 뜻이 되는데, 할인은 앞의 장점에 더해지는 혜택이에요.",
+     "임대료 할인은 앞에서 말한 시설이나 교통의 예시가 아니에요."
+    ]
+   }
+  ]
+ }
+]

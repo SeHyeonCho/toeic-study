@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "p5:151",
+  "c": "어휘",
+  "q": "There was ------- interest in the Saturday leadership workshop, so it was canceled.",
+  "o": [
+   "little",
+   "few",
+   "many",
+   "several"
+  ],
+  "a": 0,
+  "k": "토요일 리더십 워크숍에 대한 관심이 거의 없어서 워크숍이 취소되었다.",
+  "clue": "셀 수 없는 명사 interest + so it was canceled",
+  "why": "interest는 셀 수 없는 명사이고, 취소되었다는 결과로 보아 '거의 없는'이라는 뜻의 little이 맞아요.",
+  "no": [
+   "",
+   "few는 셀 수 있는 복수명사 앞에 써요. interest(관심)는 셀 수 없는 명사예요.",
+   "many는 셀 수 있는 복수명사 앞에 쓰고, 관심이 많았다면 취소될 이유도 없어요.",
+   "several(몇몇의)은 셀 수 있는 복수명사 앞에 써요."
+  ]
+ },
+ {
+  "id": "p5:152",
+  "c": "어휘",
+  "q": "Applicants who do not ------- the minimum requirements will not be invited for an interview.",
+  "o": [
+   "arrive",
+   "comply",
+   "meet",
+   "gain"
+  ],
+  "a": 2,
+  "k": "최소 자격 요건을 충족하지 못하는 지원자는 면접에 초대되지 않는다.",
+  "clue": "___ the minimum requirements (요건을 충족하다)",
+  "why": "meet the requirements는 '요건을 충족하다'라는 굳어진 표현이에요.",
+  "no": [
+   "arrive는 자동사라 목적어를 바로 받지 못해요(arrive at).",
+   "comply는 자동사라 목적어를 바로 받지 못해요(comply with the requirements).",
+   "",
+   "gain(얻다)은 requirements(자격 요건)와 어울리지 않아요."
+  ]
+ },
+ {
+  "id": "p5:153",
+  "c": "어휘",
+  "q": "The hiring manager will ------- interviews with the five finalists next week.",
+  "o": [
+   "proceed",
+   "conduct",
+   "occur",
+   "achieve"
+  ],
+  "a": 1,
+  "k": "채용 담당 관리자는 다음 주에 최종 후보 다섯 명과 면접을 진행할 것이다.",
+  "clue": "___ interviews (면접을 실시하다)",
+  "why": "conduct an interview는 '면접을 실시하다'라는 굳어진 표현이에요.",
+  "no": [
+   "proceed는 자동사라 목적어를 받지 못해요(proceed with).",
+   "",
+   "occur(일어나다)는 자동사라 목적어를 받지 못해요.",
+   "achieve(성취하다)는 목표·결과와 어울리고 interviews와는 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:154",
+  "c": "어휘",
+  "q": "Mr. Adeyemi learned about the ------- in the accounting department from a former colleague.",
+  "o": [
+   "occupancy",
+   "tenancy",
+   "residency",
+   "vacancy"
+  ],
+  "a": 3,
+  "k": "아데예미 씨는 예전 동료에게서 회계 부서의 빈자리(결원)에 대해 들었다.",
+  "clue": "the ___ in the accounting department",
+  "why": "부서의 '빈자리, 결원'을 뜻하는 vacancy가 맞아요.",
+  "no": [
+   "occupancy는 (호텔·건물의) 점유·투숙을 뜻해요.",
+   "tenancy는 (집·건물의) 임차, 임차 기간을 뜻해요.",
+   "residency는 거주, 레지던트 근무 기간을 뜻해 부서와 어울리지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:155",
+  "c": "어휘",
+  "q": "To ------- experienced workers, Corlan Foods raised wages by 5 percent last year.",
+  "o": [
+   "remain",
+   "reside",
+   "recover",
+   "retain"
+  ],
+  "a": 3,
+  "k": "숙련된 직원들을 붙잡아 두기 위해 코를란 푸드는 작년에 임금을 5퍼센트 인상했다.",
+  "clue": "To ___ experienced workers + raised wages",
+  "why": "임금을 올린 목적이니 '(직원을) 계속 보유하다, 붙잡아 두다'라는 뜻의 retain이 맞아요.",
+  "no": [
+   "remain(남아 있다)은 자동사라 목적어를 받지 못해요.",
+   "reside(거주하다)는 자동사이고 뜻도 맞지 않아요.",
+   "recover(회복하다, 되찾다)는 직원과 어울리지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:156",
+  "c": "어휘",
+  "q": "Part-time employees are not ------- for the annual performance bonus.",
+  "o": [
+   "eligible",
+   "capable",
+   "possible",
+   "probable"
+  ],
+  "a": 0,
+  "k": "시간제 직원은 연간 성과 보너스를 받을 자격이 없다.",
+  "clue": "be ___ for (~의 자격이 있는)",
+  "why": "be eligible for는 '~을 받을 자격이 있다'라는 표현이에요.",
+  "no": [
+   "",
+   "capable은 be capable of(~할 능력이 있는)로 쓰고 for와 쓰지 않아요.",
+   "possible(가능한)은 사람을 주어로 쓰지 않아요.",
+   "probable(있음 직한)은 사람 주어와 for 뒤의 보너스와 어울리지 않아요."
+  ]
+ },
+ {
+  "id": "p5:157",
+  "c": "어휘",
+  "q": "Attendance at the quarterly fire safety briefing is ------- for all warehouse staff.",
+  "o": [
+   "dependent",
+   "reluctant",
+   "mandatory",
+   "punctual"
+  ],
+  "a": 2,
+  "k": "분기별 화재 안전 브리핑 참석은 모든 창고 직원에게 의무다.",
+  "clue": "Attendance is ___ for all staff",
+  "why": "참석이 모든 직원에게 '의무적인'이라는 뜻의 mandatory가 맞아요.",
+  "no": [
+   "dependent는 be dependent on(~에 의존하는)으로 쓰고 뜻도 맞지 않아요.",
+   "reluctant(꺼리는)는 사람의 태도를 나타내서 attendance를 주어로 쓰지 않아요.",
+   "",
+   "punctual(시간을 지키는)은 사람에게 쓰고 attendance와 어울리지 않아요."
+  ]
+ },
+ {
+  "id": "p5:158",
+  "c": "어휘",
+  "q": "All staff members must ------- to the revised attendance policy.",
+  "o": [
+   "obey",
+   "adhere",
+   "follow",
+   "observe"
+  ],
+  "a": 1,
+  "k": "모든 직원은 개정된 근태 규정을 준수해야 한다.",
+  "clue": "___ to the policy (뒤에 to)",
+  "why": "뒤에 to가 있으니 adhere to(~을 준수하다)가 맞아요. 나머지는 모두 타동사라 to 없이 목적어를 받아요.",
+  "no": [
+   "obey는 타동사라 전치사 to 없이 바로 목적어를 받아요.",
+   "",
+   "follow도 타동사라 to 없이 목적어를 받아요.",
+   "observe(준수하다)도 타동사라 to가 필요 없어요."
+  ]
+ },
+ {
+  "id": "p5:159",
+  "c": "어휘",
+  "q": "The company's high staff ------- has led to rising recruitment costs.",
+  "o": [
+   "takeover",
+   "turnover",
+   "handover",
+   "leftover"
+  ],
+  "a": 1,
+  "k": "회사의 높은 직원 이직률이 채용 비용 증가로 이어졌다.",
+  "clue": "high staff ___ → recruitment costs",
+  "why": "staff turnover는 '직원 이직률'이라 채용 비용이 늘어난 원인으로 맞아요.",
+  "no": [
+   "takeover는 (회사) 인수를 뜻해요.",
+   "",
+   "handover는 (업무) 인계를 뜻해요.",
+   "leftover는 남은 음식, 나머지를 뜻해요."
+  ]
+ },
+ {
+  "id": "p5:160",
+  "c": "어휘",
+  "q": "The next training workshop is ------- scheduled for April 12, but the date may change.",
+  "o": [
+   "reluctantly",
+   "exclusively",
+   "previously",
+   "tentatively"
+  ],
+  "a": 3,
+  "k": "다음 교육 워크숍은 4월 12일로 잠정적으로 잡혀 있지만 날짜가 바뀔 수 있다.",
+  "clue": "but the date may change",
+  "why": "날짜가 바뀔 수 있다고 했으니 '잠정적으로'라는 뜻의 tentatively가 맞아요.",
+  "no": [
+   "reluctantly(마지못해)는 일정이 잡힌 방식과 어울리지 않아요.",
+   "exclusively(독점적으로, 오로지)는 뜻이 맞지 않아요.",
+   "previously(이전에)는 현재 시제 is scheduled, 그리고 바뀔 수 있다는 뒷부분과 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:161",
+  "c": "어휘",
+  "q": "The new training room is large enough to ------- up to forty participants.",
+  "o": [
+   "accommodate",
+   "assign",
+   "enroll",
+   "attend"
+  ],
+  "a": 0,
+  "k": "새 교육실은 최대 40명의 참가자를 수용할 만큼 넓다.",
+  "clue": "large enough to ___ up to forty participants",
+  "why": "공간이 사람을 '수용하다'라는 뜻의 accommodate가 맞아요.",
+  "no": [
+   "",
+   "assign(배정하다)은 방이 사람을 수용한다는 뜻이 되지 않아요.",
+   "enroll(등록시키다)은 방이 주어일 때 어울리지 않아요.",
+   "attend(참석하다)는 방이 주어가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:162",
+  "c": "어휘",
+  "q": "New employees must submit their tax forms ------- 30 days of their start date.",
+  "o": [
+   "during",
+   "along",
+   "within",
+   "among"
+  ],
+  "a": 2,
+  "k": "신입 직원은 근무 시작일로부터 30일 이내에 세금 서류를 제출해야 한다.",
+  "clue": "___ 30 days of (~로부터 30일 이내)",
+  "why": "within + 기간 + of는 '~로부터 …이내에'라는 뜻이에요.",
+  "no": [
+   "during 뒤에는 기간을 나타내는 명사(the meeting 등)가 오고, '30 days of ~' 구조와 쓰지 않아요.",
+   "along(~을 따라)은 길·선과 함께 써요.",
+   "",
+   "among(~ 사이에)은 셋 이상의 사람·사물 사이를 뜻해요."
+  ]
+ },
+ {
+  "id": "p5:163",
+  "c": "어휘",
+  "q": "Trainees will receive regular feedback from their mentors ------- the six-month probation period.",
+  "o": [
+   "among",
+   "beside",
+   "throughout",
+   "toward"
+  ],
+  "a": 2,
+  "k": "수습 직원들은 6개월 수습 기간 내내 멘토에게서 정기적으로 피드백을 받는다.",
+  "clue": "___ the six-month period (기간 내내)",
+  "why": "기간 앞에서 '~ 내내'를 뜻하는 throughout이 맞아요.",
+  "no": [
+   "among은 셋 이상의 사람·사물 '사이에'라서 기간 앞에 쓰지 않아요.",
+   "beside(~ 옆에)는 장소를 나타내요.",
+   "",
+   "toward(~ 쪽으로, ~ 무렵)는 '기간 내내'라는 뜻이 되지 않아요."
+  ]
+ },
+ {
+  "id": "p5:164",
+  "c": "어휘",
+  "q": "All candidates must pass a background check ------- their first day of employment.",
+  "o": [
+   "except for",
+   "prior to",
+   "on behalf of",
+   "in charge of"
+  ],
+  "a": 1,
+  "k": "모든 지원자는 첫 근무일 전에 신원 조회를 통과해야 한다.",
+  "clue": "___ their first day (~ 전에)",
+  "why": "prior to는 before와 같은 뜻인 '~ 전에'라서 첫 근무일 앞에 맞아요.",
+  "no": [
+   "except for(~을 제외하고)는 뜻이 맞지 않아요.",
+   "",
+   "on behalf of(~을 대신하여)는 뜻이 맞지 않아요.",
+   "in charge of(~을 맡은)는 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:165",
+  "c": "어휘",
+  "q": "------- completion of the course, participants will receive a certificate signed by the training director.",
+  "o": [
+   "Across",
+   "Among",
+   "Toward",
+   "Upon"
+  ],
+  "a": 3,
+  "k": "과정을 수료하면 참가자들은 교육 책임자가 서명한 수료증을 받게 된다.",
+  "clue": "___ completion of (~하자마자, ~하면)",
+  "why": "upon completion of는 '~을 마치면, 마치자마자'라는 굳어진 표현이에요.",
+  "no": [
+   "Across(~을 가로질러)는 장소·범위에 써요.",
+   "Among(~ 사이에)은 셋 이상의 대상 사이를 뜻해요.",
+   "Toward(~ 쪽으로)는 '완료하자마자'라는 뜻이 되지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:166",
+  "c": "어휘",
+  "q": "Please direct any questions ------- the new health insurance plan to Ms. Moreau in Human Resources.",
+  "o": [
+   "regarding",
+   "concerned",
+   "considering",
+   "according"
+  ],
+  "a": 0,
+  "k": "새 건강 보험 제도에 관한 질문은 인사부의 모로 씨에게 해 주세요.",
+  "clue": "questions ___ the plan (~에 관한)",
+  "why": "regarding은 about과 같은 뜻인 '~에 관한' 전치사예요.",
+  "no": [
+   "",
+   "concerned는 형용사·과거분사라 '~에 관한'이라는 뜻으로 명사 앞에 바로 쓰지 않아요(concerning은 가능).",
+   "considering은 '~을 고려하면'이라는 뜻이라 맞지 않아요.",
+   "according은 according to로 써야 하고 뜻도 '~에 따르면'이에요."
+  ]
+ },
+ {
+  "id": "p5:167",
+  "c": "연결어",
+  "q": "Temporary workers will remain on the assembly project ------- the end of June.",
+  "o": [
+   "by",
+   "until",
+   "within",
+   "since"
+  ],
+  "a": 1,
+  "k": "임시 직원들은 6월 말까지 조립 프로젝트에 남아 있을 것이다.",
+  "clue": "remain(계속) + ___ the end of June",
+  "why": "remain처럼 계속되는 상태는 '~까지 계속'을 뜻하는 until과 써요.",
+  "no": [
+   "by는 '~까지 (완료)'라서 remain처럼 계속되는 동작과 쓰지 않아요.",
+   "",
+   "within 뒤에는 기간(two weeks 등)이 오고 the end of June과 쓰지 않아요.",
+   "since(~ 이후로)는 미래 시제 will remain과 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:168",
+  "c": "품사",
+  "q": "Ms. Lindqvist is ------- regarded as one of the most effective trainers in the region.",
+  "o": [
+   "widely",
+   "wide",
+   "width",
+   "widen"
+  ],
+  "a": 0,
+  "k": "린드크비스트 씨는 그 지역에서 가장 유능한 교육 강사 중 한 명으로 널리 여겨진다.",
+  "clue": "is ___ regarded (be와 p.p. 사이)",
+  "why": "be동사와 과거분사 regarded 사이는 부사 자리라 widely가 맞아요.",
+  "no": [
+   "",
+   "wide는 형용사라 과거분사 regarded를 꾸밀 수 없어요.",
+   "width는 명사(폭)예요.",
+   "widen은 동사(넓히다)라 be와 과거분사 사이에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:169",
+  "c": "품사",
+  "q": "The new performance review system was introduced with considerable ------- from team leaders.",
+  "o": [
+   "resist",
+   "resistant",
+   "resisted",
+   "resistance"
+  ],
+  "a": 3,
+  "k": "새 성과 평가 제도는 팀장들의 상당한 반발 속에 도입되었다.",
+  "clue": "with considerable ___ (전치사 + 형용사 + 명사)",
+  "why": "전치사 with와 형용사 considerable 뒤는 명사 자리라 resistance(반발)가 맞아요.",
+  "no": [
+   "resist는 동사라 형용사 considerable 뒤에 올 수 없어요.",
+   "resistant는 형용사라 형용사 뒤 명사 자리에 맞지 않아요.",
+   "resisted는 동사의 과거·과거분사형이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:170",
+  "c": "품사",
+  "q": "Most participants found the online safety course ------- and easy to follow.",
+  "o": [
+   "access",
+   "accessibly",
+   "accessible",
+   "accessibility"
+  ],
+  "a": 2,
+  "k": "대부분의 참가자는 온라인 안전 교육 과정이 이용하기 쉽고 따라가기 쉽다고 생각했다.",
+  "clue": "found + 목적어 + ___ and easy (형용사 보어)",
+  "why": "find + 목적어 + 형용사 구조이고 and 뒤의 easy와 나란히 놓이니 형용사 accessible이 맞아요.",
+  "no": [
+   "access는 명사·동사라 목적격 보어로 course를 설명할 수 없어요.",
+   "accessibly는 부사라 목적격 보어가 될 수 없어요.",
+   "",
+   "accessibility는 명사(접근성)라 course를 설명하는 보어로 맞지 않고, easy와도 연결되지 않아요."
+  ]
+ },
+ {
+  "id": "p5:171",
+  "c": "품사",
+  "q": "Haverton Bank works hard to keep its salaries ------- with those offered by larger firms.",
+  "o": [
+   "compete",
+   "competitively",
+   "competitive",
+   "competition"
+  ],
+  "a": 2,
+  "k": "해버턴 은행은 급여를 더 큰 회사들이 주는 급여에 뒤지지 않게 유지하려고 노력한다.",
+  "clue": "keep + 목적어 + ___ (형용사 보어)",
+  "why": "keep + 목적어 + 형용사 구조라 형용사 competitive(경쟁력 있는)가 맞아요.",
+  "no": [
+   "compete는 동사라 목적격 보어 자리에 올 수 없어요.",
+   "competitively는 부사라 목적격 보어가 될 수 없어요.",
+   "",
+   "competition은 명사(경쟁)라 salaries를 설명하지 못해요."
+  ]
+ },
+ {
+  "id": "p5:172",
+  "c": "품사",
+  "q": "Employees who are ------- in joining the mentoring program should contact Ms. Varga by Friday.",
+  "o": [
+   "interesting",
+   "interest",
+   "interestingly",
+   "interested"
+  ],
+  "a": 3,
+  "k": "멘토링 프로그램에 참여하는 데 관심이 있는 직원은 금요일까지 바르가 씨에게 연락해야 한다.",
+  "clue": "사람 주어 + are ___ in (감정 분사)",
+  "why": "사람이 관심을 '느끼는' 것이라 과거분사 interested가 맞아요. be interested in은 '~에 관심이 있다'예요.",
+  "no": [
+   "interesting은 '흥미를 주는'이라 사람이 흥미를 느끼는 뜻이 되지 않아요.",
+   "interest는 명사·동사라 be와 in 사이에 맞지 않아요.",
+   "interestingly는 부사라 보어가 될 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:173",
+  "c": "품사",
+  "q": "------- to the company's dress code are described in the updated employee handbook.",
+  "o": [
+   "Revisions",
+   "Revise",
+   "Revised",
+   "Revisable"
+  ],
+  "a": 0,
+  "k": "회사 복장 규정의 변경 사항은 개정된 직원 안내서에 설명되어 있다.",
+  "clue": "___ to the dress code + are (주어 자리, 복수)",
+  "why": "복수 동사 are의 주어 자리라 복수 명사 Revisions(수정 사항)가 맞아요.",
+  "no": [
+   "",
+   "Revise는 동사원형이라 문장의 주어가 될 수 없어요.",
+   "Revised는 과거분사라 혼자 주어가 될 수 없어요.",
+   "Revisable은 형용사라 주어가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:174",
+  "c": "품사",
+  "q": "Bayfield Hospital is looking for a ------- qualified nurse to lead its new training unit.",
+  "o": [
+   "high",
+   "highly",
+   "height",
+   "heighten"
+  ],
+  "a": 1,
+  "k": "베이필드 병원은 새 교육 부서를 이끌 매우 자격이 뛰어난 간호사를 찾고 있다.",
+  "clue": "a ___ qualified nurse (형용사 앞)",
+  "why": "형용사 qualified를 꾸미는 부사 자리라 highly가 맞아요. highly qualified는 '자격이 매우 뛰어난'이에요.",
+  "no": [
+   "high는 형용사라 형용사 qualified를 꾸밀 수 없어요.",
+   "",
+   "height는 명사(높이)예요.",
+   "heighten은 동사(높이다)예요."
+  ]
+ },
+ {
+  "id": "p5:175",
+  "c": "품사",
+  "q": "The HR team will ------- review all time-off requests submitted during the holiday season.",
+  "o": [
+   "individually",
+   "individual",
+   "individuality",
+   "individualize"
+  ],
+  "a": 0,
+  "k": "인사팀은 연휴 기간에 제출된 모든 휴가 신청을 하나하나 검토할 것이다.",
+  "clue": "will ___ review (조동사와 동사원형 사이)",
+  "why": "조동사 will과 동사 review 사이는 부사 자리라 individually가 맞아요.",
+  "no": [
+   "",
+   "individual은 형용사·명사라 동사 review를 꾸밀 수 없어요.",
+   "individuality는 명사(개성)예요.",
+   "individualize는 동사라 will과 review 사이에 또 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:176",
+  "c": "품사",
+  "q": "All new hires must attend a two-hour ------- on workplace safety during their first week.",
+  "o": [
+   "orient",
+   "orientation",
+   "oriented",
+   "orientate"
+  ],
+  "a": 1,
+  "k": "모든 신입 직원은 첫 주에 직장 안전에 관한 두 시간짜리 오리엔테이션에 참석해야 한다.",
+  "clue": "a two-hour ___ on (관사 + 형용사 + 명사)",
+  "why": "관사 a와 형용사 two-hour 뒤, attend의 목적어 자리라 명사 orientation이 맞아요.",
+  "no": [
+   "orient는 동사라 관사 a와 형용사 two-hour 뒤에 올 수 없어요.",
+   "",
+   "oriented는 과거분사·형용사라 명사 자리에 맞지 않아요.",
+   "orientate는 동사예요."
+  ]
+ },
+ {
+  "id": "p5:177",
+  "c": "품사",
+  "q": "Each ------- will be asked to complete a short writing test before the interview.",
+  "o": [
+   "application",
+   "apply",
+   "applied",
+   "applicant"
+  ],
+  "a": 3,
+  "k": "지원자는 각자 면접 전에 짧은 작문 시험을 치르도록 요청받을 것이다.",
+  "clue": "Each ___ will be asked to complete (사람 명사)",
+  "why": "시험을 치르라는 요청을 받는 것은 사람이라 사람 명사 applicant(지원자)가 맞아요.",
+  "no": [
+   "application(지원서)은 명사지만 시험을 보라는 요청을 받을 수 없어요.",
+   "apply는 동사라 Each 뒤 주어 자리에 올 수 없어요.",
+   "applied는 과거·과거분사형이라 주어가 될 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:178",
+  "c": "품사",
+  "q": "The terms of the revised employment contract seemed ------- to both the union and management.",
+  "o": [
+   "accept",
+   "acceptance",
+   "acceptable",
+   "acceptably"
+  ],
+  "a": 2,
+  "k": "개정된 고용 계약서의 조건은 노조와 경영진 모두에게 받아들일 만해 보였다.",
+  "clue": "seemed ___ to (2형식 동사 + 형용사 보어)",
+  "why": "seem 뒤는 주어를 설명하는 형용사 보어 자리라 acceptable이 맞아요.",
+  "no": [
+   "accept는 동사라 seemed 뒤 보어 자리에 올 수 없어요.",
+   "acceptance는 명사(수락)라 '조건이 수락이다'는 뜻이 되어 맞지 않아요.",
+   "",
+   "acceptably는 부사라 보어가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:179",
+  "c": "동사",
+  "q": "If Dunmore Partners had advertised the position more widely, it ------- more qualified applicants.",
+  "o": [
+   "will attract",
+   "has attracted",
+   "is attracting",
+   "would have attracted"
+  ],
+  "a": 3,
+  "k": "던모어 파트너스가 그 자리를 더 널리 광고했더라면, 더 많은 자격 있는 지원자를 끌어들였을 것이다.",
+  "clue": "If + had advertised (가정법 과거완료)",
+  "why": "If절이 had p.p.인 가정법 과거완료라 주절은 would have p.p.인 would have attracted가 맞아요.",
+  "no": [
+   "will attract는 현재·미래 사실에 쓰여 If + had p.p.(가정법 과거완료)와 맞지 않아요.",
+   "has attracted는 실제 일어난 일을 말하는 현재완료라 가정법 주절이 될 수 없어요.",
+   "is attracting은 현재진행이라 과거 사실의 반대를 나타내지 못해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:180",
+  "c": "동사",
+  "q": "The supervisor had every new forklift operator ------- a short safety video before starting work.",
+  "o": [
+   "watched",
+   "to watch",
+   "watch",
+   "watches"
+  ],
+  "a": 2,
+  "k": "감독관은 모든 신입 지게차 운전자에게 작업을 시작하기 전에 짧은 안전 영상을 보게 했다.",
+  "clue": "had + 목적어 + ___ (사역동사)",
+  "why": "사역동사 have + 목적어 + 동사원형 구조이고, 직원이 영상을 '보는' 능동 관계라 동사원형 watch가 맞아요.",
+  "no": [
+   "사역동사 have + 목적어 + p.p.는 목적어가 '~되는' 경우라, 직원이 영상을 보는 능동 관계와 맞지 않아요.",
+   "have는 사역동사라 목적어 뒤에 to부정사를 쓰지 않아요.",
+   "",
+   "목적어 뒤에 인칭 변화한 동사가 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:181",
+  "c": "동사",
+  "q": "Each of the new sales associates ------- paired with an experienced mentor for the first month.",
+  "o": [
+   "are",
+   "is",
+   "be",
+   "being"
+  ],
+  "a": 1,
+  "k": "신입 영업 사원들은 각자 첫 한 달 동안 경험 많은 멘토와 짝을 이룬다.",
+  "clue": "Each of the ... associates (Each가 주어 → 단수)",
+  "why": "Each of + 복수명사의 주어는 Each라 단수 동사 is가 맞아요.",
+  "no": [
+   "Each of + 복수명사는 Each가 주어라 단수 동사를 써요.",
+   "",
+   "주어 뒤에 시제가 있는 동사가 필요해서 동사원형 be는 안 돼요.",
+   "being은 분사라 문장의 동사가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:182",
+  "c": "동사",
+  "q": "The employee council has requested that overtime hours ------- on a weekly rather than a monthly basis.",
+  "o": [
+   "be calculated",
+   "calculate",
+   "calculating",
+   "to calculate"
+  ],
+  "a": 0,
+  "k": "직원 협의회는 초과 근무 시간을 월 단위가 아니라 주 단위로 계산해 달라고 요청했다.",
+  "clue": "requested that + 주어 + (should) 동사원형, hours는 계산되는 대상",
+  "why": "request 같은 요구 동사 뒤 that절은 (should +) 동사원형을 쓰고, hours가 계산'되는' 것이라 수동 be calculated가 맞아요.",
+  "no": [
+   "",
+   "hours가 계산하는 것이 아니라 계산되는 것이라 능동형은 안 돼요.",
+   "calculating은 분사라 that절의 동사가 될 수 없어요.",
+   "to부정사는 that절의 동사가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:183",
+  "c": "동사",
+  "q": "By the time its new headquarters opens in May, Nordvik Consulting ------- more than forty new staff members.",
+  "o": [
+   "will have hired",
+   "had hired",
+   "hires",
+   "has been hired"
+  ],
+  "a": 0,
+  "k": "5월에 새 본사가 문을 열 때쯤이면 노르드비크 컨설팅은 40명이 넘는 신규 직원을 고용했을 것이다.",
+  "clue": "By the time + 현재 시제(opens, 미래 의미)",
+  "why": "By the time 뒤 현재 시제가 미래를 나타내니, 그때까지 완료될 일은 미래완료 will have hired가 맞아요.",
+  "no": [
+   "",
+   "had hired는 과거완료라 미래(5월)를 기준으로 하는 문장과 맞지 않아요.",
+   "hires는 현재 시제라 '그때까지 완료될 일'을 나타내지 못해요.",
+   "has been hired는 수동이라 회사가 직원을 고용하는 능동 관계와 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:184",
+  "c": "동사",
+  "q": "Only after the three-month probation period ends ------- new employees eligible for paid vacation days.",
+  "o": [
+   "is",
+   "being",
+   "are",
+   "to be"
+  ],
+  "a": 2,
+  "k": "3개월의 수습 기간이 끝난 후에야 신입 직원들은 유급 휴가를 받을 자격이 생긴다.",
+  "clue": "Only after ~ (문장 앞) → 도치: 동사 + 주어",
+  "why": "Only after ~가 문장 앞에 오면 주어와 동사가 도치되고, 주어 new employees가 복수라 are가 맞아요.",
+  "no": [
+   "주어 new employees가 복수라 단수 동사 is는 안 돼요.",
+   "being은 분사라 문장의 동사가 될 수 없어요.",
+   "",
+   "to부정사는 문장의 동사가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:185",
+  "c": "동사",
+  "q": "Free language classes ------- to all employees since the company opened its Seoul office.",
+  "o": [
+   "has offered",
+   "are offering",
+   "will offer",
+   "have been offered"
+  ],
+  "a": 3,
+  "k": "회사가 서울 지사를 연 이후로 무료 어학 수업이 모든 직원에게 제공되어 왔다.",
+  "clue": "since + 과거 시점, 주어 classes는 제공되는 대상",
+  "why": "since와 함께 현재완료를 쓰고, 수업이 '제공되는' 것이라 현재완료 수동 have been offered가 맞아요.",
+  "no": [
+   "주어 classes가 복수이고, 수업이 '제공되는' 수동 관계라 맞지 않아요.",
+   "수업이 제공하는 주체가 아니고, since와 함께 쓰는 현재완료도 아니에요.",
+   "since(~ 이후로)는 미래 시제와 쓰지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:186",
+  "c": "연결어",
+  "q": "------- you have any questions about your benefits enrollment, please call the HR help line at extension 204.",
+  "o": [
+   "Had",
+   "Should",
+   "Were",
+   "Unless"
+  ],
+  "a": 1,
+  "k": "복리후생 가입에 관해 질문이 있으시면 내선 204번 인사부 상담 전화로 연락해 주세요.",
+  "clue": "___ you have (동사원형) ~, please call",
+  "why": "If you should have ~에서 If를 빼고 도치한 Should you have ~(혹시 ~하면)가 맞아요. 뒤에 동사원형 have가 와요.",
+  "no": [
+   "Had로 도치하면 뒤에 과거분사가 와야 해서 have와 맞지 않아요.",
+   "",
+   "Were로 도치하면 뒤에 보어(형용사·명사·분사)나 to부정사가 와야 해서(Were I you, Were it to rain) 동사원형 have와 맞지 않아요.",
+   "Unless(~하지 않으면)는 '질문이 없으면 전화하라'는 뜻이 되어 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:187",
+  "c": "연결어",
+  "q": "------- we known how many people would apply, we would have scheduled more interviewers.",
+  "o": [
+   "If",
+   "Had",
+   "Should",
+   "Unless"
+  ],
+  "a": 1,
+  "k": "얼마나 많은 사람이 지원할지 알았더라면 우리는 면접관을 더 많이 배정했을 것이다.",
+  "clue": "___ we known ~, we would have scheduled (가정법 과거완료 도치)",
+  "why": "If we had known에서 If를 빼고 도치한 Had we known이에요. 주절 would have p.p.와도 맞아요.",
+  "no": [
+   "If 뒤에는 주어 + 동사가 와야 하는데 we known은 동사가 불완전해요(If we had known).",
+   "",
+   "Should 뒤에는 동사원형이 와야 해서 known과 맞지 않아요.",
+   "Unless 뒤에도 완전한 절이 와야 하고 뜻도 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:188",
+  "c": "연결어",
+  "q": "------- Mr. Kowalski had no formal teaching experience, he was hired to run the company's training center.",
+  "o": [
+   "Although",
+   "Despite",
+   "Regardless of",
+   "Because of"
+  ],
+  "a": 0,
+  "k": "코발스키 씨는 정식 강의 경력이 없었지만 회사 교육 센터를 운영하도록 채용되었다.",
+  "clue": "___ + 주어 + 동사(Mr. Kowalski had), 양보",
+  "why": "뒤에 절이 오고 '~했지만'이라는 양보의 뜻이라 접속사 Although가 맞아요.",
+  "no": [
+   "",
+   "Despite는 전치사라 뒤에 절(주어 + 동사)이 올 수 없어요.",
+   "Regardless of도 전치사구라 뒤에 절이 올 수 없어요.",
+   "Because of는 전치사구이고 뜻(~ 때문에)도 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:189",
+  "c": "연결어",
+  "q": "The afternoon orientation session was shortened ------- a scheduled fire drill.",
+  "o": [
+   "because",
+   "although",
+   "due to",
+   "so that"
+  ],
+  "a": 2,
+  "k": "오후 오리엔테이션은 예정된 소방 훈련 때문에 단축되었다.",
+  "clue": "___ + 명사구(a scheduled fire drill)",
+  "why": "뒤에 명사구가 오고 '~ 때문에'라는 뜻이라 전치사 due to가 맞아요.",
+  "no": [
+   "because는 접속사라 뒤에 명사구가 아닌 절이 와야 해요.",
+   "although는 접속사이고 뜻(~이지만)도 맞지 않아요.",
+   "",
+   "so that(~하도록)은 접속사라 뒤에 절이 와야 해요."
+  ]
+ },
+ {
+  "id": "p5:190",
+  "c": "연결어",
+  "q": "The internship program was ------- a success that Vellora Tech plans to double its size next summer.",
+  "o": [
+   "so",
+   "very",
+   "too",
+   "such"
+  ],
+  "a": 3,
+  "k": "그 인턴십 프로그램은 매우 성공적이어서 벨로라 테크는 내년 여름에 규모를 두 배로 늘릴 계획이다.",
+  "clue": "___ a success that (such + a + 명사 + that)",
+  "why": "such + a + 명사 + that은 '너무 ~해서 …하다'라는 뜻이라 such가 맞아요.",
+  "no": [
+   "so는 so + 형용사 + a + 명사 순서로 써서 so a success는 틀려요.",
+   "very는 that절과 짝을 이루지 못하고 명사 앞에 쓸 수 없어요.",
+   "too는 too ~ to 구조로 쓰고 a success 앞에 바로 오지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:191",
+  "c": "연결어",
+  "q": "A recent survey revealed ------- most employees would prefer flexible start times over a higher bonus.",
+  "o": [
+   "what",
+   "which",
+   "who",
+   "that"
+  ],
+  "a": 3,
+  "k": "최근 설문 조사에서 대부분의 직원이 더 높은 보너스보다 유연한 출근 시간을 선호한다는 것이 드러났다.",
+  "clue": "revealed ___ + 완전한 절",
+  "why": "revealed의 목적어 자리이고 뒤에 완전한 절이 와서 명사절 접속사 that이 맞아요.",
+  "no": [
+   "what 뒤에는 불완전한 절이 와야 하는데, 뒤의 절이 완전해요.",
+   "which는 관계대명사나 의문사라 뒤에 완전한 절이 오는 목적어 자리에 맞지 않아요.",
+   "who 뒤에는 주어나 목적어가 빠진 절이 와야 해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:192",
+  "c": "대명사·관계사",
+  "q": "------- is chosen to lead the new training team will report directly to Ms. Ibarra.",
+  "o": [
+   "Anyone",
+   "Whoever",
+   "Whomever",
+   "Those"
+  ],
+  "a": 1,
+  "k": "새 교육팀을 이끌도록 선정되는 사람은 누구든 이바라 씨에게 직접 보고하게 된다.",
+  "clue": "___ is chosen ~ will report (동사 2개 → 주어 역할 복합관계사)",
+  "why": "'~하는 사람은 누구든'이라는 뜻으로 명사절을 이끌면서 is chosen의 주어가 되는 Whoever가 맞아요.",
+  "no": [
+   "Anyone 뒤에 is chosen과 will report 두 동사를 연결할 관계사가 없어요(Anyone who ~).",
+   "",
+   "Whomever는 목적격이라 is chosen의 주어가 될 수 없어요.",
+   "Those는 복수라 is와 맞지 않고, 뒤에 관계사(who)도 필요해요."
+  ]
+ },
+ {
+  "id": "p5:193",
+  "c": "대명사·관계사",
+  "q": "The orientation will take place on March 3, ------- new hires will also receive their laptops and ID badges.",
+  "o": [
+   "when",
+   "where",
+   "which",
+   "what"
+  ],
+  "a": 0,
+  "k": "오리엔테이션은 3월 3일에 열리며, 그날 신입 직원들은 노트북과 사원증도 받게 된다.",
+  "clue": "March 3(시간) + ___ + 완전한 절",
+  "why": "시간을 나타내는 March 3 뒤에 완전한 절이 오니 관계부사 when이 맞아요.",
+  "no": [
+   "",
+   "where는 장소 뒤에 쓰는데, 앞의 말은 날짜(March 3)예요.",
+   "which 뒤에는 불완전한 절이 와야 하는데 뒤의 절이 완전해요(on which는 가능).",
+   "what은 앞에 선행사가 있으면 쓸 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:194",
+  "c": "대명사·관계사",
+  "q": "Of the two finalists, one had more experience, but ------- had stronger leadership skills.",
+  "o": [
+   "another",
+   "others",
+   "the other",
+   "other"
+  ],
+  "a": 2,
+  "k": "최종 후보 두 명 중 한 명은 경력이 더 많았지만, 나머지 한 명은 리더십 역량이 더 뛰어났다.",
+  "clue": "two finalists: one ~, ___ (둘 중 나머지)",
+  "why": "둘 중 하나는 one, 나머지 하나는 the other라 the other가 맞아요.",
+  "no": [
+   "another는 셋 이상 중 '또 다른 하나'라서 둘 중 나머지에는 쓰지 않아요.",
+   "others는 복수라 '둘 중 나머지 한 명'이 될 수 없어요.",
+   "",
+   "other는 형용사로 쓰거나 the other/others 형태로 써야 해서 혼자 주어가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:195",
+  "c": "대명사·관계사",
+  "q": "Mr. Osei ------- reviewed all 120 applications before selecting the candidates for interviews.",
+  "o": [
+   "him",
+   "his",
+   "himself",
+   "he"
+  ],
+  "a": 2,
+  "k": "오세이 씨는 면접 대상자를 고르기 전에 지원서 120건을 모두 직접 검토했다.",
+  "clue": "주어 Mr. Osei + ___ + 동사 (강조)",
+  "why": "주어 바로 뒤에서 '직접'이라고 강조하는 재귀대명사 himself가 맞아요. 빼도 문장이 완전한 강조 용법이에요.",
+  "no": [
+   "him은 목적격이라 주어 뒤에 혼자 올 수 없어요.",
+   "his는 소유격이라 뒤에 명사가 와야 해요.",
+   "",
+   "주어 Mr. Osei가 이미 있어 주격 he를 또 쓸 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:196",
+  "c": "준동사·비교",
+  "q": "Once -------, the revised remote work policy will take effect on March 1.",
+  "o": [
+   "approved",
+   "approve",
+   "approving",
+   "approval"
+  ],
+  "a": 0,
+  "k": "승인되면 개정된 재택근무 정책은 3월 1일부터 시행된다.",
+  "clue": "Once ___, the policy (정책은 승인되는 대상 → p.p.)",
+  "why": "Once it is approved에서 주어와 be동사를 생략한 분사구문이에요. 정책은 승인'되는' 것이라 과거분사 approved가 맞아요.",
+  "no": [
+   "",
+   "Once 뒤 분사구문에 동사원형은 올 수 없어요.",
+   "approving은 능동이라 정책이 '승인하는' 뜻이 되어 맞지 않아요.",
+   "Once 뒤에 명사만 쓰지 않아요(Once approval ~는 틀려요)."
+  ]
+ },
+ {
+  "id": "p5:197",
+  "c": "준동사·비교",
+  "q": "The redesigned onboarding program has proven ------- more effective than the previous one.",
+  "o": [
+   "very",
+   "much",
+   "so",
+   "such"
+  ],
+  "a": 1,
+  "k": "새로 설계된 신입 적응 프로그램은 이전 프로그램보다 훨씬 더 효과적인 것으로 드러났다.",
+  "clue": "___ more effective than (비교급 강조)",
+  "why": "비교급 more effective를 강조하는 말은 much(훨씬)예요. even, far, still도 가능하지만 very는 안 돼요.",
+  "no": [
+   "very는 비교급을 강조하지 못해요.",
+   "",
+   "so는 비교급 앞에서 강조어로 쓰지 않아요.",
+   "such는 명사(구)를 꾸미고 비교급 앞에 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:198",
+  "c": "준동사·비교",
+  "q": "The more thoroughly new hires are trained, the ------- mistakes they make on the job.",
+  "o": [
+   "fewest",
+   "few",
+   "a few",
+   "fewer"
+  ],
+  "a": 3,
+  "k": "신입 직원들이 철저하게 교육받을수록 업무에서 실수를 덜 한다.",
+  "clue": "The more ~, the ___ mistakes (셀 수 있는 명사)",
+  "why": "'The 비교급 ~, the 비교급 …' 구조이고 mistakes가 셀 수 있는 복수명사라 few의 비교급 fewer가 맞아요.",
+  "no": [
+   "최상급이라 'the 비교급, the 비교급' 구조에 맞지 않아요.",
+   "원급이라 앞의 The more와 짝을 이루지 못해요.",
+   "a few는 비교급이 아니라 구조에 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:199",
+  "c": "준동사·비교",
+  "q": "The second round of interviews was not as ------- as the first, lasting only twenty minutes.",
+  "o": [
+   "long",
+   "longer",
+   "longest",
+   "length"
+  ],
+  "a": 0,
+  "k": "2차 면접은 1차만큼 길지 않았고 20분밖에 걸리지 않았다.",
+  "clue": "not as ___ as (원급 비교)",
+  "why": "as ~ as 사이에는 원급이 오고, was의 보어라 형용사 long이 맞아요.",
+  "no": [
+   "",
+   "as ~ as 사이에는 비교급이 올 수 없어요.",
+   "as ~ as 사이에는 최상급이 올 수 없어요.",
+   "length는 명사라 be동사 뒤 as ~ as 사이 형용사 자리에 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:200",
+  "c": "준동사·비교",
+  "q": "Management is considering ------- a four-day workweek for the customer support team.",
+  "o": [
+   "to introduce",
+   "introducing",
+   "introduce",
+   "introduced"
+  ],
+  "a": 1,
+  "k": "경영진은 고객 지원팀에 주 4일 근무제를 도입하는 것을 검토하고 있다.",
+  "clue": "considering + ___ (consider + -ing)",
+  "why": "consider는 동명사를 목적어로 쓰는 동사라 introducing이 맞아요.",
+  "no": [
+   "consider는 to부정사를 목적어로 쓰지 않아요.",
+   "",
+   "동사원형은 consider의 목적어가 될 수 없어요.",
+   "과거분사는 consider의 목적어가 될 수 없어요."
+  ]
+ }
+]

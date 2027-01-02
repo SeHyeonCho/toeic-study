@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "l1:21",
+  "scene": "공사 중인 마당. 남자가 외바퀴 손수레의 두 손잡이를 쥐고 완만한 비탈을 오르고 있다. 수레 안에는 흙이 수북이 담겨 있다. 비탈 옆 나무 울타리에는 삽 한 자루가 기대어 세워져 있다.",
+  "st": [
+   "He's leaning against a fence.",
+   "He's moving a load of soil.",
+   "He's digging with a shovel.",
+   "He's emptying a wheelbarrow."
+  ],
+  "a": 1,
+  "sk": [
+   "울타리에 기대어 있다.",
+   "흙 한 짐을 옮기고 있다.",
+   "삽으로 땅을 파고 있다.",
+   "손수레를 비우고 있다."
+  ],
+  "why": "흙이 가득한 손수레를 밀며 비탈을 오르고 있으니 흙을 옮기는 중(moving a load of soil)이에요. 삽은 울타리에 세워져 있을 뿐 쓰고 있지 않고, 울타리에 기대어 있는 건 남자가 아니라 삽이에요(leaning against 함정). 수레에 흙이 아직 수북하니 비우는(emptying) 중도 아니에요."
+ },
+ {
+  "id": "l1:22",
+  "scene": "행사가 끝난 연회장. 넓은 바닥은 텅 비어 있고, 한쪽 벽을 따라 접이식 의자를 대여섯 개씩 위로 겹쳐 올린 더미들이 서 있다. 둥근 탁자들은 상판이 드러난 채 옆으로 세워져 구석에 모여 있다. 사람은 없다.",
+  "st": [
+   "Chairs are being set up for an event.",
+   "Some tables are covered with cloths.",
+   "Some chairs have been stacked along a wall.",
+   "Guests are dancing in a hall."
+  ],
+  "a": 2,
+  "sk": [
+   "행사를 위해 의자가 놓이고 있다.",
+   "탁자들이 천으로 덮여 있다.",
+   "의자들이 벽을 따라 쌓여 있다.",
+   "손님들이 연회장에서 춤추고 있다."
+  ],
+  "why": "의자들이 벽을 따라 여러 개씩 겹쳐 올려져 있으니 have been stacked(쌓여 있는 상태)가 맞아요. 사람이 없으니 are being set up(지금 놓는 중)은 틀려요. 탁자는 상판이 드러난 채 세워져 있어 천으로 덮여 있지 않고, 춤추는 손님도 없어요."
+ },
+ {
+  "id": "l1:23",
+  "scene": "회의실. 네 사람이 둥근 탁자에 둘러앉아 있고, 그중 한 사람이 탁자 가운데 펼쳐 놓은 건물 도면의 한 부분을 손가락으로 짚고 있다. 나머지 세 사람은 그 손끝을 내려다보고 있다. 커피잔들은 손대지 않은 채 한쪽에 놓여 있다.",
+  "st": [
+   "Someone is rolling up a drawing.",
+   "They're reviewing some plans.",
+   "They're standing around a table.",
+   "They're drinking coffee."
+  ],
+  "a": 1,
+  "sk": [
+   "누군가 도면을 말고 있다.",
+   "도면을 검토하고 있다.",
+   "탁자 주위에 서 있다.",
+   "커피를 마시고 있다."
+  ],
+  "why": "펼친 도면을 함께 내려다보며 한 부분을 짚고 있으니 도면(plans)을 검토하고 있다가 맞아요. 커피잔은 손대지 않은 채 있고, 도면은 펼쳐져 있어 마는(rolling up) 동작이 없어요. 네 사람 모두 앉아 있으니 standing도 틀려요."
+ },
+ {
+  "id": "l1:24",
+  "scene": "비가 그친 뒤의 버스 정류장. 여자가 접힌 우산을 손목에 건 채 지붕 아래에 서서, 두 손으로 든 휴대 전화 화면을 엄지로 넘기고 있다. 귀에는 이어폰도 전화기도 대고 있지 않다. 정류장 벤치는 비어 있다.",
+  "st": [
+   "She's opening an umbrella.",
+   "She's making a phone call.",
+   "She's seated at a bus stop.",
+   "She's looking at a device."
+  ],
+  "a": 3,
+  "sk": [
+   "우산을 펴고 있다.",
+   "전화를 걸고 있다.",
+   "버스 정류장에 앉아 있다.",
+   "기기를 보고 있다."
+  ],
+  "why": "휴대 전화를 눈앞에 들고 화면을 넘기고 있으니 기기(device)를 보고 있다가 맞아요. 전화기는 있지만 귀에 대지 않았으니 통화하는(making a phone call) 동작은 아니에요(사물은 맞고 동작이 틀린 함정). 우산은 접힌 채 손목에 걸려 있고, 벤치는 비어 있으며 여자는 서 있어요."
+ },
+ {
+  "id": "l1:25",
+  "scene": "거리 모퉁이의 카페. 출입문 위에서 줄무늬 천 지붕이 길 쪽으로 비스듬히 뻗어 나와 그 아래 보도에 그늘을 드리우고 있다. 그늘 속의 작은 둥근 탁자 세 개 위에는 의자들이 거꾸로 올려져 있고, 가게 안은 불이 꺼져 있다. 안팎에 사람은 없다.",
+  "st": [
+   "An awning extends over a sidewalk.",
+   "Customers are dining outside.",
+   "Chairs are arranged around the tables.",
+   "An awning is being rolled up."
+  ],
+  "a": 0,
+  "sk": [
+   "차양이 보도 위로 뻗어 있다.",
+   "손님들이 밖에서 식사하고 있다.",
+   "의자들이 탁자 둘레에 놓여 있다.",
+   "차양이 걷히고 있다."
+  ],
+  "why": "천 지붕, 즉 차양(awning)이 보도 위로 그늘을 드리우고 있으니 An awning extends over a sidewalk가 맞아요. 가게는 불이 꺼져 있고 손님이 없어요. 사람이 없으니 차양을 걷는(is being rolled up) 동작도 없어요. 의자는 탁자 위에 거꾸로 올려져 있어 탁자 둘레(around)에 놓인 게 아니에요."
+ },
+ {
+  "id": "l1:26",
+  "scene": "주택 앞 잔디밭. 남자가 긴 갈퀴를 앞뒤로 끌어당길 때마다 발 앞의 낙엽 더미가 조금씩 커지고 있다. 옆에는 텅 빈 손수레가 서 있고, 다른 장비는 보이지 않는다. 남자는 쉬지 않고 움직이고 있다.",
+  "st": [
+   "He's taking a break.",
+   "He's mowing the lawn.",
+   "He's loading leaves into a wheelbarrow.",
+   "He's gathering some leaves."
+  ],
+  "a": 3,
+  "sk": [
+   "쉬고 있다.",
+   "잔디를 깎고 있다.",
+   "손수레에 낙엽을 싣고 있다.",
+   "낙엽을 모으고 있다."
+  ],
+  "why": "갈퀴(rake)로 낙엽을 끌어모아 더미가 커지고 있으니 gathering some leaves가 맞아요. 손수레는 비어 있어 낙엽을 싣는(loading) 중이 아니고, 잔디 깎는 기계가 없으니 mowing도 아니에요. taking a break는 rake와 소리가 비슷한 break로 만든 함정인데, 남자는 쉬지 않고 일하고 있어요."
+ },
+ {
+  "id": "l1:27",
+  "scene": "창고 건물 옆면. 기다란 사다리 하나가 발은 땅에, 꼭대기는 지붕 바로 아래 벽에 닿은 채 비스듬히 서 있다. 사다리 발치에는 뚜껑이 닫힌 페인트 통 두 개가 있고, 창문은 모두 닫혀 있다. 주변에 사람은 없다.",
+  "st": [
+   "A ladder is leaning against a building.",
+   "A ladder is being carried.",
+   "Some windows have been left open.",
+   "A letter is being delivered."
+  ],
+  "a": 0,
+  "sk": [
+   "사다리가 건물에 기대어 있다.",
+   "사다리가 운반되고 있다.",
+   "창문 몇 개가 열려 있다.",
+   "편지가 배달되고 있다."
+  ],
+  "why": "사다리 꼭대기가 벽에 닿은 채 비스듬히 서 있으니 leaning against a building(기대어 있다)이 맞아요. 사람이 없으니 운반되거나(is being carried) 배달되는 동작이 없어요. letter는 ladder와 소리가 비슷한 함정이에요. 창문은 모두 닫혀 있어요."
+ },
+ {
+  "id": "l1:28",
+  "scene": "카페 창가. 두 여자가 작은 탁자를 사이에 두고 마주 보고 앉아 있다. 한 사람 앞에는 노트북이 덮인 채 놓여 있고, 다른 사람은 김이 나는 찻잔을 두 손으로 감싸 쥐고 있다. 계산대 쪽에는 줄이 없다.",
+  "st": [
+   "They're ordering at a counter.",
+   "One of the women is holding a cup.",
+   "They're sitting side by side.",
+   "One of the women is typing on a laptop."
+  ],
+  "a": 1,
+  "sk": [
+   "계산대에서 주문하고 있다.",
+   "여자 중 한 명이 컵을 들고 있다.",
+   "나란히 앉아 있다.",
+   "여자 중 한 명이 노트북으로 타이핑하고 있다."
+  ],
+  "why": "한 사람이 찻잔을 두 손으로 감싸 쥐고 있으니 holding a cup이 맞아요. 두 사람은 탁자를 사이에 두고 마주 보고 있어 side by side(나란히)는 위치 함정이에요. 노트북은 덮여 있어 타이핑할 수 없고, 둘 다 앉아 있어 계산대에서 주문하고 있지 않아요."
+ },
+ {
+  "id": "l1:29",
+  "scene": "공사 현장 가설 울타리 앞. 형광색 조끼 차림의 여자가 한 팔에 클립보드를 받치고, 다른 손의 펜을 바쁘게 움직이며 맞은편 철골 구조물을 이따금 올려다본다. 안전모는 이미 머리에 있고 턱끈까지 채워져 있다. 주변의 굴착기는 시동이 꺼진 채 서 있다.",
+  "st": [
+   "She's taking some notes.",
+   "She's climbing a steel frame.",
+   "She's putting on a hard hat.",
+   "She's operating a machine."
+  ],
+  "a": 0,
+  "sk": [
+   "메모를 하고 있다.",
+   "철골 구조물을 오르고 있다.",
+   "안전모를 쓰고 있다(쓰는 동작).",
+   "기계를 조작하고 있다."
+  ],
+  "why": "클립보드에 펜으로 적고 있으니 메모하고 있다(taking some notes)가 맞아요. 안전모는 이미 쓰고 턱끈까지 채운 상태라 putting on(쓰는 동작)은 틀려요. wearing(착용 상태)과 putting on(입는·쓰는 동작)을 구별하는 단골 함정이에요. 굴착기는 꺼져 있고, 철골 구조물은 올려다볼 뿐 오르지 않아요."
+ },
+ {
+  "id": "l1:30",
+  "scene": "물류 창고 하역장. 나무 상자들이 지게차 앞쪽 포크 위에 세 단으로 올려져 있고, 지게차 운전석은 비어 있다. 하역장 셔터는 반쯤 올라간 채 멈춰 있고, 하역장 앞에 트럭은 없다. 사람은 보이지 않는다.",
+  "st": [
+   "A door is being opened.",
+   "A forklift is being driven into a warehouse.",
+   "Some boxes are being unloaded from a truck.",
+   "Some crates have been loaded onto a forklift."
+  ],
+  "a": 3,
+  "sk": [
+   "문이 열리고 있다.",
+   "지게차가 창고 안으로 운전되어 들어가고 있다.",
+   "상자들이 트럭에서 내려지고 있다.",
+   "나무 상자들이 지게차에 실려 있다."
+  ],
+  "why": "나무 상자(crate)들이 지게차 포크 위에 올려져 있으니 have been loaded onto a forklift(실려 있는 상태)가 맞아요. 운전석이 비어 있어 지게차를 모는 사람이 없고, 셔터는 멈춰 있어 지금 열리는 중(is being opened)이 아니에요. 트럭은 없어요."
+ },
+ {
+  "id": "l1:31",
+  "scene": "버스 정류장. 버스 앞문이 열려 있고, 사람들이 한 명씩 계단을 딛고 버스 안으로 사라지고 있다. 운전석에는 기사가 앉아 앞을 보고 있다. 보도 위의 벤치에는 아무도 없다.",
+  "st": [
+   "A bus is being repaired.",
+   "The driver is stepping off the bus.",
+   "Some people are boarding a vehicle.",
+   "People are waiting on a bench."
+  ],
+  "a": 2,
+  "sk": [
+   "버스가 수리되고 있다.",
+   "기사가 버스에서 내리고 있다.",
+   "사람들이 차량에 올라타고 있다(타는 동작).",
+   "사람들이 벤치에서 기다리고 있다."
+  ],
+  "why": "사람들이 계단을 올라 버스 안으로 들어가고 있으니 boarding a vehicle(차량에 탑승하다)이 맞아요. 기사는 운전석에 앉아 있어 내리고 있지 않고, 벤치는 비어 있어요. 버스를 고치는 사람도 없어요. 버스를 vehicle로 바꿔 말하는 패러프레이즈에 익숙해지세요."
+ },
+ {
+  "id": "l1:32",
+  "scene": "바다 쪽으로 길게 뻗은 나무 부두 끝. 남자가 접이식 의자에 앉아 두 손으로 감싼 보온병 뚜껑 컵을 입에 대고 있다. 낚싯대는 손대지 않은 채 난간에 걸쳐져 있고, 발치의 아이스박스는 뚜껑이 닫혀 있다.",
+  "st": [
+   "He's sitting by the water.",
+   "He's opening a cooler.",
+   "He's leaning over a railing.",
+   "He's peering through binoculars."
+  ],
+  "a": 0,
+  "sk": [
+   "물가에 앉아 있다.",
+   "아이스박스를 열고 있다.",
+   "난간 너머로 몸을 기울이고 있다.",
+   "쌍안경으로 들여다보고 있다."
+  ],
+  "why": "바다로 뻗은 부두(pier) 끝 의자에 앉아 있으니 물가에 앉아 있다(sitting by the water)가 맞아요. 난간에 걸쳐진 건 낚싯대이고 남자는 의자에 앉아 있어요. 아이스박스는 닫혀 있고, 두 손은 컵을 잡고 있어 쌍안경을 볼 수 없어요. peering은 pier와 소리가 비슷한 함정이에요."
+ },
+ {
+  "id": "l1:33",
+  "scene": "강변 산책로. 포장된 길과 강물 사이를 금속 난간이 길게 가르고 있고, 난간을 따라 일정한 간격으로 가로등이 서 있다. 산책로에는 아무도 없고, 강 위에도 배가 보이지 않는다.",
+  "st": [
+   "People are leaning on a railing.",
+   "Boats are passing under a bridge.",
+   "Some lampposts are being installed.",
+   "A walkway runs alongside the water."
+  ],
+  "a": 3,
+  "sk": [
+   "사람들이 난간에 기대어 있다.",
+   "배들이 다리 밑을 지나가고 있다.",
+   "가로등이 설치되고 있다.",
+   "산책로가 물가를 따라 나 있다."
+  ],
+  "why": "길과 강물 사이에 난간이 이어져 있으니 산책로가 물가를 따라 나 있다(runs alongside the water)가 맞아요. 가로등은 이미 서 있어 설치 중(being installed)이 아니고, 사람도 배도 없어요. run alongside는 길이 '~을 따라 나 있다'는 뜻으로 풍경 사진에 자주 나와요."
+ },
+ {
+  "id": "l1:34",
+  "scene": "카페 카운터 안쪽. 앞치마를 두른 여자가 작은 금속 주전자를 기울여 컵 안으로 우유를 천천히 흘려 넣고 있다. 카운터 위 유리 진열장에는 머핀이 이미 줄지어 놓여 있고, 매장에 손님은 아직 없다.",
+  "st": [
+   "She's wiping a counter.",
+   "She's arranging some muffins.",
+   "She's serving a customer.",
+   "She's preparing a beverage."
+  ],
+  "a": 3,
+  "sk": [
+   "카운터를 닦고 있다.",
+   "머핀을 진열하고 있다.",
+   "손님을 응대하고 있다.",
+   "음료를 만들고 있다."
+  ],
+  "why": "컵에 우유를 붓고 있으니 음료를 만들고 있다(preparing a beverage)가 맞아요. 카운터는 있지만 닦는 동작이 없고, 손님이 아직 없으니 serving a customer도 틀려요. 머핀은 이미 진열장에 놓여 있을 뿐 여자가 손대고 있지 않아요."
+ },
+ {
+  "id": "l1:35",
+  "scene": "사무실 수납장. 같은 색 바인더들이 등에 라벨을 단 채 선반마다 빈틈없이 꽂혀 있다. 수납장 위에는 빈 화분 하나만 놓여 있고, 바닥은 깨끗하다. 사람은 없다.",
+  "st": [
+   "Some binders are lying on the floor.",
+   "Labels are being attached to binders.",
+   "Some binders are lined up on shelves.",
+   "A plant is being watered."
+  ],
+  "a": 2,
+  "sk": [
+   "바인더 몇 개가 바닥에 놓여 있다.",
+   "바인더에 라벨이 붙여지고 있다.",
+   "바인더들이 선반에 줄지어 있다.",
+   "화분에 물을 주고 있다."
+  ],
+  "why": "바인더들이 선반마다 빈틈없이 꽂혀 있으니 lined up on shelves(줄지어 있다)가 맞아요. 바닥은 깨끗해 떨어진 바인더가 없고, 화분은 비어 있고 사람도 없어요. 라벨은 이미 붙어 있는 상태라 are being attached(지금 붙이는 중)는 틀려요."
+ },
+ {
+  "id": "l1:36",
+  "scene": "아파트 현관. 작업복을 입은 두 사람이 큰 소파의 양 끝을 하나씩 붙잡고, 좁은 현관문을 비스듬히 통과시키고 있다. 바깥 도로에는 짐칸 뒷문이 활짝 열린 이삿짐 트럭이 서 있다.",
+  "st": [
+   "They're resting on a sofa.",
+   "They're shutting the doors of a truck.",
+   "A doorway is being painted.",
+   "Some furniture is being moved."
+  ],
+  "a": 3,
+  "sk": [
+   "소파에서 쉬고 있다.",
+   "트럭의 문을 닫고 있다.",
+   "문간이 칠해지고 있다.",
+   "가구가 옮겨지고 있다."
+  ],
+  "why": "두 사람이 소파를 들고 문을 통과시키고 있으니 Some furniture is being moved(가구가 옮겨지는 중)가 맞아요. 소파를 들고 있을 뿐 앉아 쉬고 있지 않고(사물은 맞고 동작이 틀린 함정), 트럭 문은 열려 있어요. 문간을 칠하는 사람도 없어요."
+ },
+ {
+  "id": "l1:37",
+  "scene": "상점 외벽 앞. 남자가 사다리 중간 칸에 두 발을 딛고 서서, 긴 롤러를 위아래로 움직이며 벽 윗부분을 흰색으로 덮어 가고 있다. 사다리 아래에는 페인트 통이 놓여 있고, 상점 입구 위의 차양은 접혀 있다.",
+  "st": [
+   "He's pouring paint into a can.",
+   "A wall is being painted.",
+   "He's climbing down a ladder.",
+   "An awning has been opened."
+  ],
+  "a": 1,
+  "sk": [
+   "통에 페인트를 붓고 있다.",
+   "벽이 칠해지고 있다.",
+   "사다리를 내려오고 있다.",
+   "차양이 펼쳐져 있다."
+  ],
+  "why": "남자가 롤러로 벽을 칠하는 중이니, 사람의 동작을 사물 주어로 말한 A wall is being painted(지금 칠해지는 중)가 맞아요. 남자는 사다리 중간에 서 있을 뿐 내려오고 있지 않고, 차양(awning)은 접혀 있어요. 페인트 통은 바닥에 놓여 있고 붓는 동작은 없어요."
+ },
+ {
+  "id": "l1:38",
+  "scene": "식당 내부. 긴 나무 탁자 위쪽으로 천장에서 내려온 전선 끝에 둥근 조명 세 개가 달려 탁자를 비추고 있다. 탁자 위에는 접시 없이 냅킨만 가지런히 놓여 있고, 손님이나 직원은 없다.",
+  "st": [
+   "Plates have been stacked on a table.",
+   "A table is being cleared.",
+   "Some light fixtures are suspended over a table.",
+   "Diners are being served."
+  ],
+  "a": 2,
+  "sk": [
+   "접시들이 탁자 위에 쌓여 있다.",
+   "탁자가 치워지고 있다.",
+   "조명 기구가 탁자 위에 매달려 있다.",
+   "손님들이 음식을 대접받고 있다."
+  ],
+  "why": "천장에서 내려온 전선 끝에 조명이 달려 있으니 light fixtures are suspended over a table(매달려 있다)이 맞아요. 손님도 직원도 없어 서빙하거나 탁자를 치우는 동작이 없고, 탁자 위에는 접시 없이 냅킨만 있어요. suspended는 hanging과 같은 뜻으로 쓰여요."
+ },
+ {
+  "id": "l1:39",
+  "scene": "극장 매표소. 창구에서 직원이 표를 건네고 있고, 창구 앞에서 시작된 사람들의 줄이 극장 입구 바깥 보도까지 이어져 있다. 창구 위에는 상영 시간표가 붙어 있다.",
+  "st": [
+   "People are waiting to buy tickets.",
+   "They're sitting in rows of seats.",
+   "A schedule is being posted.",
+   "The ticket window is closed."
+  ],
+  "a": 0,
+  "sk": [
+   "사람들이 표를 사려고 기다리고 있다.",
+   "줄지어 놓인 좌석에 앉아 있다.",
+   "시간표가 게시되고 있다.",
+   "매표 창구가 닫혀 있다."
+  ],
+  "why": "매표소 창구 앞에 줄을 서 있으니 표를 사려고 기다리고 있다가 맞아요. 창구에서 직원이 표를 건네고 있으니 창구가 닫혀(closed) 있지 않아요. 시간표는 이미 붙어 있는 상태라 is being posted(지금 붙이는 중)는 틀리고, 사람들은 서 있어요."
+ },
+ {
+  "id": "l1:40",
+  "scene": "슈퍼마켓 통로. 유니폼을 입은 여자가 바닥에 놓인 뚜껑 열린 상자에서 통조림을 두 손으로 하나씩 꺼내 선반의 빈칸을 채워 가고 있다. 통로 끝에 빈 쇼핑 카트 한 대가 멈춰 서 있고, 손님은 없다.",
+  "st": [
+   "Some shelves are being assembled.",
+   "A customer is reading a label.",
+   "Items are being placed on shelves.",
+   "She's pushing a shopping cart."
+  ],
+  "a": 2,
+  "sk": [
+   "선반이 조립되고 있다.",
+   "손님이 라벨을 읽고 있다.",
+   "물건들이 선반에 놓이고 있다.",
+   "쇼핑 카트를 밀고 있다."
+  ],
+  "why": "여자가 통조림을 선반 빈칸에 채우고 있으니 Items are being placed on shelves(물건이 지금 놓이는 중)가 맞아요. 카트는 통로 끝에 멈춰 있고 여자의 두 손은 통조림을 들고 있어요. 손님은 없고, 선반은 이미 서 있어서 조립되는(assembled) 중이 아니에요."
+ },
+ {
+  "id": "l1:41",
+  "scene": "기차역 앞 광장. 자전거 거치대에 여러 대의 자전거가 앞바퀴를 끼운 채 나란히 서 있고, 그중 한 대는 거치대 옆 가로등 기둥에 자물쇠 사슬로 감겨 있다. 쓰러진 자전거는 없고, 사람은 보이지 않는다.",
+  "st": [
+   "All the bicycles are lying on the ground.",
+   "One of the bicycles is chained to a pole.",
+   "Some bicycles are being ridden through a square.",
+   "A bicycle rack is being repaired."
+  ],
+  "a": 1,
+  "sk": [
+   "자전거가 모두 바닥에 쓰러져 있다.",
+   "자전거 한 대가 기둥에 사슬로 묶여 있다.",
+   "자전거들이 광장을 지나 달리고 있다.",
+   "자전거 거치대가 수리되고 있다."
+  ],
+  "why": "자전거 한 대가 기둥에 자물쇠 사슬로 감겨 있으니 chained to a pole이 맞아요. 사람이 없으니 자전거를 타거나 거치대를 고치는 동작은 없고, 자전거들은 서 있어서 쓰러져(lying) 있지 않아요."
+ },
+ {
+  "id": "l1:42",
+  "scene": "자동차 정비소. 리프트로 높이 들어 올린 승용차 아래에 남자가 서서, 손전등 불빛을 차 밑바닥 구석구석으로 옮기고 있다. 네 바퀴는 모두 그대로 달려 있고, 뒤쪽 벽에는 공구들이 가지런히 걸려 있다.",
+  "st": [
+   "He's hanging tools on a wall.",
+   "He's driving a car into a garage.",
+   "He's changing a tire.",
+   "He's inspecting a vehicle."
+  ],
+  "a": 3,
+  "sk": [
+   "벽에 공구를 걸고 있다.",
+   "차를 정비소 안으로 몰고 있다.",
+   "타이어를 교체하고 있다.",
+   "차량을 점검하고 있다."
+  ],
+  "why": "들어 올린 차 밑을 손전등으로 비추고 있으니 차량을 점검하고 있다(inspecting a vehicle)가 맞아요. 남자는 차 아래에 서 있어 운전하고 있지 않아요. 공구는 이미 벽에 걸려 있을 뿐 거는 동작은 없고(상태와 동작 혼동 함정), 바퀴는 모두 달려 있어 타이어 교체도 아니에요."
+ },
+ {
+  "id": "l1:43",
+  "scene": "주방 싱크대 옆. 씻어 놓은 접시들이 건조대에 세로로 꽂혀 물기를 빼고 있고, 수도꼭지는 잠겨 있다. 오븐 문 손잡이에는 행주 한 장이 반으로 접혀 늘어져 있다. 사람은 없다.",
+  "st": [
+   "Some dishes are being washed.",
+   "A towel is hanging from a handle.",
+   "Water is running from a faucet.",
+   "Some plates are stacked in a cupboard."
+  ],
+  "a": 1,
+  "sk": [
+   "접시들이 씻기고 있다.",
+   "수건이 손잡이에 걸려 있다.",
+   "수도꼭지에서 물이 흐르고 있다.",
+   "접시들이 찬장 안에 쌓여 있다."
+  ],
+  "why": "행주가 오븐 손잡이에 접혀 늘어져 있으니 A towel is hanging from a handle이 맞아요. 사람이 없으니 접시를 씻는(are being washed) 동작이 없고, 수도꼭지는 잠겨 있어요. 접시는 찬장이 아니라 건조대에 세로로 꽂혀 있어요."
+ },
+ {
+  "id": "l1:44",
+  "scene": "공원 잔디밭. 세 사람이 돗자리 위에 둘러앉아 도시락을 나눠 먹으며 웃고 있다. 근처 나무줄기 옆에는 자전거 두 대가 받침대를 내린 채 서 있다. 나무 위에는 아무도 없다.",
+  "st": [
+   "They're climbing a tree.",
+   "They're folding up a blanket.",
+   "They're riding bicycles.",
+   "Some bicycles have been left near a tree."
+  ],
+  "a": 3,
+  "sk": [
+   "나무에 오르고 있다.",
+   "담요를 개고 있다.",
+   "자전거를 타고 있다.",
+   "자전거 몇 대가 나무 근처에 세워져 있다."
+  ],
+  "why": "자전거 두 대가 나무 옆에 세워져 있으니 Some bicycles have been left near a tree(놓여 있는 상태)가 맞아요. 사람이 있는 장면이라도 사물 상태가 정답이 될 수 있어요. 세 사람은 돗자리에 앉아 먹고 있어 자전거를 타거나 돗자리를 개고 있지 않고, 나무 위에도 아무도 없어요."
+ },
+ {
+  "id": "l1:45",
+  "scene": "사무실 입구 옆 옷걸이 앞. 여자가 코트 한쪽 소매에서 팔을 빼내는 중이고, 어깨에 멘 가방은 아직 그대로다. 옷걸이의 다른 고리에는 우산 하나가 걸려 있다.",
+  "st": [
+   "She's putting on her coat.",
+   "She's setting down a bag.",
+   "She's taking off a coat.",
+   "She's hanging up an umbrella."
+  ],
+  "a": 2,
+  "sk": [
+   "코트를 입고 있다.",
+   "가방을 내려놓고 있다.",
+   "코트를 벗고 있다.",
+   "우산을 걸고 있다."
+  ],
+  "why": "소매에서 팔을 빼내는 중이니 코트를 벗고 있다(taking off)가 맞아요. putting on은 반대로 입는 동작이라 틀려요. 우산은 이미 고리에 걸려 있을 뿐 거는 동작이 없고, 가방은 아직 어깨에 메고 있어요."
+ },
+ {
+  "id": "l1:46",
+  "scene": "항구 부두. 빨강, 파랑, 초록 컨테이너들이 서너 층 높이로 차곡차곡 올라가 있고, 그 옆 바다에는 화물선 한 척이 떠 있다. 크레인 팔은 멈춰 있고 작업자는 보이지 않는다. 화물선은 움직이지 않는다.",
+  "st": [
+   "A ship is sailing out of a harbor.",
+   "A crane is lifting a container.",
+   "Workers are unloading some cargo.",
+   "Containers are piled on top of one another."
+  ],
+  "a": 3,
+  "sk": [
+   "배가 항구를 빠져나가고 있다.",
+   "크레인이 컨테이너를 들어 올리고 있다.",
+   "작업자들이 화물을 내리고 있다.",
+   "컨테이너들이 겹겹이 쌓여 있다."
+  ],
+  "why": "컨테이너들이 서너 층으로 차곡차곡 올라가 있으니 piled on top of one another(겹겹이 쌓여 있다)가 맞아요. 크레인은 멈춰 있어 들어 올리지 않고, 배는 움직이지 않으며, 작업자도 없어요."
+ },
+ {
+  "id": "l1:47",
+  "scene": "교육실. 강사가 맨 앞줄에 앉은 사람에게 인쇄물 한 묶음을 건네고, 그 사람은 한 장을 빼낸 뒤 나머지를 옆자리 사람에게 넘기고 있다. 참가자들은 모두 자리에 앉아 있고, 화이트보드는 깨끗이 지워져 있다.",
+  "st": [
+   "Some papers are being passed around.",
+   "The instructor is writing on a whiteboard.",
+   "Some documents are being shredded.",
+   "The participants are leaving the room."
+  ],
+  "a": 0,
+  "sk": [
+   "서류가 돌려지고 있다.",
+   "강사가 화이트보드에 쓰고 있다.",
+   "문서가 파쇄되고 있다.",
+   "참가자들이 방을 나가고 있다."
+  ],
+  "why": "인쇄물을 한 장씩 빼고 옆 사람에게 넘기고 있으니 Some papers are being passed around(돌려지는 중)가 맞아요. 강사는 인쇄물을 건네고 있고 화이트보드는 비어 있어요. 문서를 파쇄하는 동작은 없고, 참가자들은 앉아 있어 나가고 있지 않아요."
+ },
+ {
+  "id": "l1:48",
+  "scene": "식료품점 무인 계산대. 남자가 사과가 든 비닐봉지를 저울 위에 올려 둔 채, 계산대 화면의 버튼을 손가락으로 톡톡 누르고 있다. 장바구니는 발 옆 바닥에 내려져 있고 안에 물건이 몇 개 남아 있다. 근처에 직원은 없다.",
+  "st": [
+   "He's picking up a basket.",
+   "He's using a touch screen.",
+   "He's filling a bag with apples.",
+   "He's paying a cashier."
+  ],
+  "a": 1,
+  "sk": [
+   "장바구니를 들어 올리고 있다.",
+   "터치스크린을 사용하고 있다.",
+   "봉지에 사과를 담고 있다.",
+   "계산원에게 돈을 내고 있다."
+  ],
+  "why": "계산대 화면을 손가락으로 누르고 있으니 터치스크린을 사용하고 있다(using a touch screen)가 맞아요. 사과는 이미 봉지에 든 채 저울 위에 있어 담는 동작이 없고, 장바구니는 바닥에 놓여 있어요. 무인 계산대라 계산원(cashier)도 없어요."
+ },
+ {
+  "id": "l1:49",
+  "scene": "빈 회의실. 화이트보드에 막대그래프와 화살표가 마커로 빽빽하게 그려져 있고, 마커 몇 자루는 보드 아래 받침대에 가지런히 놓여 있다. 의자들은 탁자에 붙어 제자리에 있고, 바닥에는 아무것도 떨어져 있지 않다.",
+  "st": [
+   "Some markers are scattered on the floor.",
+   "A whiteboard is being erased.",
+   "Some diagrams have been drawn on a board.",
+   "Someone is writing on a board."
+  ],
+  "a": 2,
+  "sk": [
+   "마커들이 바닥에 흩어져 있다.",
+   "화이트보드가 지워지고 있다.",
+   "보드에 도표가 그려져 있다.",
+   "누군가 보드에 쓰고 있다."
+  ],
+  "why": "그래프와 화살표가 보드에 그려져 있으니 Some diagrams have been drawn on a board(그려져 있는 상태)가 맞아요. 빈 회의실이라 지우거나(is being erased) 쓰는 사람이 없어요. 마커는 받침대에 있고 바닥에는 아무것도 없어요."
+ },
+ {
+  "id": "l1:50",
+  "scene": "강을 따라 이어진 산책로. 운동복에 운동화 차림의 여자가 팔을 앞뒤로 흔들며 산책로를 빠르게 달려 나가고 있다. 강 쪽으로는 낮은 난간이 길게 이어져 있고, 강 위에는 빈 보트 한 척이 묶여 있다.",
+  "st": [
+   "She's exercising outdoors.",
+   "She's tying her shoelaces.",
+   "She's rowing a boat.",
+   "She's sitting on a railing."
+  ],
+  "a": 0,
+  "sk": [
+   "야외에서 운동하고 있다.",
+   "신발 끈을 묶고 있다.",
+   "보트의 노를 젓고 있다.",
+   "난간에 앉아 있다."
+  ],
+  "why": "운동복 차림으로 산책로를 달리고 있으니 야외에서 운동하고 있다(exercising outdoors)가 맞아요. 달리는 중이라 신발 끈을 묶고 있지 않고, 난간은 길가에 있을 뿐 앉아 있지 않아요. 보트는 비어 있는 채 묶여 있어 노를 젓는 사람이 없어요."
+ },
+ {
+  "id": "l1:51",
+  "scene": "호숫가 모래밭. 작은 나룻배 한 척이 물에서 몇 걸음 떨어진 모래 위에 바닥을 하늘로 향한 채 엎어져 있고, 노 두 개가 배 옆 모래에 나란히 놓여 있다. 호수는 잔잔하고 아무도 없다.",
+  "st": [
+   "A boat has been turned over on the sand.",
+   "Someone is rowing across a lake.",
+   "A boat is being painted.",
+   "Some oars are floating in the water."
+  ],
+  "a": 0,
+  "sk": [
+   "배가 모래 위에 뒤집혀 있다.",
+   "누군가 노를 저어 호수를 건너고 있다.",
+   "배가 칠해지고 있다.",
+   "노가 물에 떠 있다."
+  ],
+  "why": "배가 바닥을 하늘로 향한 채 엎어져 있으니 has been turned over(뒤집혀 있다)가 맞아요. 아무도 없어 노를 젓거나 배를 칠하는 동작이 없고, 노는 물이 아니라 모래 위에 놓여 있어요."
+ },
+ {
+  "id": "l1:52",
+  "scene": "식당 주방. 한 요리사는 불 위의 프라이팬을 흔들며 채소를 뒤집고, 다른 요리사는 완성된 접시 위에 소스를 가늘게 뿌리고 있다. 뒤쪽 선반에는 냄비들이 크기 순서대로 포개져 있다. 주방에 손님은 없다.",
+  "st": [
+   "They're washing some pots.",
+   "Some food is being prepared.",
+   "A chef is taking an order.",
+   "Some plates are being stacked on a shelf."
+  ],
+  "a": 1,
+  "sk": [
+   "냄비를 씻고 있다.",
+   "음식이 만들어지고 있다.",
+   "요리사가 주문을 받고 있다.",
+   "접시가 선반에 쌓이고 있다."
+  ],
+  "why": "한 명은 볶고 한 명은 소스를 뿌리고 있으니 Some food is being prepared가 맞아요. 냄비는 선반에 포개져 있을 뿐 씻는 사람이 없고, 손님이 없으니 주문을 받지도 않아요. 선반에 쌓여 있는 건 접시가 아니라 냄비이고, 접시에는 소스를 뿌리고 있어요."
+ },
+ {
+  "id": "l1:53",
+  "scene": "야외 시장. 남자가 사과가 가득 담긴 나무 상자를 가슴 앞에 안고, 천막 그늘 아래 가판대 쪽으로 걸음을 옮기고 있다. 가판대 위에는 오렌지가 이미 수북이 쌓여 있고, 천막은 기둥에 단단히 세워져 있다.",
+  "st": [
+   "Some oranges are being weighed.",
+   "He's peeling an orange.",
+   "He's setting up a tent.",
+   "He's bringing produce to a stand."
+  ],
+  "a": 3,
+  "sk": [
+   "오렌지의 무게를 재고 있다.",
+   "오렌지 껍질을 벗기고 있다.",
+   "천막을 세우고 있다.",
+   "농산물을 가판대로 가져가고 있다."
+  ],
+  "why": "사과 상자(crate)를 안고 가판대로 걸어가고 있으니 농산물(produce)을 가판대로 가져가고 있다가 맞아요. 천막은 이미 세워져 있어 세우는 동작이 없고, 오렌지는 가판대에 쌓여 있을 뿐 껍질을 벗기거나 무게를 재는 사람이 없어요. produce는 '농산물'이라는 명사로 Part 1에 자주 나와요."
+ },
+ {
+  "id": "l1:54",
+  "scene": "옷가게 매장. 원형 행거에 셔츠들이 옷걸이째 빙 둘러 걸려 있고, 그 옆 테이블에는 스웨터들이 차곡차곡 개어져 있다. 매장 안에 손님이나 직원은 없다.",
+  "st": [
+   "Some sweaters are hanging on a rack.",
+   "Shirts are being hung on a rack.",
+   "Some clothing is on display.",
+   "A customer is trying on a sweater."
+  ],
+  "a": 2,
+  "sk": [
+   "스웨터들이 행거에 걸려 있다.",
+   "셔츠들이 행거에 걸리고 있다.",
+   "옷들이 진열되어 있다.",
+   "손님이 스웨터를 입어 보고 있다."
+  ],
+  "why": "셔츠는 걸려 있고 스웨터는 개어져 있으니, 둘을 묶어 Some clothing is on display(진열되어 있다)라고 한 것이 맞아요. 사람이 없으니 are being hung(지금 거는 중)이나 입어 보는 손님은 없어요. 행거에 걸린 건 스웨터가 아니라 셔츠예요(위치 바꾸기 함정)."
+ },
+ {
+  "id": "l1:55",
+  "scene": "산속 계곡. 등산객 두 사람이 나무 다리 한가운데에 멈춰 서서 난간에 손을 얹고 아래로 흐르는 물을 바라보고 있다. 두 사람 모두 배낭끈을 양어깨에 건 채이고, 다리 아래로 배는 지나가지 않는다.",
+  "st": [
+   "They're taking off their backpacks.",
+   "They're repairing a railing.",
+   "They're crossing a river by boat.",
+   "They're wearing backpacks."
+  ],
+  "a": 3,
+  "sk": [
+   "배낭을 벗고 있다.",
+   "난간을 수리하고 있다.",
+   "배로 강을 건너고 있다.",
+   "배낭을 메고 있다."
+  ],
+  "why": "배낭끈을 양어깨에 건 상태이니 wearing backpacks(메고 있는 상태)가 맞아요. taking off는 벗는 동작이라 틀려요(wearing과 putting on·taking off를 구별하는 함정). 두 사람은 다리 위에 서 있고 배는 없어요. 난간에 손을 얹었을 뿐 고치고 있지 않아요."
+ },
+ {
+  "id": "l1:56",
+  "scene": "회의실. 여자가 허리를 숙여 탁자 밑 바닥 콘센트에 노트북 충전기 플러그를 밀어 넣고 있다. 탁자 위 노트북은 열려 있지만 화면은 꺼져 있고, 의자들은 모두 비어 있다.",
+  "st": [
+   "She's sitting at a table.",
+   "She's connecting a cable.",
+   "She's typing on a keyboard.",
+   "She's closing a laptop."
+  ],
+  "a": 1,
+  "sk": [
+   "탁자에 앉아 있다.",
+   "케이블을 연결하고 있다.",
+   "키보드로 타이핑하고 있다.",
+   "노트북을 닫고 있다."
+  ],
+  "why": "충전기 플러그를 콘센트에 꽂고 있으니 케이블을 연결하고 있다(connecting a cable)가 맞아요. 허리를 숙여 탁자 밑에 손을 뻗고 있어 타이핑하거나 앉아 있지 않아요. 노트북은 열린 채 탁자 위에 있고 닫는 동작은 없어요."
+ },
+ {
+  "id": "l1:57",
+  "scene": "도심 광장. 한가운데 분수에서 물줄기가 높이 솟았다가 둥근 수반으로 쏟아지고 있고, 분수를 둘러싼 돌 턱에는 비둘기 몇 마리만 앉아 있다. 광장 가장자리에는 다 자란 나무들이 줄지어 서 있다.",
+  "st": [
+   "A fountain is in operation.",
+   "People are seated around a fountain.",
+   "Some trees are being planted.",
+   "A fountain is being drained."
+  ],
+  "a": 0,
+  "sk": [
+   "분수가 가동 중이다.",
+   "사람들이 분수 둘레에 앉아 있다.",
+   "나무들이 심어지고 있다.",
+   "분수의 물이 빠지고 있다."
+  ],
+  "why": "분수에서 물이 솟아오르고 있으니 A fountain is in operation(가동 중)이 맞아요. 돌 턱에는 사람이 아니라 비둘기만 앉아 있고, 나무는 이미 다 자라 있어 심는 중이 아니에요. 물이 뿜어져 나오고 있으니 물을 빼는(drained) 중도 아니에요."
+ },
+ {
+  "id": "l1:58",
+  "scene": "가게 출입문 앞. 남자가 낮은 발판 위에 올라서서, '영업 중'이라고 적힌 나무 팻말의 끈을 출입문 위쪽 고리에 걸려고 두 팔을 뻗고 있다. 출입문은 활짝 열려 있다.",
+  "st": [
+   "A sign has been placed on the ground.",
+   "A sign is being put up.",
+   "He's unlocking a door.",
+   "He's painting a door frame."
+  ],
+  "a": 1,
+  "sk": [
+   "팻말이 땅에 놓여 있다.",
+   "팻말이 걸리고 있다.",
+   "문을 열쇠로 열고 있다.",
+   "문틀을 칠하고 있다."
+  ],
+  "why": "남자가 팻말을 문 위 고리에 거는 중이니 A sign is being put up(지금 걸리는 중)이 맞아요. 문은 이미 열려 있고 두 손은 팻말을 들고 있어 열쇠로 여는 동작이 없어요. 팻말은 남자 손에 있어 땅에 놓여 있지 않고, 페인트칠도 하지 않아요."
+ },
+ {
+  "id": "l1:59",
+  "scene": "강 위에 아치형 다리가 걸쳐 있고, 다리 위 차도에서는 차들이 양방향으로 쉴 새 없이 오가고 있다. 다리는 완공된 모습이고, 강가의 작은 선착장에는 배가 한 척도 없다.",
+  "st": [
+   "A bridge is under construction.",
+   "Some boats are docked at a pier.",
+   "Traffic is moving across a bridge.",
+   "Cars are parked along a river."
+  ],
+  "a": 2,
+  "sk": [
+   "다리가 공사 중이다.",
+   "배 몇 척이 부두에 정박해 있다.",
+   "차들이 다리를 건너 다니고 있다.",
+   "차들이 강을 따라 주차되어 있다."
+  ],
+  "why": "다리 위로 차들이 오가고 있으니 Traffic is moving across a bridge가 맞아요(traffic = 오가는 차량). 다리는 완공되어 있어 공사 중이 아니고, 선착장은 비어 있어요. 차들은 달리고 있지 주차되어(parked) 있지 않아요."
+ },
+ {
+  "id": "l1:60",
+  "scene": "공연장. 객석을 가득 메운 관객들이 자리에서 일어나 두 손을 힘껏 마주치고 있고, 무대 위 연주자들은 악기를 든 채 관객을 향해 고개를 숙이고 있다.",
+  "st": [
+   "The performers are putting away their instruments.",
+   "The seats are all empty.",
+   "An audience is applauding.",
+   "Musicians are tuning their instruments."
+  ],
+  "a": 2,
+  "sk": [
+   "연주자들이 악기를 치우고 있다.",
+   "좌석이 모두 비어 있다.",
+   "관객이 박수를 치고 있다.",
+   "연주자들이 악기를 조율하고 있다."
+  ],
+  "why": "관객이 일어나 두 손을 마주치고 있으니 An audience is applauding(박수를 치다)이 맞아요. 연주자들은 악기를 든 채 인사하고 있어 조율하거나 치우고 있지 않아요. 객석은 관객으로 가득 차 있어요."
+ },
+ {
+  "id": "l1:61",
+  "scene": "실험실. 흰 가운에 보호 안경까지 쓴 여자가 스포이트를 쥐고, 받침대에 꽂힌 시험관 안으로 파란 액체를 한 방울씩 떨어뜨리고 있다. 작업대 한쪽의 현미경에는 먼지 덮개가 씌워져 있다.",
+  "st": [
+   "She's looking into a microscope.",
+   "She's putting on safety glasses.",
+   "She's washing some test tubes.",
+   "She's conducting an experiment."
+  ],
+  "a": 3,
+  "sk": [
+   "현미경을 들여다보고 있다.",
+   "보호 안경을 쓰고 있다(쓰는 동작).",
+   "시험관을 씻고 있다.",
+   "실험을 하고 있다."
+  ],
+  "why": "시험관에 액체를 떨어뜨리고 있으니 실험을 하고 있다(conducting an experiment)가 맞아요. 현미경은 덮개가 씌워져 있어 쓰고 있지 않고, 보호 안경은 이미 쓰고 있는 상태라 putting on(쓰는 동작)은 틀려요. 시험관은 있지만 씻는 동작은 없어요."
+ },
+ {
+  "id": "l1:62",
+  "scene": "슈퍼마켓 출입구 옆. 쇼핑 카트들이 하나하나 앞 카트 속으로 포개 끼워진 채 벽을 따라 길게 이어져 있다. 카트 안은 모두 비어 있고, 자동문은 닫혀 있다. 사람은 보이지 않는다.",
+  "st": [
+   "Some carts are lined up near an entrance.",
+   "Some carts are filled with groceries.",
+   "The doors have been left open.",
+   "A cart is being pushed into a store."
+  ],
+  "a": 0,
+  "sk": [
+   "카트들이 출입구 근처에 줄지어 있다.",
+   "카트 몇 대에 식료품이 가득 담겨 있다.",
+   "문이 열려 있다.",
+   "카트가 가게 안으로 밀려 들어가고 있다."
+  ],
+  "why": "카트들이 출입구 옆 벽을 따라 길게 이어져 있으니 lined up near an entrance가 맞아요. 사람이 없으니 카트가 밀리는(is being pushed) 동작이 없어요. 사람이 하는 동작을 사물 주어로 말해도 사람이 없으면 틀려요. 자동문은 닫혀 있고 카트는 모두 비어 있어요."
+ },
+ {
+  "id": "l1:63",
+  "scene": "도로 공사 구간. 형광 조끼를 입은 작업자 한 명이 한 차선을 따라 걸으며 주황색 원뿔을 일정한 간격으로 하나씩 도로 위에 내려놓고 있고, 다른 작업자는 굴착기 운전석에 앉아 레버를 당기고 있다. 도로에 차는 한 대도 없다.",
+  "st": [
+   "The road is crowded with cars.",
+   "Traffic cones are being placed on a road.",
+   "A worker is climbing out of an excavator.",
+   "Cones are being loaded onto a truck."
+  ],
+  "a": 1,
+  "sk": [
+   "도로가 차로 붐빈다.",
+   "원뿔형 교통 표지가 도로에 놓이고 있다.",
+   "작업자가 굴착기에서 내리고 있다.",
+   "원뿔이 트럭에 실리고 있다."
+  ],
+  "why": "작업자가 원뿔을 도로에 하나씩 내려놓고 있으니 Traffic cones are being placed on a road가 맞아요. 굴착기 작업자는 운전석에 앉아 레버를 당기고 있어 내리지 않고, 도로에 차는 없어요. 원뿔은 트럭에 싣는 게 아니라 도로에 내려놓고 있어요(사물은 맞고 동작이 틀린 함정)."
+ },
+ {
+  "id": "l1:64",
+  "scene": "주택 정원. 남자가 큰 전지가위를 양손으로 벌렸다 오므렸다 하며 생울타리 윗부분을 평평하게 고르고 있고, 잘린 잎사귀가 바닥에 깔아 둔 방수포 위로 떨어지고 있다.",
+  "st": [
+   "Some shrubs are being trimmed.",
+   "He's climbing over a hedge.",
+   "He's sweeping some leaves.",
+   "A tarp is being folded."
+  ],
+  "a": 0,
+  "sk": [
+   "관목이 다듬어지고 있다.",
+   "생울타리를 넘어가고 있다.",
+   "나뭇잎을 쓸고 있다.",
+   "방수포가 접히고 있다."
+  ],
+  "why": "전지가위로 생울타리를 다듬는 중이니 Some shrubs are being trimmed가 맞아요(shrub = 관목). 잎이 떨어지고 있을 뿐 쓰는 동작은 없고, 방수포는 바닥에 깔려 있어 접히고 있지 않아요. 남자는 울타리 앞에서 가지를 자르고 있지 넘어가고 있지 않아요."
+ },
+ {
+  "id": "l1:65",
+  "scene": "건물 입구 계단. 돌계단의 왼쪽과 오른쪽 가장자리를 따라 금속 손잡이가 하나씩 붙어 있고, 계단 맨 위 양쪽에 같은 크기의 화분이 하나씩 놓여 있다. 계단에는 사람이 없다.",
+  "st": [
+   "Some people are walking down the steps.",
+   "Plants are being carried up the stairs.",
+   "A staircase has railings on both sides.",
+   "A railing is being installed."
+  ],
+  "a": 2,
+  "sk": [
+   "사람들이 계단을 내려가고 있다.",
+   "화분들이 계단 위로 옮겨지고 있다.",
+   "계단 양쪽에 난간이 있다.",
+   "난간이 설치되고 있다."
+  ],
+  "why": "계단 왼쪽과 오른쪽에 금속 손잡이가 있으니 A staircase has railings on both sides가 맞아요. 계단에 사람이 없으니 내려가는 사람도, 난간을 설치하거나(is being installed) 화분을 옮기는 동작도 없어요. 화분은 이미 계단 위에 놓여 있어요."
+ },
+ {
+  "id": "l1:66",
+  "scene": "공항 출국장. 여자가 어깨에 작은 가방을 멘 채 탑승구 안내판 쪽으로 걸어가고, 손잡이를 길게 뽑은 여행 가방이 여자 손에 이끌려 바퀴를 굴리며 뒤따르고 있다. 주변 대기석은 모두 비어 있다.",
+  "st": [
+   "She's sitting in a waiting area.",
+   "She's rolling a suitcase through an airport.",
+   "She's removing a bag from her shoulder.",
+   "She's lifting a suitcase onto a scale."
+  ],
+  "a": 1,
+  "sk": [
+   "대기 구역에 앉아 있다.",
+   "공항에서 여행 가방을 끌고 가고 있다.",
+   "어깨에서 가방을 내리고 있다.",
+   "여행 가방을 저울 위에 올리고 있다."
+  ],
+  "why": "바퀴 달린 여행 가방을 끌며 걸어가고 있으니 rolling a suitcase through an airport가 맞아요. 가방은 바닥에서 굴러가고 있어 들어 올리는(lifting) 동작이 없고, 대기석은 비어 있어요. 작은 가방은 어깨에 멘 그대로예요."
+ },
+ {
+  "id": "l1:67",
+  "scene": "주택 뒷마당. 두 기둥 사이에 팽팽하게 맨 줄에 수건과 셔츠가 빨래집게로 집힌 채 바람에 흔들리고 있다. 줄 아래의 빨래 바구니는 비어 있고, 주변에 사람은 없다.",
+  "st": [
+   "A clothesline is being taken down.",
+   "Some laundry is hanging outdoors.",
+   "Clothes are being folded in a basket.",
+   "Someone is hanging up towels."
+  ],
+  "a": 1,
+  "sk": [
+   "빨랫줄이 철거되고 있다.",
+   "빨래가 밖에 걸려 있다.",
+   "옷들이 바구니 안에서 개어지고 있다.",
+   "누군가 수건을 널고 있다."
+  ],
+  "why": "수건과 셔츠가 마당의 줄에 집혀 있으니 Some laundry is hanging outdoors가 맞아요(laundry = 빨래). 바구니는 비어 있고 사람이 없으니 개거나(are being folded) 너는 사람도, 줄을 걷는 동작도 없어요. is hanging(걸려 있다)은 상태, is hanging up towels는 사람의 동작이라 달라요."
+ },
+ {
+  "id": "l1:68",
+  "scene": "호텔 로비 프런트. 직원이 카운터 너머로 손님에게 카드 열쇠가 든 작은 봉투를 내밀고 있다. 손님 옆 바닥에는 지퍼가 닫힌 여행 가방 두 개가 세워져 있다.",
+  "st": [
+   "A clerk is carrying some luggage.",
+   "Some suitcases are being weighed.",
+   "An employee is handing something to a guest.",
+   "A guest is unpacking a suitcase."
+  ],
+  "a": 2,
+  "sk": [
+   "직원이 짐을 나르고 있다.",
+   "여행 가방의 무게를 재고 있다.",
+   "직원이 손님에게 무언가를 건네고 있다.",
+   "손님이 여행 가방을 풀고 있다."
+  ],
+  "why": "직원이 손님에게 봉투를 내밀고 있으니 handing something to a guest가 맞아요. 가방은 지퍼가 닫힌 채 바닥에 서 있어 푸는(unpacking) 중이 아니고, 직원은 카운터 뒤에 있어 짐을 나르지 않아요. 무게를 재는 저울도 없어요."
+ },
+ {
+  "id": "l1:69",
+  "scene": "관광지 광장. 남자가 물을 뿜고 있는 분수대 가장자리에 걸터앉아, 두 손으로 활짝 펼친 종이 지도를 한참 동안 들여다보고 있다. 남자의 배낭은 발 옆 바닥에 내려져 있다.",
+  "st": [
+   "He's folding a map.",
+   "He's studying a map.",
+   "He's holding a mop.",
+   "He's drinking from a fountain."
+  ],
+  "a": 1,
+  "sk": [
+   "지도를 접고 있다.",
+   "지도를 살펴보고 있다.",
+   "대걸레를 들고 있다.",
+   "분수대의 물을 마시고 있다."
+  ],
+  "why": "펼친 지도를 한참 들여다보고 있으니 studying a map(지도를 살펴보다)이 맞아요. 지도는 펼쳐져 있어 접는(folding) 동작이 없고, 분수대에 앉아 있을 뿐 물을 마시지 않아요(사물은 맞고 동작이 틀린 함정). mop은 map과 소리가 비슷한 함정이에요."
+ },
+ {
+  "id": "l1:70",
+  "scene": "기차역 대합실. 벤치 두 줄이 가운데 통로를 사이에 두고 서로 얼굴을 마주하도록 놓여 있고, 벽 위쪽 전광판에는 출발 시각이 떠 있다. 대합실에는 여행객이 한 명도 없다.",
+  "st": [
+   "Travelers are waiting in a station.",
+   "Benches are arranged back to back.",
+   "The seats are unoccupied.",
+   "A display is being mounted on a wall."
+  ],
+  "a": 2,
+  "sk": [
+   "여행객들이 역에서 기다리고 있다.",
+   "벤치들이 등을 맞대고 놓여 있다.",
+   "좌석이 비어 있다.",
+   "전광판이 벽에 설치되고 있다."
+  ],
+  "why": "여행객이 한 명도 없으니 The seats are unoccupied(비어 있다)가 맞아요. 기다리는 여행객은 없고, 벤치는 서로 마주 보게 놓여 있어 back to back(등을 맞대고)은 위치 함정이에요. 전광판은 이미 벽에 있어 설치 중이 아니에요."
+ },
+ {
+  "id": "l1:71",
+  "scene": "쇼핑몰. 사람들이 에스컬레이터 손잡이를 잡은 채 가만히 서 있고, 에스컬레이터는 위층 방향으로 움직이고 있다. 바로 옆 계단에는 아무도 없고, 천장 높은 곳에는 세일 현수막들이 매달려 있다.",
+  "st": [
+   "Some people are going up to another floor.",
+   "An escalator is being repaired.",
+   "Some banners are being taken down.",
+   "People are walking up some stairs."
+  ],
+  "a": 0,
+  "sk": [
+   "사람들이 다른 층으로 올라가고 있다.",
+   "에스컬레이터가 수리되고 있다.",
+   "현수막이 철거되고 있다.",
+   "사람들이 계단을 걸어 올라가고 있다."
+  ],
+  "why": "위층으로 움직이는 에스컬레이터에 서 있으니 going up to another floor가 맞아요. 옆 계단은 비어 있어 걸어 올라가는 사람이 없고, 현수막은 매달려 있을 뿐 떼는 사람이 없어요. 에스컬레이터는 정상 작동 중이라 수리 중도 아니에요."
+ },
+ {
+  "id": "l1:72",
+  "scene": "사무실 탕비실. 여자가 문을 내려 둔 식기세척기 앞에 서서, 머그잔을 하나씩 위 칸 꽂이에 거꾸로 끼워 넣고 있다. 옆 싱크대의 수도꼭지는 잠겨 있고, 행주는 걸이에 걸린 채 말라 있다.",
+  "st": [
+   "She's drinking from a mug.",
+   "She's loading a dishwasher.",
+   "She's drying her hands with a towel.",
+   "She's washing cups in a sink."
+  ],
+  "a": 1,
+  "sk": [
+   "머그잔으로 마시고 있다.",
+   "식기세척기에 그릇을 넣고 있다.",
+   "수건으로 손을 닦고 있다.",
+   "싱크대에서 컵을 씻고 있다."
+  ],
+  "why": "머그잔을 식기세척기 칸에 넣고 있으니 loading a dishwasher가 맞아요. 수도꼭지는 잠겨 있어 싱크대에서 씻는 중이 아니고(washing이 dishwasher와 겹치게 만든 함정), 머그잔은 거꾸로 꽂히고 있어 마시는 동작이 없어요. 행주는 걸이에 걸려 있어요."
+ },
+ {
+  "id": "l1:73",
+  "scene": "목공 작업실 벽. 구멍 뚫린 판의 고리마다 망치, 렌치, 톱이 하나씩 제자리를 잡고 있고, 그 아래 작업대 위에는 나무판 몇 장이 포개져 있다. 작업대 앞 의자는 비어 있고 의자 위에는 아무것도 없다. 작업실에 사람은 없다.",
+  "st": [
+   "Some tools are hanging on a wall.",
+   "Someone is sawing a board.",
+   "Some tools have been left on a chair.",
+   "Wood is being stacked on a bench."
+  ],
+  "a": 0,
+  "sk": [
+   "공구들이 벽에 걸려 있다.",
+   "누군가 판자를 톱질하고 있다.",
+   "공구들이 의자 위에 놓여 있다.",
+   "나무가 작업대 위에 쌓이고 있다."
+  ],
+  "why": "벽의 판 고리에 공구들이 걸려 있으니 Some tools are hanging on a wall이 맞아요. 사람이 없으니 톱질도 없고, 의자 위는 비어 있어요. 나무판은 이미 포개져 있는 상태라 is being stacked(지금 쌓는 중)는 틀려요."
+ },
+ {
+  "id": "l1:74",
+  "scene": "호텔 복도. 남자가 대걸레를 좌우로 밀며 반들반들한 타일 바닥을 닦아 나가고 있고, 그 옆에 노란색 '미끄럼 주의' 표지판이 세워져 있다. 복도 벽에는 액자 몇 개가 걸려 있다.",
+  "st": [
+   "He's hanging some pictures.",
+   "A sign is being set up.",
+   "He's vacuuming a carpet.",
+   "A floor is being cleaned."
+  ],
+  "a": 3,
+  "sk": [
+   "그림을 걸고 있다.",
+   "표지판이 세워지고 있다.",
+   "카펫을 진공청소기로 청소하고 있다.",
+   "바닥이 청소되고 있다."
+  ],
+  "why": "대걸레로 바닥을 닦는 중이니 A floor is being cleaned가 맞아요. 액자는 이미 걸려 있고 거는 동작은 없어요. 표지판도 이미 세워져 있는 상태라 is being set up(지금 세우는 중)은 틀려요. 타일 바닥을 대걸레로 닦고 있으니 카펫 진공청소도 아니에요."
+ },
+ {
+  "id": "l1:75",
+  "scene": "리조트 수영장. 수영장 가장자리를 따라 선베드가 두 걸음 간격으로 하나씩 자리를 잡고 있고, 선베드 옆 파라솔은 모두 기둥에 천을 감아 묶어 둔 상태다. 물 위에도 주변에도 사람은 없다.",
+  "st": [
+   "Some lounge chairs have been set out by a pool.",
+   "People are swimming in a pool.",
+   "Lounge chairs are being cleaned.",
+   "Some umbrellas are open."
+  ],
+  "a": 0,
+  "sk": [
+   "선베드들이 수영장 옆에 놓여 있다.",
+   "사람들이 수영하고 있다.",
+   "선베드들이 청소되고 있다.",
+   "파라솔들이 펼쳐져 있다."
+  ],
+  "why": "선베드가 수영장 가장자리에 놓여 있으니 have been set out by a pool이 맞아요(lounge chair = 선베드). 사람이 없어 수영하거나 청소하는(are being cleaned) 동작이 없고, 파라솔은 천을 감아 묶어 둬서 접혀 있어요."
+ },
+ {
+  "id": "l1:76",
+  "scene": "고층 건물 외벽. 작업용 곤돌라에 탄 두 사람이 비눗물을 바른 유리창 위로 고무 밀대를 길게 훑어 내리고 있다. 곤돌라 아래로는 안전 밧줄이 늘어져 있다.",
+  "st": [
+   "They're painting the outside of a building.",
+   "They're climbing down a rope.",
+   "They're installing some glass panels.",
+   "Some windows are being cleaned."
+  ],
+  "a": 3,
+  "sk": [
+   "건물 외벽을 칠하고 있다.",
+   "밧줄을 타고 내려가고 있다.",
+   "유리판을 설치하고 있다.",
+   "창문이 닦이고 있다."
+  ],
+  "why": "비눗물 묻은 유리창을 밀대로 훑어 내리고 있으니 Some windows are being cleaned가 맞아요. 유리는 이미 달려 있고 닦을 뿐 설치하고 있지 않아요(사물은 맞고 동작이 틀린 함정). 두 사람은 곤돌라에 타 있어 밧줄을 타고 내려가지 않고, 페인트칠도 하지 않아요."
+ },
+ {
+  "id": "l1:77",
+  "scene": "직원 휴게실 게시판 앞. 여자가 새 안내문의 한쪽 모서리를 한 손으로 누른 채, 다른 손 엄지로 압정을 게시판에 밀어 넣고 있다. 게시판에는 다른 안내문들이 빼곡히 붙어 있다.",
+  "st": [
+   "She's reading a newspaper.",
+   "She's taking down a poster.",
+   "She's posting a notice.",
+   "She's writing on a whiteboard."
+  ],
+  "a": 2,
+  "sk": [
+   "신문을 읽고 있다.",
+   "포스터를 떼어 내고 있다.",
+   "안내문을 붙이고 있다.",
+   "화이트보드에 글을 쓰고 있다."
+  ],
+  "why": "압정으로 새 안내문을 게시판에 고정하고 있으니 posting a notice(게시하다)가 맞아요. 붙이는 중이라 떼어 내는(taking down) 동작과 반대이고, 신문이나 화이트보드는 장면에 없어요. post는 '게시하다'라는 뜻으로 자주 나와요."
+ },
+ {
+  "id": "l1:78",
+  "scene": "정원 창고 앞. 창고 나무 벽에 갈퀴 두 개가 손잡이를 위로 한 채 세워져 있고, 그 앞에 바퀴와 옆면에 흙이 묻은 외바퀴 손수레가 속이 빈 채 놓여 있다. 창고 문은 닫혀 있고 사람은 없다.",
+  "st": [
+   "A wheelbarrow is full of soil.",
+   "A shed door has been left open.",
+   "Some gardening tools are propped against a shed.",
+   "Someone is raking the ground."
+  ],
+  "a": 2,
+  "sk": [
+   "손수레에 흙이 가득하다.",
+   "창고 문이 열려 있다.",
+   "원예 도구들이 창고에 기대어 세워져 있다.",
+   "누군가 갈퀴로 땅을 고르고 있다."
+  ],
+  "why": "갈퀴 두 개가 창고 벽에 세워져 있으니 gardening tools are propped against a shed(기대어 세워져 있다)가 맞아요. 손수레는 흙이 묻었을 뿐 속은 비어 있어요. 창고 문은 닫혀 있고, 사람이 없으니 갈퀴질하는 사람도 없어요."
+ },
+ {
+  "id": "l1:79",
+  "scene": "전시회장 부스. 남자 직원이 제품 안내 책자를 펼쳐 한 페이지를 가리키며 설명하고 있고, 방문객 두 명이 그 페이지 쪽으로 몸을 기울이고 있다. 부스 뒤쪽 벽에는 회사 로고가 걸려 있다.",
+  "st": [
+   "Some brochures are being printed.",
+   "Some visitors are looking at a brochure.",
+   "The visitors are signing a form.",
+   "A man is hanging a logo on a wall."
+  ],
+  "a": 1,
+  "sk": [
+   "안내 책자가 인쇄되고 있다.",
+   "방문객들이 안내 책자를 보고 있다.",
+   "방문객들이 서류에 서명하고 있다.",
+   "남자가 벽에 로고를 걸고 있다."
+  ],
+  "why": "방문객들이 직원이 펼친 책자 쪽으로 몸을 기울이고 있으니 looking at a brochure가 맞아요. 로고는 이미 벽에 걸려 있는 상태라 거는 동작이 없고, 서명하는 동작이나 인쇄기도 없어요."
+ },
+ {
+  "id": "l1:80",
+  "scene": "건물 복도. 작업복 차림의 남자가 접힌 사다리의 가로대 사이로 한쪽 어깨를 넣어 사다리를 짊어지고 출입문 쪽으로 걸어가고 있다. 천장 조명은 모두 켜져 있고, 벽에 기대 놓은 물건은 없다.",
+  "st": [
+   "He's replacing a ceiling light.",
+   "He's standing on a ladder.",
+   "A ladder is being carried down a hallway.",
+   "A ladder has been set up against a wall."
+  ],
+  "a": 2,
+  "sk": [
+   "천장 조명을 교체하고 있다.",
+   "사다리 위에 서 있다.",
+   "사다리가 복도로 운반되고 있다.",
+   "사다리가 벽에 세워져 있다."
+  ],
+  "why": "남자가 사다리를 짊어지고 복도를 걸어가니 A ladder is being carried(운반되는 중)가 맞아요. 사다리는 어깨에 있어 그 위에 서 있을 수 없고, 남자는 걸어가는 중이라 조명을 교체하지 않아요. 벽에 기대 놓은 물건은 없다고 했으니 has been set up against a wall도 틀려요."
+ },
+ {
+  "id": "l1:81",
+  "scene": "강연장. 무대 위 연단에 마이크가 세워져 있고, 객석 의자들이 무대를 향해 여러 줄로 놓여 있다. 의자마다 행사 안내 책자가 한 부씩 올려져 있고, 아직 아무도 도착하지 않았다.",
+  "st": [
+   "A room has been prepared for an event.",
+   "The chairs are arranged in a circle.",
+   "A speaker is talking into a microphone.",
+   "Brochures are being handed out."
+  ],
+  "a": 0,
+  "sk": [
+   "행사를 위해 방이 준비되어 있다.",
+   "의자들이 원형으로 놓여 있다.",
+   "연사가 마이크에 대고 말하고 있다.",
+   "안내 책자가 배부되고 있다."
+  ],
+  "why": "마이크, 줄지은 의자, 의자마다 놓인 책자를 보면 행사 준비가 끝난 상태라 A room has been prepared for an event가 맞아요. 아무도 없으니 말하는 연사도, 책자를 나눠 주는(are being handed out) 동작도 없어요. 의자는 무대를 향해 여러 줄로 놓여 있어 원형(in a circle)이 아니에요."
+ },
+ {
+  "id": "l1:82",
+  "scene": "건물 앞 화단. 여자가 무릎을 꿇고 앉아 모종삽으로 흙을 파낸 자리마다 작은 꽃 모종을 하나씩 내려놓고 흙을 덮고 있다. 물뿌리개는 화단 가장자리 바닥에 그대로 놓여 있다.",
+  "st": [
+   "She's standing in a garden.",
+   "She's watering a flower bed.",
+   "She's picking some flowers.",
+   "She's planting some flowers."
+  ],
+  "a": 3,
+  "sk": [
+   "정원에 서 있다.",
+   "화단에 물을 주고 있다.",
+   "꽃을 꺾고 있다.",
+   "꽃을 심고 있다."
+  ],
+  "why": "흙을 파고 모종을 넣어 덮고 있으니 planting some flowers가 맞아요. 물뿌리개는 바닥에 놓여 있을 뿐 물을 주는 동작은 없고(사물은 맞고 동작이 틀린 함정), 꽃을 꺾는(picking) 게 아니라 심고 있어요. 여자는 무릎을 꿇고 있어 서 있지 않아요."
+ },
+ {
+  "id": "l1:83",
+  "scene": "기차역 승강장. 선로 위에 기차 한 량이 문을 모두 닫은 채 움직이지 않고 서 있고, 승강장 지붕은 일정한 간격의 기둥들이 떠받치고 있다. 승강장에는 사람이 없다.",
+  "st": [
+   "The train doors are open.",
+   "Passengers are boarding a train.",
+   "Some columns are being painted.",
+   "A train is stopped at a platform."
+  ],
+  "a": 3,
+  "sk": [
+   "기차 문이 열려 있다.",
+   "승객들이 기차에 타고 있다.",
+   "기둥들이 칠해지고 있다.",
+   "기차가 승강장에 정차해 있다."
+  ],
+  "why": "기차가 움직이지 않고 승강장 옆에 서 있으니 A train is stopped at a platform이 맞아요. 사람이 없어 타는 승객도, 기둥을 칠하는(are being painted) 동작도 없어요. 기차 문은 모두 닫혀 있어요."
+ },
+ {
+  "id": "l1:84",
+  "scene": "도심 광장. 거리 공연자 두 명 중 한 사람은 기타 줄을 튕기고, 다른 사람은 바이올린을 턱에 괸 채 활을 움직이고 있다. 바닥에 펼쳐 둔 기타 케이스 안에는 동전 몇 개가 들어 있고, 주변에 발길을 멈춘 사람은 없다.",
+  "st": [
+   "Some music is being performed outdoors.",
+   "One of them is picking up coins.",
+   "They're putting their instruments in cases.",
+   "A crowd is dancing in a square."
+  ],
+  "a": 0,
+  "sk": [
+   "야외에서 음악이 연주되고 있다.",
+   "한 명이 동전을 줍고 있다.",
+   "악기를 케이스에 넣고 있다.",
+   "사람들이 광장에서 춤추고 있다."
+  ],
+  "why": "광장에서 기타와 바이올린을 연주하고 있으니 Some music is being performed outdoors가 맞아요. 두 사람 모두 연주 중이라 악기를 넣거나 동전을 줍지 않고, 주변에 멈춘 사람이 없으니 춤추는 군중도 없어요."
+ }
+]

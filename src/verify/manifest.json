@@ -25,9 +25,7 @@
   "vocab-06.json",
   "vocab-07.json",
   "vocab-08.json",
-  "vocab-09.json"
- ],
- "staging": [
+  "vocab-09.json",
   "p5-03.json",
   "p5-04.json",
   "p5-05.json",
@@ -39,7 +37,6 @@
   "p5-11.json",
   "vocab-10.json",
   "vocab-11.json",
-  "grammar.json",
   "p6-01.json",
   "p6-02.json",
   "p6-03.json",
@@ -51,5 +48,6 @@
   "lc2-c.json",
   "lc3-b.json",
   "lc4-b.json"
- ]
+ ],
+ "staging": []
 }

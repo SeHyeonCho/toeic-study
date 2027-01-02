@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "p5:551",
+  "c": "품사",
+  "q": "Many patients found the old billing statements -------, so Crestview Hospital redesigned them.",
+  "o": [
+   "confused",
+   "confuse",
+   "confusing",
+   "confusion"
+  ],
+  "a": 2,
+  "k": "많은 환자가 예전 진료비 명세서를 헷갈려 해서 크레스트뷰 병원은 명세서를 다시 디자인했다.",
+  "clue": "found + 목적어(statements) + ___",
+  "why": "find + 목적어 + 형용사 구조예요. 명세서가 혼란을 '주는' 것이니 -ing 형태 confusing이 맞아요.",
+  "no": [
+   "confused는 주로 사람이 '혼란스러워하는'이라는 뜻이에요. 사물에 쓰면 '뒤죽박죽인'이라는 뜻도 있지만 흔하지 않고, 여기는 환자에게 혼란을 '주는' 명세서라서 confusing이 맞아요.",
+   "confuse는 동사 원형이라 목적격 보어 자리에 못 와요.",
+   "",
+   "confusion은 명사(혼란)라 '명세서 = 혼란'이 돼 뜻이 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:552",
+  "c": "품사",
+  "q": "Patients are ------- advised to arrive 15 minutes before their scheduled appointment.",
+  "o": [
+   "strengthen",
+   "strongly",
+   "strength",
+   "strong"
+  ],
+  "a": 1,
+  "k": "환자는 예약 시간 15분 전에 도착하도록 강력히 권고된다.",
+  "clue": "are ___ advised (be와 p.p. 사이)",
+  "why": "be동사와 과거분사 advised 사이는 부사 자리라 strongly가 맞아요.",
+  "no": [
+   "strengthen은 동사라 be와 p.p. 사이에 못 와요.",
+   "",
+   "strength는 명사(힘)예요.",
+   "strong은 형용사라 동사 advised를 꾸밀 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:553",
+  "c": "품사",
+  "q": "The after-school tutoring program was developed in close ------- with local universities.",
+  "o": [
+   "cooperative",
+   "cooperate",
+   "cooperatively",
+   "cooperation"
+  ],
+  "a": 3,
+  "k": "방과 후 학습 지도 프로그램은 지역 대학들과 긴밀히 협력하여 개발되었다.",
+  "clue": "in close ___ with (전치사 + 형용사 + ___)",
+  "why": "전치사 in 뒤, 형용사 close가 꾸미는 자리는 명사 자리예요. in cooperation with(~와 협력하여)라는 짝이에요.",
+  "no": [
+   "cooperative는 형용사라 전치사 in의 목적어가 못 돼요.",
+   "cooperate는 동사라 형용사 close 뒤에 못 와요.",
+   "cooperatively는 부사라 형용사 close 뒤에 못 와요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:554",
+  "c": "품사",
+  "q": "Premiums for the basic health plan will remain ------- for at least the next two years.",
+  "o": [
+   "stability",
+   "stabilize",
+   "stably",
+   "stable"
+  ],
+  "a": 3,
+  "k": "기본 건강 보험의 보험료는 적어도 앞으로 2년 동안 안정적으로 유지될 것이다.",
+  "clue": "will remain ___",
+  "why": "remain(계속 ~이다) 뒤에는 주어 상태를 설명하는 형용사가 와요. stable이 형용사예요.",
+  "no": [
+   "stability는 명사(안정)라 '보험료 = 안정'이 돼 어색해요.",
+   "stabilize는 동사라 remain 뒤에 못 와요.",
+   "stably는 부사라 remain 뒤 보어 자리에 못 와요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:555",
+  "c": "품사",
+  "q": "Solar panels have become increasingly ------- for homeowners in the region.",
+  "o": [
+   "afford",
+   "affordable",
+   "affordably",
+   "affordability"
+  ],
+  "a": 1,
+  "k": "이 지역 주택 소유자들에게 태양광 패널의 가격이 점점 더 감당할 만해지고 있다.",
+  "clue": "have become increasingly ___",
+  "why": "become 뒤 보어 자리이고 부사 increasingly가 꾸미니 형용사 affordable이 맞아요.",
+  "no": [
+   "afford는 동사라 become 뒤에 못 와요.",
+   "",
+   "affordably는 부사라 보어 자리에 못 와요.",
+   "affordability는 명사(감당할 수 있음)라 increasingly의 꾸밈을 받을 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:556",
+  "c": "품사",
+  "q": "The firm's ------- of the contract terms was based on regulations that are no longer in effect.",
+  "o": [
+   "interpretation",
+   "interpreted",
+   "interpretive",
+   "interpret"
+  ],
+  "a": 0,
+  "k": "그 회사의 계약 조건 해석은 더 이상 효력이 없는 규정에 근거하고 있었다.",
+  "clue": "The firm's ___ of ... was",
+  "why": "소유격 뒤, 동사 was 앞의 주어 자리라 명사 interpretation이 맞아요.",
+  "no": [
+   "",
+   "interpreted는 동사의 과거형/과거분사라 주어 자리에 못 와요.",
+   "interpretive는 형용사라 뒤에 꾸밀 명사가 없어요.",
+   "interpret은 동사라 소유격 뒤에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:557",
+  "c": "품사",
+  "q": "Norwood Legal Services provides ------- advice to small businesses on employment contracts.",
+  "o": [
+   "reliance",
+   "rely",
+   "reliably",
+   "reliable"
+  ],
+  "a": 3,
+  "k": "노우드 법률 서비스는 소규모 업체에 고용 계약에 관한 믿을 만한 조언을 제공한다.",
+  "clue": "provides ___ advice",
+  "why": "명사 advice 앞은 형용사 자리라 reliable(믿을 만한)이 맞아요.",
+  "no": [
+   "reliance는 명사(의존)라 advice 앞에서 뜻이 안 맞아요.",
+   "rely는 동사예요.",
+   "reliably는 부사라 명사 advice를 꾸밀 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:558",
+  "c": "품사",
+  "q": "The new vaccine has proven ------- effective against this year's seasonal flu.",
+  "o": [
+   "heighten",
+   "height",
+   "highly",
+   "high"
+  ],
+  "a": 2,
+  "k": "새 백신은 올해 계절 독감에 매우 효과적인 것으로 입증되었다.",
+  "clue": "proven ___ effective (형용사 앞)",
+  "why": "형용사 effective를 꾸미는 부사 자리예요. '매우'라는 뜻의 highly가 맞아요.",
+  "no": [
+   "heighten은 동사(높이다)예요.",
+   "height는 명사(높이)예요.",
+   "",
+   "high는 형용사(또는 '높이'라는 뜻의 부사)라 형용사 effective를 '매우'로 꾸미지 못해요."
+  ]
+ },
+ {
+  "id": "p5:559",
+  "c": "품사",
+  "q": "Each ------- must submit proof of enrollment to receive the student discount on health insurance.",
+  "o": [
+   "applicant",
+   "apply",
+   "application",
+   "applicable"
+  ],
+  "a": 0,
+  "k": "건강 보험 학생 할인을 받으려면 각 신청자는 재학 증명서를 제출해야 한다.",
+  "clue": "Each ___ must submit",
+  "why": "Each 뒤 단수 명사 자리이고 제출하는 사람이니 사람 명사 applicant가 맞아요.",
+  "no": [
+   "",
+   "apply는 동사라 Each 뒤 명사 자리에 못 와요.",
+   "application은 '지원(서)'라서 증명서를 제출하는 주체가 될 수 없어요.",
+   "applicable은 형용사(해당되는)예요."
+  ]
+ },
+ {
+  "id": "p5:560",
+  "c": "품사",
+  "q": "The new regulations require the safe ------- of all hazardous waste by licensed companies.",
+  "o": [
+   "disposal",
+   "dispose",
+   "disposable",
+   "disposed"
+  ],
+  "a": 0,
+  "k": "새 규정은 모든 유해 폐기물을 허가받은 업체가 안전하게 처리하도록 요구한다.",
+  "clue": "the safe ___ of",
+  "why": "관사 the와 형용사 safe 뒤, of 앞은 명사 자리예요. disposal(처리, 폐기)이 명사예요.",
+  "no": [
+   "",
+   "dispose는 동사라 the safe 뒤에 못 와요.",
+   "disposable은 형용사(일회용의)라 뒤에 꾸밀 명사가 없어요.",
+   "disposed는 동사의 과거형/과거분사라 명사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:561",
+  "c": "품사",
+  "q": "Policyholders can ------- renew their coverage online through the customer portal.",
+  "o": [
+   "conveniences",
+   "convenient",
+   "convenience",
+   "conveniently"
+  ],
+  "a": 3,
+  "k": "보험 가입자는 고객 포털에서 온라인으로 편리하게 보험을 갱신할 수 있다.",
+  "clue": "can ___ renew (조동사와 동사 사이)",
+  "why": "조동사 can과 동사 renew 사이는 동사를 꾸미는 부사 자리라 conveniently가 맞아요.",
+  "no": [
+   "conveniences도 명사(복수형)예요.",
+   "convenient는 형용사라 동사 renew를 꾸밀 수 없어요.",
+   "convenience는 명사(편의)라 조동사와 동사 사이에 못 와요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:562",
+  "c": "동사",
+  "q": "------- we known about the change in the grant deadline, we would have submitted our application much earlier.",
+  "o": [
+   "If",
+   "Have",
+   "Had",
+   "Should"
+  ],
+  "a": 2,
+  "k": "보조금 마감일이 바뀐 걸 알았더라면 우리는 훨씬 일찍 신청서를 냈을 것이다.",
+  "clue": "___ we known ..., we would have submitted",
+  "why": "가정법 과거완료 If we had known에서 If를 빼고 Had를 앞으로 보낸 도치 구문이에요.",
+  "no": [
+   "If를 쓰면 If we had known처럼 had가 있어야 해요.",
+   "Have로 시작하면 의문문이 되고 뒤의 would have p.p.와 안 맞아요.",
+   "",
+   "Should 도치 뒤에는 동사원형이 와서 known과 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:563",
+  "c": "동사",
+  "q": "If Ridgeway Insurance ------- an office in Fairmont, local residents would not have to drive two hours to meet with an agent.",
+  "o": [
+   "opened",
+   "will open",
+   "opens",
+   "has opened"
+  ],
+  "a": 0,
+  "k": "리지웨이 보험이 페어몬트에 사무소를 연다면 지역 주민들은 설계사를 만나러 두 시간씩 운전하지 않아도 될 것이다.",
+  "clue": "If ~ ___, ... would not have to",
+  "why": "주절이 would + 동사원형이니 현재 사실의 반대를 가정하는 가정법 과거예요. if절에는 과거형 opened가 와요.",
+  "no": [
+   "",
+   "if절에는 미래를 나타내도 will을 쓰지 않아요.",
+   "opens는 현재형이라 주절의 would와 안 맞아요(현재 사실의 가정은 과거형).",
+   "has opened는 현재완료라 주절의 would와 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:564",
+  "c": "동사",
+  "q": "The lease agreement requires that the tenant ------- written notice at least 60 days before moving out.",
+  "o": [
+   "give",
+   "gives",
+   "gave",
+   "giving"
+  ],
+  "a": 0,
+  "k": "임대차 계약서는 세입자가 이사 나가기 최소 60일 전에 서면으로 통보하도록 요구한다.",
+  "clue": "requires that the tenant ___",
+  "why": "require(요구하다) 같은 요구·주장·제안 동사 뒤 that절에는 (should) + 동사원형이 와요. 그래서 give가 맞아요.",
+  "no": [
+   "",
+   "요구 동사 require 뒤 that절에는 3인칭 단수라도 동사원형을 써요.",
+   "gave는 과거형이라 요구 내용을 나타내지 못해요.",
+   "giving은 -ing 형태라 that절의 동사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:565",
+  "c": "동사",
+  "q": "By the time the fall semester begins, Westbrook University ------- its new online enrollment system.",
+  "o": [
+   "launches",
+   "had launched",
+   "will have launched",
+   "has been launched"
+  ],
+  "a": 2,
+  "k": "가을 학기가 시작될 무렵이면 웨스트브룩 대학교는 새 온라인 등록 시스템을 도입했을 것이다.",
+  "clue": "By the time + 현재형(미래 의미)",
+  "why": "By the time 절이 미래 시점을 나타내고 그때까지 끝나 있을 일이라 미래완료 will have launched가 맞아요.",
+  "no": [
+   "By the time 미래 시점까지 완료될 일에는 현재형을 쓰지 않아요.",
+   "had launched는 과거 기준 시점보다 앞선 일에 써요. 기준이 미래예요.",
+   "",
+   "수동태라 뒤에 목적어 its new system이 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:566",
+  "c": "동사",
+  "q": "The number of students applying for the Hartwell Scholarship ------- risen sharply over the past three years.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "k": "하트웰 장학금에 지원하는 학생 수가 지난 3년 동안 급격히 늘었다.",
+  "clue": "The number of ~ (단수) ___ risen",
+  "why": "주어는 The number(수)라서 단수예요. 그래서 has risen이 맞아요.",
+  "no": [
+   "",
+   "The number of(~의 수)는 단수 취급이라 have를 쓰지 않아요. a number of(많은)와 헷갈리게 만든 함정이에요.",
+   "having은 동사 자리에 못 와요.",
+   "to have는 동사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:567",
+  "c": "동사",
+  "q": "Every contract signed by the purchasing department ------- reviewed by the legal team before it takes effect.",
+  "o": [
+   "are",
+   "have been",
+   "is",
+   "were"
+  ],
+  "a": 2,
+  "k": "구매팀이 서명한 모든 계약은 효력이 생기기 전에 법무팀의 검토를 받는다.",
+  "clue": "Every contract (단수) ... before it takes effect",
+  "why": "Every + 단수 명사는 단수 동사를 받고, 늘 있는 절차라 현재형 is가 맞아요.",
+  "no": [
+   "Every 뒤 명사는 단수 취급이라 are를 쓰지 않아요.",
+   "have는 복수 주어에 써요.",
+   "",
+   "were는 복수형이고 과거라 단수 주어와 현재 문맥(takes)에 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:568",
+  "c": "동사",
+  "q": "The revised leave policy lets employees ------- up to five unused vacation days into the following year.",
+  "o": [
+   "carrying",
+   "carry",
+   "carried",
+   "to carry"
+  ],
+  "a": 1,
+  "k": "개정된 휴가 정책은 직원들이 쓰지 않은 휴가를 최대 5일까지 다음 해로 이월할 수 있게 한다.",
+  "clue": "lets employees ___",
+  "why": "사역동사 let + 목적어 + 동사원형 구조라 carry가 맞아요.",
+  "no": [
+   "let + 목적어 뒤에는 -ing를 쓰지 않아요.",
+   "",
+   "직원이 직접 이월하는 것이라 수동 의미의 p.p.는 안 맞아요.",
+   "let은 사역동사라 목적어 뒤에 to부정사를 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:569",
+  "c": "연결어",
+  "q": "------- you require further assistance with your claim, please contact your claims representative directly.",
+  "o": [
+   "Unless",
+   "Although",
+   "Whether",
+   "Should"
+  ],
+  "a": 3,
+  "k": "보험금 청구와 관련해 추가 도움이 필요하시면 담당자에게 직접 연락하세요.",
+  "clue": "___ you require ..., please contact",
+  "why": "If you should require에서 If를 빼고 Should를 앞으로 보낸 도치예요. '혹시 ~하면'이라는 뜻이에요.",
+  "no": [
+   "Unless(~하지 않으면)를 쓰면 '도움이 필요 없으면 연락하라'가 돼서 어색해요.",
+   "Although(비록 ~지만)는 '도움이 필요하면 연락하라'는 흐름과 안 맞아요.",
+   "Whether가 부사절을 이끌려면 or (not)이 필요해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:570",
+  "c": "연결어",
+  "q": "The school board will decide next Monday ------- or not to extend the application deadline.",
+  "o": [
+   "whether",
+   "if",
+   "that",
+   "unless"
+  ],
+  "a": 0,
+  "k": "교육위원회는 다음 주 월요일에 지원 마감일을 연장할지 말지 결정할 것이다.",
+  "clue": "decide ___ or not to extend",
+  "why": "'~할지 말지'는 whether or not to + 동사원형이에요. 이 형태는 whether만 가능해요.",
+  "no": [
+   "",
+   "if는 바로 뒤에 or not을 붙이거나 to부정사를 이끌 수 없어요.",
+   "that은 or not이나 to부정사와 함께 쓰지 않아요.",
+   "unless는 '~하지 않으면'이라 decide의 목적어 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:571",
+  "c": "연결어",
+  "q": "The new air filters were ------- effective that the factory passed its emissions inspection on the first attempt.",
+  "o": [
+   "too",
+   "so",
+   "such",
+   "very"
+  ],
+  "a": 1,
+  "k": "새 공기 필터가 매우 효과적이어서 공장은 첫 시도에 배출가스 검사를 통과했다.",
+  "clue": "___ effective that ~",
+  "why": "형용사 effective만 있고 뒤에 that절이 오니 so + 형용사 + that(너무 ~해서 …하다)이 맞아요.",
+  "no": [
+   "too는 too ~ to 구조로 쓰고 that과 짝을 이루지 않아요.",
+   "",
+   "such는 뒤에 명사가 와야 해요(such + a + 형용사 + 명사).",
+   "very는 that절과 짝을 이루지 않아요."
+  ]
+ },
+ {
+  "id": "p5:572",
+  "c": "연결어",
+  "q": "------- the new employment contract offers fewer vacation days, most staff members signed it because of the higher salary.",
+  "o": [
+   "Despite",
+   "Although",
+   "Unless",
+   "In spite"
+  ],
+  "a": 1,
+  "k": "새 고용 계약서는 휴가 일수가 더 적지만 대부분의 직원은 더 높은 급여 때문에 서명했다.",
+  "clue": "___ + 주어 + 동사(the contract offers)",
+  "why": "뒤에 절(주어+동사)이 오고 '~지만'이라는 양보 관계라 접속사 Although가 맞아요.",
+  "no": [
+   "Despite는 전치사라 뒤에 주어+동사 절이 올 수 없어요.",
+   "",
+   "Unless(~하지 않으면)는 양보의 흐름과 안 맞아요.",
+   "In spite는 of가 있어야 해요. in spite of도 전치사라 절 앞에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:573",
+  "c": "연결어",
+  "q": "Lakeview Beach was temporarily closed ------- high levels of bacteria were detected in the water.",
+  "o": [
+   "because",
+   "in case",
+   "due to",
+   "despite"
+  ],
+  "a": 0,
+  "k": "물에서 높은 수치의 박테리아가 검출되어 레이크뷰 해변이 임시로 폐쇄되었다.",
+  "clue": "___ + 주어 + 동사(levels were detected)",
+  "why": "뒤에 절이 오고 폐쇄의 원인을 나타내니 접속사 because가 맞아요. due to는 명사 앞에 써요.",
+  "no": [
+   "",
+   "in case는 '~할 경우에 대비해'라서 이미 일어난 원인과 안 맞아요.",
+   "due to는 전치사라 뒤에 주어+동사 절이 올 수 없어요.",
+   "despite는 전치사이고 뜻도 반대예요."
+  ]
+ },
+ {
+  "id": "p5:574",
+  "c": "연결어",
+  "q": "------- the site inspection is complete will the city issue a building permit for the new clinic.",
+  "o": [
+   "As soon",
+   "Not only",
+   "Only after",
+   "Even if"
+  ],
+  "a": 2,
+  "k": "현장 점검이 끝난 후에야 시는 새 병원의 건축 허가를 내줄 것이다.",
+  "clue": "___ ~ complete will the city issue (도치)",
+  "why": "주절이 will the city issue로 도치됐어요. Only after가 문장 앞에 오면 주절이 도치돼요.",
+  "no": [
+   "as soon as처럼 as가 하나 더 있어야 해요.",
+   "Not only는 but also와 짝을 이루고 뜻도 안 맞아요.",
+   "",
+   "Even if 뒤 주절은 도치하지 않아요(will the city issue가 맞지 않아요)."
+  ]
+ },
+ {
+  "id": "p5:575",
+  "c": "대명사·관계사",
+  "q": "Please note the date ------- the new benefits package takes effect, as some deductibles will change.",
+  "o": [
+   "whose",
+   "which",
+   "when",
+   "where"
+  ],
+  "a": 2,
+  "k": "일부 공제액이 바뀌니 새 복리후생 제도가 시행되는 날짜를 확인해 두세요.",
+  "clue": "the date ___ + 완전한 절",
+  "why": "시간 명사 the date 뒤에 완전한 절(the package takes effect)이 오니 관계부사 when이 맞아요.",
+  "no": [
+   "whose 뒤에는 명사가 바로 와야 해요.",
+   "which를 쓰려면 on which처럼 전치사가 필요해요. 뒤 문장이 완전해요.",
+   "",
+   "where는 장소 명사 뒤에 써요."
+  ]
+ },
+ {
+  "id": "p5:576",
+  "c": "대명사·관계사",
+  "q": "------- is appointed as the new principal of Dunmore High School will begin on August 1.",
+  "o": [
+   "Whoever",
+   "Anyone",
+   "Those",
+   "Whomever"
+  ],
+  "a": 0,
+  "k": "던모어 고등학교 새 교장으로 임명되는 사람은 누구든 8월 1일에 업무를 시작한다.",
+  "clue": "___ is appointed ... will begin (동사 2개)",
+  "why": "동사가 둘이니 명사절을 이끄는 말이 필요해요. '~하는 사람은 누구든'의 주격 Whoever가 맞아요.",
+  "no": [
+   "",
+   "Anyone은 대명사라 동사 두 개(is, will begin)를 연결할 수 없어요. anyone who가 필요해요.",
+   "Those는 복수이고 관계사 역할도 못 해요.",
+   "is appointed의 주어 자리라 목적격 whomever는 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:577",
+  "c": "대명사·관계사",
+  "q": "The law firm has two offices in the region: one is in Harwick, and ------- is in Stanton.",
+  "o": [
+   "another",
+   "the other",
+   "other",
+   "others"
+  ],
+  "a": 1,
+  "k": "그 법률 사무소는 이 지역에 사무실이 두 곳 있는데, 하나는 하윅에, 나머지 하나는 스탠턴에 있다.",
+  "clue": "two offices: one ..., ___",
+  "why": "둘 중 하나는 one, 나머지 하나는 the other예요.",
+  "no": [
+   "another는 셋 이상 중 '또 하나'라서 둘 중 나머지에는 안 써요.",
+   "",
+   "other는 형용사로 쓰거나 복수형 others로 써야 해요. 혼자 주어가 못 돼요.",
+   "others는 복수라 is와 안 맞고, 둘 중 나머지 하나가 아니에요."
+  ]
+ },
+ {
+  "id": "p5:578",
+  "c": "대명사·관계사",
+  "q": "The board members ------- reviewed each applicant's file before making a final decision.",
+  "o": [
+   "their",
+   "they",
+   "themselves",
+   "them"
+  ],
+  "a": 2,
+  "k": "이사진이 최종 결정을 내리기 전에 각 지원자의 서류를 직접 검토했다.",
+  "clue": "The board members ___ reviewed",
+  "why": "주어를 강조하는 재귀대명사 자리예요. '직접, 스스로'라는 뜻의 themselves가 맞아요. 빼도 문장이 성립해요.",
+  "no": [
+   "their는 소유격이라 뒤에 명사가 필요해요.",
+   "주어 The board members가 이미 있어서 they를 또 쓸 수 없어요.",
+   "",
+   "them은 목적격이라 주어 바로 뒤에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:579",
+  "c": "준동사·비교",
+  "q": "Once ------- by the review board, the research proposal will be sent to the funding committee.",
+  "o": [
+   "approving",
+   "approve",
+   "approval",
+   "approved"
+  ],
+  "a": 3,
+  "k": "연구 제안서는 심사위원회의 승인을 받으면 기금 위원회로 보내질 것이다.",
+  "clue": "Once ___ by the review board, the proposal",
+  "why": "Once it is approved에서 주어와 be동사를 뺀 분사구문이에요. 제안서가 승인을 받는 것이니 p.p. approved가 맞아요.",
+  "no": [
+   "연구 제안서는 승인을 '받는' 쪽이라 능동의 approving은 안 맞아요. 뒤에 by도 있어요.",
+   "Once 뒤에 주어 없이 동사원형이 올 수 없어요.",
+   "approval은 명사라 뒤의 by the review board와 어울리지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:580",
+  "c": "준동사·비교",
+  "q": "The Ellison School District is considering ------- a four-day school week to reduce transportation costs.",
+  "o": [
+   "adopt",
+   "adopting",
+   "to adopt",
+   "adopted"
+  ],
+  "a": 1,
+  "k": "엘리슨 교육청은 통학 비용을 줄이기 위해 주 4일 수업을 도입하는 것을 검토하고 있다.",
+  "clue": "considering ___",
+  "why": "consider는 동명사를 목적어로 쓰는 동사예요(avoid, postpone, consider + -ing).",
+  "no": [
+   "동사원형은 consider의 목적어가 못 돼요.",
+   "",
+   "consider는 to부정사를 목적어로 쓰지 않아요.",
+   "adopted는 과거형/과거분사라 목적어 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:581",
+  "c": "준동사·비교",
+  "q": "The new electric buses produce ------- less noise than the diesel models they replaced.",
+  "o": [
+   "so",
+   "more",
+   "very",
+   "much"
+  ],
+  "a": 3,
+  "k": "새 전기 버스는 그것이 대체한 디젤 차량보다 소음이 훨씬 적다.",
+  "clue": "___ less noise than",
+  "why": "비교급 less를 강조하는 말은 much, even, far, still이에요.",
+  "no": [
+   "so는 비교급 앞에 강조로 쓰지 않아요.",
+   "more less처럼 비교급을 겹쳐 쓸 수 없어요.",
+   "very는 원급을 꾸미고 비교급 less는 꾸미지 못해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:582",
+  "c": "준동사·비교",
+  "q": "The more practice tests students take, the ------- they become with the exam format.",
+  "o": [
+   "most familiar",
+   "familiarity",
+   "more familiar",
+   "familiar"
+  ],
+  "a": 2,
+  "k": "학생들은 모의시험을 많이 볼수록 시험 형식에 더 익숙해진다.",
+  "clue": "The more ~, the ___",
+  "why": "'~할수록 더 …하다'는 the 비교급, the 비교급이에요. familiar는 more를 붙여 비교급을 만들어요.",
+  "no": [
+   "최상급은 이 구조에 못 와요.",
+   "familiarity는 명사라 become 뒤 비교 구조에 맞지 않아요.",
+   "",
+   "the 비교급, the 비교급 구조라 원급은 못 와요."
+  ]
+ },
+ {
+  "id": "p5:583",
+  "c": "준동사·비교",
+  "q": "According to a recent survey, the online course is just as ------- as the classroom version.",
+  "o": [
+   "effectiveness",
+   "effective",
+   "more effective",
+   "effectively"
+  ],
+  "a": 1,
+  "k": "최근 설문 조사에 따르면 온라인 강좌는 교실 수업만큼 효과적이다.",
+  "clue": "is just as ___ as",
+  "why": "as ~ as 사이에는 원급이 오고, be동사 뒤 보어 자리라 형용사 effective가 맞아요.",
+  "no": [
+   "effectiveness는 명사라 as ~ as 사이 보어로 어색해요.",
+   "",
+   "as ~ as 사이에는 원급을 써요. 비교급은 못 와요.",
+   "effectively는 부사라 is 뒤 보어 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:584",
+  "c": "어휘",
+  "q": "Students who wish to ------- from a course after the third week must obtain the instructor's signature.",
+  "o": [
+   "resign",
+   "retreat",
+   "remove",
+   "withdraw"
+  ],
+  "a": 3,
+  "k": "3주 차 이후에 수강을 철회하려는 학생은 담당 교수의 서명을 받아야 한다.",
+  "clue": "___ from a course (수강 철회)",
+  "why": "수강을 '철회하다, 취소하다'는 withdraw from a course예요.",
+  "no": [
+   "resign은 resign from a position처럼 직책·직장에서 '사임하다'라서 수강에는 안 써요.",
+   "retreat는 '후퇴하다, 물러나다'라서 수강 철회에는 안 써요.",
+   "remove는 타동사라 목적어가 필요해요(remove A from B). from a course만 바로 올 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:585",
+  "c": "어휘",
+  "q": "Policyholders must ------- a claim within 30 days of the accident to receive compensation.",
+  "o": [
+   "pass",
+   "place",
+   "file",
+   "draw"
+  ],
+  "a": 2,
+  "k": "보험 가입자는 보상을 받으려면 사고 후 30일 안에 보험금을 청구해야 한다.",
+  "clue": "___ a claim",
+  "why": "'(보험금을) 청구하다'는 file a claim이라는 짝으로 써요.",
+  "no": [
+   "pass a claim이라는 표현은 없어요.",
+   "place는 place an order(주문하다)처럼 쓰고 claim과는 짝이 아니에요.",
+   "",
+   "draw는 '그리다, 끌어내다'라서 claim과 어울리지 않아요."
+  ]
+ },
+ {
+  "id": "p5:586",
+  "c": "어휘",
+  "q": "Your current health insurance policy will ------- on December 31 unless you renew it.",
+  "o": [
+   "exhaust",
+   "retire",
+   "vanish",
+   "expire"
+  ],
+  "a": 3,
+  "k": "갱신하지 않으면 현재 건강 보험은 12월 31일에 만료된다.",
+  "clue": "policy will ___ on December 31 unless you renew",
+  "why": "보험·계약이 '만료되다'는 expire예요. renew(갱신하다)와 짝을 이뤄요.",
+  "no": [
+   "exhaust는 '다 써 버리다'라는 타동사라 목적어가 필요해요.",
+   "retire는 사람이 '은퇴하다'라는 뜻이에요.",
+   "vanish는 '(눈앞에서) 사라지다'라서 계약·보험 기간에는 안 써요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:587",
+  "c": "어휘",
+  "q": "Part-time employees who work more than 20 hours a week are ------- for the company's dental plan.",
+  "o": [
+   "accessible",
+   "eligible",
+   "capable",
+   "dependent"
+  ],
+  "a": 1,
+  "k": "주 20시간 넘게 일하는 시간제 직원은 회사 치과 보험에 가입할 자격이 있다.",
+  "clue": "are ___ for the dental plan",
+  "why": "be eligible for(~할 자격이 있다)가 혜택·보험 문장에서 자주 나와요.",
+  "no": [
+   "accessible은 '접근할 수 있는'이라서 직원이 주어일 때 뜻이 안 맞아요.",
+   "",
+   "capable은 be capable of(~할 수 있다)로 써요. for와 안 어울려요.",
+   "dependent는 be dependent on(~에 의존하다)으로 써요."
+  ]
+ },
+ {
+  "id": "p5:588",
+  "c": "어휘",
+  "q": "All laboratory staff must strictly ------- to the updated safety guidelines.",
+  "o": [
+   "adhere",
+   "follow",
+   "observe",
+   "obey"
+  ],
+  "a": 0,
+  "k": "모든 실험실 직원은 개정된 안전 지침을 엄격히 준수해야 한다.",
+  "clue": "___ to the guidelines (뒤에 to)",
+  "why": "뜻은 네 개가 비슷하지만 뒤에 to가 오는 건 adhere to(~을 준수하다)뿐이에요.",
+  "no": [
+   "",
+   "follow도 타동사라 to 없이 follow the guidelines로 써요.",
+   "observe는 타동사라 to 없이 observe the guidelines로 써요.",
+   "obey도 타동사라 obey the guidelines처럼 to가 필요 없어요."
+  ]
+ },
+ {
+  "id": "p5:589",
+  "c": "어휘",
+  "q": "The city council decided not to ------- its contract with the waste management company when it expires in June.",
+  "o": [
+   "restore",
+   "resume",
+   "repeat",
+   "renew"
+  ],
+  "a": 3,
+  "k": "시의회는 폐기물 관리 업체와의 계약이 6월에 만료될 때 갱신하지 않기로 했다.",
+  "clue": "___ its contract ... when it expires",
+  "why": "만료되는 계약을 '갱신하다'는 renew a contract예요.",
+  "no": [
+   "restore는 '복구하다, 복원하다'라서 계약에는 안 써요.",
+   "resume은 '(중단된 일을) 다시 시작하다'라서 만료되는 계약과 안 맞아요.",
+   "repeat은 '반복하다'라서 계약과 어울리지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:590",
+  "c": "어휘",
+  "q": "The new law offers tax ------- to homeowners who install energy-efficient windows.",
+  "o": [
+   "motives",
+   "incentives",
+   "prizes",
+   "rewards"
+  ],
+  "a": 1,
+  "k": "새 법은 에너지 효율이 높은 창문을 설치하는 주택 소유자에게 세금 혜택을 준다.",
+  "clue": "tax ___",
+  "why": "정부가 주는 '세제 혜택'은 tax incentives라고 해요.",
+  "no": [
+   "motive는 '(행동의) 동기, 이유'라서 tax와 짝이 안 돼요.",
+   "",
+   "prize는 대회 등의 '상'이에요.",
+   "reward는 '보상, 포상금'이라 tax rewards라고 하지 않아요."
+  ]
+ },
+ {
+  "id": "p5:591",
+  "c": "어휘",
+  "q": "Under the ------- of the agreement, either party may cancel the contract with 30 days' notice.",
+  "o": [
+   "items",
+   "points",
+   "terms",
+   "words"
+  ],
+  "a": 2,
+  "k": "계약 조건에 따라 어느 쪽이든 30일 전에 통보하면 계약을 해지할 수 있다.",
+  "clue": "Under the ___ of the agreement",
+  "why": "'계약 조건에 따라'는 under the terms of the agreement로 굳어진 표현이에요.",
+  "no": [
+   "items는 '항목, 물품'이라 under the items of라고 하지 않아요.",
+   "points는 '요점'이라 계약 조건을 뜻하지 않아요.",
+   "",
+   "words는 '단어, 말'이라 under the words of라는 표현은 없어요."
+  ]
+ },
+ {
+  "id": "p5:592",
+  "c": "어휘",
+  "q": "The community recycling program has been ------- successful, cutting landfill waste by 40 percent.",
+  "o": [
+   "remarkably",
+   "eagerly",
+   "punctually",
+   "approximately"
+  ],
+  "a": 0,
+  "k": "지역 재활용 프로그램은 매립 쓰레기를 40퍼센트 줄이며 매우 성공적이었다.",
+  "clue": "has been ___ successful",
+  "why": "형용사 successful을 '놀랄 만큼'이라고 강조하는 remarkably가 맞아요.",
+  "no": [
+   "",
+   "eagerly는 '열심히, 간절히'라서 사람의 행동을 꾸며요. successful과 안 어울려요.",
+   "punctually는 '시간을 엄수하여'라서 뜻이 안 맞아요.",
+   "approximately는 '대략'이라 숫자 앞에 쓰고 형용사 successful은 못 꾸며요."
+  ]
+ },
+ {
+  "id": "p5:593",
+  "c": "어휘",
+  "q": "Patient records are strictly ------- and may not be shared without written consent.",
+  "o": [
+   "confident",
+   "confidential",
+   "considerate",
+   "conscious"
+  ],
+  "a": 1,
+  "k": "환자 기록은 엄격히 기밀이며 서면 동의 없이는 공유할 수 없다.",
+  "clue": "may not be shared without consent",
+  "why": "공유하면 안 되는 기록이니 '기밀의' confidential이 맞아요. confident와 헷갈리기 쉬워요.",
+  "no": [
+   "confident는 '자신감 있는'이라서 사람에게 써요.",
+   "",
+   "considerate는 '사려 깊은'이라서 사람에게 써요.",
+   "conscious는 '의식하는, 알고 있는'이라서 기록에는 안 써요."
+  ]
+ },
+ {
+  "id": "p5:594",
+  "c": "어휘",
+  "q": "The research grant will ------- the cost of lab equipment, travel, and participant fees.",
+  "o": [
+   "cover",
+   "charge",
+   "afford",
+   "spend"
+  ],
+  "a": 0,
+  "k": "연구 보조금은 실험 장비, 출장, 참가자 수당 비용을 충당할 것이다.",
+  "clue": "grant will ___ the cost",
+  "why": "비용을 '충당하다'는 cover the cost예요.",
+  "no": [
+   "",
+   "charge는 '(요금을) 청구하다'라서 뜻이 반대예요.",
+   "afford는 사람이 '~할 여유가 있다'는 뜻이라 grant와 어울리지 않아요.",
+   "spend는 사람이 돈을 '쓰다'라서 grant가 주어로 어색해요."
+  ]
+ },
+ {
+  "id": "p5:595",
+  "c": "어휘",
+  "q": "Joining the wellness program can lower your monthly insurance -------.",
+  "o": [
+   "tuition",
+   "toll",
+   "fare",
+   "premium"
+  ],
+  "a": 3,
+  "k": "건강 증진 프로그램에 가입하면 월 보험료를 낮출 수 있다.",
+  "clue": "monthly insurance ___",
+  "why": "매달 내는 '보험료'는 insurance premium이에요.",
+  "no": [
+   "tuition은 '수업료'예요.",
+   "toll은 도로·다리 '통행료'예요.",
+   "fare는 교통 '요금'이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:596",
+  "c": "어휘",
+  "q": "The public comment period on the proposed wetland protection rules will remain open ------- March 15.",
+  "o": [
+   "since",
+   "within",
+   "by",
+   "until"
+  ],
+  "a": 3,
+  "k": "습지 보호 규정안에 대한 의견 수렴 기간은 3월 15일까지 계속 열려 있을 것이다.",
+  "clue": "will remain open ___ March 15 (계속)",
+  "why": "상태가 계속되는 동사 remain 뒤라서 '~까지 계속'의 until이 맞아요.",
+  "no": [
+   "since는 '~부터 지금까지'라서 미래의 will remain과 안 맞아요.",
+   "within 뒤에는 기간(within two weeks)이 와요. 날짜는 안 와요.",
+   "by는 '~까지 (끝내다)'라는 마감이라 remain(계속 ~이다)과 안 맞아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:597",
+  "c": "어휘",
+  "q": "Refunds for canceled courses are processed ------- ten business days of the request.",
+  "o": [
+   "throughout",
+   "within",
+   "along",
+   "during"
+  ],
+  "a": 1,
+  "k": "취소된 강좌의 환불은 요청 후 영업일 10일 이내에 처리된다.",
+  "clue": "___ ten business days of the request",
+  "why": "'요청 후 ~ 이내에'는 within + 기간 + of라는 짝이에요.",
+  "no": [
+   "throughout은 '~ 내내'라서 처리 기한과 안 맞아요.",
+   "",
+   "along은 '~을 따라'라서 기간과 못 써요.",
+   "during 뒤에는 ten business days of the request 같은 기한 표현이 어색해요. '~ 동안'이라 뜻도 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:598",
+  "c": "어휘",
+  "q": "All participants must sign a consent form ------- taking part in the clinical study.",
+  "o": [
+   "prior to",
+   "previous",
+   "in front of",
+   "ahead"
+  ],
+  "a": 0,
+  "k": "모든 참가자는 임상 연구에 참여하기 전에 동의서에 서명해야 한다.",
+  "clue": "___ taking part (전치사 + -ing)",
+  "why": "prior to는 '~ 전에'라는 전치사라 뒤에 동명사 taking이 와요.",
+  "no": [
+   "",
+   "previous는 형용사라 previous to로 써야 해요.",
+   "in front of는 장소의 '~ 앞에'라서 시간에는 안 써요.",
+   "ahead는 ahead of로 써야 전치사가 돼요."
+  ]
+ },
+ {
+  "id": "p5:599",
+  "c": "어휘",
+  "q": "------- arrival at the clinic, patients should check in at the front desk and present their insurance card.",
+  "o": [
+   "Across",
+   "Upon",
+   "Throughout",
+   "Within"
+  ],
+  "a": 1,
+  "k": "병원에 도착하면 환자는 접수처에서 수속을 하고 보험 카드를 제시해야 한다.",
+  "clue": "___ arrival",
+  "why": "upon arrival은 '도착하자마자, 도착하면'이라는 굳은 표현이에요.",
+  "no": [
+   "across는 '~을 가로질러'라서 뜻이 안 맞아요.",
+   "",
+   "throughout은 '~ 내내'라서 도착 순간과 안 맞아요.",
+   "within 뒤에는 기간이나 범위가 와요."
+  ]
+ },
+ {
+  "id": "p5:600",
+  "c": "어휘",
+  "q": "Questions ------- the new tuition payment plan should be sent to the finance office.",
+  "o": [
+   "along with",
+   "throughout",
+   "regarding",
+   "instead of"
+  ],
+  "a": 2,
+  "k": "새 수업료 납부 방식에 관한 질문은 재무팀으로 보내야 한다.",
+  "clue": "Questions ___ the plan",
+  "why": "'~에 관한 질문'이니 regarding(~에 관하여)이 맞아요.",
+  "no": [
+   "along with는 '~와 함께'라서 질문의 내용을 나타내지 못해요.",
+   "throughout은 '~ 내내, 도처에'라서 뜻이 안 맞아요.",
+   "",
+   "instead of는 '~ 대신에'라서 뜻이 안 맞아요."
+  ]
+ }
+]

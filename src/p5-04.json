@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "p5:201",
+  "c": "품사",
+  "q": "The merger between Ashgrove Bank and Tellar Credit Union is ------- expected to be finalized by the end of the year.",
+  "o": [
+   "wide",
+   "width",
+   "widely",
+   "widen"
+  ],
+  "a": 2,
+  "k": "애시그로브 은행과 텔러 신용협동조합의 합병은 연말까지 마무리될 것으로 널리 예상된다.",
+  "clue": "be동사 is와 p.p. expected 사이",
+  "why": "be동사와 과거분사(expected) 사이는 동사를 꾸미는 부사 자리라 widely가 맞아요. be widely expected는 '널리 예상되다'라는 표현이에요.",
+  "no": [
+   "wide는 형용사라 과거분사 expected를 꾸밀 수 없어요.",
+   "width는 명사(폭)라 이 자리에 못 와요.",
+   "",
+   "widen은 동사(넓히다)라 is와 expected 사이에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:202",
+  "c": "품사",
+  "q": "The finance committee reviewed the proposed acquisition with considerable ------- before voting on it.",
+  "o": [
+   "cautious",
+   "cautiously",
+   "caution",
+   "cautioned"
+  ],
+  "a": 2,
+  "k": "재무위원회는 제안된 인수 건을 표결하기 전에 상당히 신중하게 검토했다.",
+  "clue": "전치사 with + 형용사 considerable + ___",
+  "why": "전치사 with 뒤에 형용사 considerable이 있으니 그 형용사가 꾸밀 명사가 필요해요. 명사 caution(신중함)이 맞아요. with caution = 신중하게.",
+  "no": [
+   "cautious는 형용사라 형용사 considerable 뒤에 명사 없이 올 수 없어요.",
+   "cautiously는 부사라 형용사 뒤, 전치사의 목적어 자리에 못 와요.",
+   "",
+   "cautioned는 동사의 과거형/과거분사라 전치사 뒤 명사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:203",
+  "c": "품사",
+  "q": "After comparing several lenders, Ms. Adeyemi found the terms offered by Crestmoor Savings the most -------.",
+  "o": [
+   "favor",
+   "favorable",
+   "favorably",
+   "favors"
+  ],
+  "a": 1,
+  "k": "여러 대출 기관을 비교한 뒤, 아데예미 씨는 크레스트무어 저축은행이 제시한 조건이 가장 유리하다고 생각했다.",
+  "clue": "find + 목적어(the terms) + 목적격 보어",
+  "why": "find + 목적어 + 형용사는 '~가 …하다고 생각하다'예요. 목적어 the terms의 상태를 설명하는 보어 자리라 형용사 favorable이 맞아요. the most는 최상급을 만들 뿐이에요.",
+  "no": [
+   "favor는 명사/동사라 the most와 함께 목적어를 설명하는 보어가 될 수 없어요.",
+   "",
+   "favorably는 부사라 목적격 보어 자리에 못 와요. 보어는 형용사여야 해요.",
+   "favors는 동사(3인칭 단수)나 명사 복수형이라 이 자리에 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:204",
+  "c": "품사",
+  "q": "The early results of the bank's new savings program have been very -------, so the bank plans to offer it nationwide.",
+  "o": [
+   "encouraging",
+   "encourage",
+   "encouraged",
+   "encouragement"
+  ],
+  "a": 0,
+  "k": "은행의 새 저축 프로그램의 초기 결과가 매우 고무적이어서, 은행은 이 프로그램을 전국에서 제공할 계획이다.",
+  "clue": "주어 results(사물) + have been very ___",
+  "why": "주어 results는 감정을 느끼는 사람이 아니라 감정을 일으키는 쪽이라 -ing형 encouraging(고무적인)이 맞아요.",
+  "no": [
+   "",
+   "encourage는 동사원형이라 have been very 뒤에 못 와요.",
+   "encouraged는 '격려받은, 고무된'이라 사람이 느끼는 감정이에요. 결과(results)는 감정을 느끼지 않아요.",
+   "encouragement는 명사라 very의 꾸밈을 받을 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:205",
+  "c": "품사",
+  "q": "Harwell Financial offers ------- advice to small business owners at no charge.",
+  "o": [
+   "profession",
+   "professional",
+   "professionally",
+   "professionalism"
+  ],
+  "a": 1,
+  "k": "하웰 파이낸셜은 소상공인에게 전문적인 조언을 무료로 제공한다.",
+  "clue": "동사 offers + ___ + 명사 advice",
+  "why": "명사 advice 앞에서 명사를 꾸미는 자리라 형용사 professional(전문적인)이 맞아요.",
+  "no": [
+   "profession은 명사(직업)라 advice를 꾸미기 어색해요. profession advice라는 복합명사는 쓰지 않아요.",
+   "",
+   "professionally는 부사라 명사를 꾸밀 수 없어요.",
+   "professionalism은 명사(전문성)라 advice 앞에서 꾸미는 말이 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:206",
+  "c": "품사",
+  "q": "Please allow three to five business days for the ------- of your loan application.",
+  "o": [
+   "approval",
+   "approve",
+   "approved",
+   "approvingly"
+  ],
+  "a": 0,
+  "k": "대출 신청서 승인에는 영업일 기준 3~5일이 걸리니 양해해 주세요.",
+  "clue": "the ___ of (관사와 전치사 사이)",
+  "why": "관사 the와 전치사 of 사이는 명사 자리라 approval(승인)이 맞아요.",
+  "no": [
+   "",
+   "approve는 동사라 the 뒤 명사 자리에 못 와요.",
+   "approved는 과거분사/과거형이라 명사 자리에 못 와요.",
+   "approvingly는 부사라 명사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:207",
+  "c": "품사",
+  "q": "The new budgeting software is ------- simple to use, even for staff with no accounting background.",
+  "o": [
+   "remarkable",
+   "remarkably",
+   "remark",
+   "remarked"
+  ],
+  "a": 1,
+  "k": "새 예산 관리 소프트웨어는 회계 지식이 없는 직원에게도 놀라울 정도로 사용하기 쉽다.",
+  "clue": "is + ___ + 형용사 simple",
+  "why": "형용사 simple을 앞에서 꾸미는 자리라 부사 remarkably(놀라울 정도로)가 맞아요.",
+  "no": [
+   "remarkable은 형용사라 다른 형용사 simple을 꾸밀 수 없어요.",
+   "",
+   "remark는 명사/동사라 형용사 앞에서 꾸미는 말이 될 수 없어요.",
+   "remarked는 동사의 과거형/과거분사라 이 자리에 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:208",
+  "c": "품사",
+  "q": "The financial adviser explained the retirement options ------- so that every employee could understand them.",
+  "o": [
+   "clear",
+   "clarity",
+   "clearly",
+   "clarify"
+  ],
+  "a": 2,
+  "k": "재무 상담사는 모든 직원이 이해할 수 있도록 퇴직연금 선택지를 명확하게 설명했다.",
+  "clue": "explained + 목적어(the retirement options) + ___",
+  "why": "동사 explained와 목적어까지 문장이 완성됐으니, 남은 자리는 동사를 꾸미는 부사 자리예요. clearly가 맞아요.",
+  "no": [
+   "clear는 형용사라 동사 explained를 꾸밀 수 없어요. (explain은 목적격 보어를 받는 동사도 아니에요.)",
+   "clarity는 명사(명확성)라 완성된 문장 뒤에 붙을 수 없어요.",
+   "",
+   "clarify는 동사라 이미 동사 explained가 있는 자리에 또 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:209",
+  "c": "품사",
+  "q": "Despite the market downturn, the bank's cash reserves remained ------- throughout the quarter.",
+  "o": [
+   "stable",
+   "stability",
+   "stabilize",
+   "stably"
+  ],
+  "a": 0,
+  "k": "시장 침체에도 불구하고 그 은행의 현금 보유액은 분기 내내 안정적으로 유지되었다.",
+  "clue": "remain + 보어(형용사)",
+  "why": "remain은 '~한 상태로 남다'라는 뜻으로 뒤에 형용사 보어가 와요. 그래서 형용사 stable이 맞아요.",
+  "no": [
+   "",
+   "stability는 명사라 '보유액 = 안정성'이 되어 뜻이 안 맞아요. remain 뒤에는 주어의 상태를 나타내는 형용사가 와요.",
+   "stabilize는 동사라 remained 뒤에 또 올 수 없어요.",
+   "stably는 부사인데, remain은 보어로 부사가 아닌 형용사를 받아요."
+  ]
+ },
+ {
+  "id": "p5:210",
+  "c": "품사",
+  "q": "Every ------- in the company's retirement plan receives a detailed statement each quarter.",
+  "o": [
+   "participant",
+   "participate",
+   "participation",
+   "participatory"
+  ],
+  "a": 0,
+  "k": "회사 퇴직연금 제도의 모든 가입자는 분기마다 상세한 명세서를 받는다.",
+  "clue": "Every + 단수 가산명사 + receives",
+  "why": "Every 뒤에는 단수 가산명사가 오고, 명세서를 '받는' 주체는 사람이어야 해요. 그래서 사람 명사 participant(참가자, 가입자)가 맞아요.",
+  "no": [
+   "",
+   "participate는 동사라 Every 뒤 명사 자리에 못 와요.",
+   "participation은 '참여'라는 추상명사(불가산)라 Every와 쓰기 어렵고, 명세서를 받는 주체가 될 수 없어요.",
+   "participatory는 형용사라 명사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:211",
+  "c": "품사",
+  "q": "The auditors praised the finance department for the ------- of its records.",
+  "o": [
+   "accurate",
+   "accuracy",
+   "accurately",
+   "more accurate"
+  ],
+  "a": 1,
+  "k": "감사인들은 재무부서 기록의 정확성을 칭찬했다.",
+  "clue": "the ___ of (관사와 전치사 사이)",
+  "why": "관사 the와 전치사 of 사이는 명사 자리라 accuracy(정확성)가 맞아요.",
+  "no": [
+   "accurate는 형용사라 명사 자리에 못 와요.",
+   "",
+   "accurately는 부사라 명사 자리에 못 와요.",
+   "more accurate는 형용사 비교급이라 명사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:212",
+  "c": "동사",
+  "q": "If Ferrant Industries had refinanced its debt last spring, it ------- millions of dollars in interest payments.",
+  "o": [
+   "saved",
+   "had saved",
+   "will save",
+   "would have saved"
+  ],
+  "a": 3,
+  "k": "페런트 인더스트리즈가 지난봄에 부채를 차환했더라면 이자 비용을 수백만 달러 아꼈을 것이다.",
+  "clue": "If + 주어 + had p.p. (가정법 과거완료)",
+  "why": "If절이 had refinanced(과거완료)인 가정법 과거완료예요. 주절은 would have p.p.라서 would have saved가 맞아요. (실제로는 차환하지 않았다는 뜻)",
+  "no": [
+   "saved는 단순 과거라 가정법 과거완료의 주절이 될 수 없어요.",
+   "had saved는 과거완료라 주절에 would 같은 조동사가 없어 가정법 형태가 아니에요.",
+   "will save는 미래라 과거 사실의 반대를 가정하는 문장과 안 맞아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:213",
+  "c": "동사",
+  "q": "If the interest rate on the loan ------- lower, Dallmer Foods would expand its factory this year.",
+  "o": [
+   "is",
+   "were",
+   "has been",
+   "will be"
+  ],
+  "a": 1,
+  "k": "대출 금리가 더 낮다면 달머 푸즈는 올해 공장을 확장할 것이다.",
+  "clue": "주절 would expand (가정법 과거)",
+  "why": "주절이 would + 동사원형이니 현재 사실의 반대를 가정하는 가정법 과거예요. If절에는 과거형, be동사는 주어와 상관없이 were를 써요.",
+  "no": [
+   "is는 직설법 현재라 주절의 would expand와 짝이 안 맞아요.",
+   "",
+   "has been은 현재완료라 가정법 과거의 If절에 못 와요.",
+   "will be는 미래라 If 조건절에 쓰지 않고, would와도 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:214",
+  "c": "동사",
+  "q": "Rarely ------- Brightmoor Capital reported such strong quarterly earnings in its twenty-year history.",
+  "o": [
+   "have",
+   "having",
+   "has",
+   "does"
+  ],
+  "a": 2,
+  "k": "브라이트무어 캐피털은 20년 역사에서 이렇게 강한 분기 실적을 발표한 적이 거의 없다.",
+  "clue": "부정어 Rarely 문장 맨 앞 → 도치, 뒤에 p.p. reported",
+  "why": "부정어 Rarely가 문장 앞에 오면 '조동사 + 주어' 순서로 도치돼요. 뒤에 과거분사 reported가 있고 주어 Brightmoor Capital은 단수라 has가 맞아요.",
+  "no": [
+   "have는 복수 주어에 쓰는데, Brightmoor Capital은 회사 하나(단수)예요.",
+   "having은 조동사 역할을 못 해서 도치 문장을 만들 수 없어요.",
+   "",
+   "does 뒤에는 동사원형(report)이 와야 하는데 reported가 있어요."
+  ]
+ },
+ {
+  "id": "p5:215",
+  "c": "동사",
+  "q": "It is essential that every invoice ------- by a department manager before payment is issued.",
+  "o": [
+   "approve",
+   "be approved",
+   "is approved",
+   "was approved"
+  ],
+  "a": 1,
+  "k": "대금이 지급되기 전에 모든 청구서가 부서장의 승인을 받는 것이 필수적이다.",
+  "clue": "It is essential that + 주어 + (should) 동사원형, by a department manager",
+  "why": "essential, important 같은 필요·중요를 나타내는 말 뒤 that절에는 (should) + 동사원형을 써요. 청구서는 '승인되는' 대상이니 수동태 원형 be approved가 맞아요.",
+  "no": [
+   "approve는 동사원형이지만 능동이라 '청구서가 승인한다'가 되어 뜻이 안 맞아요. 뒤의 by도 수동태 단서예요.",
+   "",
+   "is approved는 수동태지만 현재시제예요. essential that 뒤에는 동사원형 be를 써요.",
+   "was approved는 과거시제라 essential that 뒤 동사원형 자리에 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:216",
+  "c": "동사",
+  "q": "By the time the new fiscal year begins in April, Kestrel Bank ------- all customer accounts to its new online platform.",
+  "o": [
+   "moves",
+   "had moved",
+   "has moved",
+   "will have moved"
+  ],
+  "a": 3,
+  "k": "4월에 새 회계연도가 시작될 때쯤이면 케스트럴 은행은 모든 고객 계좌를 새 온라인 플랫폼으로 옮겨 놓았을 것이다.",
+  "clue": "By the time + 현재시제(begins, 미래 의미)",
+  "why": "By the time 뒤의 현재시제 begins는 미래를 뜻해요. 미래의 그 시점까지 완료되어 있을 일이라 미래완료 will have moved가 맞아요.",
+  "no": [
+   "moves는 현재시제라 미래의 기준 시점까지 끝나 있을 일을 나타내지 못해요.",
+   "had moved는 과거완료라 과거 시점 기준일 때 써요. 여기 기준은 미래(4월)예요.",
+   "has moved는 현재완료라 미래 시점(By the time ~ begins)과 함께 못 써요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:217",
+  "c": "동사",
+  "q": "The number of customers who use the bank's mobile app ------- more than doubled since 2024.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "k": "그 은행의 모바일 앱을 이용하는 고객 수는 2024년 이후 두 배 넘게 늘었다.",
+  "clue": "주어 The number of ~ (단수), since 2024",
+  "why": "The number of(~의 수)는 '수' 자체가 주어라 단수 취급해요. since 2024가 있어 현재완료이므로 has가 맞아요. (A number of ~는 '많은 ~'이라 복수 취급)",
+  "no": [
+   "",
+   "have는 복수 동사예요. customers에 속지 마세요. 진짜 주어는 단수 The number예요.",
+   "having은 동사가 아니라 문장의 본동사 자리에 못 와요.",
+   "to have는 to부정사라 본동사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:218",
+  "c": "동사",
+  "q": "Ms. Kaur had her quarterly tax payments ------- automatically from her business account.",
+  "o": [
+   "deduct",
+   "deducting",
+   "deducted",
+   "to deduct"
+  ],
+  "a": 2,
+  "k": "카우르 씨는 분기별 세금이 사업용 계좌에서 자동으로 빠져나가도록 해 두었다.",
+  "clue": "have + 목적어(payments) + ___ (사역동사)",
+  "why": "사역동사 have + 목적어 + 목적격 보어에서, 목적어(세금 납부액)가 '공제되는' 대상이라 과거분사 deducted가 맞아요.",
+  "no": [
+   "deduct(원형)는 목적어가 직접 행동할 때 써요. 세금 납부액이 스스로 공제하는 게 아니에요.",
+   "deducting은 능동 진행의 뜻이라 사역동사 have의 보어로 여기 안 맞아요.",
+   "",
+   "사역동사 have는 목적격 보어로 to부정사를 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:219",
+  "c": "연결어",
+  "q": "------- you have any questions about your monthly statement, please call our customer service line at 555-0192.",
+  "o": [
+   "Unless",
+   "Had",
+   "Whether",
+   "Should"
+  ],
+  "a": 3,
+  "k": "월별 명세서에 관해 궁금한 점이 있으시면 555-0192번 고객 서비스 센터로 전화 주세요.",
+  "clue": "___ + 주어(you) + 동사원형(have), 명령문",
+  "why": "If you should have questions에서 If를 빼고 Should를 앞으로 보낸 도치 구문이에요. 'Should + 주어 + 동사원형'은 '혹시 ~하면'이라는 뜻이에요.",
+  "no": [
+   "Unless는 '~하지 않으면'이라 '질문이 없으면 전화하라'가 되어 뜻이 안 맞아요.",
+   "Had로 도치하려면 뒤에 p.p.가 와야 해요(Had you had ~). 동사원형 have와 안 맞아요.",
+   "Whether ~는 '~인지 아닌지'라 뒤에 or가 없고, 명령문과 이어지는 조건의 뜻이 안 돼요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:220",
+  "c": "연결어",
+  "q": "Demand for the new savings account was ------- strong that the bank extended its promotional rate for another month.",
+  "o": [
+   "such",
+   "so",
+   "too",
+   "very"
+  ],
+  "a": 1,
+  "k": "새 저축 계좌에 대한 수요가 너무 많아서 은행은 우대 금리를 한 달 더 연장했다.",
+  "clue": "___ + 형용사(strong) + that",
+  "why": "'너무 ~해서 …하다'는 so + 형용사/부사 + that이에요. 뒤에 명사 없이 형용사 strong만 있으니 so가 맞아요.",
+  "no": [
+   "such는 such (a) + 형용사 + 명사 + that으로, 뒤에 명사가 있어야 해요.",
+   "",
+   "too는 too ~ to부정사와 짝을 이뤄요. that절과는 쓰지 않아요.",
+   "very는 that절과 짝을 이루는 결과 구문을 만들지 못해요."
+  ]
+ },
+ {
+  "id": "p5:221",
+  "c": "연결어",
+  "q": "The promotional interest rate of 4.5 percent will remain in effect ------- the end of June.",
+  "o": [
+   "by",
+   "within",
+   "until",
+   "since"
+  ],
+  "a": 2,
+  "k": "4.5퍼센트의 우대 금리는 6월 말까지 유지된다.",
+  "clue": "remain in effect (계속되는 상태) + ___ + 시점",
+  "why": "remain(계속 유지되다)처럼 상태가 어느 시점까지 '계속'될 때는 until을 써요.",
+  "no": [
+   "by는 '~까지 (끝내다)'로 한 번에 완료되는 일(submit, finish)과 써요. 계속 유지되는 remain과는 안 맞아요.",
+   "within은 '~ 이내에'로 뒤에 기간(two weeks)이 와요. the end of June은 시점이에요.",
+   "",
+   "since는 '~ 이후로'라 과거 시점과 현재완료와 써요. 미래 will remain과 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:222",
+  "c": "연결어",
+  "q": "------- posting a loss in the first quarter, Dunmore Retail ended the year with a modest profit.",
+  "o": [
+   "Although",
+   "Even though",
+   "However",
+   "Despite"
+  ],
+  "a": 3,
+  "k": "1분기에 손실을 냈음에도 불구하고 던모어 리테일은 소폭의 이익을 내며 한 해를 마감했다.",
+  "clue": "___ + 동명사구(posting a loss), 주절",
+  "why": "빈칸 뒤가 주어와 동사가 있는 절이 아니라 동명사구(posting a loss ~)라서 전치사 Despite가 맞아요.",
+  "no": [
+   "Although는 접속사라 뒤에 주어 + 동사가 있는 절이 와야 해요.",
+   "Even though도 접속사라 뒤에 절이 와야 해요.",
+   "However는 접속부사라 두 문장을 이어 주지 못하고, 뒤에 명사구를 받지도 못해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:223",
+  "c": "연결어",
+  "q": "Online transfers were temporarily unavailable ------- the bank was upgrading its security system.",
+  "o": [
+   "because",
+   "due to",
+   "owing to",
+   "despite"
+  ],
+  "a": 0,
+  "k": "은행이 보안 시스템을 업그레이드하고 있어서 온라인 이체가 일시적으로 불가능했다.",
+  "clue": "___ + 주어(the bank) + 동사(was upgrading)",
+  "why": "빈칸 뒤에 주어와 동사가 있는 절이 오니 접속사가 필요해요. 이유를 나타내는 접속사 because가 맞아요.",
+  "no": [
+   "",
+   "due to는 전치사라 뒤에 명사(구)가 와야 해요. 절은 못 받아요.",
+   "owing to도 전치사라 절을 못 받아요.",
+   "despite는 전치사이고 뜻도 '~에도 불구하고'라 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:224",
+  "c": "연결어",
+  "q": "In their report, analysts noted ------- the company's cash flow had improved significantly over the past year.",
+  "o": [
+   "that",
+   "what",
+   "which",
+   "whether"
+  ],
+  "a": 0,
+  "k": "보고서에서 분석가들은 그 회사의 현금 흐름이 지난 1년 동안 크게 개선되었다고 언급했다.",
+  "clue": "noted + ___ + 완전한 절(the company's cash flow had improved)",
+  "why": "noted의 목적어가 되는 명사절 자리이고, 뒤 절에 빠진 성분이 없는 완전한 문장이라 that이 맞아요.",
+  "no": [
+   "",
+   "what은 뒤에 주어나 목적어가 빠진 불완전한 절이 와야 해요. 뒤 절은 완전해요.",
+   "which는 관계대명사로 앞에 꾸밀 명사가 필요하고, 뒤도 불완전해야 해요.",
+   "whether는 '~인지 아닌지'라 사실을 언급하는 noted와 뜻이 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:225",
+  "c": "대명사·관계사",
+  "q": "Vanholt Accounting moved its offices to the Carlow Building, ------- it now shares a floor with two law firms.",
+  "o": [
+   "which",
+   "what",
+   "when",
+   "where"
+  ],
+  "a": 3,
+  "k": "반홀트 회계법인은 칼로 빌딩으로 사무실을 옮겼고, 지금 그곳에서 법률 사무소 두 곳과 한 층을 함께 쓰고 있다.",
+  "clue": "장소 명사(the Carlow Building), + ___ + 완전한 절",
+  "why": "앞에 장소(the Carlow Building)가 있고 뒤 절(it now shares a floor ~)이 빠진 성분 없이 완전하니 관계부사 where가 맞아요.",
+  "no": [
+   "which는 관계대명사라 뒤에 주어나 목적어가 빠진 절이 와야 해요. 뒤 절은 완전해요. (in which라면 가능)",
+   "what은 앞에 꾸밀 명사(선행사)가 없어야 해요.",
+   "when은 시간 명사 뒤에 써요. the Carlow Building은 장소예요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:226",
+  "c": "대명사·관계사",
+  "q": "Customers can withdraw ------- amount they need from any Harlow Bank ATM, up to a daily limit of $1,000.",
+  "o": [
+   "whoever",
+   "however",
+   "whatever",
+   "whenever"
+  ],
+  "a": 2,
+  "k": "고객은 하루 1,000달러 한도 안에서 할로 은행의 모든 ATM에서 필요한 금액을 얼마든지 인출할 수 있다.",
+  "clue": "___ + 명사(amount) + they need (withdraw의 목적어)",
+  "why": "뒤에 명사 amount가 오고 '필요한 금액은 무엇이든'이라는 뜻이니, 명사 앞에 쓰여 명사절을 이끄는 whatever가 맞아요. whatever amount they need = any amount that they need예요.",
+  "no": [
+   "whoever는 '~하는 사람은 누구든'이라 사람을 나타내고, 뒤의 명사 amount를 꾸밀 수 없어요.",
+   "however는 뒤에 형용사·부사가 와서 '아무리 ~해도'라는 부사절을 만들어요. 명사 amount 앞에 올 수 없어요.",
+   "",
+   "whenever는 '~할 때마다'라는 시간 부사절이라 명사 amount 앞에 올 수 없고 withdraw의 목적어도 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:227",
+  "c": "대명사·관계사",
+  "q": "Of the two investment plans offered to employees, one focuses on stocks, and ------- invests mainly in government bonds.",
+  "o": [
+   "another",
+   "the other",
+   "other",
+   "others"
+  ],
+  "a": 1,
+  "k": "직원들에게 제공되는 두 가지 투자 상품 중 하나는 주식에 집중하고, 나머지 하나는 주로 국채에 투자한다.",
+  "clue": "two ~, one ~, and ___ (둘 중 나머지 하나)",
+  "why": "둘 중 하나를 one으로 말했으면 나머지 하나는 정해져 있으니 the other를 써요. 동사 invests가 단수라는 것도 단서예요.",
+  "no": [
+   "another는 셋 이상 중 '또 다른 하나'일 때 써요. 둘뿐일 때 나머지는 the other예요.",
+   "",
+   "other는 형용사로 주로 뒤에 명사가 와야 하고, 혼자 주어로 쓰지 않아요.",
+   "others는 복수라 단수 동사 invests와 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:228",
+  "c": "대명사·관계사",
+  "q": "The members of the audit committee ------- will interview the final candidates for the controller position.",
+  "o": [
+   "they",
+   "their",
+   "them",
+   "themselves"
+  ],
+  "a": 3,
+  "k": "감사위원회 위원들이 직접 재무관리자 자리의 최종 후보들을 면접할 것이다.",
+  "clue": "주어(The members ~) 바로 뒤 + will interview (강조)",
+  "why": "주어 바로 뒤에서 '직접, 몸소'라고 주어를 강조할 때 재귀대명사를 써요(강조 용법). 주어가 복수라 themselves가 맞아요. 빼도 문장이 성립해요.",
+  "no": [
+   "they는 주격이라 주어 The members 뒤에 또 주어가 겹쳐요.",
+   "their는 소유격이라 뒤에 명사가 있어야 해요.",
+   "them은 목적격이라 주어 뒤에 올 수 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:229",
+  "c": "준동사·비교",
+  "q": "------- the loan application carefully, the branch manager called Ms. Ortiz to discuss the repayment terms.",
+  "o": [
+   "Reviewed",
+   "Being reviewed",
+   "Have reviewed",
+   "Having reviewed"
+  ],
+  "a": 3,
+  "k": "대출 신청서를 꼼꼼히 검토한 뒤 지점장은 상환 조건을 논의하려고 오르티스 씨에게 전화했다.",
+  "clue": "___ + 목적어(the loan application), 주어 the branch manager가 검토한 주체",
+  "why": "After the branch manager had reviewed ~를 줄인 분사구문이에요. 지점장이 신청서를 '검토한' 능동 관계이고 전화하기 전에 먼저 끝낸 일이라 완료 분사 Having reviewed가 맞아요.",
+  "no": [
+   "Reviewed는 과거분사라 '지점장이 검토된'이라는 수동 뜻이 되고, 뒤에 목적어 the loan application을 받을 수 없어요.",
+   "Being reviewed는 수동이라 지점장이 검토'되는' 뜻이 되고, 뒤에 목적어가 올 수 없어요.",
+   "Have reviewed는 주어 없이 문장 앞에 올 수 없는 동사 형태라 분사구문이 되지 못해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:230",
+  "c": "준동사·비교",
+  "q": "Many small business owners postpone ------- for a loan until their sales records are complete.",
+  "o": [
+   "to apply",
+   "applying",
+   "applied",
+   "apply"
+  ],
+  "a": 1,
+  "k": "많은 소상공인은 매출 기록이 갖춰질 때까지 대출 신청을 미룬다.",
+  "clue": "postpone + ___ (목적어)",
+  "why": "postpone(미루다)은 동명사를 목적어로 받는 동사예요. 그래서 applying이 맞아요. avoid, consider, delay도 같은 종류예요.",
+  "no": [
+   "postpone은 to부정사를 목적어로 받지 않아요.",
+   "",
+   "applied는 과거형/과거분사라 목적어 자리에 못 와요.",
+   "apply는 동사원형이라 이미 동사 postpone이 있는 문장에 또 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:231",
+  "c": "준동사·비교",
+  "q": "The longer funds remain in a fixed-term deposit, the ------- the interest rate the bank pays.",
+  "o": [
+   "higher",
+   "high",
+   "highest",
+   "highly"
+  ],
+  "a": 0,
+  "k": "자금을 정기 예금에 오래 둘수록 은행이 주는 이자율이 더 높아진다.",
+  "clue": "The longer ~, the ___ ~ (the 비교급, the 비교급)",
+  "why": "앞에 The longer가 있으니 '~할수록 더 …하다'라는 the 비교급, the 비교급 구조예요. 뒤에도 비교급 higher가 와야 해요.",
+  "no": [
+   "",
+   "high는 원급이라 이 구조에 안 맞아요.",
+   "highest는 최상급이라 이 구조에 안 맞아요.",
+   "highly는 부사(매우)라 interest rate를 꾸밀 수 없고 비교급도 아니에요."
+  ]
+ },
+ {
+  "id": "p5:232",
+  "c": "준동사·비교",
+  "q": "Pellway Bank's new online savings account is just as ------- as a traditional account but pays a higher interest rate.",
+  "o": [
+   "securely",
+   "secure",
+   "more secure",
+   "security"
+  ],
+  "a": 1,
+  "k": "펠웨이 은행의 새 온라인 저축 계좌는 기존 계좌만큼 안전하면서 이자율은 더 높다.",
+  "clue": "is just as ___ as (원급 비교)",
+  "why": "as ~ as 사이에는 원급이 와요. be동사 is의 보어 자리라 형용사 원급 secure가 맞아요.",
+  "no": [
+   "securely는 부사라 be동사 is의 보어가 될 수 없어요.",
+   "",
+   "more secure는 비교급이라 as ~ as 사이에 못 와요. (more secure than이어야 해요)",
+   "security는 명사라 '계좌 = 보안'이 되어 뜻이 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:233",
+  "c": "준동사·비교",
+  "q": "Galvin Motors' operating expenses this quarter were ------- lower than analysts had predicted.",
+  "o": [
+   "much",
+   "very",
+   "more",
+   "so"
+  ],
+  "a": 0,
+  "k": "갤빈 모터스의 이번 분기 영업비용은 분석가들의 예상보다 훨씬 낮았다.",
+  "clue": "___ + 비교급(lower) + than",
+  "why": "비교급 lower를 강조할 때는 much, even, far, still, a lot을 써요. 그래서 much(훨씬)가 맞아요.",
+  "no": [
+   "",
+   "very는 원급을 꾸며요(very low). 비교급 lower는 꾸미지 못해요.",
+   "more는 이미 비교급인 lower와 겹쳐요(more lower는 틀린 표현).",
+   "so는 원급을 꾸며요(so low). 비교급 앞에는 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:234",
+  "c": "어휘",
+  "q": "Employees must submit original receipts ------- being reimbursed for travel expenses.",
+  "o": [
+   "instead of",
+   "along with",
+   "prior to",
+   "regarding"
+  ],
+  "a": 2,
+  "k": "직원들은 출장 경비를 환급받기 전에 영수증 원본을 제출해야 한다.",
+  "clue": "submit receipts ___ being reimbursed (순서: 제출 → 환급)",
+  "why": "영수증을 내야 환급을 받을 수 있으니 '~ 전에'라는 뜻의 prior to가 맞아요. prior to는 before와 같은 뜻이에요.",
+  "no": [
+   "instead of는 '~ 대신에'라 '환급받는 대신 영수증을 낸다'가 되어 뜻이 안 맞아요.",
+   "along with는 '~와 함께'라 뒤에 명사를 받아 '함께 제출할 것'을 말해요. 환급받는 일을 함께 제출할 수는 없어요.",
+   "",
+   "regarding은 '~에 관해'라 '환급받는 것에 관해 영수증을 낸다'가 되어 어색해요."
+  ]
+ },
+ {
+  "id": "p5:235",
+  "c": "어휘",
+  "q": "Payment is due ------- receipt of the invoice.",
+  "o": [
+   "onto",
+   "among",
+   "toward",
+   "upon"
+  ],
+  "a": 3,
+  "k": "대금은 청구서를 받는 즉시 지급해야 한다.",
+  "clue": "due ___ receipt (받는 즉시 지급)",
+  "why": "upon + 명사는 '~하자마자, ~ 즉시'라는 뜻이에요. due upon receipt(받는 즉시 지급)는 청구서에서 자주 쓰는 표현이에요.",
+  "no": [
+   "onto는 '~ 위로(이동)'라 receipt와 안 맞아요.",
+   "among은 '(셋 이상) ~ 사이에'라 뒤에 복수 명사가 와요.",
+   "toward는 '~ 쪽으로, ~을 위해'라 '받는 즉시'라는 뜻이 안 돼요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:236",
+  "c": "어휘",
+  "q": "Customers will receive a replacement debit card ------- five business days of reporting a lost card.",
+  "o": [
+   "during",
+   "since",
+   "within",
+   "among"
+  ],
+  "a": 2,
+  "k": "고객은 카드 분실을 신고한 후 영업일 5일 이내에 대체 직불카드를 받게 된다.",
+  "clue": "___ five business days of ~ (~로부터 5일 이내)",
+  "why": "within + 기간 + of ~는 '~로부터 … 이내에'라는 뜻이에요. within이 맞아요.",
+  "no": [
+   "during은 '~ 동안 (내내)'이라 일이 일어나는 동안을 말해요. 'during 기간 of ~(~로부터)' 형태로는 쓰지 않아요.",
+   "since는 '~ 이후로'라 뒤에 기간이 아니라 시작 시점이 오고, 미래 will receive와도 안 맞아요.",
+   "",
+   "among은 '(셋 이상) ~ 사이에'라 기간과 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:237",
+  "c": "어휘",
+  "q": "Stock prices fluctuated ------- the week as investors reacted to news of the proposed merger.",
+  "o": [
+   "throughout",
+   "among",
+   "behind",
+   "upon"
+  ],
+  "a": 0,
+  "k": "투자자들이 합병 제안 소식에 반응하면서 주가가 한 주 내내 오르내렸다.",
+  "clue": "fluctuated ___ the week (한 주 내내)",
+  "why": "throughout + 기간은 '~ 내내'라는 뜻이라 '한 주 내내 오르내렸다'가 돼요.",
+  "no": [
+   "",
+   "among은 '(셋 이상) ~ 사이에'라 뒤에 복수 명사가 와요. 기간과 쓰지 않아요.",
+   "behind는 '~ 뒤에'라 장소나 순서를 말해요. 기간과 안 맞아요.",
+   "upon은 '~하자마자'로 뒤에 동작·사건 명사가 와요. the week와 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:238",
+  "c": "어휘",
+  "q": "Tax adviser Lena Moreau sent her clients a memo ------- the upcoming changes to the tax code.",
+  "o": [
+   "toward",
+   "except",
+   "beside",
+   "regarding"
+  ],
+  "a": 3,
+  "k": "세무사 레나 모로는 곧 있을 세법 개정에 관한 메모를 고객들에게 보냈다.",
+  "clue": "a memo ___ the upcoming changes (~에 관한 메모)",
+  "why": "regarding은 '~에 관하여'(= about, concerning)라서 '세법 개정에 관한 메모'가 돼요.",
+  "no": [
+   "toward는 '~ 쪽으로, ~을 향해'라 메모의 내용을 나타내지 못해요.",
+   "except는 '~을 제외하고'라 뜻이 안 맞아요.",
+   "beside는 '~ 옆에'라 장소를 나타내요. (besides는 '~ 외에')",
+   ""
+  ]
+ },
+ {
+  "id": "p5:239",
+  "c": "어휘",
+  "q": "The finance team worked late every night this week to ------- the tax filing deadline.",
+  "o": [
+   "arrive",
+   "attend",
+   "meet",
+   "achieve"
+  ],
+  "a": 2,
+  "k": "재무팀은 세금 신고 마감일을 맞추려고 이번 주 매일 밤 늦게까지 일했다.",
+  "clue": "___ the deadline (마감을 지키다)",
+  "why": "'마감일을 지키다'는 meet the deadline이에요. deadline과 짝을 이루는 동사는 meet예요.",
+  "no": [
+   "arrive는 자동사라 목적어를 바로 못 받아요(arrive at). 마감과도 어울리지 않아요.",
+   "attend는 '참석하다'라 회의·행사와 써요.",
+   "",
+   "achieve는 목표(goal, target)를 '달성하다'예요. deadline과는 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:240",
+  "c": "어휘",
+  "q": "The board voted to ------- an additional $2 million to research and development next year.",
+  "o": [
+   "allocate",
+   "estimate",
+   "accommodate",
+   "withdraw"
+  ],
+  "a": 0,
+  "k": "이사회는 내년에 연구개발에 200만 달러를 추가로 배정하기로 의결했다.",
+  "clue": "___ + 금액 + to + 용도 (~에 배정하다)",
+  "why": "allocate A to B는 '(자금·자원) A를 B에 배정하다'예요. 돈을 어떤 용도에 나눠 주는 뜻이라 allocate가 맞아요.",
+  "no": [
+   "",
+   "estimate는 '추정하다'라 'to 연구개발'과 이어지지 않아요.",
+   "accommodate는 '수용하다, 맞춰 주다'라 돈을 배정하는 뜻이 없어요.",
+   "withdraw는 '(돈을) 인출하다, 철회하다'라 from과 어울리고, 연구개발에 돈을 준다는 뜻이 안 돼요."
+  ]
+ },
+ {
+  "id": "p5:241",
+  "c": "어휘",
+  "q": "Please pay the ------- balance on your credit card by March 15 to avoid a late fee.",
+  "o": [
+   "exceptional",
+   "prominent",
+   "outstanding",
+   "eminent"
+  ],
+  "a": 2,
+  "k": "연체료가 붙지 않도록 3월 15일까지 신용카드 미결제 잔액을 납부해 주세요.",
+  "clue": "___ balance + to avoid a late fee (아직 안 낸 잔액)",
+  "why": "outstanding은 '뛰어난'뿐 아니라 '(돈이) 미지불된'이라는 뜻도 있어요. outstanding balance는 '미결제 잔액'이에요.",
+  "no": [
+   "exceptional은 '예외적인, 뛰어난'이라 갚지 않은 잔액이라는 뜻이 없어요.",
+   "prominent는 '눈에 띄는, 저명한'이라 balance와 안 맞아요.",
+   "",
+   "eminent는 '저명한'이라 사람에게 쓰고 balance와 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:242",
+  "c": "어휘",
+  "q": "Because Mr. Okonjo has been a customer for fifteen years, the bank agreed to ------- his annual card fee.",
+  "o": [
+   "exempt",
+   "resign",
+   "waive",
+   "refrain"
+  ],
+  "a": 2,
+  "k": "오콘조 씨가 15년 동안 고객이었기 때문에 은행은 그의 카드 연회비를 면제해 주기로 했다.",
+  "clue": "___ + fee (수수료를 면제하다)",
+  "why": "waive a fee는 '수수료를 면제해 주다'예요. 목적어로 fee를 바로 받는 동사는 waive예요.",
+  "no": [
+   "exempt는 '사람을 ~에서 면제하다(exempt A from B)'라 목적어로 사람이 와야 해요. fee를 바로 받지 않아요.",
+   "resign은 '사임하다'라 뜻이 안 맞아요.",
+   "",
+   "refrain은 자동사로 refrain from ~(~을 삼가다)이라 목적어를 바로 못 받아요."
+  ]
+ },
+ {
+  "id": "p5:243",
+  "c": "어휘",
+  "q": "Tavora Electronics' ------- year runs from April 1 to March 31.",
+  "o": [
+   "monetary",
+   "punctual",
+   "periodic",
+   "fiscal"
+  ],
+  "a": 3,
+  "k": "타보라 일렉트로닉스의 회계연도는 4월 1일부터 3월 31일까지이다.",
+  "clue": "___ year (회계연도)",
+  "why": "'회계연도'는 fiscal year라고 해요. 회사나 정부가 예산·결산을 하는 1년 단위예요.",
+  "no": [
+   "monetary는 '통화의, 금전의'라 monetary policy(통화정책)처럼 쓰고, year와 짝을 이루지 않아요.",
+   "punctual은 '시간을 잘 지키는'이라 사람에게 써요.",
+   "periodic은 '주기적인'이라 periodic year라는 표현은 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:244",
+  "c": "어휘",
+  "q": "Interest on the account is calculated ------- and added to the balance at the end of each month.",
+  "o": [
+   "daily",
+   "lately",
+   "nearly",
+   "shortly"
+  ],
+  "a": 0,
+  "k": "이 계좌의 이자는 매일 계산되어 매달 말에 잔액에 더해진다.",
+  "clue": "is calculated ___ and added ... at the end of each month",
+  "why": "daily는 '매일'이라 '이자는 매일 계산되고 월말에 더해진다'가 돼요.",
+  "no": [
+   "",
+   "lately는 '최근에'라 현재완료와 쓰고, 반복되는 계산 방식을 말하는 현재시제와 안 맞아요.",
+   "nearly는 '거의'라 동사 is calculated를 꾸미면 뜻이 안 돼요.",
+   "shortly는 '곧'이라 매달 반복되는 일을 설명하는 문장과 안 맞아요."
+  ]
+ },
+ {
+  "id": "p5:245",
+  "c": "어휘",
+  "q": "Norvale Bank charges a small ------- for each international wire transfer.",
+  "o": [
+   "fare",
+   "fine",
+   "toll",
+   "fee"
+  ],
+  "a": 3,
+  "k": "노베일 은행은 해외 송금 한 건마다 소액의 수수료를 받는다.",
+  "clue": "charges a ___ for each transfer (서비스 수수료)",
+  "why": "fee는 서비스를 이용할 때 내는 '수수료, 요금'이에요. 송금 수수료는 fee예요.",
+  "no": [
+   "fare는 버스·기차·비행기 같은 교통 '운임'이에요.",
+   "fine은 규칙을 어겼을 때 내는 '벌금'이에요.",
+   "toll은 도로·다리의 '통행료'예요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:246",
+  "c": "어휘",
+  "q": "An independent accounting firm conducts an annual ------- of the company's financial records.",
+  "o": [
+   "audit",
+   "forecast",
+   "census",
+   "receipt"
+  ],
+  "a": 0,
+  "k": "독립 회계법인이 매년 그 회사의 재무 기록을 감사한다.",
+  "clue": "conducts an annual ___ of financial records",
+  "why": "audit은 '회계 감사'예요. 회계법인이 재무 기록을 점검하는 것이니 audit이 맞아요. conduct an audit = 감사를 실시하다.",
+  "no": [
+   "",
+   "forecast는 '예측'이라 이미 있는 재무 기록을 점검하는 뜻이 아니에요.",
+   "census는 '인구 조사'라 재무 기록과 안 맞아요.",
+   "receipt는 '영수증, 수령'이라 conduct와 어울리지 않아요."
+  ]
+ },
+ {
+  "id": "p5:247",
+  "c": "어휘",
+  "q": "Pinehurst Foods reported a ------- increase in net profit, which rose from $2 million to $5 million.",
+  "o": [
+   "spacious",
+   "substantial",
+   "intensive",
+   "plentiful"
+  ],
+  "a": 1,
+  "k": "파인허스트 푸즈는 순이익이 200만 달러에서 500만 달러로 늘어 상당한 증가를 기록했다고 발표했다.",
+  "clue": "a ___ increase (크게 늘어남, 2백만 → 5백만)",
+  "why": "substantial은 '(양·정도가) 상당한'이라 increase와 자주 짝을 이뤄요. 두 배 넘게 늘었으니 substantial increase가 맞아요.",
+  "no": [
+   "spacious는 '(공간이) 넓은'이라 방·사무실에 써요.",
+   "",
+   "intensive는 '집중적인'이라 intensive training처럼 써요. increase와 안 맞아요.",
+   "plentiful은 '풍부한'이라 '자원이 많다'고 할 때 써요. increase를 꾸미지 않아요."
+  ]
+ },
+ {
+  "id": "p5:248",
+  "c": "어휘",
+  "q": "At the end of each day, branch tellers must ------- the cash in their drawers with the transaction records.",
+  "o": [
+   "resolve",
+   "reconcile",
+   "remind",
+   "refund"
+  ],
+  "a": 1,
+  "k": "매일 업무가 끝나면 지점 창구 직원들은 서랍 속 현금을 거래 기록과 맞춰 봐야 한다.",
+  "clue": "___ A with B (현금을 거래 기록과 대조하다)",
+  "why": "reconcile A with B는 '(장부·금액) A를 B와 대조해 일치시키다'예요. 현금과 거래 기록을 맞춰 보는 것이니 reconcile이 맞아요.",
+  "no": [
+   "resolve는 '(문제를) 해결하다'라 'A with B(대조)' 구조와 안 맞아요.",
+   "",
+   "remind는 '상기시키다'라 사람을 목적어로 받아요(remind A of B).",
+   "refund는 '환불하다'라 현금을 기록과 맞춰 본다는 뜻이 없어요."
+  ]
+ },
+ {
+  "id": "p5:249",
+  "c": "어휘",
+  "q": "Because of strong ------- for its new bonds, Lanford Energy raised more money than it had planned.",
+  "o": [
+   "requirement",
+   "supply",
+   "inquiry",
+   "demand"
+  ],
+  "a": 3,
+  "k": "새로 발행한 채권에 대한 수요가 많아서 랜퍼드 에너지는 계획보다 많은 자금을 모았다.",
+  "clue": "strong ___ for (~에 대한 강한 수요)",
+  "why": "demand for는 '~에 대한 수요'예요. 채권을 사려는 사람이 많아 돈을 더 모은 것이니 strong demand가 맞아요.",
+  "no": [
+   "requirement는 '필요 조건, 요건'이라 strong과 어울리지 않고 뜻도 안 맞아요.",
+   "supply는 '공급'이라 supply of로 쓰고, 공급이 많다고 돈을 더 모으는 건 아니에요.",
+   "inquiry는 '문의'라 '채권에 대한 강한 문의'는 어색하고 돈을 모은 이유로 약해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:250",
+  "c": "어휘",
+  "q": "Only companies with fewer than 50 employees are ------- for the new tax credit.",
+  "o": [
+   "capable",
+   "probable",
+   "eligible",
+   "reliable"
+  ],
+  "a": 2,
+  "k": "직원이 50명 미만인 회사만 새 세액 공제를 받을 자격이 있다.",
+  "clue": "be ___ for (~을 받을 자격이 있다)",
+  "why": "be eligible for는 '~을 받을 자격이 있다'예요. 세액 공제를 받을 수 있는 회사의 조건을 말하니 eligible이 맞아요.",
+  "no": [
+   "capable은 be capable of(~할 능력이 있다)로 써요. for와 쓰지 않아요.",
+   "probable은 '있음 직한'이라 사람·회사의 자격을 나타내지 못해요.",
+   "",
+   "reliable은 '믿을 만한'이라 for the tax credit와 뜻이 안 맞아요."
+  ]
+ }
+]

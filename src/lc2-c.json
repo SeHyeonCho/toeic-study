@@ -1,0 +1,1102 @@
+[
+ {
+  "id": "l2:91",
+  "q": "Where should I return the rental car?",
+  "r": [
+   "There's a map on the back of your rental agreement.",
+   "It rents for forty dollars a day.",
+   "Before noon on Friday."
+  ],
+  "a": 0,
+  "k": "렌터카는 어디에 반납해야 하나요?",
+  "rk": [
+   "임대 계약서 뒷면에 지도가 있어요.",
+   "하루에 40달러에 빌려요.",
+   "금요일 정오 전에요."
+  ],
+  "why": "장소를 직접 말하지 않고 '계약서 뒷면 지도를 보라'고 알려 주는 간접 응답이라 맞아요.",
+  "no": [
+   "",
+   "rental과 비슷한 rents로 소리를 맞춘 함정이에요. 요금 얘기라 장소와 상관없어요.",
+   "When(언제)에 맞는 답이에요."
+  ]
+ },
+ {
+  "id": "l2:92",
+  "q": "Who's setting up the new window display?",
+  "r": [
+   "Through the front window.",
+   "Check the staff assignment sheet.",
+   "I set the alarm last night."
+  ],
+  "a": 1,
+  "k": "새 쇼윈도 진열은 누가 준비하나요?",
+  "rk": [
+   "앞쪽 창문을 통해서요.",
+   "직원 업무 배정표를 확인해 보세요.",
+   "제가 어젯밤에 알람을 맞춰 놨어요."
+  ],
+  "why": "사람 이름 대신 '배정표를 보면 안다'고 알려 주는 간접 응답이라 맞아요.",
+  "no": [
+   "window를 반복한 함정이에요. 방법·경로에 맞는 말이라 Who와 안 맞아요.",
+   "",
+   "setting up과 비슷한 set으로 만든 함정이에요. 알람 얘기라 질문과 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:93",
+  "q": "When does registration for the trade fair open?",
+  "r": [
+   "In the main exhibition hall.",
+   "That's a fair price for a booth.",
+   "Let me ask someone on the planning committee."
+  ],
+  "a": 2,
+  "k": "무역 박람회 등록은 언제 시작하나요?",
+  "rk": [
+   "본 전시장에서요.",
+   "부스 가격으로 적당하네요.",
+   "기획 위원회 사람에게 물어볼게요."
+  ],
+  "why": "날짜는 모르지만 '위원회에 물어보겠다'고 답한 간접 응답이라 맞아요.",
+  "no": [
+   "Where(어디)에 맞는 답이에요.",
+   "fair(박람회)를 fair(적당한)로 바꾼 같은 소리 함정이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:94",
+  "q": "Why has assembly line three stopped?",
+  "r": [
+   "They're replacing a worn belt.",
+   "Three shifts a day.",
+   "The bus stop is across the street."
+  ],
+  "a": 0,
+  "k": "3번 조립 라인은 왜 멈췄나요?",
+  "rk": [
+   "닳은 벨트를 교체하고 있어요.",
+   "하루 3교대예요.",
+   "버스 정류장은 길 건너편에 있어요."
+  ],
+  "why": "Why(왜)로 물었으니 '벨트를 교체하는 중'이라는 이유를 말한 A가 맞아요.",
+  "no": [
+   "",
+   "three를 반복한 함정이에요. 근무 형태 얘기라 이유가 아니에요.",
+   "stopped와 비슷한 stop(정류장)으로 만든 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:95",
+  "q": "How was the new seafood dish received?",
+  "r": [
+   "With a side of rice.",
+   "We've already had to order more fish.",
+   "Deliveries are received on Tuesdays."
+  ],
+  "a": 1,
+  "k": "새 해산물 요리 반응은 어땠나요?",
+  "rk": [
+   "밥을 곁들여서요.",
+   "벌써 생선을 더 주문해야 했어요.",
+   "배송은 화요일마다 받아요."
+  ],
+  "why": "'반응이 좋았다'고 바로 말하지 않고 '벌써 생선을 더 주문해야 했다(그만큼 잘 팔렸다)'고 돌려 말한 간접 응답이라 맞아요.",
+  "no": [
+   "요리를 어떻게 내는지(곁들임)에 맞는 말이라 반응을 묻는 질문과 안 맞아요.",
+   "",
+   "received를 반복한 함정이에요. 여기서는 '물건을 받다'라는 뜻이라 질문과 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:96",
+  "q": "The heating in the lobby isn't working again.",
+  "r": [
+   "I'll be working late again.",
+   "Heat the soup for two minutes.",
+   "Mr. Haddad said a technician is on the way."
+  ],
+  "a": 2,
+  "k": "로비 난방이 또 안 돼요.",
+  "rk": [
+   "저는 오늘도 늦게까지 일할 거예요.",
+   "수프를 2분 동안 데우세요.",
+   "하다드 씨가 기술자가 오는 중이라고 했어요."
+  ],
+  "why": "난방이 고장 났다는 말에 '기술자가 오고 있다'고 해결 상황을 알려 준 C가 자연스러워요.",
+  "no": [
+   "working과 again을 반복한 함정이에요. 자기 근무 얘기라 난방과 상관없어요.",
+   "heating과 비슷한 heat(데우다)로 만든 함정이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:97",
+  "q": "Would you rather take the express train or the local one?",
+  "r": [
+   "Whichever gets us there before noon.",
+   "Yes, I'd be glad to.",
+   "I'd like to express my thanks to everyone."
+  ],
+  "a": 0,
+  "k": "급행 열차를 탈래요, 완행 열차를 탈래요?",
+  "rk": [
+   "정오 전에 도착하는 쪽이면 아무거나요.",
+   "네, 기꺼이요.",
+   "모두에게 감사를 전하고 싶어요."
+  ],
+  "why": "둘 중 하나를 바로 고르지 않고 '정오 전에 도착하는 것이면 어느 쪽이든'이라고 기준을 말한 간접 응답이라 맞아요.",
+  "no": [
+   "",
+   "A or B 선택 의문문에는 Yes/No로 답하지 않아요.",
+   "express(급행)를 express(표현하다)로 바꾼 같은 단어 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:98",
+  "q": "Do we have this jacket in a larger size?",
+  "r": [
+   "It's a very large store.",
+   "Let me check the stockroom.",
+   "I'll pay by credit card."
+  ],
+  "a": 1,
+  "k": "이 재킷 더 큰 사이즈 있나요?",
+  "rk": [
+   "아주 큰 가게예요.",
+   "창고를 확인해 볼게요.",
+   "신용카드로 낼게요."
+  ],
+  "why": "있다/없다를 바로 말하지 않고 '창고를 확인해 보겠다'고 답한 간접 응답이라 맞아요.",
+  "no": [
+   "larger와 비슷한 large를 쓴 함정이에요. 가게 크기 얘기라 질문과 상관없어요.",
+   "",
+   "계산 방법 얘기라 사이즈가 있는지 묻는 질문과 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:99",
+  "q": "Could you hand out these programs at the entrance?",
+  "r": [
+   "I'm assigned to the coat check tonight.",
+   "The handout was very helpful.",
+   "It's a computer program."
+  ],
+  "a": 0,
+  "k": "입구에서 이 프로그램 안내지 좀 나눠 줄 수 있어요?",
+  "rk": [
+   "저는 오늘 밤 외투 보관소 담당이에요.",
+   "그 유인물이 아주 도움이 됐어요.",
+   "그건 컴퓨터 프로그램이에요."
+  ],
+  "why": "'다른 일을 맡아서 못 한다'는 뜻을 돌려 말한 간접 거절이라 맞아요.",
+  "no": [
+   "",
+   "hand out(나눠 주다)과 소리가 같은 handout(유인물)으로 만든 함정이에요.",
+   "program(행사 안내지)을 program(컴퓨터 프로그램)으로 바꾼 같은 단어 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:100",
+  "q": "Didn't the kitchen get a new oven last month?",
+  "r": [
+   "I got a new phone last month.",
+   "That was at our other location.",
+   "It's a new recipe from Italy."
+  ],
+  "a": 1,
+  "k": "지난달에 주방에 새 오븐 들여오지 않았어요?",
+  "rk": [
+   "저는 지난달에 새 휴대폰을 샀어요.",
+   "그건 우리 다른 지점 얘기예요.",
+   "이탈리아에서 온 새 요리법이에요."
+  ],
+  "why": "'여기가 아니라 다른 지점에 들어왔다', 즉 이 주방은 아니라는 뜻을 돌려 말한 간접 응답이라 맞아요.",
+  "no": [
+   "get, new, last month를 반복한 함정이에요. 자기 휴대폰 얘기라 질문과 상관없어요.",
+   "",
+   "new를 반복하고 kitchen에서 연상되는 recipe로 만든 함정이에요. 오븐이 들어왔는지와 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:101",
+  "q": "The safety inspection is scheduled for Thursday, isn't it?",
+  "r": [
+   "Safety glasses are required on the floor.",
+   "It's a three-page checklist.",
+   "Ms. Petrova has the final schedule."
+  ],
+  "a": 2,
+  "k": "안전 점검은 목요일로 잡혀 있죠, 그렇죠?",
+  "rk": [
+   "작업장에서는 보안경을 꼭 써야 해요.",
+   "세 쪽짜리 점검표예요.",
+   "페트로바 씨가 최종 일정을 갖고 있어요."
+  ],
+  "why": "맞다/아니다를 바로 말하지 않고 '일정은 페트로바 씨가 안다'고 알려 주는 간접 응답이라 맞아요.",
+  "no": [
+   "safety를 반복한 함정이에요. 보안경 규칙이라 날짜와 상관없어요.",
+   "inspection에서 연상되는 checklist로 만든 함정이에요. 분량 얘기라 날짜와 상관없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:102",
+  "q": "Our flight to Lisbon has been overbooked.",
+  "r": [
+   "I booked a table for six.",
+   "Let's see if they need volunteers to take a later one.",
+   "Lisbon is famous for its tiles."
+  ],
+  "a": 1,
+  "k": "우리 리스본행 비행기가 초과 예약됐대요.",
+  "rk": [
+   "6명 테이블을 예약했어요.",
+   "나중 비행기로 바꿔 탈 자원자가 필요한지 알아봐요.",
+   "리스본은 타일로 유명해요."
+  ],
+  "why": "초과 예약 소식에 '늦은 비행기로 옮길 사람을 찾는지 알아보자'고 대응 방법을 말한 B가 자연스러워요.",
+  "no": [
+   "overbooked와 비슷한 booked를 쓴 함정이에요. 식당 예약 얘기라 상관없어요.",
+   "",
+   "Lisbon을 반복한 함정이에요. 관광 정보라 문제 상황과 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:103",
+  "q": "What's the return policy for sale items?",
+  "r": [
+   "It's printed on the back of your receipt.",
+   "I'll return next week.",
+   "About thirty percent off."
+  ],
+  "a": 0,
+  "k": "할인 상품 환불 규정이 어떻게 되나요?",
+  "rk": [
+   "영수증 뒷면에 적혀 있어요.",
+   "다음 주에 다시 올게요.",
+   "30퍼센트 정도 할인이에요."
+  ],
+  "why": "규정 내용을 직접 말하지 않고 '영수증 뒷면에 있다'고 어디서 볼 수 있는지 알려 준 간접 응답이라 맞아요.",
+  "no": [
+   "",
+   "return(반품)을 return(돌아오다)으로 바꾼 같은 단어 함정이에요.",
+   "sale에서 연상되는 할인율로 만든 함정이에요. 규정이 아니라 할인 폭이에요."
+  ]
+ },
+ {
+  "id": "l2:104",
+  "q": "The parking garage will be closed for cleaning on Saturday.",
+  "r": [
+   "I'll close the door behind me.",
+   "The cleaning supplies are in the closet.",
+   "Is there somewhere else we can park?"
+  ],
+  "a": 2,
+  "k": "토요일에 주차장이 청소 때문에 문을 닫아요.",
+  "rk": [
+   "나가면서 문 닫을게요.",
+   "청소 도구는 벽장에 있어요.",
+   "다른 데 주차할 곳이 있나요?"
+  ],
+  "why": "주차장을 못 쓴다는 말에 '다른 주차할 곳이 있냐'고 되물은 C가 자연스러운 반응이에요.",
+  "no": [
+   "closed와 비슷한 close를 쓴 함정이에요.",
+   "cleaning을 반복한 함정이에요. 청소 도구 위치라 상관없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:105",
+  "q": "Has the caterer confirmed the number of guests?",
+  "r": [
+   "Yes, I'm a guest here.",
+   "I'm still waiting for a call back.",
+   "Guests can park in the back."
+  ],
+  "a": 1,
+  "k": "출장 요리 업체가 손님 수를 확인해 줬나요?",
+  "rk": [
+   "네, 저는 여기 손님이에요.",
+   "아직 회신 전화를 기다리고 있어요.",
+   "손님은 뒤쪽에 주차하면 돼요."
+  ],
+  "why": "'아직 회신을 기다린다', 즉 아직 확인 안 됐다는 뜻을 돌려 말한 간접 응답이라 맞아요.",
+  "no": [
+   "Yes로 시작하지만 guest를 반복했을 뿐 확인 여부와 상관없어요.",
+   "",
+   "guest를 반복한 함정이에요. 주차 안내라 질문과 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:106",
+  "q": "Why are there so many people waiting outside the café?",
+  "r": [
+   "I'd prefer to wait inside.",
+   "About twenty minutes.",
+   "Didn't you hear it was featured on a cooking show?"
+  ],
+  "a": 2,
+  "k": "카페 밖에 왜 이렇게 사람들이 많이 기다리고 있어요?",
+  "rk": [
+   "저는 안에서 기다리는 게 좋아요.",
+   "20분 정도요.",
+   "거기가 요리 프로그램에 나왔다는 얘기 못 들었어요?"
+  ],
+  "why": "되묻는 형태지만 '요리 프로그램에 나왔다', 즉 그래서 사람이 몰렸다는 이유를 알려 주는 간접 응답이라 맞아요.",
+  "no": [
+   "waiting과 비슷한 wait를 쓴 함정이에요. 자기 선호라 이유가 아니에요.",
+   "How long(얼마나)에 맞는 답이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:107",
+  "q": "How many units can the new machine produce per hour?",
+  "r": [
+   "We'll know after the test run tomorrow.",
+   "Machine wash only.",
+   "Fresh produce is in aisle four."
+  ],
+  "a": 0,
+  "k": "새 기계는 시간당 몇 개를 생산할 수 있나요?",
+  "rk": [
+   "내일 시험 가동을 해 보면 알 거예요.",
+   "세탁기 세탁만 가능해요.",
+   "신선 농산물은 4번 통로에 있어요."
+  ],
+  "why": "숫자 대신 '내일 시험 가동 뒤에 알 수 있다'고 답한 간접 응답이라 맞아요.",
+  "no": [
+   "",
+   "machine을 반복한 함정이에요. 옷 세탁 표시라 상관없어요.",
+   "produce(생산하다)를 produce(농산물)로 바꾼 같은 단어 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:108",
+  "q": "Why don't we move the sunglasses display closer to the entrance?",
+  "r": [
+   "Because the sun was too bright.",
+   "We tried that last summer, and sales didn't change.",
+   "I wear glasses for reading."
+  ],
+  "a": 1,
+  "k": "선글라스 진열대를 입구 쪽으로 옮기는 게 어때요?",
+  "rk": [
+   "해가 너무 밝았기 때문이에요.",
+   "작년 여름에 해 봤는데 매출이 안 변했어요.",
+   "저는 책 읽을 때 안경을 써요."
+  ],
+  "why": "Why don't we는 제안이에요. '해 봤는데 효과가 없었다'고 반대 뜻을 돌려 말한 B가 맞아요.",
+  "no": [
+   "Why don't we를 이유를 묻는 말로 착각하게 만든 Because 함정이에요.",
+   "",
+   "glasses를 반복한 함정이에요. 자기 안경 얘기라 제안과 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:109",
+  "q": "Which terminal does our connecting flight leave from?",
+  "r": [
+   "It leaves at four fifteen.",
+   "Leave your bags by the door.",
+   "It should be on your boarding pass."
+  ],
+  "a": 2,
+  "k": "우리 연결 항공편은 어느 터미널에서 출발하나요?",
+  "rk": [
+   "4시 15분에 출발해요.",
+   "가방은 문 옆에 두세요.",
+   "탑승권에 나와 있을 거예요."
+  ],
+  "why": "터미널을 직접 말하지 않고 '탑승권에 적혀 있다'고 알려 준 간접 응답이라 맞아요.",
+  "no": [
+   "When(언제)에 맞는 답이에요.",
+   "leave를 반복한 함정이에요. 여기서는 '두다'라는 뜻이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:110",
+  "q": "The keynote speaker's train is running an hour late.",
+  "r": [
+   "Then we could move the panel discussion up.",
+   "I usually run in the morning.",
+   "The train station was renovated last year."
+  ],
+  "a": 0,
+  "k": "기조 연설자가 탄 기차가 한 시간 늦어지고 있어요.",
+  "rk": [
+   "그럼 패널 토론을 앞당기면 되겠네요.",
+   "저는 보통 아침에 달리기를 해요.",
+   "그 기차역은 작년에 보수했어요."
+  ],
+  "why": "연설자가 늦는다는 말에 '패널 토론을 먼저 하자'고 해결책을 낸 A가 자연스러워요.",
+  "no": [
+   "",
+   "running과 비슷한 run(달리다)으로 만든 함정이에요.",
+   "train을 반복한 함정이에요. 역 보수 얘기라 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:111",
+  "q": "Should we seat the party of eight inside or on the patio?",
+  "r": [
+   "Yes, it's a big party.",
+   "It's supposed to rain this evening.",
+   "Eight dollars per person."
+  ],
+  "a": 1,
+  "k": "8명 일행을 안에 앉힐까요, 테라스에 앉힐까요?",
+  "rk": [
+   "네, 큰 모임이에요.",
+   "오늘 저녁에 비가 온대요.",
+   "1인당 8달러예요."
+  ],
+  "why": "'비가 온다', 즉 안에 앉히자는 뜻을 돌려 말한 간접 응답이라 맞아요.",
+  "no": [
+   "A or B 선택 의문문에는 Yes/No로 답하지 않고, party를 반복한 함정이에요.",
+   "",
+   "eight를 반복한 함정이에요. 가격 얘기라 자리와 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:112",
+  "q": "Isn't the fire drill this afternoon?",
+  "r": [
+   "No, it was moved to tomorrow morning.",
+   "I drilled a hole in the wall.",
+   "The fireplace is in the main lounge."
+  ],
+  "a": 0,
+  "k": "소방 훈련이 오늘 오후 아니에요?",
+  "rk": [
+   "아니요, 내일 아침으로 옮겨졌어요.",
+   "제가 벽에 구멍을 뚫었어요.",
+   "벽난로는 메인 라운지에 있어요."
+  ],
+  "why": "No로 '오늘 오후가 아니다'라고 하고 바뀐 날짜까지 알려 준 A가 맞아요.",
+  "no": [
+   "",
+   "drill(훈련)을 drill(구멍을 뚫다)로 바꾼 같은 단어 함정이에요.",
+   "fire와 비슷한 fireplace로 만든 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:113",
+  "q": "You've restocked the shelves in aisle five, haven't you?",
+  "r": [
+   "Five dollars each.",
+   "The stock price went up.",
+   "The delivery truck hasn't come yet."
+  ],
+  "a": 2,
+  "k": "5번 통로 선반 다시 채워 놓았죠, 그렇죠?",
+  "rk": [
+   "하나에 5달러예요.",
+   "주가가 올랐어요.",
+   "배송 트럭이 아직 안 왔어요."
+  ],
+  "why": "'트럭이 아직 안 왔다', 즉 채울 물건이 없어 아직 못 했다는 뜻을 돌려 말한 간접 응답이라 맞아요.",
+  "no": [
+   "five를 반복한 함정이에요. 가격 얘기라 상관없어요.",
+   "restocked와 비슷한 stock(주식)으로 만든 함정이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:114",
+  "q": "Who approved the change to the packaging design?",
+  "r": [
+   "The package arrived damaged.",
+   "I'd ask someone in marketing.",
+   "In exchange for a refund."
+  ],
+  "a": 1,
+  "k": "포장 디자인 변경은 누가 승인했나요?",
+  "rk": [
+   "소포가 파손된 채 도착했어요.",
+   "마케팅 부서 사람에게 물어보세요.",
+   "환불해 주는 대신에요."
+  ],
+  "why": "사람 이름은 모르지만 '마케팅 부서에 물어보라'고 알려 준 간접 응답이라 맞아요.",
+  "no": [
+   "packaging과 비슷한 package로 만든 함정이에요.",
+   "",
+   "change와 비슷한 exchange로 만든 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:115",
+  "q": "When does the hotel shuttle leave for the airport?",
+  "r": [
+   "Please leave your room key at the desk.",
+   "Every half hour, starting at six.",
+   "It holds up to twelve passengers."
+  ],
+  "a": 1,
+  "k": "호텔 셔틀은 언제 공항으로 출발하나요?",
+  "rk": [
+   "객실 열쇠는 프런트에 맡겨 주세요.",
+   "6시부터 30분마다요.",
+   "최대 12명까지 탈 수 있어요."
+  ],
+  "why": "When(언제)으로 물었으니 출발 시간으로 답한 B가 맞아요.",
+  "no": [
+   "leave(출발하다)를 leave(두고 가다)로 바꾼 같은 단어 함정이에요.",
+   "",
+   "How many(몇 명)에 맞는 답이에요."
+  ]
+ },
+ {
+  "id": "l2:116",
+  "q": "Can you bring us the check, please?",
+  "r": [
+   "You can pay at the counter on your way out.",
+   "I checked it twice.",
+   "Tonight's special is grilled salmon."
+  ],
+  "a": 0,
+  "k": "계산서 좀 갖다주시겠어요?",
+  "rk": [
+   "나가시는 길에 카운터에서 계산하시면 돼요.",
+   "제가 두 번 확인했어요.",
+   "오늘 밤 특선 요리는 연어구이예요."
+  ],
+  "why": "계산서를 가져다주는 대신 '카운터에서 계산하면 된다'고 방법을 알려 준 간접 응답이라 맞아요.",
+  "no": [
+   "",
+   "check(계산서)를 check(확인하다)로 바꾼 같은 단어 함정이에요.",
+   "식당에서 연상되는 말이지만 계산 요청과 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:117",
+  "q": "We're running low on packing material.",
+  "r": [
+   "I'm packing for my trip tomorrow.",
+   "It's a very low ceiling.",
+   "There's a whole pallet of it in the back."
+  ],
+  "a": 2,
+  "k": "포장재가 떨어져 가요.",
+  "rk": [
+   "저는 내일 여행 갈 짐을 싸고 있어요.",
+   "천장이 아주 낮아요.",
+   "뒤쪽에 한 팔레트가 통째로 있어요."
+  ],
+  "why": "포장재가 부족하다는 말에 '뒤쪽에 많이 있다'고 알려 준 C가 자연스러워요.",
+  "no": [
+   "packing을 반복한 함정이에요. 여행 짐 얘기라 상관없어요.",
+   "low를 반복한 함정이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:118",
+  "q": "Is the conference center's Wi-Fi password still the same?",
+  "r": [
+   "In the center of the room.",
+   "They change it weekly, so ask at the front desk.",
+   "The same time as last year."
+  ],
+  "a": 1,
+  "k": "컨퍼런스 센터 와이파이 비밀번호가 아직 같나요?",
+  "rk": [
+   "방 한가운데에요.",
+   "매주 바뀌니까 안내 데스크에 물어보세요.",
+   "작년과 같은 시간이에요."
+  ],
+  "why": "'매주 바뀌니 안내 데스크에 물어보라'고 답한 간접 응답이라 맞아요.",
+  "no": [
+   "center를 반복한 함정이에요. 위치 얘기라 상관없어요.",
+   "",
+   "same을 반복한 함정이에요. 시간 얘기라 비밀번호와 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:119",
+  "q": "How do I get to the awards banquet from here?",
+  "r": [
+   "I got an award last year.",
+   "Chicken or fish for the main course.",
+   "I'm heading there now, so you can follow me."
+  ],
+  "a": 2,
+  "k": "여기서 시상식 연회장까지 어떻게 가요?",
+  "rk": [
+   "저는 작년에 상을 받았어요.",
+   "메인 요리는 닭고기나 생선이에요.",
+   "저도 지금 거기 가는 중이니 따라오세요."
+  ],
+  "why": "길을 설명하는 대신 '나도 가니 따라오라'고 답한 간접 응답이라 맞아요.",
+  "no": [
+   "get과 비슷한 got, awards와 비슷한 award로 만든 함정이에요.",
+   "banquet에서 연상되는 메뉴로 만든 함정이에요. 가는 방법이 아니에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:120",
+  "q": "A customer left a credit card at register two.",
+  "r": [
+   "I left at two.",
+   "Put it in the safe until someone comes back for it.",
+   "We accept all major credit cards."
+  ],
+  "a": 1,
+  "k": "손님 한 분이 2번 계산대에 신용카드를 두고 갔어요.",
+  "rk": [
+   "저는 2시에 나갔어요.",
+   "누가 찾으러 올 때까지 금고에 넣어 두세요.",
+   "주요 신용카드는 모두 받아요."
+  ],
+  "why": "두고 간 카드를 어떻게 할지 '금고에 보관하라'고 지시한 B가 자연스러운 반응이에요.",
+  "no": [
+   "left와 two를 반복한 함정이에요. 뜻이 전혀 달라요.",
+   "",
+   "credit card를 반복한 함정이에요. 결제 안내라 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:121",
+  "q": "Why was the bus tour of the old town canceled?",
+  "r": [
+   "I'd like to cancel my subscription.",
+   "I'd like a seat near the front.",
+   "Not enough people signed up for it."
+  ],
+  "a": 2,
+  "k": "구시가지 버스 투어는 왜 취소됐나요?",
+  "rk": [
+   "구독을 취소하고 싶어요.",
+   "앞쪽 자리로 주세요.",
+   "신청한 사람이 충분하지 않았어요."
+  ],
+  "why": "Why(왜)로 물었으니 '신청자가 부족했다'는 이유를 말한 C가 맞아요.",
+  "no": [
+   "canceled와 비슷한 cancel을 쓴 함정이에요.",
+   "bus tour에서 연상되는 좌석 요청이지만 취소 이유와 상관없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:122",
+  "q": "Do you want the parts shipped by air or by sea?",
+  "r": [
+   "We need them by this Friday.",
+   "Yes, they shipped yesterday.",
+   "A window seat, please."
+  ],
+  "a": 0,
+  "k": "부품을 항공으로 보낼까요, 해상으로 보낼까요?",
+  "rk": [
+   "이번 주 금요일까지 필요해요.",
+   "네, 어제 발송됐어요.",
+   "창가 자리로 주세요."
+  ],
+  "why": "'금요일까지 필요하다', 즉 빠른 항공으로 보내 달라는 뜻을 돌려 말한 간접 응답이라 맞아요.",
+  "no": [
+   "",
+   "A or B 선택 의문문에는 Yes/No로 답하지 않고, shipped를 반복한 함정이에요.",
+   "sea와 비슷한 seat, air에서 연상되는 비행기 좌석으로 만든 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:123",
+  "q": "Aren't you opening a second restaurant downtown?",
+  "r": [
+   "The second course was delicious.",
+   "I'll open the window for you.",
+   "We're still looking for the right location."
+  ],
+  "a": 2,
+  "k": "시내에 두 번째 식당을 여는 거 아니었어요?",
+  "rk": [
+   "두 번째 코스 요리가 맛있었어요.",
+   "창문 열어 드릴게요.",
+   "아직 알맞은 장소를 찾고 있어요."
+  ],
+  "why": "'아직 장소를 찾는 중', 즉 계획은 있지만 아직 정해진 건 없다는 뜻의 간접 응답이라 맞아요.",
+  "no": [
+   "second를 반복한 함정이에요.",
+   "opening과 비슷한 open을 쓴 함정이에요. 창문 얘기라 상관없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:124",
+  "q": "Let's replace the hallway lights with energy-saving bulbs.",
+  "r": [
+   "We'd need building management to approve that first.",
+   "The hallway on the left.",
+   "It's lighter than it looks."
+  ],
+  "a": 0,
+  "k": "복도 조명을 절전형 전구로 바꿔요.",
+  "rk": [
+   "그건 먼저 건물 관리실 승인을 받아야 할 거예요.",
+   "왼쪽 복도요.",
+   "보기보다 가벼워요."
+  ],
+  "why": "제안에 바로 찬성·반대하지 않고 '먼저 관리실 승인이 필요하다'고 조건을 말한 간접 응답이라 맞아요.",
+  "no": [
+   "",
+   "hallway를 반복한 함정이에요. 위치 얘기라 상관없어요.",
+   "lights(조명)와 비슷한 lighter(더 가벼운)로 만든 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:125",
+  "q": "Where should the exhibitors unload their equipment?",
+  "r": [
+   "Yes, the exhibition opens on Monday.",
+   "At the loading dock behind Hall C.",
+   "About three truckloads."
+  ],
+  "a": 1,
+  "k": "전시 업체들은 장비를 어디에 내려야 하나요?",
+  "rk": [
+   "네, 전시회는 월요일에 열려요.",
+   "C홀 뒤 하역장에서요.",
+   "트럭 세 대 분량쯤이요."
+  ],
+  "why": "Where(어디)로 물었으니 장소로 답한 B가 맞아요.",
+  "no": [
+   "의문사 의문문에는 Yes/No로 답하지 않고, exhibitors와 비슷한 exhibition으로 만든 함정이에요.",
+   "",
+   "How much(얼마나)에 맞는 답이에요."
+  ]
+ },
+ {
+  "id": "l2:126",
+  "q": "I can't find my reservation confirmation number.",
+  "r": [
+   "The front desk can look it up with your name.",
+   "I'd like a room with a view.",
+   "It's a toll-free number."
+  ],
+  "a": 0,
+  "k": "예약 확인 번호를 못 찾겠어요.",
+  "rk": [
+   "프런트에서 성함으로 조회할 수 있어요.",
+   "전망 좋은 방으로 주세요.",
+   "수신자 부담 번호예요."
+  ],
+  "why": "번호를 못 찾는다는 말에 '이름으로 조회할 수 있다'고 해결 방법을 알려 준 A가 자연스러워요.",
+  "no": [
+   "",
+   "reservation에서 연상되는 호텔 요청이지만 문제 상황과 상관없어요.",
+   "number를 반복한 함정이에요. 전화번호 종류 얘기라 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:127",
+  "q": "How long has Mr. Varga worked at the plant?",
+  "r": [
+   "The plants need watering.",
+   "About twenty workers.",
+   "Longer than anyone else on his team."
+  ],
+  "a": 2,
+  "k": "바르가 씨는 공장에서 얼마나 오래 일했나요?",
+  "rk": [
+   "화분에 물을 줘야 해요.",
+   "20명 정도의 직원이요.",
+   "그 팀에서 누구보다 오래 일했어요."
+  ],
+  "why": "숫자 대신 '팀에서 누구보다 오래'라고 기간을 비교로 답한 간접 응답이라 맞아요.",
+  "no": [
+   "plant(공장)를 plant(식물)로 바꾼 같은 단어 함정이에요.",
+   "How many(몇 명)에 맞는 답이고, worked와 비슷한 workers로 만든 함정이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:128",
+  "q": "Would you mind gift-wrapping this for me?",
+  "r": [
+   "Mind the step on your way out.",
+   "The gift was from my aunt.",
+   "Our wrapping station is right by the exit."
+  ],
+  "a": 2,
+  "k": "이것 좀 선물 포장해 주실 수 있어요?",
+  "rk": [
+   "나가실 때 계단 조심하세요.",
+   "그 선물은 이모가 준 거예요.",
+   "포장 코너가 출구 바로 옆에 있어요."
+  ],
+  "why": "'포장 코너가 출구 옆에 있다', 즉 거기서 포장해 준다고 알려 준 간접 응답이라 맞아요.",
+  "no": [
+   "mind(꺼리다)를 mind(조심하다)로 바꾼 같은 단어 함정이에요.",
+   "gift를 반복한 함정이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:129",
+  "q": "Haven't the festival tickets gone on sale yet?",
+  "r": [
+   "The sales team is on the second floor.",
+   "The website says next Tuesday.",
+   "It's mostly jazz and folk music."
+  ],
+  "a": 1,
+  "k": "축제 티켓 아직 판매 시작 안 했어요?",
+  "rk": [
+   "영업팀은 2층에 있어요.",
+   "웹사이트에 다음 주 화요일이라고 나와요.",
+   "주로 재즈랑 포크 음악이에요."
+  ],
+  "why": "'웹사이트에 다음 주 화요일로 나온다', 즉 아직 판매 전이라는 뜻의 간접 응답이라 맞아요.",
+  "no": [
+   "sale과 비슷한 sales로 만든 함정이에요.",
+   "",
+   "festival에서 연상되는 음악 장르라 판매 여부와 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:130",
+  "q": "The dishwasher in the kitchen is leaking.",
+  "r": [
+   "Put some towels down until the repair person arrives.",
+   "The dishes here are delicious.",
+   "Please wash your hands first."
+  ],
+  "a": 0,
+  "k": "주방 식기세척기에서 물이 새요.",
+  "rk": [
+   "수리 기사가 올 때까지 수건을 깔아 두세요.",
+   "여기 요리 맛있어요.",
+   "먼저 손을 씻으세요."
+  ],
+  "why": "물이 샌다는 말에 '수건을 깔아 두라'고 임시 조치를 알려 준 A가 자연스러워요.",
+  "no": [
+   "",
+   "dishwasher와 비슷한 dishes(요리)로 만든 함정이에요.",
+   "dishwasher와 비슷한 wash로 만든 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:131",
+  "q": "Should we put the blenders on the top shelf or at eye level?",
+  "r": [
+   "Yes, the shelf is sturdy.",
+   "Blend it until it's smooth.",
+   "Customers tend to buy what they can see easily."
+  ],
+  "a": 2,
+  "k": "믹서기를 맨 위 선반에 둘까요, 눈높이에 둘까요?",
+  "rk": [
+   "네, 그 선반은 튼튼해요.",
+   "부드러워질 때까지 갈아 주세요.",
+   "손님들은 잘 보이는 걸 사는 경향이 있어요."
+  ],
+  "why": "'잘 보이는 걸 산다', 즉 눈높이에 두자는 뜻을 돌려 말한 간접 응답이라 맞아요.",
+  "no": [
+   "A or B 선택 의문문에는 Yes/No로 답하지 않고, shelf를 반복한 함정이에요.",
+   "blenders와 비슷한 blend로 만든 함정이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:132",
+  "q": "Did you remember to bring the passports?",
+  "r": [
+   "They're in the front pocket of my bag.",
+   "I remember that trip well.",
+   "Pass the salt, please."
+  ],
+  "a": 0,
+  "k": "여권 챙기는 거 잊지 않았죠?",
+  "rk": [
+   "제 가방 앞주머니에 있어요.",
+   "그 여행은 잘 기억나요.",
+   "소금 좀 건네주세요."
+  ],
+  "why": "Yes라고 하지 않고 '가방 앞주머니에 있다', 즉 챙겼다는 뜻을 전한 A가 맞아요.",
+  "no": [
+   "",
+   "remember를 반복한 함정이에요. 다른 여행 얘기라 상관없어요.",
+   "passports와 비슷한 pass로 만든 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:133",
+  "q": "What's causing that noise in the ceiling?",
+  "r": [
+   "It was a noisy restaurant.",
+   "It costs about ten dollars.",
+   "Maintenance is looking into it right now."
+  ],
+  "a": 2,
+  "k": "천장에서 나는 저 소리는 뭐 때문이에요?",
+  "rk": [
+   "시끄러운 식당이었어요.",
+   "10달러쯤 해요.",
+   "지금 시설 관리팀이 살펴보고 있어요."
+  ],
+  "why": "원인을 모르지만 '관리팀이 지금 확인 중'이라고 답한 간접 응답이라 맞아요.",
+  "no": [
+   "noise와 비슷한 noisy로 만든 함정이에요. 식당 얘기라 상관없어요.",
+   "causing과 비슷한 costs로 만든 함정이에요. 가격 얘기예요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:134",
+  "q": "Only half the chairs have been set up in the ballroom.",
+  "r": [
+   "I'll have half a sandwich.",
+   "The rental company is bringing the rest at noon.",
+   "They set a new sales record."
+  ],
+  "a": 1,
+  "k": "연회장에 의자가 절반만 설치됐어요.",
+  "rk": [
+   "저는 샌드위치 반쪽만 먹을게요.",
+   "대여 업체가 나머지를 정오에 가져와요.",
+   "그들이 판매 신기록을 세웠어요."
+  ],
+  "why": "의자가 절반뿐이라는 말에 '나머지는 정오에 온다'고 이유와 해결을 알려 준 B가 자연스러워요.",
+  "no": [
+   "half를 반복한 함정이에요.",
+   "",
+   "set(설치하다)을 set(기록을 세우다)으로 바꾼 같은 단어 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:135",
+  "q": "The city pass includes public transportation, doesn't it?",
+  "r": [
+   "I passed the driving test.",
+   "Only the buses, not the trains.",
+   "The public library opens at ten."
+  ],
+  "a": 1,
+  "k": "시티 패스에 대중교통도 포함되죠, 그렇죠?",
+  "rk": [
+   "저는 운전면허 시험에 붙었어요.",
+   "버스만요, 기차는 안 돼요.",
+   "공공 도서관은 10시에 열어요."
+  ],
+  "why": "'버스만 포함되고 기차는 안 된다'고 일부만 맞다고 답한 B가 맞아요.",
+  "no": [
+   "pass(이용권)를 passed(합격했다)로 바꾼 함정이에요.",
+   "",
+   "public을 반복한 함정이에요. 도서관 얘기라 상관없어요."
+  ]
+ },
+ {
+  "id": "l2:136",
+  "q": "When will the quarterly production targets be announced?",
+  "r": [
+   "Over the loudspeaker, probably.",
+   "A quarter of the staff.",
+   "The plant manager is still reviewing them."
+  ],
+  "a": 2,
+  "k": "분기 생산 목표는 언제 발표되나요?",
+  "rk": [
+   "아마 확성기로 할 거예요.",
+   "직원의 4분의 1이요.",
+   "공장장이 아직 검토하고 있어요."
+  ],
+  "why": "날짜 대신 '아직 공장장이 검토 중', 즉 아직 정해지지 않았다는 간접 응답이라 맞아요.",
+  "no": [
+   "How(어떻게 발표하나)에 맞는 답이에요.",
+   "quarterly와 비슷한 quarter로 만든 함정이에요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:137",
+  "q": "Could you unlock the storage room for the cleaning crew?",
+  "r": [
+   "Mr. Osei has the only key.",
+   "Good luck with your interview.",
+   "I stored the files online."
+  ],
+  "a": 0,
+  "k": "청소 직원들을 위해 창고 문 좀 열어 줄 수 있어요?",
+  "rk": [
+   "오세이 씨만 열쇠를 갖고 있어요.",
+   "면접 잘 보세요.",
+   "파일은 온라인에 저장했어요."
+  ],
+  "why": "'열쇠는 오세이 씨만 있다', 즉 나는 열 수 없다는 뜻의 간접 응답이라 맞아요.",
+  "no": [
+   "",
+   "unlock과 비슷하게 들리는 luck으로 만든 함정이에요.",
+   "storage와 비슷한 stored로 만든 함정이에요."
+  ]
+ },
+ {
+  "id": "l2:138",
+  "q": "These shoes were marked down by forty percent.",
+  "r": [
+   "Please mark the date on your calendar.",
+   "The stairs are down the hall.",
+   "Then I might buy two pairs."
+  ],
+  "a": 2,
+  "k": "이 신발 40퍼센트 할인됐어요.",
+  "rk": [
+   "달력에 날짜를 표시해 두세요.",
+   "계단은 복도를 따라가면 있어요.",
+   "그럼 두 켤레 살까 봐요."
+  ],
+  "why": "할인 소식에 '그럼 두 켤레 살까 한다'고 반응한 C가 자연스러워요.",
+  "no": [
+   "marked down(할인된)의 mark를 '표시하다'로 바꾼 함정이에요.",
+   "down을 반복한 함정이에요. 위치 얘기라 상관없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "l2:139",
+  "q": "Why has the concert been moved indoors?",
+  "r": [
+   "I moved in last spring.",
+   "Have you seen the weather forecast?",
+   "Tickets are twenty dollars each."
+  ],
+  "a": 1,
+  "k": "콘서트는 왜 실내로 옮겨졌나요?",
+  "rk": [
+   "저는 작년 봄에 이사 왔어요.",
+   "일기 예보 보셨어요?",
+   "티켓은 한 장에 20달러예요."
+  ],
+  "why": "되묻는 형태지만 '일기 예보를 봤냐', 즉 날씨 때문이라는 이유를 알려 주는 간접 응답이라 맞아요.",
+  "no": [
+   "moved를 반복한 함정이에요. 이사 얘기라 상관없어요.",
+   "",
+   "How much(얼마)에 맞는 답이에요."
+  ]
+ },
+ {
+  "id": "l2:140",
+  "q": "Who's catering the company picnic this year?",
+  "r": [
+   "We haven't chosen anyone yet.",
+   "I'll take a picture of it.",
+   "Under the big oak tree."
+  ],
+  "a": 0,
+  "k": "올해 회사 야유회 음식은 누가 맡아요?",
+  "rk": [
+   "아직 아무도 정하지 않았어요.",
+   "제가 사진을 찍을게요.",
+   "큰 참나무 아래에서요."
+  ],
+  "why": "업체 이름 대신 '아직 정하지 않았다'고 답한 간접 응답이라 맞아요.",
+  "no": [
+   "",
+   "picnic과 비슷하게 들리는 picture로 만든 함정이에요.",
+   "Where(어디)에 맞는 답이에요."
+  ]
+ }
+]

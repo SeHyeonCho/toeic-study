@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "p5:301",
+  "c": "품사",
+  "q": "Sunmere Cosmetics' new line of sunscreens has been ------- marketed to customers in their twenties.",
+  "o": [
+   "aggressiveness",
+   "aggressively",
+   "aggressive",
+   "aggression"
+  ],
+  "a": 1,
+  "k": "선미어 화장품의 새 선크림 라인은 20대 고객을 대상으로 공격적으로 마케팅되어 왔다.",
+  "clue": "has been ___ marketed (be + 부사 + p.p.)",
+  "why": "has been과 과거분사 marketed 사이는 동사를 꾸미는 부사 자리예요. aggressively(공격적으로, 적극적으로)가 부사예요.",
+  "no": [
+   "aggressiveness는 명사(공격성)라 has been과 과거분사 marketed 사이에 못 와요.",
+   "",
+   "aggressive는 형용사라 과거분사 marketed를 꾸밀 수 없어요.",
+   "aggression은 명사(공격성)라 be와 p.p. 사이에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:302",
+  "c": "품사",
+  "q": "Sales associates at Corwin Home Goods are trained to handle difficult customers with complete -------.",
+  "o": [
+   "professionally",
+   "professionalize",
+   "professionalism",
+   "professional"
+  ],
+  "a": 2,
+  "k": "코윈 홈굿즈의 판매 직원들은 까다로운 고객도 철저히 전문가다운 태도로 응대하도록 교육받는다.",
+  "clue": "전치사 with + 형용사 complete + ___",
+  "why": "전치사 with 뒤에서 형용사 complete의 꾸밈을 받는 자리라 명사가 와야 해요. professionalism(전문가다운 태도)이 명사예요.",
+  "no": [
+   "professionally는 부사라 형용사 complete의 꾸밈을 받을 수 없어요.",
+   "professionalize는 동사(전문화하다)예요.",
+   "",
+   "professional을 명사(전문가)로 보면 셀 수 있는 명사라 관사가 필요하고 뜻도 맞지 않아요. 형용사로는 명사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:303",
+  "c": "품사",
+  "q": "Focus group participants found the redesigned packaging ------- and easy to recognize on store shelves.",
+  "o": [
+   "attract",
+   "attraction",
+   "attractive",
+   "attractively"
+  ],
+  "a": 2,
+  "k": "포커스 그룹 참가자들은 새로 디자인된 포장이 매력적이고 매장 진열대에서 알아보기 쉽다고 생각했다.",
+  "clue": "found + 목적어(the packaging) + ___ (목적격 보어)",
+  "why": "find + 목적어 + 형용사는 '~가 …하다고 생각하다'예요. 목적격 보어 자리이고 and 뒤의 형용사 easy와 나란하니 형용사 attractive가 맞아요.",
+  "no": [
+   "attract는 동사(끌다)라 보어 자리에 못 와요.",
+   "attraction은 명사(매력, 명소)라 '포장 = 명소'라는 뜻이 되어 어색하고, 형용사 easy와 나란하지도 않아요.",
+   "",
+   "attractively는 부사라 목적격 보어가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:304",
+  "c": "품사",
+  "q": "Staff should handle every complaint as ------- as possible, even when customers are upset.",
+  "o": [
+   "courteous",
+   "courtesy",
+   "courteously",
+   "more courteous"
+  ],
+  "a": 2,
+  "k": "직원들은 고객이 화가 나 있을 때에도 모든 불만을 가능한 한 정중하게 처리해야 한다.",
+  "clue": "handle ~ as ___ as possible (as를 지우고 판단)",
+  "why": "as ~ as 사이의 품사는 as를 지우고 판단해요. 'handle every complaint ___'에서 동사 handle을 꾸미니 부사 courteously(정중하게)가 맞아요.",
+  "no": [
+   "courteous는 형용사라 동사 handle을 꾸밀 수 없어요.",
+   "courtesy는 명사(예의)예요.",
+   "",
+   "more courteous는 비교급인데 as ~ as 사이에는 원급이 와요. 게다가 형용사라 동사를 꾸미지 못해요."
+  ]
+ },
+ {
+  "id": "p5:305",
+  "c": "품사",
+  "q": "Ms. Lindqvist's sales presentation was so ------- that two clients signed contracts the same afternoon.",
+  "o": [
+   "convince",
+   "conviction",
+   "convinced",
+   "convincing"
+  ],
+  "a": 3,
+  "k": "린드크비스트 씨의 영업 발표가 매우 설득력 있어서 고객 두 명이 그날 오후에 바로 계약서에 서명했다.",
+  "clue": "presentation(사물) was so ___ that",
+  "why": "so 뒤 보어 자리라 형용사가 와야 해요. 발표(사물)가 사람을 설득하는 것이니 '설득력 있는'이라는 convincing이 맞아요.",
+  "no": [
+   "convince는 동사원형이에요.",
+   "conviction은 명사(확신, 유죄 판결)라 so 뒤 보어 자리에 맞지 않아요.",
+   "convinced는 '확신하는'이라는 뜻으로 사람이 주어일 때 써요(The clients were convinced).",
+   ""
+  ]
+ },
+ {
+  "id": "p5:306",
+  "c": "품사",
+  "q": "Kelso Electronics promises that its prices will remain ------- during the holiday shopping season.",
+  "o": [
+   "compete",
+   "competitively",
+   "competition",
+   "competitive"
+  ],
+  "a": 3,
+  "k": "켈소 전자는 연말 쇼핑 시즌 동안 가격 경쟁력을 유지하겠다고 약속한다.",
+  "clue": "remain + ___ (주격 보어)",
+  "why": "remain(계속 ~한 상태이다) 뒤는 주격 보어 자리라 형용사 competitive(경쟁력 있는)가 맞아요.",
+  "no": [
+   "compete는 동사(경쟁하다)예요.",
+   "competitively는 부사라 보어가 될 수 없어요.",
+   "competition은 명사(경쟁)인데 '가격 = 경쟁'이라는 뜻이 되어 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:307",
+  "c": "품사",
+  "q": "Our downtown location carries a wide ------- of organic and locally made products.",
+  "o": [
+   "selectively",
+   "selective",
+   "selection",
+   "select"
+  ],
+  "a": 2,
+  "k": "저희 시내 지점은 다양한 유기농 제품과 지역 생산 제품을 갖추고 있다.",
+  "clue": "a wide ___ of (관사 + 형용사 + 명사)",
+  "why": "관사 a와 형용사 wide 뒤는 명사 자리예요. a wide selection of(다양한 종류의 ~)가 맞아요.",
+  "no": [
+   "selectively는 부사예요.",
+   "selective는 형용사(선별적인, 까다로운)라 형용사 wide 뒤 명사 자리에 못 와요.",
+   "",
+   "select는 동사(고르다)예요."
+  ]
+ },
+ {
+  "id": "p5:308",
+  "c": "품사",
+  "q": "Ms. Ortega prepared a ------- analysis of how competitors price their online subscriptions.",
+  "o": [
+   "detail",
+   "detailed",
+   "details",
+   "detailing"
+  ],
+  "a": 1,
+  "k": "오르테가 씨는 경쟁사들이 온라인 구독 가격을 어떻게 정하는지에 대한 상세한 분석을 준비했다.",
+  "clue": "a ___ analysis (관사 + ___ + 명사)",
+  "why": "관사 a와 명사 analysis 사이는 명사를 꾸미는 형용사 자리예요. detailed(상세한)가 맞아요.",
+  "no": [
+   "detail은 명사(세부 사항)라 analysis를 꾸미는 말로 쓰지 않아요.",
+   "",
+   "details는 복수 명사라 관사 a와 맞지 않아요.",
+   "detailing은 동명사·현재분사(세부를 적는)라 '상세한'이라는 뜻의 형용사로 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:309",
+  "c": "품사",
+  "q": "The limited-edition handbags were ------- affordable, so they sold out within hours of going on sale.",
+  "o": [
+   "relatively",
+   "relativity",
+   "relative",
+   "relatives"
+  ],
+  "a": 0,
+  "k": "한정판 핸드백은 비교적 저렴해서 판매를 시작한 지 몇 시간 만에 다 팔렸다.",
+  "clue": "were ___ affordable (형용사 앞)",
+  "why": "형용사 affordable을 꾸미는 자리라 부사 relatively(비교적)가 맞아요.",
+  "no": [
+   "",
+   "relativity는 명사(상대성)예요.",
+   "relative는 형용사(상대적인) 또는 명사(친척)라 형용사를 꾸미지 못해요.",
+   "relatives는 복수 명사(친척들)예요."
+  ]
+ },
+ {
+  "id": "p5:310",
+  "c": "품사",
+  "q": "------- in the new rewards program has been much higher than the marketing team expected.",
+  "o": [
+   "Participant",
+   "Participation",
+   "Participatory",
+   "Participate"
+  ],
+  "a": 1,
+  "k": "새 리워드 프로그램의 참여가 마케팅 팀이 예상했던 것보다 훨씬 많았다.",
+  "clue": "___ in ~ has been (문장 맨 앞 주어 자리)",
+  "why": "문장의 주어 자리라 명사가 와야 해요. 관사 없이 단수 동사 has been과 쓰이는 셀 수 없는 명사 Participation(참여)이 맞아요.",
+  "no": [
+   "Participant는 셀 수 있는 명사라 관사(A/The)가 필요하고, '참가자가 예상보다 높다'는 뜻도 어색해요.",
+   "",
+   "Participatory는 형용사(참여하는)라 주어가 될 수 없어요.",
+   "Participate는 동사라 주어가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:311",
+  "c": "품사",
+  "q": "Eye-catching packaging can help a new brand ------- itself from its competitors.",
+  "o": [
+   "differentiate",
+   "difference",
+   "differently",
+   "different"
+  ],
+  "a": 0,
+  "k": "눈길을 끄는 포장은 새 브랜드가 경쟁사들과 스스로를 차별화하는 데 도움이 될 수 있다.",
+  "clue": "help + 목적어 + ___ + itself",
+  "why": "help + 목적어 + (to) 동사원형 구조예요. 뒤에 목적어 itself가 있으니 동사 differentiate(차별화하다)가 맞아요.",
+  "no": [
+   "",
+   "difference는 명사(차이)예요.",
+   "differently는 부사라 동사 자리에 못 와요.",
+   "different는 형용사라 목적어 itself를 받지 못해요."
+  ]
+ },
+ {
+  "id": "p5:312",
+  "c": "동사",
+  "q": "Had the retailer ------- customer complaints sooner, it would not have lost so many loyal shoppers.",
+  "o": [
+   "been addressed",
+   "addressing",
+   "addressed",
+   "address"
+  ],
+  "a": 2,
+  "k": "그 소매업체가 고객 불만을 더 빨리 처리했더라면 그렇게 많은 단골 고객을 잃지 않았을 것이다.",
+  "clue": "Had + 주어 + ___ , would not have p.p. (가정법 과거완료 도치)",
+  "why": "If the retailer had addressed에서 If를 빼고 Had를 주어 앞으로 보낸 도치 문장이에요. Had 뒤에는 과거분사 addressed가 와요. 주절 would not have lost도 가정법 과거완료예요.",
+  "no": [
+   "been addressed는 수동형인데, 뒤에 목적어 customer complaints가 있고 소매업체가 직접 처리하는 것이라 능동이 맞아요.",
+   "addressing은 -ing형이라 had + p.p. 완료형이 되지 않아요.",
+   "",
+   "address는 동사원형이라 had + p.p. 완료형이 되지 않아요."
+  ]
+ },
+ {
+  "id": "p5:313",
+  "c": "동사",
+  "q": "If Haldane Outfitters offered free returns on all online orders, customers ------- larger orders.",
+  "o": [
+   "would place",
+   "would have placed",
+   "had placed",
+   "will place"
+  ],
+  "a": 0,
+  "k": "할데인 아웃피터스가 모든 온라인 주문에 무료 반품을 제공한다면 고객들은 더 많이 주문할 것이다.",
+  "clue": "If + 과거동사 offered → 주절 would + 동사원형 (가정법 과거)",
+  "why": "If절에 과거동사 offered가 쓰인 가정법 과거(지금 사실과 반대되는 가정)라서 주절은 would + 동사원형인 would place가 맞아요.",
+  "no": [
+   "",
+   "would have placed는 If절이 had p.p.인 가정법 과거완료에 써요.",
+   "had placed는 과거완료라 가정법 주절의 동사 형태가 아니에요.",
+   "will place는 If절이 현재시제인 조건문(If they offer ~)에 써요."
+  ]
+ },
+ {
+  "id": "p5:314",
+  "c": "동사",
+  "q": "It is essential that every cashier ------- the updated refund procedure before the holiday season begins.",
+  "o": [
+   "learned",
+   "learn",
+   "will learn",
+   "learns"
+  ],
+  "a": 1,
+  "k": "연말 성수기가 시작되기 전에 모든 계산원이 새로 바뀐 환불 절차를 반드시 익혀야 한다.",
+  "clue": "It is essential that + 주어 + ___",
+  "why": "essential(꼭 필요한)처럼 필요·중요를 나타내는 형용사 뒤 that절에는 (should) + 동사원형을 써요. 그래서 주어가 단수(every cashier)여도 learn이 맞아요.",
+  "no": [
+   "learned는 과거형이라 '익혀야 한다'는 필요의 뜻과 맞지 않아요.",
+   "",
+   "will learn은 미래형이라 동사원형 자리에 맞지 않아요.",
+   "learns는 3인칭 단수 현재형이라 (should)가 생략된 동사원형 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:315",
+  "c": "동사",
+  "q": "By the time the spring catalog goes to print, the design team ------- more than 300 product photos.",
+  "o": [
+   "had edited",
+   "will have edited",
+   "has edited",
+   "edits"
+  ],
+  "a": 1,
+  "k": "봄 카탈로그가 인쇄에 들어갈 무렵이면 디자인 팀은 300장이 넘는 제품 사진을 편집해 놓았을 것이다.",
+  "clue": "By the time + 현재시제(미래 의미) → 미래완료",
+  "why": "By the time 뒤의 현재시제 goes는 미래를 뜻해요. 미래의 그 시점까지 끝나 있을 일이므로 미래완료 will have edited가 맞아요.",
+  "no": [
+   "had edited는 과거완료라 과거 기준 시점(By the time ~ went)과 써요.",
+   "",
+   "has edited는 현재완료라 지금까지의 일을 말해요.",
+   "edits는 현재형이라 미래 시점까지의 완료를 나타내지 못해요."
+  ]
+ },
+ {
+  "id": "p5:316",
+  "c": "동사",
+  "q": "The number of customers who shop through our mobile app ------- more than doubled since last spring.",
+  "o": [
+   "has",
+   "having",
+   "have",
+   "to have"
+  ],
+  "a": 0,
+  "k": "저희 모바일 앱으로 쇼핑하는 고객 수는 지난봄 이후 두 배 넘게 늘었다.",
+  "clue": "The number of + 복수명사 → 단수 동사",
+  "why": "'The number of ~(~의 수)'는 주어의 중심이 number라 단수 동사를 써요. since last spring이 있어 현재완료 has doubled가 돼요.",
+  "no": [
+   "",
+   "having은 -ing형이라 문장의 동사가 될 수 없어요.",
+   "have는 복수 동사예요. 'A number of ~(많은 ~)'일 때 복수 동사를 써요.",
+   "to have는 to부정사라 동사 자리에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:317",
+  "c": "동사",
+  "q": "The new self-checkout kiosks let shoppers ------- and pay for their items in less than a minute.",
+  "o": [
+   "scanned",
+   "scanning",
+   "scan",
+   "to scan"
+  ],
+  "a": 2,
+  "k": "새 셀프 계산대 덕분에 쇼핑객들은 1분도 안 걸려 상품을 스캔하고 결제할 수 있다.",
+  "clue": "let + 목적어 + ___ (사역동사)",
+  "why": "사역동사 let은 'let + 목적어 + 동사원형'으로 써요. and 뒤의 pay도 동사원형이라 scan과 나란해요.",
+  "no": [
+   "scanned는 과거분사라 '쇼핑객이 스캔되다'라는 수동의 뜻이 되고 and pay와도 나란하지 않아요.",
+   "scanning은 -ing형이라 let의 목적격 보어로 쓰지 않아요.",
+   "",
+   "to scan은 to부정사라 let 뒤에 못 와요(allow라면 allow shoppers to scan)."
+  ]
+ },
+ {
+  "id": "p5:318",
+  "c": "동사",
+  "q": "Customer feedback forms ------- every week by the service quality team and summarized in a monthly report.",
+  "o": [
+   "have reviewed",
+   "are reviewing",
+   "review",
+   "are reviewed"
+  ],
+  "a": 3,
+  "k": "고객 의견서는 서비스 품질 팀이 매주 검토하고 월간 보고서로 요약한다.",
+  "clue": "forms ___ by the team / and summarized (수동태)",
+  "why": "의견서는 '검토되는' 대상이고 뒤에 by the service quality team이 있으니 수동태예요. every week로 반복되는 일이라 현재시제 are reviewed가 맞아요. and 뒤 summarized도 (are) summarized예요.",
+  "no": [
+   "have reviewed는 능동 현재완료라 목적어가 필요하고 by ~와도 맞지 않아요.",
+   "are reviewing은 능동 현재진행형이라 의견서가 검토하는 주체가 되어 버려요.",
+   "review는 능동이라 의견서가 무언가를 검토한다는 뜻이 되고 목적어도 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:319",
+  "c": "연결어",
+  "q": "The customer survey revealed ------- most shoppers prefer to receive discount coupons by text message.",
+  "o": [
+   "whom",
+   "what",
+   "that",
+   "which"
+  ],
+  "a": 2,
+  "k": "고객 설문 조사에서 대부분의 쇼핑객이 할인 쿠폰을 문자 메시지로 받는 것을 선호한다는 사실이 드러났다.",
+  "clue": "revealed ___ + 완전한 절 (주어 shoppers + 동사 prefer + 목적어)",
+  "why": "revealed의 목적어가 되는 명사절 자리이고, 뒤 절(most shoppers prefer to receive ~)이 빠진 것 없는 완전한 문장이라 접속사 that이 맞아요.",
+  "no": [
+   "whom은 목적격 관계대명사인데 선행사도 없고 뒤 절에 빠진 목적어도 없어요.",
+   "what은 뒤에 주어나 목적어가 빠진 불완전한 절이 와야 해요.",
+   "",
+   "which는 선행사가 필요한 관계대명사이거나 '어느 ~'라는 뜻이라 완전한 절을 이끌어 '~라는 것'을 만들지 못해요."
+  ]
+ },
+ {
+  "id": "p5:320",
+  "c": "연결어",
+  "q": "The weekend flash sale was ------- a success that the store decided to repeat it every month.",
+  "o": [
+   "such",
+   "so",
+   "too",
+   "very"
+  ],
+  "a": 0,
+  "k": "주말 반짝 세일이 큰 성공을 거두어서 매장은 매달 세일을 반복하기로 했다.",
+  "clue": "___ a success that (a + 명사 앞, ~ that절)",
+  "why": "'such + a + (형용사) + 명사 + that'은 '너무 ~해서 …하다'라는 구문이에요. 뒤에 a success(관사 + 명사)가 있으니 such가 맞아요.",
+  "no": [
+   "",
+   "so는 형용사·부사 앞에 써요(so successful that).",
+   "too는 too ~ to 구문에 쓰고 that절과 어울리지 않아요.",
+   "very는 that절과 짝을 이루지 못하고 관사 a 앞에 오지도 않아요."
+  ]
+ },
+ {
+  "id": "p5:321",
+  "c": "연결어",
+  "q": "The promotional code printed on your receipt remains valid ------- the end of the month.",
+  "o": [
+   "until",
+   "since",
+   "by",
+   "within"
+  ],
+  "a": 0,
+  "k": "영수증에 인쇄된 프로모션 코드는 이달 말까지 유효하다.",
+  "clue": "remains valid(상태가 계속됨) + ___ the end of the month",
+  "why": "remain valid처럼 어떤 상태가 그 시점까지 '계속'될 때는 until을 써요.",
+  "no": [
+   "",
+   "since는 '~ 이후로'라 과거 시점과 현재완료에 쓰고, 앞으로 올 이달 말과 맞지 않아요.",
+   "by는 그때까지 한 번 끝내야 하는 기한(submit it by Friday)에 써요. 계속되는 상태에는 맞지 않아요.",
+   "within은 'within + 기간(within 30 days)'으로 쓰고 the end of the month 같은 한 시점 앞에는 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:322",
+  "c": "연결어",
+  "q": "------- the advertising budget was cut in half, this year's campaign reached more viewers than last year's.",
+  "o": [
+   "In spite",
+   "Because of",
+   "Although",
+   "Despite"
+  ],
+  "a": 2,
+  "k": "광고 예산이 절반으로 줄었지만 올해 캠페인은 작년 캠페인보다 더 많은 시청자에게 도달했다.",
+  "clue": "___ + 절(the budget was cut) / 양보",
+  "why": "빈칸 뒤에 주어와 동사가 있는 절이 오니 접속사가 필요하고, '예산이 줄었지만 더 많이 도달했다'는 양보 관계라 Although가 맞아요.",
+  "no": [
+   "In spite는 of가 빠져서 쓸 수 없고, In spite of라도 전치사라 절 앞에 못 와요.",
+   "Because of는 전치사이고 '~ 때문에'라 뜻도 맞지 않아요.",
+   "",
+   "Despite는 전치사라 절을 이끌 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:323",
+  "c": "연결어",
+  "q": "The product launch event was rescheduled ------- the keynote speaker's flight had been canceled.",
+  "o": [
+   "because of",
+   "owing to",
+   "due to",
+   "because"
+  ],
+  "a": 3,
+  "k": "기조연설자의 항공편이 취소되어 제품 출시 행사 일정이 변경되었다.",
+  "clue": "___ + 절(the flight had been canceled)",
+  "why": "빈칸 뒤에 주어(flight)와 동사(had been canceled)가 있는 절이 와요. 절을 이끄는 이유 접속사 because가 맞아요.",
+  "no": [
+   "because of도 전치사라 절을 이끌 수 없어요.",
+   "owing to도 전치사라 절을 이끌 수 없어요.",
+   "due to는 전치사라 뒤에 명사(구)가 와야 해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:324",
+  "c": "연결어",
+  "q": "------- the customer had signed the delivery receipt did the driver hand over the package.",
+  "o": [
+   "Unless",
+   "Until",
+   "Before",
+   "Not until"
+  ],
+  "a": 3,
+  "k": "고객이 배송 수령증에 서명하고 나서야 배송 기사는 소포를 건네주었다.",
+  "clue": "___ ~ did the driver hand over (주절 도치)",
+  "why": "주절이 did the driver hand over로 도치되어 있어요. 부정어 Not until이 문장 앞에 오면 주절을 도치해요. 'Not until A did B'는 'A하고 나서야 B했다'예요.",
+  "no": [
+   "Unless는 '~하지 않으면'이라 과거에 실제로 있었던 일에 맞지 않고 도치도 일으키지 않아요.",
+   "Until은 부정어가 아니라서 주절을 도치시키지 않아요.",
+   "Before도 주절을 도치시키지 않고, '서명하기 전에 건넸다'는 뜻도 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:325",
+  "c": "대명사·관계사",
+  "q": "------- refers a new member to Lanford Fitness will receive one month of free membership.",
+  "o": [
+   "Those",
+   "Whoever",
+   "Anyone",
+   "Whomever"
+  ],
+  "a": 1,
+  "k": "랜퍼드 피트니스에 신규 회원을 소개하는 사람은 누구든지 한 달 무료 회원권을 받는다.",
+  "clue": "___ refers ... will receive (동사가 두 개)",
+  "why": "동사가 refers와 will receive 두 개이니 빈칸은 주어절을 이끌어야 해요. '~하는 사람은 누구든지'라는 복합관계대명사가 필요하고, refers의 주어이므로 주격 Whoever가 맞아요.",
+  "no": [
+   "Those는 복수라 refers와 수가 맞지 않고 절을 이끌 수도 없어요(Those who refer라면 가능).",
+   "",
+   "Anyone은 대명사일 뿐 절을 이끌 수 없어요(Anyone who refers라면 가능).",
+   "Whomever는 목적격이라 refers의 주어가 될 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:326",
+  "c": "대명사·관계사",
+  "q": "The last week of November is the period ------- most retailers record their highest sales of the year.",
+  "o": [
+   "when",
+   "what",
+   "where",
+   "which"
+  ],
+  "a": 0,
+  "k": "11월 마지막 주는 대부분의 소매업체가 한 해 중 가장 높은 매출을 기록하는 시기이다.",
+  "clue": "시간 선행사 the period + ___ + 완전한 절",
+  "why": "선행사가 시간(the period)이고 뒤 절(most retailers record their highest sales)이 빠진 것 없는 완전한 절이라 관계부사 when이 맞아요.",
+  "no": [
+   "",
+   "what은 선행사를 포함하므로 앞에 선행사 the period가 있으면 쓸 수 없어요.",
+   "where는 장소 선행사에 써요.",
+   "which는 관계대명사라 뒤에 주어나 목적어가 빠진 불완전한 절이 와야 해요."
+  ]
+ },
+ {
+  "id": "p5:327",
+  "c": "대명사·관계사",
+  "q": "Garnet Kitchenware sells two versions of its new blender: one is designed for home use, and ------- is built for restaurants.",
+  "o": [
+   "another",
+   "others",
+   "the others",
+   "the other"
+  ],
+  "a": 3,
+  "k": "가닛 키친웨어는 새 블렌더를 두 가지 모델로 판매하는데, 하나는 가정용으로 설계되었고 나머지 하나는 식당용으로 만들어졌다.",
+  "clue": "two versions: one ~, and ___ (둘 중 나머지 하나)",
+  "why": "둘 중 하나를 one이라 하면 나머지 하나는 정해져 있으니 the other를 써요. 단수 동사 is와도 맞아요.",
+  "no": [
+   "another는 셋 이상 중 '또 다른 하나'라 둘뿐일 때 나머지 하나를 가리키지 못해요.",
+   "others는 복수라 is와 맞지 않고, 정해지지 않은 '다른 것들'이에요.",
+   "the others는 '나머지 전부(복수)'라 is와 수가 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:328",
+  "c": "대명사·관계사",
+  "q": "Ms. Hollis, the store's owner, greeted every customer at the grand opening -------.",
+  "o": [
+   "herself",
+   "her",
+   "she",
+   "hers"
+  ],
+  "a": 0,
+  "k": "가게 주인인 홀리스 씨는 개업 행사에서 모든 고객을 직접 맞이했다.",
+  "clue": "완전한 문장 끝 ___ ('직접', 강조)",
+  "why": "문장이 이미 완전한데 '직접'이라는 뜻을 더하는 재귀대명사의 강조 용법이에요. 주어 Ms. Hollis에 맞춰 herself가 맞아요.",
+  "no": [
+   "",
+   "her는 목적격·소유격이라 완전한 문장 끝에 혼자 붙을 수 없어요.",
+   "she는 주격이라 문장 끝에 올 수 없어요.",
+   "hers는 소유대명사(그녀의 것)라 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:329",
+  "c": "준동사·비교",
+  "q": "The more personalized an online advertisement is, the ------- likely viewers are to click on it.",
+  "o": [
+   "many",
+   "most",
+   "much",
+   "more"
+  ],
+  "a": 3,
+  "k": "온라인 광고가 개인 맞춤형일수록 보는 사람이 그 광고를 클릭할 가능성이 더 높다.",
+  "clue": "The more ~, the ___ likely (the 비교급, the 비교급)",
+  "why": "'The 비교급 ~, the 비교급 …'은 '~할수록 더 …하다'라는 구문이에요. likely의 비교급은 more likely라서 more가 맞아요.",
+  "no": [
+   "many는 셀 수 있는 명사를 꾸미는 말이에요.",
+   "most는 최상급이라 the 비교급 구문에 못 와요.",
+   "much는 비교급을 강조할 수는 있지만(much more likely) 원급 likely 앞에서 비교급을 만들지 못해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:330",
+  "c": "준동사·비교",
+  "q": "Once ------- by the legal department, the television commercial will air on three national networks.",
+  "o": [
+   "approving",
+   "approval",
+   "approved",
+   "approve"
+  ],
+  "a": 2,
+  "k": "법무팀의 승인을 받으면 그 TV 광고는 세 개의 전국 방송망에서 방영될 것이다.",
+  "clue": "Once ___ by ~ (접속사 + 분사, 뒤에 by)",
+  "why": "Once it is approved에서 주어와 be동사를 생략한 분사구문이에요. 광고가 '승인되는' 것이고 뒤에 by the legal department가 있으니 과거분사 approved가 맞아요.",
+  "no": [
+   "approving은 능동이라 광고가 무언가를 승인한다는 뜻이 되고, 뒤에 목적어도 없어요.",
+   "approval은 명사라 접속사 Once 뒤에 동사 없이 'approval by ~'만 오면 절이 되지 않아요.",
+   "",
+   "approve는 동사원형이라 주어 없이 접속사 뒤에 올 수 없어요."
+  ]
+ },
+ {
+  "id": "p5:331",
+  "c": "준동사·비교",
+  "q": "The redesigned checkout page is ------- simpler than the old one, so fewer shoppers abandon their online carts.",
+  "o": [
+   "far",
+   "very",
+   "such",
+   "many"
+  ],
+  "a": 0,
+  "k": "새로 디자인된 결제 페이지는 예전 것보다 훨씬 간단해서 온라인 장바구니를 버리고 나가는 쇼핑객이 줄었다.",
+  "clue": "___ simpler than (비교급 강조)",
+  "why": "비교급 simpler를 강조해 '훨씬'이라는 뜻을 내는 말은 much, even, far, still, a lot이에요. 보기 중에서는 far가 맞아요.",
+  "no": [
+   "",
+   "very는 원급을 강조해요(very simple). 비교급 앞에는 못 와요.",
+   "such는 명사를 꾸미는 말이라 비교급 형용사 앞에 못 와요.",
+   "many는 복수 명사를 꾸며요(many more shoppers). 비교급 형용사 앞에는 못 와요."
+  ]
+ },
+ {
+  "id": "p5:332",
+  "c": "준동사·비교",
+  "q": "Because of supply problems, Velora Cosmetics has decided to postpone ------- its new skin-care line until autumn.",
+  "o": [
+   "to launch",
+   "launched",
+   "launch",
+   "launching"
+  ],
+  "a": 3,
+  "k": "공급 문제 때문에 벨로라 화장품은 새 스킨케어 라인의 출시를 가을로 미루기로 했다.",
+  "clue": "postpone + ___ (동명사를 목적어로 받는 동사)",
+  "why": "postpone(미루다)은 동명사를 목적어로 받아요. 그래서 postpone launching이 맞아요. avoid, consider, delay도 같은 동사예요.",
+  "no": [
+   "to launch는 to부정사라 postpone의 목적어로 쓰지 않아요.",
+   "launched는 과거형·과거분사라 목적어 자리에 못 와요.",
+   "launch는 동사원형이라 postpone 바로 뒤에 못 와요. 명사로 쓰려면 the launch of가 되어야 해요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:333",
+  "c": "준동사·비교",
+  "q": "Northvale Furniture has agreed ------- the shipping costs for all orders that arrive late.",
+  "o": [
+   "covering",
+   "to cover",
+   "to be covered",
+   "cover"
+  ],
+  "a": 1,
+  "k": "노스베일 가구는 늦게 도착하는 모든 주문의 배송비를 부담하기로 합의했다.",
+  "clue": "agree + ___ (to부정사를 목적어로 받는 동사)",
+  "why": "agree(동의하다, 합의하다)는 to부정사를 목적어로 받아요. 회사가 배송비를 '부담하는' 주체이고 뒤에 목적어 the shipping costs가 있으니 능동 to cover가 맞아요.",
+  "no": [
+   "covering은 동명사라 agree의 목적어로 쓰지 않아요.",
+   "",
+   "to be covered는 수동이라 뒤의 목적어 the shipping costs와 맞지 않아요.",
+   "cover는 동사원형이라 agreed 바로 뒤에 못 와요."
+  ]
+ },
+ {
+  "id": "p5:334",
+  "c": "어휘",
+  "q": "Thanks to strong holiday sales, the Fairmont store ------- its quarterly revenue target by 12 percent.",
+  "o": [
+   "proceeded",
+   "exceeded",
+   "excelled",
+   "succeeded"
+  ],
+  "a": 1,
+  "k": "연말 판매 호조 덕분에 페어몬트 매장은 분기 매출 목표를 12퍼센트 초과 달성했다.",
+  "clue": "___ its target by 12 percent (목적어 target)",
+  "why": "목표(target)를 '초과하다, 넘어서다'는 exceed예요. 목적어를 바로 받고 by 12 percent(12퍼센트만큼)와도 맞아요.",
+  "no": [
+   "proceeded는 자동사(진행하다, proceed with)라 목적어를 바로 받지 못해요.",
+   "",
+   "excelled는 '뛰어나다(excel at/in)'라 목표를 넘어섰다는 뜻으로 쓰지 않아요.",
+   "succeeded는 '성공하다(succeed in)' 또는 '뒤를 잇다'라서 목표를 초과했다는 뜻이 안 돼요."
+  ]
+ },
+ {
+  "id": "p5:335",
+  "c": "어휘",
+  "q": "The campaign aims to ------- awareness of the brand's recyclable packaging among young shoppers.",
+  "o": [
+   "arise",
+   "rise",
+   "ascend",
+   "raise"
+  ],
+  "a": 3,
+  "k": "그 캠페인은 젊은 쇼핑객들 사이에서 그 브랜드의 재활용 가능한 포장에 대한 인지도를 높이는 것을 목표로 한다.",
+  "clue": "___ awareness (목적어를 바로 받는 동사)",
+  "why": "'인지도를 높이다'는 raise awareness로 굳어진 표현이에요. raise는 목적어를 바로 받는 타동사예요.",
+  "no": [
+   "arise는 자동사(생기다, 발생하다)예요.",
+   "rise는 자동사(오르다)라 목적어를 받을 수 없어요.",
+   "ascend는 '(산·계단을) 오르다'라서 awareness와 어울리지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:336",
+  "c": "어휘",
+  "q": "Members may exchange unworn items at any of our locations ------- 60 days of delivery.",
+  "o": [
+   "within",
+   "during",
+   "between",
+   "among"
+  ],
+  "a": 0,
+  "k": "회원은 배송 후 60일 이내에 저희 어느 매장에서든 착용하지 않은 상품을 교환할 수 있다.",
+  "clue": "___ 60 days of delivery (기간 + of)",
+  "why": "'within + 기간 + of ~'는 '~로부터 … 이내에'라는 뜻이에요.",
+  "no": [
+   "",
+   "during은 during the sale처럼 어떤 일이 일어나는 동안을 말해요. '60 days of ~' 앞에서 기한 '이내'의 뜻을 내지 못해요.",
+   "between은 between A and B 형태로 두 시점 사이를 말해요.",
+   "among은 셋 이상의 사람·사물 '사이에'라서 기간과 쓰지 않아요."
+  ]
+ },
+ {
+  "id": "p5:337",
+  "c": "어휘",
+  "q": "Because Marlow Bakery spent very little on advertising in its first year, ------- people outside the neighborhood had heard of it.",
+  "o": [
+   "little",
+   "few",
+   "a great deal of",
+   "much"
+  ],
+  "a": 1,
+  "k": "말로 베이커리는 첫해에 광고비를 거의 쓰지 않아서 동네 밖에서는 그곳을 들어 본 사람이 거의 없었다.",
+  "clue": "___ people (셀 수 있는 복수 명사)",
+  "why": "people은 셀 수 있는 복수 명사라 few(거의 없는)가 맞아요. '광고를 거의 안 해서'라는 앞 절과도 뜻이 이어져요.",
+  "no": [
+   "little은 셀 수 없는 명사 앞에 써요(little money).",
+   "",
+   "a great deal of도 셀 수 없는 명사와 써요.",
+   "much도 셀 수 없는 명사 앞에 써요."
+  ]
+ },
+ {
+  "id": "p5:338",
+  "c": "어휘",
+  "q": "Under the new environmental policy, shoppers are ------- to bring their own bags to the store.",
+  "o": [
+   "encouraged",
+   "proposed",
+   "hoped",
+   "suggested"
+  ],
+  "a": 0,
+  "k": "새 환경 정책에 따라 쇼핑객들은 장바구니를 직접 가져오도록 권장된다.",
+  "clue": "be ___ to 동사원형 (목적어 + to부정사 동사의 수동태)",
+  "why": "encourage + 목적어 + to부정사(~에게 …하도록 권하다)의 수동태가 be encouraged to do예요.",
+  "no": [
+   "",
+   "propose는 사람을 목적어로 한 to부정사 구조를 쓰지 않아서(propose that ~ / propose -ing) be proposed to do가 안 돼요.",
+   "hope는 사람을 목적어로 받지 않아서(hope to do / hope that ~) 사람 주어 수동태가 안 돼요.",
+   "suggest는 목적어 + to부정사 구조를 쓰지 않아서(suggest that ~ / suggest -ing) be suggested to do가 안 돼요."
+  ]
+ },
+ {
+  "id": "p5:339",
+  "c": "어휘",
+  "q": "Due to overwhelming -------, the limited-edition sneakers will be restocked in all stores next week.",
+  "o": [
+   "requirement",
+   "order",
+   "supply",
+   "demand"
+  ],
+  "a": 3,
+  "k": "폭발적인 수요 때문에 그 한정판 운동화는 다음 주에 모든 매장에 다시 입고된다.",
+  "clue": "overwhelming ___ → restocked(재입고)",
+  "why": "잘 팔려서 다시 들여오는 이유이므로 '수요'를 뜻하는 demand가 맞아요. overwhelming demand(폭발적인 수요)는 자주 쓰는 표현이에요.",
+  "no": [
+   "requirement는 '요건, 필요조건'이라 뜻이 맞지 않아요.",
+   "order는 '주문'일 때 셀 수 있는 명사라 관사 없는 단수로 못 쓰고, 관사 없이 쓰면 '질서'라는 뜻이 돼요.",
+   "supply는 '공급'이라 공급이 넘친다면 다시 입고할 이유가 없어요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:340",
+  "c": "어휘",
+  "q": "Customers with questions ------- the new points system can find answers on the store's help page.",
+  "o": [
+   "against",
+   "toward",
+   "except",
+   "regarding"
+  ],
+  "a": 3,
+  "k": "새 포인트 제도에 관해 궁금한 점이 있는 고객은 매장 도움말 페이지에서 답을 찾을 수 있다.",
+  "clue": "questions ___ the new points system",
+  "why": "regarding은 '~에 관하여(about)'라는 전치사라 questions regarding ~(~에 관한 질문)이 자연스러워요.",
+  "no": [
+   "against는 '~에 반대하여'라 뜻이 맞지 않아요.",
+   "toward는 '~ 쪽으로, ~을 향해'라서 질문의 주제를 나타내지 못해요.",
+   "except는 '~을 제외하고'라 뜻이 맞지 않아요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:341",
+  "c": "어휘",
+  "q": "In addition to a base salary, sales representatives earn a ------- of 5 percent on every contract they close.",
+  "o": [
+   "commission",
+   "wage",
+   "fare",
+   "deposit"
+  ],
+  "a": 0,
+  "k": "영업 사원들은 기본급 외에 성사시키는 계약마다 5퍼센트의 수수료를 받는다.",
+  "clue": "earn a ___ of 5 percent on every contract",
+  "why": "판매나 계약 건마다 일정 비율로 받는 돈은 commission(판매 수수료)이에요.",
+  "no": [
+   "",
+   "wage는 시간·주 단위로 받는 임금이라 계약마다 받는 비율과 맞지 않아요.",
+   "fare는 교통 요금이에요.",
+   "deposit은 '보증금, 예금'이에요."
+  ]
+ },
+ {
+  "id": "p5:342",
+  "c": "어휘",
+  "q": "Rosewood Apparel's new advertising campaign has been ------- received by critics and consumers alike.",
+  "o": [
+   "tightly",
+   "accurately",
+   "favorably",
+   "strictly"
+  ],
+  "a": 2,
+  "k": "로즈우드 어패럴의 새 광고 캠페인은 평론가와 소비자 모두에게서 호평을 받았다.",
+  "clue": "be ___ received (좋은 반응을 얻다)",
+  "why": "be favorably received는 '호의적인 반응을 얻다, 호평을 받다'라는 자주 쓰는 표현이에요.",
+  "no": [
+   "tightly(단단히, 꽉)는 뜻이 맞지 않아요.",
+   "accurately(정확하게)는 캠페인이 받아들여지는 방식과 어울리지 않아요.",
+   "",
+   "strictly(엄격하게)도 received와 어울리지 않아요."
+  ]
+ },
+ {
+  "id": "p5:343",
+  "c": "어휘",
+  "q": "The customer was given a $20 store credit as ------- for the late delivery.",
+  "o": [
+   "recognition",
+   "compensation",
+   "admission",
+   "dedication"
+  ],
+  "a": 1,
+  "k": "그 고객은 배송 지연에 대한 보상으로 20달러의 매장 적립금을 받았다.",
+  "clue": "as ___ for the late delivery",
+  "why": "불편이나 손해에 대해 주는 것은 compensation(보상)이라 as compensation for(~에 대한 보상으로)가 맞아요.",
+  "no": [
+   "recognition은 '인정, 표창'이라 in recognition of(~을 인정하여)로 써요.",
+   "",
+   "admission은 '입장, 입장료, 시인'이라 뜻이 맞지 않아요.",
+   "dedication은 '헌신'이에요."
+  ]
+ },
+ {
+  "id": "p5:344",
+  "c": "어휘",
+  "q": "Ms. Cho's team has been asked to ------- customer complaints about long wait times at the service desk.",
+  "o": [
+   "speak",
+   "respond",
+   "address",
+   "reply"
+  ],
+  "a": 2,
+  "k": "조 씨의 팀은 서비스 데스크의 긴 대기 시간에 대한 고객 불만을 처리하라는 요청을 받았다.",
+  "clue": "___ + 목적어 complaints (타동사)",
+  "why": "address는 '(문제를) 다루다, 처리하다'라는 타동사라 목적어 customer complaints를 바로 받아요.",
+  "no": [
+   "speak는 '말하다'로 complaints를 목적어로 받지 않아요.",
+   "respond는 자동사라 respond to complaints처럼 to가 필요해요.",
+   "",
+   "reply도 reply to가 필요해요."
+  ]
+ },
+ {
+  "id": "p5:345",
+  "c": "어휘",
+  "q": "The clearance prices apply ------- the store, including the furniture and electronics departments.",
+  "o": [
+   "beside",
+   "throughout",
+   "along",
+   "among"
+  ],
+  "a": 1,
+  "k": "재고 정리 가격은 가구 매장과 전자 제품 매장을 포함해 매장 전체에 적용된다.",
+  "clue": "___ the store, including ~ (매장 전체)",
+  "why": "throughout은 '~ 전체에 걸쳐, 곳곳에'라는 뜻이라 매장 전체에 적용된다는 의미가 돼요.",
+  "no": [
+   "beside는 '~ 옆에'라서 매장 안 전체를 가리키지 못해요.",
+   "",
+   "along은 길이나 선을 '따라'라는 뜻이에요.",
+   "among은 셋 이상의 복수 명사 사이에 써요(among customers)."
+  ]
+ },
+ {
+  "id": "p5:346",
+  "c": "어휘",
+  "q": "Only members who have made a purchase in the past twelve months are ------- for the anniversary prize drawing.",
+  "o": [
+   "dependent",
+   "probable",
+   "capable",
+   "eligible"
+  ],
+  "a": 3,
+  "k": "지난 12개월 동안 구매한 적이 있는 회원만 창립 기념 경품 추첨에 참여할 자격이 있다.",
+  "clue": "be ___ for (자격)",
+  "why": "be eligible for는 '~에 대한 자격이 있다'예요.",
+  "no": [
+   "dependent는 be dependent on(~에 의존하다)으로 써요.",
+   "probable(있을 법한)은 사람 주어와 for를 함께 쓰지 않아요.",
+   "capable은 be capable of(~할 능력이 있다)로 써요.",
+   ""
+  ]
+ },
+ {
+  "id": "p5:347",
+  "c": "어휘",
+  "q": "The store manager ------- the sales staff to greet every customer within 30 seconds.",
+  "o": [
+   "explained",
+   "instructed",
+   "demanded",
+   "insisted"
+  ],
+  "a": 1,
+  "k": "매장 관리자는 판매 직원들에게 모든 고객에게 30초 안에 인사하라고 지시했다.",
+  "clue": "___ + 목적어(the staff) + to부정사",
+  "why": "instruct + 목적어 + to부정사는 '~에게 …하라고 지시하다'예요. 보기 중 이 구조를 쓰는 동사는 instructed뿐이에요.",
+  "no": [
+   "explain은 사람을 바로 목적어로 받지 않고(explain something to someone) 목적어 + to부정사 구조도 없어요.",
+   "",
+   "demand는 demand that ~ 또는 demand to do(자기가 하겠다고 요구)로 쓰고, 목적어 + to부정사는 안 돼요.",
+   "insist는 insist on -ing / insist that ~으로 써요."
+  ]
+ },
+ {
+  "id": "p5:348",
+  "c": "어휘",
+  "q": "------- receipt of your complaint, a member of our customer care team will contact you by phone.",
+  "o": [
+   "Upon",
+   "Toward",
+   "Among",
+   "Beyond"
+  ],
+  "a": 0,
+  "k": "불만 사항이 접수되는 즉시 저희 고객 관리팀 직원이 전화로 연락드릴 것이다.",
+  "clue": "___ receipt of (~을 받는 즉시)",
+  "why": "upon은 '~하자마자, ~ 즉시'라는 뜻이라 upon receipt of(~을 받는 즉시)로 자주 쓰여요.",
+  "no": [
+   "",
+   "Toward는 '~ 쪽으로'라 뜻이 맞지 않아요.",
+   "Among은 '~ 사이에'라 receipt와 어울리지 않아요.",
+   "Beyond는 '~을 넘어서'라 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:349",
+  "c": "어휘",
+  "q": "All print advertisements must be reviewed by the legal team ------- publication.",
+  "o": [
+   "in advance",
+   "next to",
+   "prior to",
+   "as far as"
+  ],
+  "a": 2,
+  "k": "모든 인쇄 광고는 게재 전에 법무팀의 검토를 받아야 한다.",
+  "clue": "reviewed ___ publication (~ 전에)",
+  "why": "prior to는 '~ 이전에(before)'라는 전치사예요. 검토는 게재 전에 해야 하니 prior to publication이 맞아요.",
+  "no": [
+   "in advance는 부사라 뒤에 명사를 바로 받지 못해요(in advance of라면 가능).",
+   "next to는 '~ 옆에'라는 장소 전치사예요.",
+   "",
+   "as far as는 '~까지(거리), ~하는 한'이라 뜻이 맞지 않아요."
+  ]
+ },
+ {
+  "id": "p5:350",
+  "c": "어휘",
+  "q": "A loyalty program is one of the most cost-effective ways to ------- existing customers.",
+  "o": [
+   "restrain",
+   "remain",
+   "retain",
+   "refrain"
+  ],
+  "a": 2,
+  "k": "고객 충성도 프로그램은 기존 고객을 붙잡아 두는 가장 비용 효율적인 방법 중 하나이다.",
+  "clue": "___ existing customers (목적어를 받는 타동사)",
+  "why": "retain은 '(고객·직원을) 유지하다, 계속 보유하다'라는 타동사라 retain existing customers가 맞아요.",
+  "no": [
+   "restrain은 '억제하다, 제지하다'라 고객을 계속 붙잡아 둔다는 뜻이 안 돼요.",
+   "remain은 자동사(남아 있다)라 목적어를 받지 못해요.",
+   "",
+   "refrain은 자동사로 refrain from(~을 삼가다)으로 써요."
+  ]
+ }
+]
