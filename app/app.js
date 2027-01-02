@@ -398,8 +398,24 @@ const setDone = k => !!dayScore(2 * k - 1) && !!dayScore(2 * k);
 function vocabBySet() { const last = S.allRounds.filter(r => /^v:[sd]\d+$/.test(r.m) && !isRetry(r)).slice(-1)[0]; return !!last && last.m.startsWith('v:s'); }
 const WSN = { c: '카드로 외우기', l: '듣고 떠올리기', r: '뜻 보고 쓰기' };
 function openSet(k) { view.tab = 'words'; const sub = DB.local.wsub || 'c'; return sub === 'c' ? startCardSet(k) : startVocabSet(k, sub); }
-function daysDone() { let n = 0; for (let d = 1; d <= 40; d++) if (dayScore(d)) n++; return n; }
-function nextDay() { for (let d = 1; d <= 40; d++) if (!dayScore(d)) return d; return null; }
+// Words sort by Day, so the last word's Day is the number of Days (40 until 1.2.x, 46 from 1.3.0).
+const maxDay = () => D.vocab.length ? D.vocab[D.vocab.length - 1].day : 40;
+// Days 41~43 (connectors, prepositions, adverbs) are asked about in nearly every Part 5 set, so the next new
+// Day is one of them until they are done; the rest follow in number order. Finished Days stay finished.
+const FIRST_DAYS = [41, 42, 43];
+function dayOrder() {
+  const n = maxDay(), first = FIRST_DAYS.filter(d => d <= n), out = [...first];
+  for (let d = 1; d <= n; d++) if (!first.includes(d)) out.push(d);
+  return out;
+}
+// 50-word sets in the same spirit: the sets that hold Days 41~43 come first.
+function setOrder() {
+  const n = vocabSets(), first = [...new Set(FIRST_DAYS.map(d => Math.ceil(d / 2)))].filter(k => k <= n), out = [...first];
+  for (let k = 1; k <= n; k++) if (!first.includes(k)) out.push(k);
+  return out;
+}
+function daysDone() { let n = 0; for (let d = 1; d <= maxDay(); d++) if (dayScore(d)) n++; return n; }
+function nextDay() { const d = dayOrder().find(x => !dayScore(x)); return d == null ? null : d; }
 // Units (a Part 5 question, a Part 1~2 question, a passage or talk) finished today in sessions of kind m:
 // a passage counts once all its questions were answered, so two short Part 7 passages finish 'two passages'.
 function doneUnitsToday(m) {
@@ -558,19 +574,21 @@ function plan() {
   const studyDays = left != null && left > 0 ? Math.max(1, left - 14) : null; // last two weeks: mocks + review
   // vocab days
   const doneDays = [...new Set(S.allRounds.filter(r => dayOf(r.t) === td && /^v:d\d+$/.test(r.m) && !isRetry(r)).map(r => +r.m.slice(3)))];
-  const remain = 40 - daysDone() + doneDays.length;
+  const remain = maxDay() - daysDone() + doneDays.length;
   const per = Math.max(doneDays.length ? 1 : 0, studyDays ? Math.min(3, Math.max(1, Math.ceil(remain / studyDays))) : 1);
   if (vocabBySet()) {
     const doneSets = [...new Set(S.allRounds.filter(r => dayOf(r.t) === td && /^v:s\d+$/.test(r.m) && !isRetry(r)).map(r => +r.m.slice(3)))];
     const perSet = Math.max(1, Math.ceil(per / 2)), sub = WSN[DB.local.wsub || 'c'];
     doneSets.slice(0, perSet).forEach(k => tasks.push({ id: 'vs' + k, set: k, label: `단어 ${setName(k)}`, sub: '50개 · 끝', done: true, act: () => openSet(k) }));
-    for (let k = 1, n = doneSets.length; k <= vocabSets() && n < perSet; k++) {
+    for (let n = doneSets.length, order = setOrder(), j = 0; j < order.length && n < perSet; j++) {
+      const k = order[j];
       if (setDone(k) || doneSets.includes(k)) continue;
       const kk = k; tasks.push({ id: 'vs' + k, set: k, label: `단어 ${setName(k)}`, sub: `50개 · ${sub}`, done: false, act: () => openSet(kk) }); n++;
     }
   } else {
     doneDays.slice(0, Math.max(per, 1)).forEach(d => tasks.push({ id: 'vd' + d, day: d, label: `단어 Day ${d}`, sub: '25개 · 끝', done: true, act: () => startVocab(d) }));
-    for (let d = 1, k = doneDays.length; d <= 40 && k < per; d++) {
+    for (let k = doneDays.length, order = dayOrder(), j = 0; j < order.length && k < per; j++) {
+      const d = order[j];
       if (dayScore(d) || doneDays.includes(d)) continue;
       const dd = d; tasks.push({ id: 'vd' + d, day: d, label: `단어 Day ${d}`, sub: '25개 · 뜻 떠올리기', done: false, act: () => startVocab(dd) }); k++;
     }
@@ -775,7 +793,7 @@ const SCREENS = {
     }
     const WS = { c: '카드로 외우기', l: '듣고 떠올리기', r: '뜻 보고 쓰기' };
     return `${hdBack('today', '오늘')}<h1 class="ttl">단어만 공부하기</h1>
-    <p class="muted" style="margin-bottom:16px">단어 1,000개를 50개씩 묶었어요. ${sub === 'c' ? '카드를 뒤집어 뜻을 확인하고, 맞았는지 체크해요.' : sub === 'l' ? '발음을 듣고 뜻을 떠올린 뒤 체크해요.' : '뜻을 보고 영어 단어를 직접 써요.'} 틀린 단어는 1·3·7일 뒤에, 맞은 단어는 7·21·60일 뒤쯤 다시 나와요. 맞은 단어는 하루 ${RIGHT_PER_DAY}개까지만 나와요.</p>
+    <p class="muted" style="margin-bottom:16px">단어 ${D.vocab.length.toLocaleString('en-US')}개를 50개씩 묶었어요. 접속사·전치사·부사(${setName(21)}, ${setName(22)})가 Part 5에 자주 나와서 오늘 할 것에 먼저 나와요. ${sub === 'c' ? '카드를 뒤집어 뜻을 확인하고, 맞았는지 체크해요.' : sub === 'l' ? '발음을 듣고 뜻을 떠올린 뒤 체크해요.' : '뜻을 보고 영어 단어를 직접 써요.'} 틀린 단어는 1·3·7일 뒤에, 맞은 단어는 7·21·60일 뒤쯤 다시 나와요. 맞은 단어는 하루 ${RIGHT_PER_DAY}개까지만 나와요.</p>
     <div class="chips">${Object.entries(WS).map(([k, n]) => `<button class="chip ${sub === k ? 'on' : ''}" data-wsub="${k}">${n}</button>`).join('')}</div>
     <div class="setgrid">${sets.join('')}</div>
     <div class="list" style="margin-top:18px">
@@ -786,11 +804,11 @@ const SCREENS = {
   practice() {
     const sub = view.opts.vsub || DB.local.vsub || 'm';
     const nd = nextDay(), due = dueVocab().length;
-    const days = []; for (let d = 1; d <= 40; d++) { const r = dayScore(d); days.push(`<button class="day ${r ? 'done' : ''} ${d === nd ? 'next' : ''}" data-day="${d}" aria-label="Day ${d}${r ? ` ${r.ok}/${r.tot}` : ''}">${d}${r ? `<small>${r.ok}</small>` : ''}</button>`); }
+    const days = []; for (let d = 1; d <= maxDay(); d++) { const r = dayScore(d); days.push(`<button class="day ${r ? 'done' : ''} ${d === nd ? 'next' : ''}" data-day="${d}" aria-label="Day ${d}${r ? ` ${r.ok}/${r.tot}` : ''}">${d}${r ? `<small>${r.ok}</small>` : ''}</button>`); }
     const cnt = list => `${seenCount(list)}/${list.length}`;
     return `
     <div class="hd"><h1>연습</h1></div>
-    <div class="sec-t" style="margin-top:6px">단어 <small>${daysDone()} / 40 Day</small></div>
+    <div class="sec-t" style="margin-top:6px">단어 <small>${daysDone()} / ${maxDay()} Day</small></div>
     <div class="chips">${Object.entries(SUBN).map(([k, n]) => `<button class="chip ${sub === k ? 'on' : ''}" data-vsub="${k}">${n}</button>`).join('')}</div>
     <div class="daygrid">${days.join('')}</div>
     <div class="dlegend"><span><i style="background:var(--acc-soft)"></i>시험 봄</span><span><i style="background:var(--btn)"></i>다음 Day</span></div>
@@ -855,7 +873,7 @@ const SCREENS = {
     <div class="sec-t">최근 7일 푼 문제</div>
     <div class="chart" role="img" aria-label="최근 7일 하루별 푼 문제 수">${last7.map((d, k) => `<div class="${k === 6 ? 'on' : ''}"><b>${per[k] || ''}</b><i style="height:${Math.max(3, per[k] / mx * 80)}%"></i>${wk(d)}</div>`).join('')}</div>
     <div class="sec-t">전체 진도</div>
-    ${prog('단어', `Day ${vd} / 40`, vd / 40)}${prog('Part 5', `${p5s} / ${D.p5.length}`, p5s / D.p5.length)}${prog('듣기 연습', `${lcs} / ${lcAll.length}`, lcs / lcAll.length)}
+    ${prog('단어', `Day ${vd} / ${maxDay()}`, vd / maxDay())}${prog('Part 5', `${p5s} / ${D.p5.length}`, p5s / D.p5.length)}${prog('듣기 연습', `${lcs} / ${lcAll.length}`, lcs / lcAll.length)}
     <div class="sec-t">약한 유형 <small>5문항 넘게 푼 유형, 최근 ${WEAK_RECENT}문항으로 봐요</small></div>
     ${wl.length ? wl.slice(0, 8).map(w => `<div class="wkrow"><span>${esc(w.cat)}</span><div class="bar"><div class="${w.acc < .6 ? 'low' : ''}" style="width:${Math.round(w.acc * 100)}%"></div></div><b>${Math.round(w.acc * 100)}% <small>${w.n}</small></b></div>`).join('') + '<button class="btn" data-a="weak" style="margin-top:12px">약한 유형만 15문항 풀기</button>' : '<p class="muted">문제를 더 풀면 여기에 모여요.</p>'}
     <div class="sec-t">최근 회차</div>
