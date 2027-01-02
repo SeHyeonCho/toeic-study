@@ -603,15 +603,24 @@ function plan() {
   tasks.push({ id: 'p5', label: 'Part 5', sub: `${n5}문항`, done: doneUnitsToday('p5') >= n5, act: () => startPart('p5', { n: n5 }) });
   // listening rotation
   const dn = Math.floor(new Date(td + 'T00:00:00').getTime() / 864e5);
-  const lrot = [['l2', 10, 'Part 2', '10문항'], ['l3', 3, 'Part 3', '대화 3개'], ['l1', 6, 'Part 1', '6문항'], ['l4', 3, 'Part 4', '담화 3개']][dn % 4];
-  tasks.push({ id: 'lc', label: '듣기 ' + lrot[2], sub: lrot[3], done: doneUnitsToday(lrot[0]) >= lrot[1], act: () => startPart(lrot[0], { n: lrot[1] }) });
-  const rrot = dn % 2 ? ['p6', 2, 'Part 6', '지문 2개'] : ['p7', 2, 'Part 7', '지문 2개'];
-  tasks.push({ id: 'rc', label: '읽기 ' + rrot[2], sub: rrot[3], done: doneUnitsToday(rrot[0]) >= rrot[1], act: () => startPart(rrot[0], { n: rrot[1] }) });
+  const lr = [['l2', 10, 'Part 2', '문항'], ['l3', 3, 'Part 3', '대화 '], ['l1', 6, 'Part 1', '문항'], ['l4', 3, 'Part 4', '담화 ']][dn % 4];
+  const ln = partAmount(lr[0], lr[1], 4, left), lsub = lr[3] === '문항' ? ln + '문항' : lr[3] + ln + '개';
+  tasks.push({ id: 'lc', label: '듣기 ' + lr[2], sub: lsub, done: doneUnitsToday(lr[0]) >= ln, act: () => startPart(lr[0], { n: ln }) });
+  const rr = dn % 2 ? ['p6', 2, 'Part 6'] : ['p7', 2, 'Part 7'], rn = partAmount(rr[0], rr[1], 2, left);
+  tasks.push({ id: 'rc', label: '읽기 ' + rr[2], sub: `지문 ${rn}개`, done: doneUnitsToday(rr[0]) >= rn, act: () => startPart(rr[0], { n: rn }) });
   // the last two weeks: a daily round of the weakest question types on top of the usual amount
   if (left != null && left >= 1 && left <= 14 && weakList().length) tasks.push({ id: 'weak', label: '약한 유형', sub: '15문제 · 시험 전 복습', done: (S.todayM.weak || 0) >= 15, act: () => startWeak() });
   const mk = mockTask(td, left);
   if (mk) tasks.push(mk);
   return { tasks, left };
+}
+// Listening and Part 6·7 come every 4 and 2 days. On a part's day the amount is its usual one, or less when the
+// questions not seen yet would run out before the exam (never under two thirds of it), so new questions last.
+function partN(base, unseen, days) { return Math.max(Math.ceil(base * 2 / 3), Math.min(base, Math.ceil(unseen / Math.max(1, days)))); }
+function partAmount(k, base, every, left) {
+  if (left == null || left <= 0) return base;
+  const list = { p6: D.p6, p7: D.p7, l1: D.lc.p1, l2: D.lc.p2, l3: D.lc.p3, l4: D.lc.p4 }[k];
+  return partN(base, list.filter(u => !qidsOf(u).some(seen)).length, Math.ceil(left / every));
 }
 // Mock tests on 오늘: the first on the first weekend day (to see where things stand now), the second in the last
 // three weeks before the exam (or two weeks after the first when no exam date is set), at least a week apart.
