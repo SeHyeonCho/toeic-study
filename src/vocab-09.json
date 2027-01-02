@@ -511,7 +511,7 @@
   "m": "(실내·다층) 주차장",
   "ex": "Visitors should use the parking garage on Elm Street.",
   "exk": "방문객은 엘름 가에 있는 주차장을 이용하셔야 해요.",
-  "col": "an underground parking garage 지하 주차장 · a parking permit 주차 허가증",
+  "col": "an underground parking garage 지하 주차장 · park in the parking garage 주차 건물에 주차하다",
   "der": "",
   "tip": "parking lot은 보통 야외 주차장, parking garage는 건물형 주차장이에요."
  },
@@ -629,11 +629,11 @@
   "w": "pending",
   "p": "형",
   "m": "미결의, 보류 중인",
-  "ex": "The merger is pending approval from government regulators.",
-  "exk": "그 합병은 정부 규제 기관의 승인을 기다리고 있어요.",
-  "col": "pending approval 승인 대기 중인 · pending orders 처리 대기 중인 주문",
+  "ex": "The final decision on the merger is still pending.",
+  "exk": "합병에 대한 최종 결정은 아직 보류 중이에요.",
+  "col": "a pending order 처리 대기 중인 주문 · remain pending 미결 상태로 남아 있다",
   "der": "",
-  "tip": "pending은 전치사로 '~까지, ~을 기다리는 동안'이라는 뜻도 있어요."
+  "tip": "전치사로도 써요. pending approval은 '승인이 날 때까지(승인을 기다리는 동안)'라는 뜻이에요."
  },
  {
   "id": "stringent",
@@ -713,7 +713,7 @@
   "w": "for the time being",
   "p": "구",
   "m": "당분간, 우선은",
-  "ex": "For the time being, please use the side entrance while the lobby is repaired.",
+  "ex": "For the time being, please use the side entrance while the lobby is being repaired.",
   "exk": "로비를 수리하는 동안 당분간 옆문을 이용해 주세요.",
   "col": "for the time being 당분간 (= for now, temporarily)",
   "der": "",

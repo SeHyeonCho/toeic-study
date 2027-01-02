@@ -728,7 +728,7 @@
   "ex": "As a thank-you to our loyal customers, we are offering free gift wrapping.",
   "exk": "단골 고객님들께 감사의 뜻으로 무료 선물 포장을 해 드려요.",
   "col": "loyal customer 단골 고객 · remain loyal to ~에 계속 충실하다",
-  "der": "loyalty 명 충성(도) · loyalty program 고객 적립 프로그램",
+  "der": "loyalty 명 충성(도), (고객의) 애용 · loyalty program 명 고객 적립 프로그램",
   "tip": ""
  },
  {
@@ -777,7 +777,7 @@
   "exk": "갱신하지 않으면 회원 자격이 6월 30일에 만료돼요.",
   "col": "expire on + 날짜 ~에 만료되다",
   "der": "expiration 명 만료 · expiration date 유효기간",
-  "tip": "expire는 자동사라 수동태(be expired)로 쓰지 않는 게 원칙이에요."
+  "tip": "expire는 자동사라 수동태가 없어요. Part 5에서는 will expire처럼 능동형을 골라요. 단, expired는 형용사로 '만료된'(an expired card)이라는 뜻으로 쓰여요."
  },
  {
   "id": "patron",
@@ -836,8 +836,8 @@
   "ex": "The limited-edition headphones sold out within two hours.",
   "exk": "한정판 헤드폰은 두 시간 만에 다 팔렸어요.",
   "col": "be sold out 매진되다 · completely sold out 완전히 매진된",
-  "der": "",
-  "tip": ""
+  "der": "sell out 구 (표·물건이) 다 팔리다 · sellout 명 매진",
+  "tip": "sold out은 sell out(다 팔리다)의 과거·과거분사형이에요. '다 팔렸다'(sold out)와 '매진된 상태다'(be sold out) 둘 다 써요."
  },
  {
   "id": "display",
@@ -869,8 +869,8 @@
   "w": "aisle",
   "p": "명",
   "m": "(상점·비행기 등의) 통로",
-  "ex": "Excuse me, cleaning supplies are located in aisle seven, next to the paper towels.",
-  "exk": "실례합니다, 청소용품은 7번 통로 종이 타월 옆에 있어요.",
+  "ex": "Cleaning supplies are located in aisle seven, next to the paper towels.",
+  "exk": "청소용품은 7번 통로 종이 타월 옆에 있어요.",
   "col": "aisle seat 통로 쪽 좌석 · in the aisle 통로에",
   "der": "",
   "tip": "발음은 '아일'이에요(s는 소리 나지 않아요)."
@@ -1185,7 +1185,7 @@
   "exk": "그 호텔은 소음에 대한 불만을 여러 건 받았어요.",
   "col": "file a complaint 불만을 제기하다 · handle complaints 불만을 처리하다",
   "der": "complain 동 불평하다",
-  "tip": "complain은 동사라 '불만을 제기하다'를 complaint로 쓰면 안 돼요. complain about ~ / make a complaint."
+  "tip": "complaint는 명사라 동사 자리에 쓸 수 없어요. 동사로는 complain about ~, 명사로는 make/file a complaint(불만을 제기하다)로 써요."
  },
  {
   "id": "defective",
@@ -1257,7 +1257,7 @@
   "exk": "고객 서비스 담당자가 곧 다시 전화드릴 거예요.",
   "col": "sales representative 영업 사원 · customer service representative 고객 상담원",
   "der": "represent 동 대표하다, 나타내다",
-  "tip": "-tive로 끝나지만 형용사가 아니라 '사람' 명사로 자주 나와요(a representative)."
+  "tip": "-tive로 끝나지만 '사람' 명사(a sales representative 영업 사원)로 자주 나와요. 형용사로는 '대표하는, 전형적인'이라는 뜻이에요."
  },
  {
   "id": "satisfaction",
@@ -1365,7 +1365,7 @@
   "exk": "저희를 이용해 주셔서 감사드리며 곧 다시 뵙기를 바라요.",
   "col": "appreciate your help 도와주셔서 감사합니다 · I would appreciate it if ~해 주시면 감사하겠습니다",
   "der": "appreciation 명 감사; 감상 · appreciative 형 감사하는",
-  "tip": "appreciate는 '사람'이 아니라 '일'을 목적어로 받아요. appreciate you(X) → appreciate your help(O)."
+  "tip": "'감사하다'일 때 appreciate는 보통 '일'을 목적어로 받아요(appreciate your help). '사람에게 ~에 대해 감사하다'는 thank A for B로 써요."
  },
  {
   "id": "troubleshoot",

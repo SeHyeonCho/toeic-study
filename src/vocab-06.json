@@ -415,7 +415,7 @@
   "m": "기부하다",
   "ex": "The bakery donates its unsold bread to a local shelter every evening.",
   "exk": "그 빵집은 매일 저녁 팔리지 않은 빵을 지역 보호소에 기부해요.",
-  "col": "donate A to B A를 B에 기부하다 · donate money/blood 돈/헌혈을 기부하다",
+  "col": "donate A to B A를 B에 기부하다 · donate blood 헌혈하다",
   "der": "donation 명 기부(금) · donor 명 기부자",
   "tip": ""
  },
@@ -520,12 +520,12 @@
   "day": 28,
   "w": "nonprofit",
   "p": "형",
-  "m": "비영리의; 비영리 단체",
+  "m": "비영리의",
   "ex": "Ms. Adeyemi runs a nonprofit organization that teaches coding to teenagers.",
   "exk": "아데예미 씨는 십대에게 코딩을 가르치는 비영리 단체를 운영해요.",
   "col": "a nonprofit organization 비영리 단체 · nonprofit sector 비영리 부문",
   "der": "",
-  "tip": ""
+  "tip": "명사로 a nonprofit(비영리 단체)처럼도 써요."
  },
  {
   "id": "hazardous",
@@ -640,11 +640,11 @@
   "day": 29,
   "w": "editorial",
   "p": "형",
-  "m": "편집의; 사설",
+  "m": "편집의",
   "ex": "The magazine's editorial team meets every Monday to plan upcoming issues.",
   "exk": "잡지 편집팀은 매주 월요일에 다음 호들을 기획하려고 모여요.",
   "col": "editorial staff 편집진 · editorial board 편집 위원회",
-  "der": "edit 동 편집하다 · editor 명 편집자 · edition 명 판",
+  "der": "edit 동 편집하다 · editor 명 편집자 · editorially 부 편집상",
   "tip": "editorial은 명사로 '사설'이라는 뜻도 있어요."
  },
  {
@@ -945,7 +945,7 @@
   "exk": "위원회가 필요하다고 판단하는 변경 사항은 최종 투표 전에 반영돼요.",
   "col": "deem A (to be) B A를 B로 여기다 · if deemed necessary 필요하다고 판단되면",
   "der": "",
-  "tip": "deem A B 구조에서 B 자리에는 형용사(necessary, appropriate)가 와요."
+  "tip": "deem A (to be) B 구조에서 B 자리에는 형용사(necessary, appropriate)나 명사(a success)가 와요. 부사(necessarily)는 올 수 없어요."
  },
  {
   "id": "adhere",

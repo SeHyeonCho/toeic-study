@@ -153,7 +153,7 @@
   "exk": "모든 지원자는 신청서와 함께 추천서 두 통을 제출해야 해요.",
   "col": "job applicant 입사 지원자 · successful applicant 합격자",
   "der": "apply 동 지원하다 · application 명 지원(서)",
-  "tip": "application(지원서)은 사물, applicant(지원자)는 사람이에요. apply for(~에 지원하다)와 apply to(~에 적용되다)도 구별하세요."
+  "tip": "application(지원서)은 사물, applicant(지원자)는 사람이에요. apply for 뒤에는 자리·일(apply for a position), apply to 뒤에는 회사·기관(apply to a company)이 와요. apply to는 '~에 적용되다'라는 뜻으로도 쓰여요."
  },
  {
   "id": "resume",
@@ -258,8 +258,8 @@
   "p": "형",
   "m": "장래의, 예비의",
   "ex": "The manager gave prospective employees a tour of the factory.",
-  "exk": "매니저는 입사 예정자들에게 공장을 구경시켜 주었어요.",
-  "col": "prospective employee 입사 예정자 · prospective client 잠재 고객",
+  "exk": "매니저는 입사 희망자들에게 공장을 구경시켜 주었어요.",
+  "col": "prospective employee 예비 직원, 입사 희망자 · prospective client 잠재 고객",
   "der": "prospect 명 전망, 가능성",
   "tip": "perspective(관점)와 철자가 비슷하니 조심하세요."
  },
@@ -496,7 +496,7 @@
   "day": 4,
   "w": "transfer",
   "p": "명·동",
-  "m": "전근(하다); 옮기다, 이동시키다",
+  "m": "전근(하다); 옮기다, 이동시키다; (전화를) 돌려 주다; 환승(하다)",
   "ex": "Mr. Ito asked to be transferred to the company's Osaka office.",
   "exk": "이토 씨는 회사 오사카 사무소로 전근시켜 달라고 요청했어요.",
   "col": "transfer to ~ ~로 전근하다 · request a transfer 전근을 요청하다",
@@ -569,11 +569,11 @@
   "w": "overtime",
   "p": "명",
   "m": "초과 근무, 야근",
-  "ex": "Staff who work overtime on weekends receive one and a half times their normal pay.",
-  "exk": "주말에 초과 근무를 하는 직원은 평소 급여의 1.5배를 받아요.",
+  "ex": "All overtime on weekends must be approved in advance by a department manager.",
+  "exk": "주말 초과 근무는 모두 부서장의 사전 승인을 받아야 해요.",
   "col": "work overtime 초과 근무를 하다 · overtime pay 초과 근무 수당",
   "der": "",
-  "tip": ""
+  "tip": "work overtime(초과 근무를 하다)에서 overtime은 부사처럼 쓰여요. 명사로는 overtime pay(초과 근무 수당)처럼 써요."
  },
  {
   "id": "shift",
@@ -1325,8 +1325,8 @@
   "w": "follow-up",
   "p": "명",
   "m": "후속 조치, 후속 연락",
-  "ex": "Ms. Park sent a follow-up e-mail to everyone who attended the meeting.",
-  "exk": "박 씨는 회의 참석자 모두에게 후속 이메일을 보냈어요.",
+  "ex": "As a follow-up to yesterday's meeting, Ms. Park sent everyone the revised schedule.",
+  "exk": "어제 회의의 후속 조치로 박 씨는 모두에게 수정된 일정을 보냈어요.",
   "col": "follow-up meeting 후속 회의 · as a follow-up to ~ ~의 후속 조치로",
   "der": "follow up 구 후속 조치를 하다 (follow up on ~)",
   "tip": ""

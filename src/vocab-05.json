@@ -45,7 +45,7 @@
   "exk": "참가자는 할인을 받으려면 5월 3일까지 온라인으로 등록해야 해요.",
   "col": "register for ~에 등록하다 · registration fee 등록비",
   "der": "registration 명 등록 · registrant 명 등록자",
-  "tip": "register는 자동사라 '~에 등록하다'는 register for를 써요 (register the seminar ✗)."
+  "tip": "행사·강좌에 '등록하다'는 register for를 써요 (register for the seminar ○, register the seminar ✗). 타동사로 쓰면 register a car(차량을 등록하다)처럼 등록되는 대상이 목적어로 와요."
  },
  {
   "id": "participant",
@@ -177,7 +177,7 @@
   "exk": "오카포 씨는 올해의 직원상 후보로 지명되었어요.",
   "col": "be nominated for ~ 후보로 지명되다",
   "der": "nomination 명 지명, 추천 · nominee 명 후보자",
-  "tip": "be nominated for (상) / be nominated as (직책) 전치사 구분에 주의해요."
+  "tip": "be nominated for + 상·직책(~ 후보로 오르다)이 가장 흔해요. be nominated (as) + 역할(~로 지명되다), be nominated to + 위원회(~의 위원으로 임명되다)도 써요."
  },
  {
   "id": "fundraiser",
@@ -1060,7 +1060,7 @@
   "day": 25,
   "w": "fuel",
   "p": "명·동",
-  "m": "연료; 연료를 공급하다",
+  "m": "연료; 연료를 공급하다; (성장·수요 등을) 부추기다, 촉진하다",
   "ex": "Rising fuel costs have led the company to raise delivery fees.",
   "exk": "연료비 상승으로 회사가 배송비를 올렸어요.",
   "col": "fuel costs 연료비 · fuel efficiency 연비",

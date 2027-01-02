@@ -585,14 +585,14 @@
   "exk": "두 회사는 지난주에 3년 계약을 체결했어요.",
   "col": "sign a contract 계약서에 서명하다 · under contract 계약 중인",
   "der": "contractor 명 계약자, 도급업자",
-  "tip": "contractor는 공사 '하청업자'라는 뜻으로 Part 7에 자주 나와요."
+  "tip": "contractor는 공사·작업을 맡는 '도급업자, 시공업체'라는 뜻으로 Part 7에 자주 나와요. '하청업자'는 subcontractor예요."
  },
  {
   "id": "terms",
   "day": 14,
   "w": "terms",
   "p": "명",
-  "m": "(계약) 조건; 기간",
+  "m": "(계약·거래의) 조건, 약관; (~한) 사이, 관계",
   "ex": "Please read the terms carefully before signing the agreement.",
   "exk": "계약서에 서명하기 전에 조건을 꼼꼼히 읽어 주세요.",
   "col": "terms and conditions 이용 약관 · payment terms 지불 조건",
