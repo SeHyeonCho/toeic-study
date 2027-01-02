@@ -216,13 +216,24 @@ function dropRunKey(k) { if (k && DB.runs[k]) { delete DB.runs[k]; LS.set('tk-ru
 function markPl(key, t) { DB.plT[key] = Math.max(t || Date.now(), (DB.plT[key] || 0) + 1); LS.set('tk-plt', DB.plT); }
 function addEv(e) {
   e.i = e.i || uid(); e.t = e.t || Date.now();
+  if ((e.k === 'a' && CF_FIXED.has(e.q)) || e.k === 'r') e.cf2 = 1;
   if (evIds.has(e.i)) return;
   DB.ev.push(e); evIds.add(e.i); DB.pend.add(e.i);
   persist(); derive(); scheduleSync();
 }
 // A changed answer is a new event that names the one it replaces (fix), so records stay append-only
 // and merge the same way across devices; the replaced event is skipped when counting.
-function liveEv() { const fixed = new Set(); for (const e of DB.ev) if (e.fix) fixed.add(e.fix); return fixed.size ? DB.ev.filter(e => !fixed.has(e.i)) : DB.ev.slice(); }
+function liveEv() { const fixed = new Set(); for (const e of DB.ev) if (e.fix) fixed.add(e.fix); return (fixed.size ? DB.ev.filter(e => !fixed.has(e.i)) : DB.ev).map(cfFix); }
+// Before 1.2.3, 14 confusable-word pairs had both answers swapped, so a right pick was saved as wrong and the
+// other way round. With two choices the saved result is simply the opposite, so answers saved without the cf2
+// mark (by any older version, on any device) are read the other way, and those words leave old wrong lists.
+const CF_FIXED = new Set(['09', '10', '11', '17', '18', '24', '26', '27', '28', '29', '35', '36', '37', '39'].flatMap(n => ['cf:' + n + '#1', 'cf:' + n + '#2']));
+function cfFix(e) {
+  if (e.cf2) return e;
+  if (e.k === 'a' && CF_FIXED.has(e.q)) return Object.assign({}, e, { ok: e.ok ? 0 : 1 });
+  if (e.k === 'r' && Array.isArray(e.w) && e.w.some(q => CF_FIXED.has(q))) { const w = e.w.filter(q => !CF_FIXED.has(q)); return Object.assign({}, e, { w, ok: (e.ok || 0) + e.w.length - w.length }); }
+  return e;
+}
 function setSt(patch) { Object.assign(DB.st, patch, { t: Date.now() }); persist(); scheduleSync(); }
 
 /* ---------------- data ---------------- */

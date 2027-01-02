@@ -37,7 +37,7 @@
     "k": "모든 직원은 창고에서 안전모를 써야 해요."
    }
   ],
-  "tip": "personnel은 명사(직원들, 인사부)로 뒤쪽 nel에 강세가 있고, personal은 형용사(개인의)예요. 명사 자리면 personnel, 명사 앞 수식이면 personal이에요."
+  "tip": "personnel은 명사(직원들, 인사부)로 뒤쪽 nel에 강세가 있고, personal은 형용사(개인의)예요. '직원들'이라는 명사 자리면 personnel, '개인의'라는 뜻으로 꾸미면 personal이에요. personnel department(인사부)·personnel decisions(인사 결정)처럼 personnel이 명사 앞에 붙기도 하니 뜻으로 골라요."
  },
  {
   "id": "cf:03",
@@ -92,12 +92,12 @@
     "k": "그 나라의 경제 성장은 작년에 둔화됐어요."
    },
    {
-    "s": "Buying supplies in bulk is more ------- for small businesses.",
+    "s": "The new office manager is very ------- with the supply budget.",
     "ans": "b",
-    "k": "소모품을 대량으로 사는 것이 소규모 업체에 더 경제적이에요."
+    "k": "새 사무실 관리자는 소모품 예산을 아주 알뜰하게 써요."
    }
   ],
-  "tip": "economic은 '경제와 관련된'(economic growth), economical은 '돈이 덜 드는'(an economical car)이에요. 비용 절약이면 economical이에요."
+  "tip": "economic은 '경제와 관련된'(economic growth), economical은 '돈이 덜 드는, 아껴 쓰는'(an economical car, be economical with ~ ~을 아껴 쓰다)이에요. 비용 절약이면 economical이에요."
  },
  {
   "id": "cf:06",
@@ -168,12 +168,12 @@
   "qs": [
    {
     "s": "The region is ------- on tourism for most of its income.",
-    "ans": "a",
+    "ans": "b",
     "k": "그 지역은 수입 대부분을 관광에 의존해요."
    },
    {
     "s": "Customers praise the brand for its ------- products.",
-    "ans": "b",
+    "ans": "a",
     "k": "고객들은 그 브랜드의 믿을 만한 제품을 칭찬해요."
    }
   ],
@@ -188,12 +188,12 @@
   "qs": [
    {
     "s": "Hiring an outside firm seemed like the most ------- option.",
-    "ans": "b",
+    "ans": "a",
     "k": "외부 업체를 고용하는 것이 가장 합리적인 선택으로 보였어요."
    },
    {
     "s": "This ------- information must be stored on a secure server.",
-    "ans": "a",
+    "ans": "b",
     "k": "이 민감한 정보는 보안 서버에 저장해야 해요."
    }
   ],
@@ -208,12 +208,12 @@
   "qs": [
    {
     "s": "Passengers on Flight 207 should ------- to Gate 12.",
-    "ans": "a",
+    "ans": "b",
     "k": "207편 승객은 12번 게이트로 가셔야 해요."
    },
    {
     "s": "A short reception will ------- the awards ceremony.",
-    "ans": "b",
+    "ans": "a",
     "k": "시상식에 앞서 짧은 리셉션이 있을 거예요."
    }
   ],
@@ -237,7 +237,7 @@
     "k": "모든 정보가 맞는지 양식을 꼼꼼히 확인해 주세요."
    }
   ],
-  "tip": "ensure that ~(확실히 하다)은 결과를 보장하는 말이고, insure는 insurance(보험)와 같은 뿌리예요. against damage/loss가 보이면 insure예요."
+  "tip": "ensure that ~(확실히 하다)은 결과를 보장하는 말이고, insure는 insurance(보험)와 같은 뿌리예요. against damage/loss가 보이면 insure예요. 미국식으로 insure를 '확실히 하다'로 쓰기도 하지만, 토익에서 '~을 확실히 하다'는 ensure가 정답이에요."
  },
  {
   "id": "cf:13",
@@ -328,12 +328,12 @@
   "qs": [
    {
     "s": "The construction ------- is closed to visitors.",
-    "ans": "a",
+    "ans": "b",
     "k": "공사 현장은 방문객 출입이 금지돼요."
    },
    {
     "s": "Please ------- your sources at the end of the report.",
-    "ans": "b",
+    "ans": "a",
     "k": "보고서 끝에 출처를 밝혀 주세요."
    }
   ],
@@ -348,12 +348,12 @@
   "qs": [
    {
     "s": "We are pleased to ------- your offer.",
-    "ans": "b",
+    "ans": "a",
     "k": "귀하의 제안을 기꺼이 받아들이겠습니다."
    },
    {
     "s": "The museum is open every day ------- Monday.",
-    "ans": "a",
+    "ans": "b",
     "k": "박물관은 월요일을 제외하고 매일 문을 열어요."
    }
   ],
@@ -382,7 +382,7 @@
  {
   "id": "cf:20",
   "a": "alternate",
-  "am": "번갈아 하는, 하나 걸러",
+  "am": "번갈아 하는, 하나 걸러; (미) 대체의",
   "b": "alternative",
   "bm": "대안; 대안의",
   "qs": [
@@ -397,7 +397,7 @@
     "k": "안전위원회는 격주 목요일마다 회의를 해요."
    }
   ],
-  "tip": "alternate는 '번갈아, 하나 걸러'(on alternate days 격일로), alternative는 '대안'이에요. have no alternative but to ~(~할 수밖에 없다)로 외워요."
+  "tip": "alternate는 '번갈아, 하나 걸러'(on alternate days 격일로)이고, 미국식으로 '대체의'(an alternate route 우회로)로도 자주 나와요. alternative는 명사 '대안'으로 쓰여서 have no alternative but to ~(~할 수밖에 없다)는 alternative예요."
  },
  {
   "id": "cf:21",
@@ -468,12 +468,12 @@
   "qs": [
    {
     "s": "The doctor told the patient to ------- down and rest for an hour.",
-    "ans": "b",
+    "ans": "a",
     "k": "의사는 환자에게 한 시간 동안 누워서 쉬라고 했어요."
    },
    {
     "s": "Please ------- the documents on my desk when you are finished.",
-    "ans": "a",
+    "ans": "b",
     "k": "다 보시면 서류를 제 책상 위에 놓아 주세요."
    }
   ],
@@ -508,12 +508,12 @@
   "qs": [
    {
     "s": "May I ------- your stapler for a minute?",
-    "ans": "b",
+    "ans": "a",
     "k": "스테이플러 잠깐 빌려도 될까요?"
    },
    {
     "s": "Could you ------- me your laptop charger for the afternoon?",
-    "ans": "a",
+    "ans": "b",
     "k": "오후 동안 노트북 충전기 좀 빌려주실래요?"
    }
   ],
@@ -528,12 +528,12 @@
   "qs": [
    {
     "s": "Of the two proposals, the ------- is more affordable.",
-    "ans": "a",
+    "ans": "b",
     "k": "두 제안 중 후자가 더 저렴해요."
    },
    {
     "s": "A representative will contact you ------- this week.",
-    "ans": "b",
+    "ans": "a",
     "k": "담당자가 이번 주 중에 연락드릴 거예요."
    }
   ],
@@ -548,12 +548,12 @@
   "qs": [
    {
     "s": "Keep the truck ------- while the cargo is being unloaded.",
-    "ans": "b",
+    "ans": "a",
     "k": "짐을 내리는 동안 트럭을 멈춰 두세요."
    },
    {
     "s": "The store sells office ------- such as envelopes and pens.",
-    "ans": "a",
+    "ans": "b",
     "k": "그 가게는 봉투나 펜 같은 사무용 문구를 팔아요."
    }
   ],
@@ -568,12 +568,12 @@
   "qs": [
    {
     "s": "Employees who ------- their badges should report it immediately.",
-    "ans": "a",
+    "ans": "b",
     "k": "출입증을 잃어버린 직원은 즉시 신고해야 해요."
    },
    {
     "s": "Please tighten any ------- screws on the shelves.",
-    "ans": "b",
+    "ans": "a",
     "k": "선반의 헐거운 나사를 모두 조여 주세요."
    }
   ],
@@ -688,12 +688,12 @@
   "qs": [
    {
     "s": "Applicants must have at least two years of ------- in sales.",
-    "ans": "a",
+    "ans": "b",
     "k": "지원자는 영업 경력이 최소 2년 있어야 해요."
    },
    {
     "s": "The lab will conduct an ------- to test the new material.",
-    "ans": "b",
+    "ans": "a",
     "k": "연구소는 새 소재를 시험하기 위해 실험을 할 거예요."
    }
   ],
@@ -708,12 +708,12 @@
   "qs": [
    {
     "s": "Our consultants offer free ------- on tax planning.",
-    "ans": "b",
+    "ans": "a",
     "k": "저희 컨설턴트가 세금 계획에 대해 무료로 조언해 드려요."
    },
    {
     "s": "Please ------- us of any changes to your travel plans.",
-    "ans": "a",
+    "ans": "b",
     "k": "여행 계획이 바뀌면 저희에게 알려 주세요."
    }
   ],
@@ -728,12 +728,12 @@
   "qs": [
    {
     "s": "Please keep the area ------- during the presentation.",
-    "ans": "a",
+    "ans": "b",
     "k": "발표 중에는 주변을 조용히 해 주세요."
    },
    {
     "s": "The new printer is ------- expensive, but it is very fast.",
-    "ans": "b",
+    "ans": "a",
     "k": "새 프린터는 꽤 비싸지만 아주 빨라요."
    }
   ],
@@ -768,12 +768,12 @@
   "qs": [
    {
     "s": "We offer ------- salaries to attract top talent.",
-    "ans": "a",
+    "ans": "b",
     "k": "우수한 인재를 끌어들이기 위해 경쟁력 있는 급여를 제공해요."
    },
    {
     "s": "Ms. Rhee is ------- in using accounting software and needs no further training.",
-    "ans": "b",
+    "ans": "a",
     "k": "리 씨는 회계 소프트웨어를 능숙하게 다뤄서 추가 교육이 필요 없어요."
    }
   ],
