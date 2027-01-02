@@ -568,8 +568,9 @@ function plan() {
   if (due) tasks.push({ id: 'rev', label: '다시 볼 단어', sub: `${due}개 · 틀린 단어와 전에 맞은 단어`, done: false, act: () => startReview() });
   else if ((S.todayM.rev || 0) > 0) tasks.push({ id: 'rev', label: '다시 볼 단어', sub: '오늘 몫 끝', done: true, act: () => startReview() });
   // part 5
+  // new Part 5 questions are spread over every day up to the exam (words stop two weeks before it)
   const p5left = D.p5.filter(u => !seen(u.id)).length;
-  let n5 = studyDays ? Math.ceil(p5left / studyDays) : 15; n5 = Math.max(10, Math.min(30, n5 || 10));
+  let n5 = left != null && left > 0 ? Math.ceil(p5left / left) : 15; n5 = Math.max(10, Math.min(30, n5 || 10));
   tasks.push({ id: 'p5', label: 'Part 5', sub: `${n5}문항`, done: doneUnitsToday('p5') >= n5, act: () => startPart('p5', { n: n5 }) });
   // listening rotation
   const dn = Math.floor(new Date(td + 'T00:00:00').getTime() / 864e5);
@@ -577,6 +578,8 @@ function plan() {
   tasks.push({ id: 'lc', label: '듣기 ' + lrot[2], sub: lrot[3], done: doneUnitsToday(lrot[0]) >= lrot[1], act: () => startPart(lrot[0], { n: lrot[1] }) });
   const rrot = dn % 2 ? ['p6', 2, 'Part 6', '지문 2개'] : ['p7', 2, 'Part 7', '지문 2개'];
   tasks.push({ id: 'rc', label: '읽기 ' + rrot[2], sub: rrot[3], done: doneUnitsToday(rrot[0]) >= rrot[1], act: () => startPart(rrot[0], { n: rrot[1] }) });
+  // the last two weeks: a daily round of the weakest question types on top of the usual amount
+  if (left != null && left >= 1 && left <= 14 && weakList().length) tasks.push({ id: 'weak', label: '약한 유형', sub: '15문제 · 시험 전 복습', done: (S.todayM.weak || 0) >= 15, act: () => startWeak() });
   const mk = mockTask(td, left);
   if (mk) tasks.push(mk);
   return { tasks, left };
