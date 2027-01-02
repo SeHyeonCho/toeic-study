@@ -1914,6 +1914,26 @@
     "answers": {
      "l2:13": 1
     }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "8f68f0668df5ab40",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "l2:13": 1
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "8f68f0668df5ab40",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "l2:13": 1
+    }
    }
   ]
  },
@@ -13321,6 +13341,30 @@
      "p7:07#2": 1,
      "p7:07#3": 3
     }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "7585418163b245e5",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p7:07#1": 2,
+     "p7:07#2": 1,
+     "p7:07#3": 3
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "7585418163b245e5",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p7:07#1": 2,
+     "p7:07#2": 1,
+     "p7:07#3": 3
+    }
    }
   ]
  },
@@ -13651,6 +13695,14 @@
     "h": "89c8cdab7d7749d5",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "89c8cdab7d7749d5",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://dictionary.cambridge.org/dictionary/english/attend"
    }
   ]
  },
@@ -14172,6 +14224,14 @@
     "h": "4f123b3e77da2a94",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "4f123b3e77da2a94",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/confirm"
    }
   ]
  },
@@ -14341,6 +14401,14 @@
     "h": "823428115167aa1f",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "823428115167aa1f",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.merriam-webster.com/dictionary/upcoming"
    }
   ]
  },
@@ -15761,6 +15829,14 @@
     "h": "172e94f64c52d1df",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "172e94f64c52d1df",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.ldoceonline.com/dictionary/dedicated"
    }
   ]
  },
@@ -17405,6 +17481,14 @@
     "h": "c9492887f65e7ffc",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "c9492887f65e7ffc",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.ldoceonline.com/dictionary/acknowledge"
    }
   ]
  },
@@ -17793,6 +17877,14 @@
     "h": "d33164dbdded2be4",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "d33164dbdded2be4",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.ldoceonline.com/dictionary/publicity"
    }
   ]
  },
@@ -18610,6 +18702,14 @@
     "h": "f1c3ed0cdaa93140",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "f1c3ed0cdaa93140",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.ldoceonline.com/dictionary/pricing"
    }
   ]
  },
@@ -26215,6 +26315,14 @@
     "h": "e9bcd8aa319dc00a",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "e9bcd8aa319dc00a",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.ldoceonline.com/dictionary/adjacent"
    }
   ]
  },
@@ -26522,6 +26630,22 @@
     "ok": true,
     "how": "dictionary + field review",
     "dict": "https://www.merriam-webster.com/dictionary/blueprint"
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "41b8ea977d2f8495",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.merriam-webster.com/dictionary/Blueprints"
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "41b8ea977d2f8495",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.merriam-webster.com/dictionary/Blueprint"
    }
   ]
  },
@@ -26918,6 +27042,14 @@
     "h": "a15774a83e6a71b9",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "a15774a83e6a71b9",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/pedestrian_1"
    }
   ]
  },
@@ -32667,6 +32799,14 @@
     "h": "ac766c8c942eca90",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "ac766c8c942eca90",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.dictionary.com/browse/unexpectedly"
    }
   ]
  },
@@ -34379,6 +34519,14 @@
     "h": "efb4a3d3ca2387c6",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "efb4a3d3ca2387c6",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.oxfordlearnersdictionaries.com/definition/english/catch-up-on"
    }
   ]
  },
@@ -34460,6 +34608,22 @@
     "h": "6599857a9a64a659",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "d8baed4c935fd3fe",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://merriam-webster.com/dictionary/draw%20up"
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "d8baed4c935fd3fe",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.merriam-webster.com/dictionary/draw-up"
    }
   ]
  },
@@ -35199,6 +35363,14 @@
     "h": "345697c05ffcfe18",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "d10-dict",
+    "wave": "w10",
+    "h": "345697c05ffcfe18",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.dictionary.com/browse/on-short-notice"
    }
   ]
  },
@@ -39517,6 +39689,26 @@
     "answers": {
      "p5:186": 1
     }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "a1b140d55fcf90e3",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p5:186": 1
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "a1b140d55fcf90e3",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p5:186": 1
+    }
    }
   ]
  },
@@ -41302,6 +41494,26 @@
     "by": "c3-b",
     "wave": "w3",
     "h": "2be4c708714f6ae2",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p5:256": 1
+    }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "58733687fe9a89d6",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p5:256": 1
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "58733687fe9a89d6",
     "ok": true,
     "how": "blind solve",
     "answers": {
@@ -50618,6 +50830,30 @@
      "g:08#2": "which",
      "g:08#3": "what"
     }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "d05fba36eb492bb4",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:08#1": "whose",
+     "g:08#2": "which",
+     "g:08#3": "what"
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "d05fba36eb492bb4",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:08#1": "whose",
+     "g:08#2": "which",
+     "g:08#3": "what"
+    }
    }
   ]
  },
@@ -50729,6 +50965,30 @@
      "g:11#2": 1,
      "g:11#3": 1
     }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "77e4c0d866efb9d0",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:11#1": "much",
+     "g:11#2": "fewer",
+     "g:11#3": "quickly"
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "77e4c0d866efb9d0",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:11#1": "much",
+     "g:11#2": "fewer",
+     "g:11#3": "quickly"
+    }
    }
   ]
  },
@@ -50775,6 +51035,30 @@
     "by": "r4-vb",
     "wave": "w4",
     "h": "5efb343dcfe293d1",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:12#1": "both",
+     "g:12#2": "so",
+     "g:12#3": "were"
+    }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "4008f8bd929fe12e",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:12#1": "both",
+     "g:12#2": "so",
+     "g:12#3": "were"
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "4008f8bd929fe12e",
     "ok": true,
     "how": "formula + blind solve",
     "answers_g": {
@@ -50857,6 +51141,30 @@
     "by": "r4-vb",
     "wave": "w4",
     "h": "9a2635c3e7a49ef8",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:14#1": "Each",
+     "g:14#2": "few",
+     "g:14#3": "has risen"
+    }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "becb5f22d8ec3874",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:14#1": "Each",
+     "g:14#2": "few",
+     "g:14#3": "has risen"
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "becb5f22d8ec3874",
     "ok": true,
     "how": "formula + blind solve",
     "answers_g": {
@@ -51017,6 +51325,30 @@
     "by": "r4-vb",
     "wave": "w4",
     "h": "df570beb4422ace3",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:17#1": "send",
+     "g:17#2": "checked",
+     "g:17#3": "become"
+    }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "70f4c6cd358dd31d",
+    "ok": true,
+    "how": "formula + blind solve",
+    "answers_g": {
+     "g:17#1": "send",
+     "g:17#2": "checked",
+     "g:17#3": "become"
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "70f4c6cd358dd31d",
     "ok": true,
     "how": "formula + blind solve",
     "answers_g": {
@@ -53603,6 +53935,38 @@
     "h": "ef4fb266e397fe6e",
     "ok": true,
     "how": "dictionary + field review"
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "d3e001ec5edf5cbd",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.merriam-webster.com/dictionary/put+on"
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "d3e001ec5edf5cbd",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.merriam-webster.com/dictionary/put-on"
+   },
+   {
+    "by": "r12-a",
+    "wave": "w12",
+    "h": "bfd8ee251bf232a0",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.merriam-webster.com/dictionary/putting%20on"
+   },
+   {
+    "by": "r12-b",
+    "wave": "w12",
+    "h": "bfd8ee251bf232a0",
+    "ok": true,
+    "how": "dictionary + field review",
+    "dict": "https://www.merriam-webster.com/dictionary/put-on"
    }
   ]
  },
@@ -56051,6 +56415,26 @@
     "by": "k4-l2b",
     "wave": "w4",
     "h": "6369d25ca60ba442",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "l2:47": 0
+    }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "560d6e003e1cdac2",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "l2:47": 0
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "560d6e003e1cdac2",
     "ok": true,
     "how": "blind solve",
     "answers": {
@@ -58623,6 +59007,30 @@
      "l3:21#2": 0,
      "l3:21#3": 0
     }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "7431b7f2cb242ecd",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "l3:21#1": 1,
+     "l3:21#2": 0,
+     "l3:21#3": 0
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "7431b7f2cb242ecd",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "l3:21#1": 1,
+     "l3:21#2": 0,
+     "l3:21#3": 0
+    }
    }
   ]
  },
@@ -59858,6 +60266,30 @@
     "by": "k4-l4b",
     "wave": "w4",
     "h": "2a651ecf092abb82",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "l4:33#1": 3,
+     "l4:33#2": 2,
+     "l4:33#3": 2
+    }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "a271db6f40c654f8",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "l4:33#1": 3,
+     "l4:33#2": 2,
+     "l4:33#3": 2
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "a271db6f40c654f8",
     "ok": true,
     "how": "blind solve",
     "answers": {
@@ -61574,6 +62006,32 @@
      "p6:50#3": 0,
      "p6:50#4": 2
     }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "3f544afcb3be91e1",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p6:50#1": 1,
+     "p6:50#2": 0,
+     "p6:50#3": 0,
+     "p6:50#4": 2
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "3f544afcb3be91e1",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p6:50#1": 1,
+     "p6:50#2": 0,
+     "p6:50#3": 0,
+     "p6:50#4": 2
+    }
    }
   ]
  },
@@ -62408,6 +62866,32 @@
      "p7:33#3": 2,
      "p7:33#4": 2
     }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "7dd8a422a0e95962",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p7:33#1": 1,
+     "p7:33#2": 0,
+     "p7:33#3": 2,
+     "p7:33#4": 2
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "7dd8a422a0e95962",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p7:33#1": 1,
+     "p7:33#2": 0,
+     "p7:33#3": 2,
+     "p7:33#4": 2
+    }
    }
   ]
  },
@@ -62877,6 +63361,34 @@
     "by": "r5-b",
     "wave": "w5",
     "h": "488af0ef814fa802",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p7:43#1": 3,
+     "p7:43#2": 2,
+     "p7:43#3": 0,
+     "p7:43#4": 0,
+     "p7:43#5": 3
+    }
+   },
+   {
+    "by": "r11-a",
+    "wave": "w11",
+    "h": "c0ee6abf9796642e",
+    "ok": true,
+    "how": "blind solve",
+    "answers": {
+     "p7:43#1": 3,
+     "p7:43#2": 2,
+     "p7:43#3": 0,
+     "p7:43#4": 0,
+     "p7:43#5": 3
+    }
+   },
+   {
+    "by": "r11-b",
+    "wave": "w11",
+    "h": "c0ee6abf9796642e",
     "ok": true,
     "how": "blind solve",
     "answers": {

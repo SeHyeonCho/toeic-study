@@ -292,7 +292,7 @@
   "type": "웹페이지",
   "title": "Calloway Public Library — Meeting Rooms",
   "text": "www.callowaylibrary.org/meeting-rooms\n\nHome | Events | Services | Meeting Rooms | Contact\n\nReserving a Meeting Room\n\nThe Calloway Public Library has three meeting rooms available to local organizations, businesses, and individuals. The Maple Room seats up to 12 people, the Cedar Room seats up to 30, and Lakeview Hall holds up to 80.\n\nRooms may be reserved up to 60 days in advance through our online booking system. Library card holders may use the Maple Room free of charge. A fee of $20 per hour applies to the Cedar Room, and $50 per hour to Lakeview Hall. Nonprofit groups receive a 50 percent discount on all fees.\n\nAll rooms are equipped with Wi-Fi and a projector. Light refreshments are permitted, but full meals are not. Please leave the room as you found it; groups that leave a room in poor condition may lose their booking privileges.\n\nQuestions? Contact our front desk at 555-0193.",
-  "k": "www.callowaylibrary.org/meeting-rooms\n\n홈 | 행사 | 서비스 | 회의실 | 연락처\n\n회의실 예약하기\n\nCalloway 공공 도서관에는 지역 단체, 기업, 개인이 이용할 수 있는 회의실이 세 개 있어요. Maple 룸은 최대 12명, Cedar 룸은 최대 30명, Lakeview 홀은 최대 80명까지 수용해요.\n\n회의실은 온라인 예약 시스템으로 최대 60일 전까지 미리 예약할 수 있어요. 도서관 카드 소지자는 Maple 룸을 무료로 이용할 수 있어요. Cedar 룸은 시간당 20달러, Lakeview 홀은 시간당 50달러의 요금이 있어요. 비영리 단체는 모든 요금을 50퍼센트 할인받아요.\n\n모든 회의실에는 와이파이와 프로젝터가 있어요. 가벼운 다과는 허용되지만 식사는 안 돼요. 회의실은 처음 상태 그대로 두고 나가 주세요. 회의실을 지저분하게 두고 간 단체는 예약 자격을 잃을 수 있어요.\n\n문의 사항은 안내 데스크 555-0193으로 연락 주세요.",
+  "k": "www.callowaylibrary.org/meeting-rooms\n\n홈 | 행사 | 서비스 | 회의실 | 연락처\n\n회의실 예약하기\n\nCalloway 공공 도서관에는 지역 단체, 기업, 개인이 이용할 수 있는 회의실이 세 개 있어요. Maple 룸은 최대 12명, Cedar 룸은 최대 30명, Lakeview 홀은 최대 80명까지 수용해요.\n\n회의실은 온라인 예약 시스템으로 이용일 최대 60일 전부터 미리 예약할 수 있어요. 도서관 카드 소지자는 Maple 룸을 무료로 이용할 수 있어요. Cedar 룸은 시간당 20달러, Lakeview 홀은 시간당 50달러의 요금이 있어요. 비영리 단체는 모든 요금을 50퍼센트 할인받아요.\n\n모든 회의실에는 와이파이와 프로젝터가 있어요. 가벼운 다과는 허용되지만 식사는 안 돼요. 회의실은 처음 상태 그대로 두고 나가 주세요. 회의실을 지저분하게 두고 간 단체는 예약 자격을 잃을 수 있어요.\n\n문의 사항은 안내 데스크 555-0193으로 연락 주세요.",
   "qs": [
    {
     "q": "What is the purpose of the web page?",
@@ -330,7 +330,7 @@
      "Users may bring snacks."
     ],
     "a": 3,
-    "why": "가벼운 다과(light refreshments)는 허용된다고 했어요. 예약은 60일 전까지, 이용 대상은 지역 단체·기업·개인이고, 모든 방에 프로젝터가 있어요.",
+    "why": "가벼운 다과(light refreshments)는 허용된다고 했어요. 예약은 최대 60일 전부터 가능하고(1년 전은 안 됨), 이용 대상은 지역 단체·기업·개인이고, 모든 방에 프로젝터가 있어요.",
     "ev": "Light refreshments are permitted, but full meals are not."
    }
   ]
