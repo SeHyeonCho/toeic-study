@@ -77,6 +77,10 @@ Dark mode follows the device setting. The user can force light or dark in 기록
 - New Part 5 questions are spread over every day up to the exam; words still finish two weeks before it. In the last two weeks 오늘 adds a 15-question round of the weakest types.
 - The mock result compares the estimate with 700: the goal counts as met only when the low end of the range reaches 700.
 
+### Content checks
+- 2027-01-02 second full review (src/verify/v2): all 1,000 words and 40 confusable pairs field by field, 245 of them against Merriam-Webster / Oxford Learner's / Cambridge pages; every Part 1~7 and mock question solved blind again by a separate checker. Fixes are applied from the reports' patches; new content is checked the same way before it goes in.
+- 14 confusable pairs had both answers swapped before 1.2.3. Answers saved without the `cf2` mark (any older version, any device) are read the other way round, and those words drop out of old wrong lists; the saved events themselves are left as they are.
+
 ### Practice choices
 - 오늘's Part tasks count finished units of that kind today: a Part 5 or Part 1~2 question, or a passage/talk once all its questions are answered. So two short Part 7 passages finish 'two passages' however many questions they have.
 - Weak types go by each type's last 20 answers (at least 5 to show). 20 is about two sessions of one type: one slip moves it by 5%, and old mistakes stop counting once the type is learned. Weak-type practice draws from Part 1~7, dictation and confusable words; a session with no questions never opens, from any path.
